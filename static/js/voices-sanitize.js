@@ -1,27 +1,18 @@
 /* Tribe Voices markdown renderer.
-   Raw HTML, scripts, and event handlers are stripped before any markup we
-   generate is inserted. The only tags in the result are ones this file writes. */
+   Every character of the submission is escaped before any markup is added.
+   The only tags in the result are the ones this file writes. */
 (function (root, factory) {
   var api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api;
   root.TribeVoicesSanitize = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
-  function sanitizeMarkdown(input) {
-    var s = String(input == null ? '' : input);
-    s = s.replace(/<\s*script\b[^>]*>[\s\S]*?<\s*\/\s*script\s*>/gi, '');
-    s = s.replace(/<\s*style\b[^>]*>[\s\S]*?<\s*\/\s*style\s*>/gi, '');
-    s = s.replace(/<\/?[a-zA-Z!][^>]*>/g, '');
-    s = s.replace(/\bon[a-z]+\s*=\s*(?:"[^"]*"|'[^']*'|\S+)/gi, '');
-    s = s.replace(/javascript\s*:/gi, '');
-    return s;
-  }
-
-  function escapeHtml(s) {
-    return String(s)
+  function escapeHtml(input) {
+    return String(input == null ? '' : input)
       .replace(/&/g, '&amp;')
       .replace(/</g, '&lt;')
       .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
   }
 
   function renderInline(s) {
@@ -35,7 +26,7 @@
   }
 
   function renderMarkdown(input) {
-    var clean = escapeHtml(sanitizeMarkdown(input));
+    var clean = escapeHtml(input);
     var lines = clean.split(/\r?\n/);
     var html = [];
     var inList = false;
@@ -71,5 +62,5 @@
     return html.join('');
   }
 
-  return { sanitizeMarkdown: sanitizeMarkdown, renderMarkdown: renderMarkdown };
+  return { sanitizeMarkdown: escapeHtml, renderMarkdown: renderMarkdown };
 });
