@@ -16,10 +16,6 @@ label = "Home"
 url = "/"
 
 [[items]]
-label = "Tribe Voices"
-url = "/voices/"
-
-[[items]]
 label = "Vision"
 url = "/about/"
 
@@ -66,6 +62,11 @@ url = "/part9/"
 [[items]]
 label = "Oracle & Overseer"
 url = "/oracle/"
+
+# Sits strictly between Oracle & Overseer and Solitary Architect.
+[[items]]
+label = "Tribe Voices"
+url = "/voices/"
 
 [[items]]
 label = "Solitary Architect"
