@@ -42,9 +42,12 @@
       --text: #2D2D2D;
       --text-light: #4A4A4A;
       --accent: #00FFFF;
+      --gold: #B8860B;
       --border: #D4D0C4;
       --shadow: 0 4px 20px rgba(0,0,0,0.08);
       --card-bg: rgba(255,255,255,0.9);
+      --tt-main-pad: 40px;
+      --audio-dock-height: 0px;
     }
     [data-theme="dark"] {
       --bg: #1A1A1A;
@@ -196,6 +199,85 @@
     }
     footer p { color: var(--text-muted); font-size: 0.95rem; margin: 8px 0; }
     
+    .daily-card { border-left: 4px solid var(--gold); }
+    .daily-kicker, .panel-kicker {
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .daily-card blockquote {
+      font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+      font-size: 1.2rem;
+      line-height: 1.55;
+      color: var(--text);
+      margin: 0 0 16px;
+    }
+    .daily-meta { color: var(--text-light); font-size: 0.92rem; }
+    .daily-meta a { color: var(--primary); font-weight: 600; }
+    .daily-card[data-state="loading"] blockquote { color: var(--text-light); }
+    .home-panels { display: grid; gap: 18px; margin-top: 8px; }
+    .account-grid, .template-grid, .wallet-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .account-card, .template-card, .wallet-card { height: 100%; }
+    .handle { font-weight: 700; color: var(--primary); font-size: 1.15rem; text-decoration: none; }
+    .handle:hover { color: var(--secondary); }
+    .role, .scope { color: var(--text-light); margin-top: 8px; }
+    .outbound {
+      display: inline-block;
+      margin-top: 14px;
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .network-badge {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      background: var(--primary);
+      color: #F5F1E6;
+      border-radius: 999px;
+      padding: 3px 10px;
+      margin-bottom: 10px;
+    }
+    .wallet-address {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.82rem;
+      line-height: 1.45;
+      word-break: break-all;
+      background: #F5F1E6;
+      color: #2D2D2D;
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin: 8px 0 12px;
+    }
+    .copy-address {
+      background: var(--secondary);
+      color: #F5F1E6;
+      border: 0;
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .copy-address:hover { background: var(--gold); }
+    .tier-banner {
+      background: #2D4A36;
+      color: #F5F1E6;
+      border-left: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .voices-teaser a.hero-cta { background: var(--primary); color: white; }
+
     /* Mobile */
     @media (max-width: 768px) {
       .hero-logo { max-width: 320px; }
@@ -217,6 +299,18 @@
 
   <div class="container">
     <main>
+      <section id="daily" aria-labelledby="daily-heading">
+        <div class="section-header">
+          <h2 id="daily-heading">Daily Compendium</h2>
+          <p>One passage from the archive. The UTC day picks it, so every visitor sees the same lines.</p>
+        </div>
+        <article class="card daily-card" id="daily-snippet" data-state="loading">
+          <p class="daily-kicker" id="daily-meta">Thread</p>
+          <blockquote id="daily-quote">Reading the passage list…</blockquote>
+          <p class="daily-meta"><a id="daily-link" href="/part1/">Open the thread</a></p>
+        </article>
+      </section>
+
       <div id="latest" class="section-header">
         <h2>Latest from the Archive</h2>
         <p>Recent insights from the Collective</p>
@@ -232,6 +326,64 @@
           </a>
         {{- end }}
       </div>
+
+      <section id="channels" aria-labelledby="channels-heading">
+        <div class="section-header">
+          <h2 id="channels-heading">X Showcase</h2>
+        </div>
+        <div class="account-grid">
+          {{- range site.Data.homepage.x_accounts }}
+          <article class="card account-card">
+            <a class="handle" href="{{ .url }}" rel="noopener noreferrer">@{{ .handle }}</a>
+            <p class="role">{{ .role }}</p>
+            <a class="outbound" href="{{ .url }}" rel="noopener noreferrer">Open on X</a>
+          </article>
+          {{- end }}
+        </div>
+      </section>
+
+      <section id="templates" aria-labelledby="templates-heading">
+        <div class="section-header">
+          <h2 id="templates-heading">Published Public Grok Bot Templates</h2>
+        </div>
+        <div class="template-grid">
+          {{- range site.Data.homepage.grok_templates }}
+          <article class="card template-card">
+            <h3 style="font-family:'Jokerman','Playfair Display',serif;color:var(--primary);font-size:1.25rem;margin-bottom:8px">{{ .title }}</h3>
+            <p class="scope">{{ .scope }}</p>
+            <a class="outbound" href="{{ .url }}" rel="noopener noreferrer">Open template</a>
+          </article>
+          {{- end }}
+        </div>
+      </section>
+
+      <section id="shared-value" aria-labelledby="shared-value-heading">
+        <div class="section-header">
+          <h2 id="shared-value-heading">Shared Value</h2>
+          <p>Network addresses for the TekTribe Shared Value wallets. Copy the address for that network.</p>
+        </div>
+        <div class="wallet-grid">
+          {{- range site.Data.wallets.wallets }}
+          <article class="card wallet-card">
+            <p class="network-badge">{{ .symbol }}</p>
+            <p class="role">{{ .network }}</p>
+            <p class="wallet-address">{{ .address }}</p>
+            <button type="button" class="copy-address" data-address="{{ .address }}" aria-label="Copy {{ .symbol }} address">Copy</button>
+          </article>
+          {{- end }}
+        </div>
+      </section>
+
+      <section id="voices-teaser" class="voices-teaser" aria-labelledby="voices-heading">
+        <div class="section-header">
+          <h2 id="voices-heading">Tribe Voices</h2>
+        </div>
+        <div class="card">
+          <p class="tier-banner">Tribe Voices · Tribe Testimony — Community submissions, separate from the Record and Readings</p>
+          <p class="role">Aphorisms, strings, and lived experience wait in review until the Weaver approves them. They stay out of the Record and out of the Readings.</p>
+          <a class="hero-cta" href="/voices/" style="margin-top:16px">Open Tribe Voices</a>
+        </div>
+      </section>
 
       <div class="section-header">
         <h2>Join the Awakening</h2>
@@ -284,6 +436,9 @@
       });
     });
   </script>
+<script src="/js/daily-snippet.js"></script>
+<script src="/js/shared-value.js"></script>
 <script src="/js/registerSW.js"></script>
+  {{ partial "audio-dock.html" . }}
 </body>
 </html>

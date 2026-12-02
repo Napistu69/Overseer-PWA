@@ -16,6 +16,10 @@ label = "Home"
 url = "/"
 
 [[items]]
+label = "Tribe Voices"
+url = "/voices/"
+
+[[items]]
 label = "Vision"
 url = "/about/"
 

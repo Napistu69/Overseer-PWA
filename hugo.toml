@@ -3,9 +3,12 @@ locale = 'en-us'
 title = 'TekTribe Chronicles'
 theme = 'Compendium'
 
+# An empty taxonomy table clears Hugo's default tags and categories.
+# disableKinds is required as well: a blank taxonomy name is mounted at /
+# from Hugo 0.128 onward, and that mount skips the home template.
+disableKinds = ["taxonomy", "term"]
+
 [taxonomies]
-tag = ""
-category = ""
 
 [outputs]
   home = ["HTML", "JSON"]
@@ -15,3 +18,4 @@ category = ""
   description = "Compendium of the Collective"
   disableRSS = true
   disableTwitter = true
+  voicesAPI = "https://api.overseer.ae/v1"

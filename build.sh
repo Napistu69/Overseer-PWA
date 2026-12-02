@@ -32,6 +32,10 @@ echo "Step 0: Retired-Terminology Gate"
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 python scripts/check_retired_terms.py
 
+# Daily passages must be verbatim archive text, and the new homepage surfaces
+# must keep the Shared Value wording.
+python scripts/check_daily_snippets.py
+
 # Step 0b: Content-shape gate (source shapes that render badly)
 echo ""
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
@@ -95,3 +99,13 @@ echo "Verification:"
 [ -f public/governance/index.html ] && echo "  ✅ Governance page" || echo "  ❌ Governance page"
 [ -f public/manifest.json ] && echo "  ✅ PWA manifest" || echo "  ❌ PWA manifest"
 [ -f public/sw.js ] && echo "  ✅ Service worker" || echo "  ❌ Service worker"
+[ -f public/api/daily-snippets.json ] && echo "  ✅ Daily snippets" || echo "  ❌ Daily snippets"
+[ -f public/voices/index.html ] && echo "  ✅ Tribe Voices" || echo "  ❌ Tribe Voices"
+python - << 'PY'
+from pathlib import Path
+sw = Path("public/sw.js").read_text(encoding="utf-8")
+need = "'/api/daily-snippets.json'"
+print("  ✅ Daily snippets precached" if need in sw else "  ❌ Daily snippets precached")
+if need not in sw:
+    raise SystemExit(1)
+PY

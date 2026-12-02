@@ -1,0 +1,15 @@
+name = "tribe-voices"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+# Placeholder until the Weaver creates the D1 database and pastes its id.
+# This file does not deploy anything on its own.
+[[d1_databases]]
+binding = "DB"
+database_name = "tribe-voices"
+database_id = "00000000-0000-0000-0000-000000000000"
+
+[vars]
+# Optional browser origin for local preview, in addition to https://overseer.ae.
+# Leave empty in production. Never set this to a wildcard.
+DEV_ORIGIN = ""

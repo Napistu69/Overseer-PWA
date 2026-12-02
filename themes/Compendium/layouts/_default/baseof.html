@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Params.lang | default "en" }}" class="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ block "title" . }}{{ .Title }} - {{ .Site.Title }}{{ end }}</title>
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#1A1A1A">
+  <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
+</head>
+<body>
+  {{ block "main" . }}{{ end }}
+  {{ partial "audio-dock.html" . }}
+  <script src="/js/registerSW.js"></script>
+</body>
+</html>

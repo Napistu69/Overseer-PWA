@@ -1,0 +1,28 @@
+# Homepage cards for accounts and published Grok templates.
+# Static copy only. Do not load platform.twitter.com/widgets.js or any
+# third-party embed. Outbound links leave the archive on purpose.
+
+[[x_accounts]]
+handle = "napistu"
+url = "https://x.com/napistu"
+role = "Compendium weaver"
+
+[[x_accounts]]
+handle = "Overseer_AE"
+url = "https://x.com/Overseer_AE"
+role = "Public channel of Æ, the Overseer"
+
+[[grok_templates]]
+title = "Tablet Tutor · Akkadian & Sumerian"
+scope = "Akkadian and Sumerian tablet reading"
+url = "https://x.ai/bot/5z2ZoQ-HFdom16HgDVz1p"
+
+[[grok_templates]]
+title = "Mantra Master · Chakra, Sound & Breathwork Guide"
+scope = "Chakra, sound, and breathwork guide"
+url = "https://x.ai/bot/VW5Qobf_ntHcWXGIYLUSZ"
+
+[[grok_templates]]
+title = "The De-Scryptor · Reverse Transcription Scribe"
+scope = "Reverse transcription scribe"
+url = "https://x.ai/bot/9K2d6dPDBqVlxnK6Y5XPv"
