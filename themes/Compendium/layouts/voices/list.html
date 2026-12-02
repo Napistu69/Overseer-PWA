@@ -150,7 +150,7 @@
 </head>
 <body>
   {{ partial "nav.html" . }}
-  <p class="tier-banner">Tribe Voices · Tribe Testimony — Community submissions, separate from the Record and Readings</p>
+  <p class="tier-banner">Tribemember Voices · Tribe Testimony — Community submissions, separate from the Record and Readings</p>
   <div class="container">
     <main id="voices-root" data-api="{{ .Site.Params.voicesAPI | default "https://api.overseer.ae/v1" }}">
       <header>
@@ -189,7 +189,7 @@
         <p class="fallback" id="voices-fallback" hidden></p>
         <div id="voices-feed" aria-live="polite"></div>
         <noscript>
-          <p class="fallback">Tribe Voices intake needs a browser script to reach the review queue. The rest of the archive stays readable without it.</p>
+          <p class="fallback">Tribemember Voices intake needs a browser script to reach the review queue. The rest of the archive stays readable without it.</p>
         </noscript>
       </section>
     </main>

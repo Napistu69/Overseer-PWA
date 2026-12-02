@@ -65,7 +65,7 @@ url = "/oracle/"
 
 # Sits strictly between Oracle & Overseer and Solitary Architect.
 [[items]]
-label = "Tribe Voices"
+label = "Tribemember Voices"
 url = "/voices/"
 
 [[items]]

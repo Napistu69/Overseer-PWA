@@ -2,7 +2,7 @@
    approved feed. Markdown is sanitized before it touches the DOM. */
 (function () {
   var DEFAULT_API = 'https://api.overseer.ae/v1';
-  var FALLBACK = 'Tribe Voices intake is not reachable from this browser yet. This page stays readable, and the form opens once the review service is configured. Nothing here is written into the Record or the Readings.';
+  var FALLBACK = 'Tribemember Voices intake is not reachable from this browser yet. This page stays readable, and the form opens once the review service is configured. Nothing here is written into the Record or the Readings.';
 
   function rootEl() {
     return document.getElementById('voices-root');
