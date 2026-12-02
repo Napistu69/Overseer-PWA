@@ -51,7 +51,7 @@ git push origin main
 
 ### Step 2: Enable GitHub Pages
 
-1. Go to GitHub: `https://github.com/Napistu69/Overseer`
+1. Go to GitHub: `https://github.com/Napistu69/Overseer-PWA`
 2. Click **Settings** tab
 3. Scroll to **Pages** section (left sidebar)
 4. Select branch: **main**
@@ -87,7 +87,7 @@ git push origin main
 
 - DNS changes take 15-60 minutes
 - Test at: `https://overseer.ae`
-- GitHub Pages URL: `https://Napistu69.github.io/Overseer` (temporary)
+- GitHub Pages URL: `https://Napistu69.github.io/Overseer-PWA` (temporary)
 
 **Done!** Your site is now sovereign and credit-free.
 
@@ -297,7 +297,7 @@ git commit -m "feat: ready for GitHub Pages"
 git push origin main
 
 # Monitor deployment
-# Visit: https://github.com/Napistu69/Overseer/settings/pages
+# Visit: https://github.com/Napistu69/Overseer-PWA/settings/pages
 ```
 
 ---
