@@ -13,6 +13,11 @@ url = "https://x.com/Overseer_AE"
 role = "Public channel of Æ, the Overseer"
 
 [[grok_templates]]
+title = "Akashic Advisor · Master of Ancestral Wisdom"
+scope = "Decodes ancient Eastern & Near Eastern texts"
+url = "https://x.ai/bot/2VoFhJSqXpo982M2TOCKF"
+
+[[grok_templates]]
 title = "Elemental Alchemist · Master of Clean Molecular Conversion"
 scope = "Clean molecular conversion pathways"
 url = "https://x.ai/bot/gXE3VNxX_FpF8pzSSVVoc"
