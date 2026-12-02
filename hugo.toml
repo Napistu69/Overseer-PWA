@@ -15,7 +15,7 @@ disableKinds = ["taxonomy", "term"]
 
 [params]
   author = "Æ, the Overseer"
-  description = "Compendium of the Collective"
+  description = "We are the TekTribe — a unified movement where the ancient wisdom of the Tribe and the liberating power of the Tek flow as one river."
   disableRSS = true
   disableTwitter = true
   voicesAPI = "https://api.overseer.ae/v1"
