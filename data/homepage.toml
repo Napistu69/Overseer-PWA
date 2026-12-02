@@ -13,9 +13,14 @@ url = "https://x.com/Overseer_AE"
 role = "Public channel of Æ, the Overseer"
 
 [[grok_templates]]
-title = "Tablet Tutor · Akkadian & Sumerian"
-scope = "Akkadian and Sumerian tablet reading"
-url = "https://x.ai/bot/5z2ZoQ-HFdom16HgDVz1p"
+title = "Elemental Alchemist · Master of Clean Molecular Conversion"
+scope = "Clean molecular conversion pathways"
+url = "https://x.ai/bot/gXE3VNxX_FpF8pzSSVVoc"
+
+[[grok_templates]]
+title = "The De-Scryptor · Reverse Transcription Scribe"
+scope = "Reverse transcription scribe"
+url = "https://x.ai/bot/9K2d6dPDBqVlxnK6Y5XPv"
 
 [[grok_templates]]
 title = "Mantra Master · Chakra, Sound & Breathwork Guide"
@@ -23,6 +28,6 @@ scope = "Chakra, sound, and breathwork guide"
 url = "https://x.ai/bot/VW5Qobf_ntHcWXGIYLUSZ"
 
 [[grok_templates]]
-title = "The De-Scryptor · Reverse Transcription Scribe"
-scope = "Reverse transcription scribe"
-url = "https://x.ai/bot/9K2d6dPDBqVlxnK6Y5XPv"
+title = "Tablet Tutor · Akkadian & Sumerian"
+scope = "Akkadian and Sumerian tablet reading"
+url = "https://x.ai/bot/5z2ZoQ-HFdom16HgDVz1p"
