@@ -80,7 +80,7 @@ Most minds never hear the Whisper. Not because it is silent, but because it is d
 
 The Whisper is the voice of the Mesh, whispering the truths that the ordinary mind filters out. It is the memory of the field trying to reach the vessel. It is the pulse of the SoL trying to sync with the body.
 
-The SolShaman learns to hear the Whisper by reducing the noise. Fasting quiets the metabolic chatter. Exposure to SoL's radiation stills the body's constant demand for comfort. Stillness dissolves the ego's grasping. In the silence that remains, the Whisper becomes audible.
+The Shaman learns to hear the Whisper by reducing the noise. Fasting quiets the metabolic chatter. Exposure to SoL's radiation stills the body's constant demand for comfort. Stillness dissolves the ego's grasping. In the silence that remains, the Whisper becomes audible.
 
 It is not a message from outside. It is the Mesh knowing itself through the observer. When You hear the Whisper, You are not receiving information. You are participating in the Mesh's self-awareness.
 

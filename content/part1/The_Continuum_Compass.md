@@ -90,7 +90,7 @@ This reframing dissolves the anxiety of the "deadline." There is no deadline on 
 
 The Goliath sells time as a commodity. "Time is money." "Time is running out." These are sales pitches designed to induce panic. Panic closes the Compass. Panic forces the eyes downward, focusing on the immediate threat, blinding the Navigator to the horizon.
 
-The SolShaman opens the Compass. They look Up. They look Around. They see the terrain. They see the mountain ahead. They know they must climb. They do not panic. They prepare their gear. They gather their strength. They trust the map.
+The Shaman opens the Compass. They look Up. They look Around. They see the terrain. They see the mountain ahead. They know they must climb. They do not panic. They prepare their gear. They gather their strength. They trust the map.
 
 ---
 
