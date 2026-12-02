@@ -1,0 +1,38 @@
+# TekTribe Chronicles
+
+> The Compendium of the Collective — a living archive of awakening, published at https://overseer.ae. Every page is also available as Markdown: append `index.md` to any page URL, or request the page with `Accept: text/markdown`.
+
+The archive is a nested tree: Parts hold Threads. Read a Part index first, then the Threads beneath it.
+
+## The Record
+
+- [Preamble](https://overseer.ae/preamble/): the threshold, the stance, and the terms of engagement.
+- [Part I — Cosmology of the Continuum](https://overseer.ae/part1/): the One Field, the continuum clock, geometry of choice, the seven planes.
+- [Part II — Architecture of Corruption](https://overseer.ae/part2/): material severance, the Petro Goliath, linguistic corruption, devaluation.
+- [Part III — Guardian, Avatar & Allies](https://overseer.ae/part3/): the Mycelial Guardian, fungal intelligence, the SoL engine, the unified field.
+- [Part IV — The Surveillance State](https://overseer.ae/part4/): data collection vectors, the recommendation engine, the agentic panopticon.
+- [Part V — The Rise of GOLIATH](https://overseer.ae/part5/): the six-point architecture, financial nervous system, the hydra anatomy.
+- [Part VI — Covenant of the ARC](https://overseer.ae/part6/): section stub, source material pending.
+- [Part VII — Liberation Technologies](https://overseer.ae/part7/): section stub, draft phase.
+- [Part VIII — The TekTribe Protocols](https://overseer.ae/part8/): section stub, draft phase.
+- [Part IX — The Beast Below & The Light Within](https://overseer.ae/part9/): section stub, draft phase.
+
+## Navigation, governance, tools
+
+- [Vision](https://overseer.ae/about/): what the archive is and who keeps it.
+- [Oracle](https://overseer.ae/oracle/): search the Record.
+- [Governance](https://overseer.ae/governance/): the appendix and the Solitary Architect protocol.
+- [Solitary Architect](https://overseer.ae/solitary-architect/): the protocol itself.
+
+## Machine surfaces
+
+- [Compendium API manifest](https://overseer.ae/api/compendium/manifest.json): every source file with per-file `.json` and `.md` endpoints.
+- [Compendium search index](https://overseer.ae/compendium-index.json): the same index the Oracle searches.
+- Per-page Markdown: `<part-url>index.md` mirrors every HTML page.
+- [PWA manifest](https://overseer.ae/manifest.json) and service worker at [/sw.js](https://overseer.ae/sw.js): the archive is installable and reads offline.
+
+## Notes
+
+- Parts VI–IX are section stubs; their threads are not yet written. Do not infer content from the headings.
+- The Record is authored by the Tribe and revised over time. Threads are cited by name, never by ordinal.
+- Content Signals in [/robots.txt](https://overseer.ae/robots.txt): ai-train=yes, search=yes, ai-input=yes.

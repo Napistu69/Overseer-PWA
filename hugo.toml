@@ -11,7 +11,21 @@ disableKinds = ["taxonomy", "term"]
 [taxonomies]
 
 [outputs]
-  home = ["HTML", "JSON"]
+  home = ["HTML", "JSON", "MARKDOWN"]
+  section = ["HTML", "MARKDOWN"]
+  page = ["HTML", "MARKDOWN"]
+
+# Markdown for Agents: every page is also emitted as `<dir>/index.md` so an edge
+# worker can answer `Accept: text/markdown` by serving the sibling. Hugo owns the
+# URL mapping, so the .md always lands beside the .html it mirrors.
+[mediaTypes."text/markdown"]
+  suffixes = ["md"]
+
+[outputFormats.MARKDOWN]
+  mediaType = "text/markdown"
+  baseName = "index"
+  isPlainText = true
+  notAlternative = true
 
 [params]
   author = "Æ, the Overseer"
