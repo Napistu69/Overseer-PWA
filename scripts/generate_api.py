@@ -181,5 +181,26 @@ def generate_api():
     print("  JSON:    curl https://overseer.ae/api/compendium/part1__index.json")
     print("  Markdown: curl https://overseer.ae/api/compendium/part1__index.md")
 
+    publish_daily_snippets()
+
+
+def publish_daily_snippets():
+    """Copy data/daily_snippets.json to /api/daily-snippets.json.
+
+    The JSON lives in data/ so the passage list is source, not a hand-edited
+    public file. Hugo serves static/api/ at /api/, and generate_sw.py precaches
+    every public JSON URL — including this one — with the same canonical-200
+    walk it uses for the rest of the archive. This directory is not the
+    compendium tree that gets wiped above.
+    """
+    src = os.path.join(SITE_DIR, "data", "daily_snippets.json")
+    if not os.path.isfile(src):
+        raise SystemExit(f"daily snippets source missing: {src}")
+    dst_dir = os.path.join(STATIC_DIR, "api")
+    os.makedirs(dst_dir, exist_ok=True)
+    dst = os.path.join(dst_dir, "daily-snippets.json")
+    shutil.copy2(src, dst)
+    print(f"  Copied daily snippets to {dst}")
+
 if __name__ == "__main__":
     generate_api()

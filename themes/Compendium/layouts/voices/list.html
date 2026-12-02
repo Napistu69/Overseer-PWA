@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Params.lang | default "en" }}" class="light">
+<head>
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#1A1A1A">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#4A7C59">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ .Title }} - {{ .Site.Title }}</title>
+  <meta property="og:title" content="{{ .Title }} - TekTribe Chronicles">
+  <meta property="og:description" content="{{ .Description | default .Site.Params.description }}">
+  <meta property="og:image" content="https://overseer.ae/images/ogpreview_tt-emblem_graded-ground_1200x630.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TekTribe emblem — a green diamond above an upturned green crescent, over a carved tau running gold through orange to red, centred on a dark ground">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ .Title }} - TekTribe Chronicles">
+  <meta name="twitter:description" content="{{ .Description | default .Site.Params.description }}">
+  <meta name="twitter:image" content="https://overseer.ae/images/ogpreview_tt-emblem_graded-ground_1200x630.jpg">
+  <meta name="twitter:image:alt" content="TekTribe emblem — a green diamond above an upturned green crescent, over a carved tau running gold through orange to red, centred on a dark ground">
+  <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
+  <style>
+    :root {
+      --primary: #4A7C59;
+      --secondary: #8B6F47;
+      --bg: #F5F1E6;
+      --bg-alt: #E8E4D8;
+      --text: #2D2D2D;
+      --text-light: #4A4A4A;
+      --gold: #B8860B;
+      --accent: #00FFFF;
+      --border: #D4D0C4;
+      --card-bg: rgba(255,255,255,0.92);
+      --tt-main-pad: 48px;
+      --audio-dock-height: 0px;
+    }
+    [data-theme="dark"] {
+      --bg: #1A1A1A;
+      --bg-alt: #242424;
+      --text: #E0E0E0;
+      --text-light: #B0B0B0;
+      --accent: #66E0FF;
+      --border: #404040;
+      --card-bg: rgba(36,36,36,0.94);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .tier-banner {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: #2D4A36;
+      color: #F5F1E6;
+      border-bottom: 4px solid var(--gold);
+      text-align: center;
+      font-weight: 700;
+      padding: 12px 18px;
+    }
+    .container { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+    main { padding-top: 28px; }
+    h1, h2 {
+      font-family: 'Iowan Old Style', Georgia, serif;
+      color: var(--primary);
+    }
+    h1 { font-size: 2.2rem; margin: 12px 0; }
+    .lede { color: var(--text-light); margin-bottom: 28px; }
+    .content p { margin: 0 0 1rem; }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin: 20px 0 28px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    }
+    label { display: block; font-weight: 600; margin: 14px 0 6px; }
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font: inherit;
+    }
+    textarea { min-height: 180px; resize: vertical; }
+    .count { color: var(--text-light); font-size: 0.85rem; text-align: right; margin-top: 4px; }
+    button[type="submit"] {
+      margin-top: 16px;
+      background: var(--primary);
+      color: #F5F1E6;
+      border: 0;
+      border-radius: 999px;
+      padding: 12px 22px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .voices-honeypot {
+      position: absolute;
+      left: -10000px;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+    #voices-status, .fallback, .voices-empty { margin-top: 14px; color: var(--text-light); }
+    .fallback {
+      background: #F5F1E6;
+      color: #2D2D2D;
+      border-left: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .voice-card { border-top: 3px solid var(--primary); }
+    .voice-kicker {
+      color: var(--gold);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .voice-card h3 { margin: 8px 0; color: var(--primary); }
+    .voice-by { color: var(--text-light); font-size: 0.92rem; }
+    .voice-body p, .voice-body ul { margin: 0.8rem 0; }
+    .voice-body a { color: var(--primary); }
+    footer {
+      background: var(--bg-alt);
+      border-top: 1px solid var(--border);
+      padding: 32px 0;
+      margin-top: 48px;
+      text-align: center;
+      color: var(--text-light);
+    }
+    @media (max-width: 768px) {
+      h1 { font-size: 1.7rem; }
+      .tier-banner { font-size: 0.92rem; }
+    }
+  </style>
+</head>
+<body>
+  {{ partial "nav.html" . }}
+  <p class="tier-banner">Tribe Voices · Tribe Testimony — Community submissions, separate from the Record and Readings</p>
+  <div class="container">
+    <main id="voices-root" data-api="{{ .Site.Params.voicesAPI | default "https://api.overseer.ae/v1" }}">
+      <header>
+        <h1>{{ .Title }}</h1>
+        <p class="lede">{{ .Description }}</p>
+      </header>
+      <div class="content">{{ .Content }}</div>
+
+      <section class="card" aria-labelledby="intake-heading">
+        <h2 id="intake-heading">File a submission</h2>
+        <form id="voices-form">
+          <label for="voices-category">Category</label>
+          <select id="voices-category" name="category" required>
+            <option value="aphorism">Aphorism</option>
+            <option value="string">String</option>
+            <option value="lived_experience">Lived experience</option>
+          </select>
+          <label for="voices-handle">Handle <span style="font-weight:400;color:var(--text-light)">(optional, a name or pseudonym)</span></label>
+          <input id="voices-handle" name="author_handle" maxlength="80" autocomplete="nickname">
+          <label for="voices-title">Title</label>
+          <input id="voices-title" name="title" maxlength="200" required>
+          <label for="voices-body">Passage</label>
+          <textarea id="voices-body" name="body_md" maxlength="5000" required></textarea>
+          <p class="count" id="voices-count">0 / 5000</p>
+          <div class="voices-honeypot" aria-hidden="true">
+            <label for="contact_url">Leave this empty</label>
+            <input id="contact_url" name="contact_url" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <button type="submit">Submit for review</button>
+          <p id="voices-status" role="status"></p>
+        </form>
+      </section>
+
+      <section aria-labelledby="feed-heading">
+        <h2 id="feed-heading">Approved testimony</h2>
+        <p class="fallback" id="voices-fallback" hidden></p>
+        <div id="voices-feed" aria-live="polite"></div>
+        <noscript>
+          <p class="fallback">Tribe Voices intake needs a browser script to reach the review queue. The rest of the archive stays readable without it.</p>
+        </noscript>
+      </section>
+    </main>
+  </div>
+  <footer>
+    <p>© 2026 TekTribe Chronicles. Compendium of the Collective.</p>
+  </footer>
+  <script>
+    function toggleTheme() {
+      const html = document.documentElement;
+      const current = html.getAttribute('data-theme');
+      const next = current === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+    }
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme) document.documentElement.setAttribute('data-theme', savedTheme);
+    function toggleMenu() {
+      document.getElementById('main-nav').classList.toggle('open');
+    }
+    document.addEventListener('click', function(event) {
+      const nav = document.getElementById('main-nav');
+      const toggle = document.querySelector('.menu-toggle');
+      if (!nav || !toggle) return;
+      if (!nav.contains(event.target) && !toggle.contains(event.target) && nav.classList.contains('open')) {
+        nav.classList.remove('open');
+      }
+    });
+  </script>
+  <script src="/js/voices-sanitize.js"></script>
+  <script src="/js/voices.js"></script>
+  <script src="/js/registerSW.js"></script>
+  {{ partial "audio-dock.html" . }}
+</body>
+</html>

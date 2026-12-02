@@ -1,0 +1,22 @@
+# Shared Value addresses. Rendered as monospace cards on the homepage.
+# The browser copies with navigator.clipboard.writeText. No payment script.
+
+[[wallets]]
+network = "EVM"
+symbol = "EVM"
+address = "0x2206294B39d3a9AFFBE85D6E226E50B254ffada1"
+
+[[wallets]]
+network = "Solana"
+symbol = "SOL"
+address = "7pdBjG7eUZde3F7uAEoWTUwxRJ4puXYn9EssLh4FkxPH"
+
+[[wallets]]
+network = "Alephium"
+symbol = "ALPH"
+address = "15JipUxqMsXB2DvY5XwXz8s6x8b8mUFcVRrVhrLhdPXvd"
+
+[[wallets]]
+network = "TON"
+symbol = "TON"
+address = "UQAaUjvBO8J1hLOAAOcIhs-I_EMvugASqBPrKN3sXDB0p13e"
