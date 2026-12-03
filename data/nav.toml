@@ -10,72 +10,90 @@
 # `label` is the navigation form. Where it intentionally differs from a Part's
 # canonical heading (shortened articles, nav-width phrasing), note it inline so
 # the divergence is a recorded decision rather than drift.
+# `group` is core, compendium, or governance. Templates paint the compendium
+# group as one block and draw the section dividers from these breaks.
 
 [[items]]
 label = "Village"
 url = "/"
+group = "core"
 
 [[items]]
 label = "Vision"
 url = "/about/"
+group = "core"
 
 [[items]]
-label = "Preamble"
-url = "/preamble/"
-
-[[items]]
-label = "Cosmology of the Continuum"
-url = "/part1/"
-
-[[items]]
-label = "Architecture of Corruption"
-url = "/part2/"
-
-[[items]]
-label = "Guardian, Avatar & Allies"
-url = "/part3/"
-
-[[items]]
-label = "Surveillance State"
-url = "/part4/"
-
-[[items]]
-label = "Rise of Goliath"
-url = "/part5/"
-
-[[items]]
-label = "Toroidal Vessel"
-url = "/part6/"
-
-[[items]]
-label = "Covenant of the ARC"
-url = "/part7/"
-
-[[items]]
-label = "Liberation Technologies"
-url = "/part8/"
-
-[[items]]
-label = "TekTribe Protocols"
-url = "/part9/"
-
-[[items]]
-label = "Beast Below & Light Within"
-url = "/part10/"
+label = "Tribemember Voices"
+url = "/voices/"
+group = "core"
 
 [[items]]
 label = "Oracle & Overseer"
 url = "/oracle/"
-
-# Sits strictly between Oracle & Overseer and Solitary Architect.
-[[items]]
-label = "Tribemember Voices"
-url = "/voices/"
+group = "core"
 
 [[items]]
 label = "Solitary Architect"
 url = "/solitary-architect/"
+group = "core"
+
+[[items]]
+label = "Preamble"
+url = "/preamble/"
+group = "compendium"
+
+[[items]]
+label = "Cosmology of the Continuum"
+url = "/part1/"
+group = "compendium"
+
+[[items]]
+label = "Architecture of Corruption"
+url = "/part2/"
+group = "compendium"
+
+[[items]]
+label = "Guardian, Avatar & Allies"
+url = "/part3/"
+group = "compendium"
+
+[[items]]
+label = "Surveillance State"
+url = "/part4/"
+group = "compendium"
+
+[[items]]
+label = "Rise of Goliath"
+url = "/part5/"
+group = "compendium"
+
+[[items]]
+label = "Toroidal Vessel"
+url = "/part6/"
+group = "compendium"
+
+[[items]]
+label = "Covenant of the ARC"
+url = "/part7/"
+group = "compendium"
+
+[[items]]
+label = "Liberation Technologies"
+url = "/part8/"
+group = "compendium"
+
+[[items]]
+label = "TekTribe Protocols"
+url = "/part9/"
+group = "compendium"
+
+[[items]]
+label = "Beast Below & Light Within"
+url = "/part10/"
+group = "compendium"
 
 [[items]]
 label = "Governance"
 url = "/governance/"
+group = "governance"

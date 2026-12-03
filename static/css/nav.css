@@ -98,11 +98,50 @@
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   text-align: center;
   width: 100%;
+  min-width: 0;
   min-height: 56px;
 }
 
+/* Compendium is one matching block. The rule sits on its own grid row,
+   between core and the parts. Governance stays on the last row and carries
+   a vertical break so the divider does not open an empty row. */
+#main-nav .nav-divider {
+  grid-column: 1 / -1;
+  justify-self: stretch;
+  align-self: center;
+  height: 1px;
+  margin: 5px 12px;
+  background: color-mix(in srgb, var(--primary, #4A7C59) 55%, var(--border, #C4B8A4));
+  pointer-events: none;
+}
+
+#main-nav a[data-group="compendium"] {
+  background: color-mix(in srgb, var(--primary, #4A7C59) 16%, var(--bg-alt, #E8E4D8));
+}
+
+[data-theme="dark"] #main-nav a[data-group="compendium"] {
+  background: color-mix(in srgb, var(--primary, #4A7C59) 40%, var(--bg-alt, #242424));
+}
+
+#main-nav a[data-group="governance"] {
+  position: relative;
+}
+
+#main-nav a[data-group="governance"]::before {
+  content: "";
+  position: absolute;
+  left: -1px;
+  top: 10px;
+  bottom: 10px;
+  width: 1px;
+  background: color-mix(in srgb, var(--secondary, #8B6F47) 72%, var(--border, #C4B8A4));
+  pointer-events: none;
+}
+
 #main-nav a:hover,
-#main-nav a.active {
+#main-nav a.active,
+[data-theme="dark"] #main-nav a:hover,
+[data-theme="dark"] #main-nav a.active {
   background: var(--primary);
   color: white;
   border-bottom-color: var(--primary);
