@@ -123,11 +123,15 @@
   background: color-mix(in srgb, var(--primary, #4A7C59) 40%, var(--bg-alt, #242424));
 }
 
-#main-nav a[data-group="governance"] {
+/* Vertical breaks sit on the left edge of a tab, so the first core tab
+   and the right edge of the last core tab stay clear. */
+#main-nav a[data-group="governance"],
+#main-nav a[data-group="core"] + a[data-group="core"] {
   position: relative;
 }
 
-#main-nav a[data-group="governance"]::before {
+#main-nav a[data-group="governance"]::before,
+#main-nav a[data-group="core"] + a[data-group="core"]::before {
   content: "";
   position: absolute;
   left: -1px;
