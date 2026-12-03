@@ -1,7 +1,7 @@
 ---
 weight: 9
-title: "The Beast Below & The Light Within"
-description: "Our collective awakening — the Beast Below rises, and the Light Within awakens."
+title: "The TekTribe Protocols - Fabric of the Future"
+description: "Order in a Post-Petro Civilization — how we will organize, govern, and thrive beyond the state."
 ---
 
 Coming Soon...
