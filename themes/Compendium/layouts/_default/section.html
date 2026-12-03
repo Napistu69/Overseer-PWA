@@ -15,7 +15,10 @@
 <main>
   <header class="page-header">
     <h1>{{ .Title }}</h1>
-    <p>{{ .Description | default "Thread from the Compendium of the Collective." }}</p>
+    <p>{{ .Description | default .Params.summary | default "Thread from the Compendium of the Collective." }}</p>
+    {{- with .Params.version }}
+    <p class="doc-version">Version {{ . }}</p>
+    {{- end }}
   </header>
   <section class="content">
     {{ .Content }}
