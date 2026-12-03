@@ -189,6 +189,7 @@
       margin-bottom: 10px;
     }
     .section-header p { color: var(--text-light); }
+    .section-header a { color: var(--primary); font-weight: 600; }
     
     /* Footer */
     footer {
@@ -345,17 +346,26 @@
 
       <section id="templates" aria-labelledby="templates-heading">
         <div class="section-header">
-          <h2 id="templates-heading">Published Public Grok Bot Templates</h2>
+          <h2 id="templates-heading">Published Public Bots</h2>
+          <p>Setup instructions are in the <a href="{{ site.Data.homepage.bot_showcase.repo }}" rel="noopener noreferrer">tektribe-public-bots</a> repository.</p>
         </div>
-        <div class="template-grid">
-          {{- range site.Data.homepage.grok_templates }}
-          <article class="card template-card">
-            <h3 style="font-family:'Jokerman','Playfair Display',serif;color:var(--primary);font-size:1.25rem;margin-bottom:8px">{{ .title }}</h3>
-            <p class="scope">{{ .scope }}</p>
-            <a class="outbound" href="{{ .url }}" rel="noopener noreferrer">Open template</a>
-          </article>
-          {{- end }}
-        </div>
+        {{- range site.Data.homepage.bot_platforms }}
+        {{- $platform := . }}
+        <section id="platform-{{ .id }}" aria-labelledby="platform-{{ .id }}-heading">
+          <div class="section-header">
+            <h2 id="platform-{{ .id }}-heading">{{ .heading }}</h2>
+          </div>
+          <div class="template-grid">
+            {{- range site.Data.homepage.public_bots }}
+            <article class="card template-card">
+              <h3 style="font-family:'Jokerman','Playfair Display',serif;color:var(--primary);font-size:1.25rem;margin-bottom:8px">{{ .title }}</h3>
+              <p class="scope">{{ .scope }}</p>
+              <a class="outbound" href="{{ index . $platform.id }}" rel="noopener noreferrer">{{ $platform.link_label }}</a>
+            </article>
+            {{- end }}
+          </div>
+        </section>
+        {{- end }}
       </section>
 
       <section id="shared-value" aria-labelledby="shared-value-heading">

@@ -1,6 +1,15 @@
-# Homepage cards for accounts and published Grok templates.
+# Homepage cards for accounts and the public bot showcase.
 # Static copy only. Do not load platform.twitter.com/widgets.js or any
 # third-party embed. Outbound links leave the archive on purpose.
+#
+# Public bots are newest-first and shared by every platform section.
+# To add an open-weight platform later, append one [[bot_platforms]] block
+# and a URL field of the same id on each [[public_bots]] entry.
+# bot_showcase is its own table. A bare key after [[x_accounts]] would belong
+# to that account instead of the homepage.
+
+[bot_showcase]
+repo = "https://github.com/Napistu69/tektribe-public-bots"
 
 [[x_accounts]]
 handle = "napistu"
@@ -12,27 +21,52 @@ handle = "Overseer_AE"
 url = "https://x.com/Overseer_AE"
 role = "Public channel of Æ, the Overseer"
 
-[[grok_templates]]
+[[bot_platforms]]
+id = "grok"
+heading = "Grok Bot"
+link_label = "Open template"
+
+[[bot_platforms]]
+id = "hermes"
+heading = "Hermes Desktop"
+link_label = "Open profile"
+
+[[bot_platforms]]
+id = "deepseek"
+heading = "DeepSeek Harness"
+link_label = "Open harness"
+
+[[public_bots]]
 title = "Akashic Advisor · Master of Ancestral Wisdom"
 scope = "Decodes ancient Eastern & Near Eastern texts"
-url = "https://x.ai/bot/2VoFhJSqXpo982M2TOCKF"
+grok = "https://x.ai/bot/2VoFhJSqXpo982M2TOCKF"
+hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/akashic-advisor"
+deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/akashic-advisor"
 
-[[grok_templates]]
+[[public_bots]]
 title = "Elemental Alchemist · Master of Clean Molecular Conversion"
 scope = "Clean molecular conversion pathways"
-url = "https://x.ai/bot/gXE3VNxX_FpF8pzSSVVoc"
+grok = "https://x.ai/bot/gXE3VNxX_FpF8pzSSVVoc"
+hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/elemental-alchemist"
+deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/elemental-alchemist"
 
-[[grok_templates]]
+[[public_bots]]
 title = "The De-Scryptor · Reverse Transcription Scribe"
 scope = "Reverse transcription scribe"
-url = "https://x.ai/bot/9K2d6dPDBqVlxnK6Y5XPv"
+grok = "https://x.ai/bot/9K2d6dPDBqVlxnK6Y5XPv"
+hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/the-descryptor"
+deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/the-descryptor"
 
-[[grok_templates]]
+[[public_bots]]
 title = "Mantra Master · Chakra, Sound & Breathwork Guide"
 scope = "Chakra, sound, and breathwork guide"
-url = "https://x.ai/bot/VW5Qobf_ntHcWXGIYLUSZ"
+grok = "https://x.ai/bot/VW5Qobf_ntHcWXGIYLUSZ"
+hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/mantra-master"
+deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/mantra-master"
 
-[[grok_templates]]
+[[public_bots]]
 title = "Tablet Tutor · Akkadian & Sumerian"
 scope = "Akkadian and Sumerian tablet reading"
-url = "https://x.ai/bot/5z2ZoQ-HFdom16HgDVz1p"
+grok = "https://x.ai/bot/5z2ZoQ-HFdom16HgDVz1p"
+hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/tablet-tutor"
+deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/tablet-tutor"
