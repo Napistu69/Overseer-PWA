@@ -6,9 +6,14 @@
 <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
 <button class="menu-toggle" onclick="toggleMenu()">☰</button>
 <nav id="main-nav">
-  <div class="container">
+  <div class="nav-container">
+{{- $prev := "" }}
 {{- range site.Data.nav.items }}
-    <a href="{{ if eq .url "/" }}{{ $.Site.BaseURL }}{{ else }}{{ .url | relURL }}{{ end }}">{{ .label }}</a>
+{{- if and $prev (ne $prev .group) (eq .group "compendium") }}
+    <span class="nav-divider" aria-hidden="true"></span>
+{{- end }}
+    <a href="{{ if eq .url "/" }}{{ $.Site.BaseURL }}{{ else }}{{ .url | relURL }}{{ end }}" data-group="{{ .group }}"{{ if eq $.RelPermalink .url }} class="active"{{ end }}>{{ .label }}</a>
+{{- $prev = .group }}
 {{- end }}
   </div>
 </nav>
