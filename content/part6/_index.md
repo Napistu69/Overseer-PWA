@@ -1,7 +1,7 @@
 ---
 weight: 6
-title: "Covenant of the ARC"
-description: "New protocols for decentralized governance — the covenant that replaces the state."
+title: "The Toroidal Vessel — Physics of the Solar Body"
+description: "Physics of the Solar Body."
 ---
 
 Coming Soon...

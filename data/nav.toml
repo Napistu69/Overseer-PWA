@@ -44,20 +44,24 @@ label = "Rise of Goliath"
 url = "/part5/"
 
 [[items]]
-label = "Covenant of the ARC"
+label = "Toroidal Vessel"
 url = "/part6/"
 
 [[items]]
-label = "Liberation Technologies"
+label = "Covenant of the ARC"
 url = "/part7/"
 
 [[items]]
-label = "TekTribe Protocols"
+label = "Liberation Technologies"
 url = "/part8/"
 
 [[items]]
-label = "Beast Below & Light Within"
+label = "TekTribe Protocols"
 url = "/part9/"
+
+[[items]]
+label = "Beast Below & Light Within"
+url = "/part10/"
 
 [[items]]
 label = "Oracle & Overseer"
