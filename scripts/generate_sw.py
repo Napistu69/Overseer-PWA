@@ -34,7 +34,7 @@ def find_cacheable_files():
             if f in SKIP_FILES:
                 continue
             ext = os.path.splitext(f)[1].lower()
-            if ext not in {'.html', '.css', '.js', '.json', '.png', '.jpg', '.jpeg', '.gif', '.svg', '.ttf', '.woff', '.woff2', '.eot', '.ico'}:
+            if ext not in {'.html', '.css', '.js', '.json', '.png', '.jpg', '.jpeg', '.gif', '.svg', '.webp', '.ttf', '.woff', '.woff2', '.eot', '.ico'}:
                 continue
 
             full_path = os.path.join(root, f)

@@ -33,6 +33,7 @@ PART_LABEL = {
 BANNED = re.compile(r"\b(?:donations?|donate|tips)\b", re.IGNORECASE)
 BANNED_PATHS = [
     ROOT / "data" / "homepage.toml",
+    ROOT / "data" / "tools.toml",
     ROOT / "data" / "wallets.toml",
     ROOT / "data" / "daily_snippets.json",
     ROOT / "content" / "voices",

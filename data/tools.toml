@@ -1,0 +1,20 @@
+# Open Source Tribe Tools — homepage cards on the Village (/).
+# Add another tool by appending a [[tools]] entry. Nothing else has to change.
+#
+# download_url stays empty until a release exists. Set it to the latest-release
+# URL (one value) and the card swaps the note for a download link:
+#   https://github.com/Napistu69/TekTribe-Audio-Converter/releases/latest
+# image is one swappable path. Replace the file, or point this field at the new one.
+
+[[tools]]
+name = "TekTribe Audio Converter"
+description = "A free Windows desktop app. It converts audio between MP3, M4A, FLAC, Opus, and WAV, and edits tags, including cover art. Powered by ffmpeg."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekTribe-Audio-Converter"
+download_url = ""
+download_note = "Windows download coming with the first release."
+image = "/images/tools/tektribe-audio-converter.webp"
+image_alt = "TekTribe Audio Converter and Tagger. The window lists source audio files, album and track tag fields with cover art, and output formats for M4A, MP3, Opus, and FLAC."
+image_width = 1280
+image_height = 780
