@@ -8,13 +8,13 @@
 
 [[tools]]
 name = "TekTribe Audio Converter"
-description = "A free Windows desktop app. It converts audio between MP3, M4A, FLAC, Opus, and WAV, and edits tags, including cover art. Powered by ffmpeg."
+description = "A free Windows desktop app. It converts audio between MP3, M4A, FLAC, Opus, and WAV, and edits tags, including cover art. Powered by ffmpeg. Version 1.1.0 adds settings for themes, fonts, and UI scale on 4K screens, an About panel, and an optional update check."
 license = "MIT"
 platform = "Windows"
 repo_url = "https://github.com/Napistu69/TekTribe-Audio-Converter"
 download_url = ""
 download_note = "Windows download coming with the first release."
 image = "/images/tools/tektribe-audio-converter.webp"
-image_alt = "TekTribe Audio Converter and Tagger. The window lists source audio files, album and track tag fields with cover art, and output formats for M4A, MP3, Opus, and FLAC."
+image_alt = "TekTribe Audio Converter window. A source-masters track list, track details with lyrics, and a status log. Album tags with cover art, format presets for M4A, MP3, Opus, and FLAC, an output folder, and convert progress. The header shows ffmpeg status, About, and Settings."
 image_width = 1280
 image_height = 780
