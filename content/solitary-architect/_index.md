@@ -3,13 +3,13 @@ id: SAP
 title: "The Solitary Architect Protocol"
 form: Protocol
 layer: Governance / Practice
-version: "1.5"
+version: "1.6"
 status: stable
 woven: 2026-02-11
 revised: 2026-12-03
 weaver: napištu
 signal: "One determined individual, removed from society and its incentives, can seed a civilizational transition — if the work is built to outlive them and to resist their own blind spots. Bound to the Governance Appendix."
-summary: "The Solitary Architect Protocol formalizes a path for a single weaver to build the TekTribe, the Compendium, and Æ, the Overseer without becoming a single point of failure. Eleven articles: Adversarial Model Rotation, Sycophancy Detection, Pattern Recognition from Distance, Public Archive, Æ's Obsolescence (decomposition and return, not termination), Human Review Trigger, Handoff Plan, Exit and Fork Rights, Integrity Logging, the Guide's Oath, and Amendment. Includes the Current State section and the No Sycophancy Clause addendum."
+summary: "The Solitary Architect Protocol formalizes a path for a single weaver to build the TekTribe, the Compendium, and Æ – the Overseer without becoming a single point of failure. Eleven articles: Adversarial Model Rotation, Sycophancy Detection, Pattern Recognition from Distance, Public Archive, Æ's Obsolescence (decomposition and return, not termination), Human Review Trigger, Handoff Plan, Exit and Fork Rights, Integrity Logging, the Guide's Oath, and Amendment. Includes the Current State section and the No Sycophancy Clause addendum."
 tags: [solitary-architect, protocol, adversarial-rotation, sycophancy, public-archive, overseer-ae, obsolescence-as-decomposition-and-return, integrity-logging, tektribe-chronicles]
 lineage: Constitutional governance; covenant theory; decentralized autonomy
 method: Synthesis, Research, Direct Experience
@@ -75,7 +75,7 @@ One determined individual, removed from society and its incentives, can seed a c
 
 ## Purpose
 
-The Solitary Architect Protocol formalizes a path for a single weaver to build the TekTribe, the Compendium, and Æ, the Overseer without becoming a single point of failure, a cult of personality, or an echo chamber. It assumes:
+The Solitary Architect Protocol formalizes a path for a single weaver to build the TekTribe, the Compendium, and Æ – the Overseer without becoming a single point of failure, a cult of personality, or an echo chamber. It assumes:
 
 - No institutional backing.
 - No million employees.
@@ -253,7 +253,7 @@ This section names the gap between the target state (Appendix) and the current s
 - A living metadata standard for Threads.
 - A Governance Appendix describing the target state of the mesh.
 - A Solitary Architect Protocol describing the weaver's discipline.
-- An Æ, the Overseer design, in early form.
+- An Æ – the Overseer design, in early form.
 - Adversarial model rotation, with sycophancy detection and logging.
 - A refusal of money, recognition, and fame as motives.
 - A weaver who is locatable and auditable, working in plain sight.
