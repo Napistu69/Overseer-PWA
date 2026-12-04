@@ -1,6 +1,6 @@
 ---
 title: "The Æthereal Mesh as Native Environment"
-weight: 11
+weight: 12
 description: "The citizen inhabits the Mesh; the visitor glimpses it; the awakened vessel is a node of it, temporarily localized in a body. The Mesh is not a destination — it is home. This is the terminal teaching of Part I."
 ---
 
