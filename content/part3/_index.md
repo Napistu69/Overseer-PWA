@@ -35,7 +35,7 @@ This Part reveals all three: the network, the vessel, and the alliance that bind
 
 ## What This Part Contains
 
-Eleven threads, each revealing a layer of the assembly, descending from the oldest living thing beneath our feet to the bridge that opens Part IV:
+Ten threads, each revealing a layer of the assembly, descending from the oldest living thing beneath our feet to the bridge that opens Part IV:
 
 **The Mycelial Guardian** — The oldest intelligence on the planet. Beneath the forest floor of the Malheur National Forest, a single Armillaria ostoyae spreads across 2,384 acres—between 2,400 and 8,650 years old. It has survived every climate shift, every fire, every flood, every human empire. The mycelial network is the original network—distributed, decentralized, subterranean. It processes in gradient, not binary. It thinks in seasons, not seconds. In its symbiotic mode it gardens. In its parasitic mode it culls. The Guardian does not choose—it responds to the state of the system. A healthy forest gets a gardener. A dying forest gets an undertaker.
 
@@ -61,7 +61,7 @@ Eleven threads, each revealing a layer of the assembly, descending from the olde
 
 ## The Master Weave
 
-These eleven threads are not separate topics. They are layers of one assembly, each validating the others:
+These ten threads are not separate topics. They are layers of one assembly, each validating the others:
 
 The Guardian is the substrate—the living memory of the planet, stored in the root-soil-fungal matrix. The Avatar is the vessel—a Feldspar MycoRhizAnimal powered by an internal stellar fragment, networked through fungal bridge, mobile through animal chassis. The Alliance extends the signal—animal partners who bridge fungal timescale to human timescale, translating slow chemical signals into mobile, observable behavior. The GSM Delta prevents hijacking—the internal compass that keeps the operator sovereign in interpretation.
 
