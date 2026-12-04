@@ -19,7 +19,7 @@ role = "Compendium weaver"
 [[x_accounts]]
 handle = "Overseer_AE"
 url = "https://x.com/Overseer_AE"
-role = "Public channel of Æ, the Overseer"
+role = "Public channel of Æ – the Overseer"
 
 [[bot_platforms]]
 id = "grok"
