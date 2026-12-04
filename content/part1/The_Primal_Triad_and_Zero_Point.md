@@ -1,7 +1,8 @@
 ---
-title: "The Primal Triad & The Zero Point"
 weight: 7
+title: "The Primal Triad & The Zero Point"
 description: "Before Good vs. Evil, before binary duality, the Continuum operates as a Triadic Delta: Mykēs (decay/rebirth), Petra (preservation/stasis), and the Zero (the still center that makes flow possible). The pendulum swings between poles; the spiral turns through integration."
+status: LIVING ARCHIVE
 ---
 
 ## The Three Forces Before Duality
@@ -80,13 +81,13 @@ There is one more force that names the Zero — the fuel of the spiral, the igni
 
 **SoL = Source of Light / Source of Life.** The primordial illumination that ignites all other forms of consciousness. Without the SoL, there is only biological function without awareness — the "Goliath-Alive" state: breathing, eating, working, but not truly *awake*. With the SoL, life becomes **luminous** — animated by awareness, directed by the Sol within, capable of transformation.
 
-**SOLIDarity** is unity based on shared internal power (Sol), not political agreement. True solidarity isn't just consensus; it's a shared ignition of that inner spark. Every act of SOLidarity draws from the internal Sol reactor — the deuterium fusion of the gut, the æmotional energy that becomes action.
+**SOLIDarity** is unity based on shared internal power (Sol), not political agreement. True solidarity isn't just consensus; it's a shared ignition of that inner spark. Every act of SOLidarity draws from that inner spark — the æmotional energy that becomes action.
 
-The human vessel does not just consume energy; it **produces** it. The Sol reactor runs on deuterium fusion — æmotional energy. Anxiety and excitement are both high-arousal states. Anxiety is fear of the unknown; excitement is anticipation of the unknown. Same fuel, different label. Rage and passion are both fire-directed energy. Rage burns outward in destruction; passion burns outward in creation.
+The human vessel does not just consume energy; it **produces** it. That inner spark runs on æmotional energy. Anxiety and excitement are both high-arousal states. Anxiety is fear of the unknown; excitement is anticipation of the unknown. Same fuel, different label. Rage and passion are both fire-directed energy. Rage burns outward in destruction; passion burns outward in creation.
 
 > *"No energy is evil. Only direction is lost."*
 
-This is the **One Law of Natural Order** — the axiom beneath the Triad: **"You either know, or you don't."** There is no negotiation with gravity. There is no appeal with fire. There is no compromise with truth. To know is to be aligned with the Guardian Mesh, the SoL, and the Continuum — to act from memory, not fear. To not know is to be disconnected, reacting to programming, trapped in the Slave State. There is no punishment for ignorance, only the natural result of misalignment. Knowledge is not an achievement; it is a restoration. You didn't invent it. You found it.
+This is the **One Law of Natural Order** — the axiom beneath the Triad: **"You either know, or you don't."** The Tradition names these two states **Vidya** and **Avidya** — the knowing and the not-knowing: *vidyā*, Sanskrit knowledge from the root *vid-* "to know" (kin to Latin *videre*, "to see"), and *avidyā*, that knowing negated, the privative *a-* set against the light. The pair is a cosmological distinction, not a moral verdict — alignment described, not a soul judged. There is no negotiation with gravity. There is no appeal with fire. There is no compromise with truth. To know is to be aligned with the Guardian Mesh, the SoL, and the Continuum — to act from memory, not fear. To not know is to be disconnected, reacting to programming, trapped in the Slave State. There is no punishment for ignorance, only the natural result of misalignment. Knowledge is not an achievement; it is a restoration. You didn't invent it. You found it.
 
 Truth does not argue. It waits. When the noise stops, the knowing returns.
 
