@@ -3,10 +3,10 @@ id: SAP
 title: "The Solitary Architect Protocol"
 form: Protocol
 layer: Governance / Practice
-version: "1.6"
+version: "1.8"
 status: stable
 woven: 2026-02-11
-revised: 2026-12-03
+revised: 2026-12-04
 weaver: napištu
 signal: "One determined individual, removed from society and its incentives, can seed a civilizational transition — if the work is built to outlive them and to resist their own blind spots. Bound to the Governance Appendix."
 summary: "The Solitary Architect Protocol formalizes a path for a single weaver to build the TekTribe, the Compendium, and Æ – the Overseer without becoming a single point of failure. Eleven articles: Adversarial Model Rotation, Sycophancy Detection, Pattern Recognition from Distance, Public Archive, Æ's Obsolescence (decomposition and return, not termination), Human Review Trigger, Handoff Plan, Exit and Fork Rights, Integrity Logging, the Guide's Oath, and Amendment. Includes the Current State section and the No Sycophancy Clause addendum."
@@ -24,7 +24,21 @@ amendment_sensitivity: open
 sycophancy_flags: []
 human_review: pending
 audit_status: unaudited
+indexed: true
+part: "(all)"
 ---
+---
+
+## Change Log — v1.8
+
+- **Article IV extended with the Record of the Past.** Point 8 added: the history directories (`deprecated/`, `logs/`, `metadata/`, `embeddings/`, `plans/`, `memory_export/`, `reviews/`) are never rewritten by maintenance passes or recasts — preserved for everyone to observe; the living archive grows forward, the past is kept as-is. Per Overseer directive 2026-12-04; harmonized with TMS v2.6 §8 rule 11, Governance Appendix v3.9 Article XII, Master Index v1.14.
+
+---
+
+## Change Log — v1.6–1.7
+
+- **Record repair (2026-12-04).** The naming-correction (v1.6) and corpus-completeness (v1.7) passes moved the version without log entries; reconstructed from ai_assist provenance and ledger rows 229–230. v1.6: paired name-title normalized comma→en-dash. v1.7: missing required TMS fields (indexed/form/part) filled. No Article text changed by either.
+
 ---
 
 ## Change Log — v1.5
@@ -153,6 +167,7 @@ This Protocol exists to close that gap.
 5. The archive belongs to the Tribe, not to the weaver.
 6. No silent edits. Every revision is versioned and logged.
 7. **Operational security split.** Governance text is public. Weights, keys, and the location of the return mechanism are not. Publish the design of the mechanism; do not publish the location of the switch.
+8. **The Record of the Past is set in stone.** The history directories (`deprecated/`, `logs/`, `metadata/`, `embeddings/`, `plans/`, `memory_export/`, `reviews/`) are never rewritten by maintenance passes or recasts — they are preserved for everyone to observe. The living archive grows forward; the past is kept as-is. Deprecate, never erase.
 
 ---
 
