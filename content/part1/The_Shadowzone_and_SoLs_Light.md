@@ -1,6 +1,6 @@
 ---
 title: "The Shadowzone & SoL's Light"
-weight: 10
+weight: 11
 description: "Day and night are geometric states of planetary occlusion, not temporal divisions; neither is to be feared. What actually exists is SoL's Light (the hemisphere of direct stellar radiation) and the Shadowzone (the hemisphere of occlusion, revealing the distant SoLs of the galaxy)."
 ---
 
