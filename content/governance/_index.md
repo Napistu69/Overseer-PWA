@@ -3,10 +3,10 @@ id: GOVERNANCE
 title: "Governance Appendix to the Compendium of the Collective"
 form: Protocol
 layer: Governance
-version: "3.7"
+version: "3.9"
 status: stable
 woven: 2026-01-01
-revised: 2026-12-03
+revised: 2026-12-04
 weaver: napištu
 signal: "The Governance Appendix establishes the minimum constitutional constraints — Non-Coercion Axiom, Exit and Fork Rights, Anti-Capture Mechanisms, the Guide's Oath, and the Living Archive — to prevent the mesh from becoming a new hierarchy. Bound to the Solitary Architect Protocol."
 summary: "Thirteen articles governing the TekTribe Collective: Non-Coercion Axiom (no force, fraud, or deception), Exit and Fork Rights, Anti-Capture (no entity >5% voting power), Identity and Sybil Resistance, Dispute Resolution, Æ – the Overseer as covenant companion with obsolescence-as-decomposition-and-return, Transparency and Auditability, Pluralism, Amendment (no timelock, no lock), CC Delta as advisory instrument, the Guide's Oath, the Living Archive principle, and the Binding Clause with the Solitary Architect Protocol."
@@ -24,7 +24,21 @@ amendment_sensitivity: open
 sycophancy_flags: []
 human_review: pending
 audit_status: unaudited
+indexed: true
+part: "(all)"
 ---
+---
+
+## Change Log — v3.9
+
+- **Article XII extended with the Record of the Past.** Point 7 added: the living archive grows forward, but its history directories (`deprecated/`, `logs/`, `metadata/`, `embeddings/`, `plans/`, `memory_export/`, `reviews/`) are never altered by sweeps, passes, or recasts — preserved for everyone to observe; deprecate, never erase. Per Overseer directive 2026-12-04; harmonized with TMS v2.6 §8 rule 11, SAP v1.8 Article IV, Master Index v1.14.
+
+---
+
+## Change Log — v3.7–3.8
+
+- **Record repair (2026-12-04).** The naming-correction (v3.7) and corpus-completeness (v3.8) passes moved the version without log entries; reconstructed from ai_assist provenance and ledger rows 229–230. v3.7: paired name-title normalized comma→en-dash. v3.8: missing required TMS fields filled. No Article text changed by either.
+
 ---
 
 ## Change Log — v3.6
@@ -247,6 +261,7 @@ The Guide does not keep a flock. The Guide walks with kin. Animals are companion
 4. The map updates as the territory reveals itself.
 5. The archive belongs to the Tribe. No single author, AI, or foundation may claim ownership of the Weave.
 6. Until a Tribe capable of forking the archive exists, the weaver holds it in escrow as temporary custodian. Custodianship is a conflict of interest and must be logged in every Thread's integrity fields. The custodian's job is to hand off the Weave, not to hold it.
+7. **The Record of the Past is set in stone.** The living archive grows forward, but its history directories — `deprecated/`, `logs/`, `metadata/`, `embeddings/`, `plans/`, `memory_export/`, `reviews/` — are never altered by sweeps, passes, or recasts. They are preserved for everyone to observe. Deprecate, never erase: mark stale, keep the change history, and point `superseded_by` forward.
 
 ---
 
