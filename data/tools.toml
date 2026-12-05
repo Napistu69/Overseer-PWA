@@ -1,19 +1,18 @@
 # Open Source Tribe Tools — homepage cards on the Village (/).
 # Add another tool by appending a [[tools]] entry. Nothing else has to change.
 #
-# download_url stays empty until a release exists. Set it to the latest-release
-# URL (one value) and the card swaps the note for a download link:
-#   https://github.com/Napistu69/TekTribe-Audio-Converter/releases/latest
-# image is one swappable path. Replace the file, or point this field at the new one.
+# download_url is the direct file. Leave it empty and the card shows only the note.
+# release_url is optional release notes. image is one swappable path.
 
 [[tools]]
 name = "TekTribe Audio Converter"
-description = "A free Windows desktop app. It converts audio between MP3, M4A, FLAC, Opus, and WAV, and edits tags, including cover art. Powered by ffmpeg. Version 1.1.0 adds settings for themes, fonts, and UI scale on 4K screens, an About panel, and an optional update check."
+description = "A free Windows desktop app. It converts audio between MP3, M4A, FLAC, Opus, and WAV, and edits tags, including cover art. Powered by ffmpeg. Version 1.1.2 adds settings for themes, fonts, and UI scale on 4K screens, an About panel, and an optional update check."
 license = "MIT"
 platform = "Windows"
 repo_url = "https://github.com/Napistu69/TekTribe-Audio-Converter"
-download_url = ""
-download_note = "Windows download coming with the first release."
+download_url = "https://github.com/Napistu69/TekTribe-Audio-Converter/releases/latest/download/TekTribeAudioConverter.exe"
+release_url = "https://github.com/Napistu69/TekTribe-Audio-Converter/releases/tag/v1.1.2"
+download_note = "Windows only, about 19 MB. Unsigned, so Windows SmartScreen may warn. Requires ffmpeg installed."
 image = "/images/tools/tektribe-audio-converter.webp"
 image_alt = "TekTribe Audio Converter window. A source-masters track list, track details with lyrics, and a status log. Album tags with cover art, format presets for M4A, MP3, Opus, and FLAC, an output folder, and convert progress. The header shows ffmpeg status, About, and Settings."
 image_width = 1280

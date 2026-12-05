@@ -30,8 +30,13 @@ Small programs from the TekTribe, published under open licenses. The source is p
 [View on GitHub]({{ .repo_url }})
 {{- if .download_url }}
 
-[Download {{ .name }}]({{ .download_url }})
-{{- else if .download_note }}
+[Download {{ .name }} for {{ .platform }}]({{ .download_url }})
+{{- end }}
+{{- if .release_url }}
+
+[Release notes]({{ .release_url }})
+{{- end }}
+{{- if .download_note }}
 
 {{ .download_note }}
 {{- end }}
