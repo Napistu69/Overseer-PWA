@@ -27,14 +27,12 @@
   <meta name="twitter:image:alt" content="TekTribe emblem — a green diamond above an upturned green crescent, over a carved tau running gold through orange to red, centred on a dark ground">
   <link rel="stylesheet" href="/fonts/fonts.css">
   <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/page-header-tile.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/village-sections.css" | relURL }}">
 </head>
 <body>
   {{ partial "nav.html" . }}
   <div class="container">
-    <header class="page-header">
-      <h1>{{ .Title }}</h1>
-    </header>
     <main>
       {{- if eq .Section "droid-companions" }}
       {{ partial "published-bots.html" . }}

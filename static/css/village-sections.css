@@ -46,16 +46,6 @@ body {
 
 .container { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
 
-.page-header { margin: 48px 0 8px; text-align: center; }
-.page-header h1 {
-  font-family: 'Jokerman', Georgia, 'Times New Roman', serif;
-  font-size: 2.2rem;
-  font-weight: 400;
-  line-height: 1.3;
-  color: var(--primary);
-  margin: 0 0 12px;
-}
-
 .section-header { text-align: center; margin: 36px 0 24px; }
 .section-header h2 {
   font-family: 'Jokerman', Georgia, 'Times New Roman', serif;
@@ -255,7 +245,6 @@ footer {
 footer p { color: var(--text-muted); font-size: 0.95rem; margin: 8px 0; }
 
 @media (max-width: 768px) {
-  .page-header h1 { font-size: 1.7rem; }
   .wallet-qr-desktop { display: none; }
   .wallet-qr-mobile { display: block; margin-top: 12px; }
 }

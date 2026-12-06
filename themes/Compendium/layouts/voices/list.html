@@ -26,6 +26,7 @@
   <meta name="twitter:image:alt" content="TekTribe emblem — a green diamond above an upturned green crescent, over a carved tau running gold through orange to red, centred on a dark ground">
   <link rel="stylesheet" href="/fonts/fonts.css">
   <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/page-header-tile.css" | relURL }}">
   <style>
     :root {
       --primary: #4A7C59;
@@ -153,11 +154,11 @@
   <p class="tier-banner">Tribemember Voices · Tribe Testimony — Community submissions, separate from the Record and Readings</p>
   <div class="container">
     <main id="voices-root" data-api="{{ .Site.Params.voicesAPI | default "https://api.overseer.ae/v1" }}">
-      <header>
-        <h1>{{ .Title }}</h1>
-        <p class="lede">{{ .Description }}</p>
-      </header>
-      <div class="content">{{ .Content }}</div>
+      {{ partial "page-header-tile.html" (dict
+        "title" .Title
+        "subtitle" .Description
+        "paragraphs" (slice (.Plain | strings.TrimSpace))
+      ) }}
 
       <section class="card" aria-labelledby="intake-heading">
         <h2 id="intake-heading">File a submission</h2>

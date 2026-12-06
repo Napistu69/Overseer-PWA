@@ -26,6 +26,7 @@
   <meta name="twitter:image:alt" content="TekTribe emblem — a green diamond above an upturned green crescent, over a carved tau running gold through orange to red, centred on a dark ground">
   <link rel="stylesheet" href="/fonts/fonts.css">
   <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/page-header-tile.css" | relURL }}">
   <style>
     @font-face {
       font-family: 'Jokerman';
@@ -99,13 +100,11 @@
   {{ partial "nav.html" . }}
 
   <div class="container">
-    <header class="page-header">
-      <h1>{{ .Title }}</h1>
-      <p class="subtitle">{{ .Description | default .Params.summary }}</p>
-      {{- with .Params.version }}
-      <p class="doc-version">Version {{ . }}</p>
-      {{- end }}
-    </header>
+    {{ partial "page-header-tile.html" (dict
+      "title" .Title
+      "paragraphs" (slice (.Description | default .Params.summary))
+      "version" .Params.version
+    ) }}
 
     <div class="part-intro">
       {{ .Content }}
