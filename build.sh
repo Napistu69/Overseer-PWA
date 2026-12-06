@@ -73,6 +73,13 @@ echo "Step 3b: Service Worker"
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 python scripts/generate_sw.py
 
+# Step 3c: Shared Value QR codes must encode the displayed address and nothing else.
+echo ""
+echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+echo "Step 3c: Shared Value QR"
+echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+node --test tests/js/shared-value-qr.test.js
+
 # Step 4: Rendered-output shape check (post-Hugo, against the COMPLETE public/)
 echo ""
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"

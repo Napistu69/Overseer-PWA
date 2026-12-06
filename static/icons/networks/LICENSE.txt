@@ -1,0 +1,41 @@
+The SVG marks in this directory are self-hosted copies from
+@web3icons/core branded icons (web3icons), commit
+fa69d7cacf4c819f988523b3190c255c422acbb5
+https://github.com/0xa3k5/web3icons
+
+Upstream paths:
+
+  eth.svg   raw-svgs/tokens/branded/ETH.svg
+  sol.svg   raw-svgs/tokens/branded/SOL.svg
+  bnb.svg   raw-svgs/tokens/branded/BNB.svg
+  pol.svg   raw-svgs/tokens/branded/POL.svg
+  arb.svg   raw-svgs/networks/branded/arbitrum-one.svg
+  mon.svg   raw-svgs/networks/branded/monad.svg
+  sei.svg   raw-svgs/tokens/branded/SEI.svg
+  paxg.svg  raw-svgs/tokens/branded/PAXG.svg
+  alph.svg  raw-svgs/tokens/branded/ALPH.svg
+  gram.svg  raw-svgs/tokens/branded/GRAM.svg
+
+They are used here only to identify a network or asset beside a
+Shared Value wallet address. The project trademarks stay with
+their owners.
+
+License: MIT. Copyright (c) 2024 0xa3k5
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
