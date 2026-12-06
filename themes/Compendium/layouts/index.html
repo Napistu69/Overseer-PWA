@@ -269,6 +269,76 @@
       cursor: pointer;
     }
     .copy-address:hover { background: var(--gold); }
+    .wallet-card:hover { transform: none; }
+    .wallet-assets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 8px;
+      list-style: none;
+      margin: 10px 0 12px;
+    }
+    .asset-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      max-width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px 8px 3px 4px;
+      background: var(--bg-alt);
+      line-height: 1.2;
+    }
+    .asset-chip img {
+      width: 20px;
+      height: 20px;
+      display: block;
+      flex: 0 0 auto;
+    }
+    .asset-chip span {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--text);
+    }
+    .wallet-qr-desktop { margin-top: 14px; }
+    .wallet-qr-mobile { display: none; }
+    .wallet-qr-frame {
+      display: inline-block;
+      box-sizing: border-box;
+      background: #fff;
+      padding: 16px;
+      border-radius: 12px;
+      border: 1px solid #1A1A1A;
+      line-height: 0;
+      max-width: 100%;
+    }
+    .wallet-qr-frame img {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      height: auto;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+    }
+    .wallet-qr-caption {
+      color: var(--text-light);
+      font-size: 0.85rem;
+      margin-top: 8px;
+    }
+    .wallet-qr-mobile summary {
+      cursor: pointer;
+      color: var(--primary);
+      font-weight: 600;
+      padding: 10px 0;
+      min-height: 44px;
+    }
+    .wallet-qr-mobile summary:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 3px;
+    }
+    [data-theme="dark"] .wallet-qr-mobile summary { color: #9ED4AC; }
+    [data-theme="dark"] .wallet-qr-mobile summary:focus-visible { outline-color: #9ED4AC; }
     .tier-banner {
       background: #2D4A36;
       color: #F5F1E6;
@@ -346,6 +416,8 @@
       .hero-logo { max-width: 320px; }
       .hero-subtitle { font-size: 1.1rem; }
       .home-grid { grid-template-columns: 1fr; }
+      .wallet-qr-desktop { display: none; }
+      .wallet-qr-mobile { display: block; margin-top: 12px; }
     }
   </style>
 </head>
@@ -461,16 +533,48 @@
       <section id="shared-value" aria-labelledby="shared-value-heading">
         <div class="section-header">
           <h2 id="shared-value-heading">Shared Value</h2>
-          <p>Network addresses for the TekTribe Shared Value wallets. Copy the address for that network.</p>
+          <p>Network addresses for the TekTribe Shared Value wallets. Copy the address for that network. Each QR code encodes that same address.</p>
           <p>All petrodollars received will be converted. We don't burn our past to power the present.</p>
         </div>
+        {{- $assetsByTicker := dict }}
+        {{- range site.Data.wallets.assets }}
+          {{- $assetsByTicker = merge $assetsByTicker (dict .ticker .) }}
+        {{- end }}
         <div class="wallet-grid">
           {{- range site.Data.wallets.wallets }}
+          {{- $wallet := . }}
+          {{- $qr := images.QR $wallet.address (dict "level" "high" "scale" 4 "targetDir" "images/qr") }}
           <article class="card wallet-card">
-            <p class="network-badge">{{ .symbol }}</p>
-            <p class="role">{{ .network }}</p>
-            <p class="wallet-address">{{ .address }}</p>
-            <button type="button" class="copy-address" data-address="{{ .address }}" aria-label="Copy {{ .symbol }} address">Copy</button>
+            <p class="network-badge">{{ $wallet.symbol }}</p>
+            <p class="role">{{ $wallet.network }}</p>
+            <ul class="wallet-assets">
+              {{- range $wallet.assets }}
+              {{- $ticker := . }}
+              {{- with index $assetsByTicker $ticker }}
+              <li class="asset-chip">
+                <img src="{{ .icon }}" width="20" height="20" alt="{{ .ticker }}, {{ .network }}" aria-label="{{ .ticker }}, {{ .network }}">
+                <span aria-hidden="true">{{ .ticker }}</span>
+              </li>
+              {{- else }}
+              {{- errorf "Shared Value wallet %s lists an unknown asset %q" $wallet.symbol $ticker }}
+              {{- end }}
+              {{- end }}
+            </ul>
+            <p class="wallet-address">{{ $wallet.address }}</p>
+            <button type="button" class="copy-address" data-address="{{ $wallet.address }}" aria-label="Copy {{ $wallet.symbol }} address">Copy</button>
+            <div class="wallet-qr-desktop">
+              <figure class="wallet-qr-frame">
+                <img class="wallet-qr-img" src="{{ $qr.RelPermalink }}" width="{{ $qr.Width }}" height="{{ $qr.Height }}" alt="QR code for the {{ $wallet.symbol }} Shared Value wallet address" aria-label="QR code for the {{ $wallet.symbol }} Shared Value wallet address">
+              </figure>
+              <p class="wallet-qr-caption">QR code for this Shared Value address</p>
+            </div>
+            <details class="wallet-qr-mobile">
+              <summary>Show the {{ $wallet.symbol }} Shared Value QR code</summary>
+              <figure class="wallet-qr-frame">
+                <img class="wallet-qr-img" src="{{ $qr.RelPermalink }}" width="{{ $qr.Width }}" height="{{ $qr.Height }}" alt="QR code for the {{ $wallet.symbol }} Shared Value wallet address" aria-label="QR code for the {{ $wallet.symbol }} Shared Value wallet address">
+              </figure>
+              <p class="wallet-qr-caption">QR code for this Shared Value address</p>
+            </details>
           </article>
           {{- end }}
         </div>

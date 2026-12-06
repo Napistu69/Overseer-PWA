@@ -1,22 +1,84 @@
 # Shared Value addresses. Rendered as monospace cards on the homepage.
 # The browser copies with navigator.clipboard.writeText. No payment script.
+#
+# An asset is listed only when this address can receive it on that chain.
+# The EVM address receives Ethereum, Polygon, BNB Smart Chain, Arbitrum One,
+# Monad, Sei EVM, and PAXG (an ERC-20 on Ethereum). It does not receive
+# Cosmos-style Sei (sei1…), TRON, Stellar, or Sui.
+# TRON, XLM, and SUI are absent because this file has no address for them.
+# GRAM is the ticker shown on the TON address. Toncoin's market ticker is TON,
+# which is already the network badge on that card.
+
+[[assets]]
+ticker = "ETH"
+network = "Ethereum"
+icon = "/icons/networks/eth.svg"
+
+[[assets]]
+ticker = "POL"
+network = "Polygon"
+icon = "/icons/networks/pol.svg"
+
+[[assets]]
+ticker = "BNB"
+network = "BNB Smart Chain"
+icon = "/icons/networks/bnb.svg"
+
+[[assets]]
+ticker = "ARB"
+network = "Arbitrum"
+icon = "/icons/networks/arb.svg"
+
+[[assets]]
+ticker = "MON"
+network = "Monad"
+icon = "/icons/networks/mon.svg"
+
+[[assets]]
+ticker = "SEI"
+network = "Sei EVM"
+icon = "/icons/networks/sei.svg"
+
+[[assets]]
+ticker = "PAXG"
+network = "Ethereum"
+icon = "/icons/networks/paxg.svg"
+
+[[assets]]
+ticker = "SOL"
+network = "Solana"
+icon = "/icons/networks/sol.svg"
+
+[[assets]]
+ticker = "ALPH"
+network = "Alephium"
+icon = "/icons/networks/alph.svg"
+
+[[assets]]
+ticker = "GRAM"
+network = "TON"
+icon = "/icons/networks/gram.svg"
 
 [[wallets]]
 network = "EVM"
 symbol = "EVM"
 address = "0x2206294B39d3a9AFFBE85D6E226E50B254ffada1"
+assets = ["ETH", "POL", "BNB", "ARB", "MON", "SEI", "PAXG"]
 
 [[wallets]]
 network = "Solana"
 symbol = "SOL"
 address = "7pdBjG7eUZde3F7uAEoWTUwxRJ4puXYn9EssLh4FkxPH"
+assets = ["SOL"]
 
 [[wallets]]
 network = "Alephium"
 symbol = "ALPH"
 address = "15JipUxqMsXB2DvY5XwXz8s6x8b8mUFcVRrVhrLhdPXvd"
+assets = ["ALPH"]
 
 [[wallets]]
 network = "TON"
 symbol = "TON"
 address = "UQAaUjvBO8J1hLOAAOcIhs-I_EMvugASqBPrKN3sXDB0p13e"
+assets = ["GRAM"]
