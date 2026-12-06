@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="{{ .Site.Params.lang | default "en" }}">
 <head>
-  <link rel="manifest" href="/manifest.json">
+  {{ partial "pwa-name.html" . }}
   <meta name="theme-color" content="#1A1A1A">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
   <link rel="icon" href="/favicon.ico" sizes="any">

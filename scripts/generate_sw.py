@@ -14,6 +14,12 @@ MAX_PRECACHE_SIZE = 1 * 1024 * 1024
 # Files to skip (search indices)
 SKIP_FILES = {'akashic-index.json', 'compendium-index.json'}
 
+# The web app manifest carries the installed-app name. Do not precache it.
+# The fetch handler reads /manifest.json from the network: a stored copy can
+# keep the previous launcher name, including when an installing worker's
+# cache.add is answered by the still-active worker.
+SKIP_PRECACHE_URLS = {'/manifest.json'}
+
 
 def url_to_path(url_path):
     """Convert a URL path back to a file path for checking existence."""
@@ -57,6 +63,9 @@ def find_cacheable_files():
             # This ensures valid JS string literals in the SW
             url = quote(url, safe='/')
 
+            if url in SKIP_PRECACHE_URLS:
+                continue
+
             if url not in seen:
                 seen.add(url)
                 urls.append(url)
@@ -93,6 +102,11 @@ def generate_sw():
 
     sw_content = template.replace('{{VERSION}}', timestamp)
     sw_content = sw_content.replace('{{PRECACHE_URLS}}', url_list)
+
+    if "'/manifest.json'" in url_list:
+        raise SystemExit('refusing to precache /manifest.json (it would pin the installed name)')
+    if "url.pathname === '/manifest.json'" not in sw_content:
+        raise SystemExit('service worker must fetch /manifest.json from the network')
 
     with open(SW_OUTPUT, 'w') as f:
         f.write(sw_content)

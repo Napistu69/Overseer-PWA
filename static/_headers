@@ -1,0 +1,6 @@
+# Revalidate the web app manifest so an installed PWA picks up a rename.
+# The URL stays /manifest.json. Identity is start_url (there is no id member);
+# a different manifest URL can fork the install on browsers that still key it
+# to the manifest address.
+/manifest.json
+  Cache-Control: no-cache
