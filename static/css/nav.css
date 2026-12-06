@@ -47,8 +47,19 @@
   transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(0,0,0,0.12);
 }
+.menu-toggle:focus-visible,
+.nav-collapse:focus-visible,
+.theme-toggle:focus-visible {
+  outline: 2px solid #2F6F4E;
+  outline-offset: 3px;
+}
+[data-theme="dark"] .menu-toggle:focus-visible,
+[data-theme="dark"] .nav-collapse:focus-visible,
+[data-theme="dark"] .theme-toggle:focus-visible {
+  outline-color: #9ED4AC;
+}
 
-/* Nav - Desktop: Sticky at top */
+/* Nav - Desktop: Sticky at top. One grid row so the panel can shrink to nothing. */
 #main-nav {
   background: var(--bg-alt);
   border-bottom: 1px solid var(--border);
@@ -56,11 +67,79 @@
   top: 0;
   z-index: 1000;
   box-shadow: var(--shadow);
-  transition: transform 0.3s ease;
+  transition: transform 0.3s ease, grid-template-rows 0.3s ease, box-shadow 0.3s ease;
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  display: flex;
-  justify-content: center;
+  display: grid;
+  grid-template-rows: 1fr;
+  justify-items: center;
+}
+.nav-panel {
+  width: 100%;
+  max-width: 1200px;
+  min-height: 0;
+  overflow: hidden;
+}
+.nav-panel-inner {
   padding-top: 52px; /* Push tiles below fixed toggles */
+}
+.nav-collapse-row {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 12px 8px;
+}
+.nav-collapse {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 8px;
+  border: 1px solid var(--border, #D4D0C4);
+  background: var(--bg-alt, #E8E4D8);
+  color: var(--text, #2D2D2D);
+  cursor: pointer;
+  box-shadow: var(--shadow);
+}
+.nav-collapse:hover {
+  background: var(--primary, #4A7C59);
+  color: #F5F1E6;
+  border-color: var(--primary, #4A7C59);
+}
+
+/* Collapse control is desktop-only, and only after nav.js has run.
+   Without that script the bar stays open and the control stays hidden. */
+@media (min-width: 769px) {
+  html.nav-js .nav-collapse {
+    display: inline-flex;
+  }
+  html.nav-collapsed #main-nav {
+    grid-template-rows: 0fr;
+    border-bottom-width: 0;
+    box-shadow: none;
+  }
+  html.nav-collapsed .menu-toggle {
+    display: block;
+  }
+  html.nav-collapsed .nav-collapse {
+    visibility: hidden;
+  }
+  html.nav-collapsed body {
+    padding-top: 60px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #main-nav,
+  .menu-toggle,
+  .nav-collapse,
+  .theme-toggle {
+    transition: none;
+  }
+  .menu-toggle:hover,
+  .theme-toggle:hover {
+    transform: none;
+  }
 }
 
 #main-nav .nav-container {
