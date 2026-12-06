@@ -45,3 +45,17 @@ image = "/images/tools/tektribe-text-viewer.webp"
 image_alt = "TekTribe Text Viewer window in Rendered view. Three sample tabs: readme.md, notes.md, and garden.py. The readme is a sample Garden Planner, with headings, a numbered list, a table of beds, a code block, and checkboxes. The bar shows Plain, Syntax, and Rendered, with Rendered selected, plus Open, Recent, Settings, and About."
 image_width = 1240
 image_height = 800
+
+[[tools]]
+name = "TekTribe Tomes"
+description = "A free Windows app for a small shop's books: money in and out, community tabs (a running tab per customer), invoices to PDF, supplier bills, and reports, all offline with no card fees and no tracking. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekTribe-Tomes"
+download_url = "https://github.com/Napistu69/TekTribe-Tomes/releases/latest/download/TekTribeTomes.exe"
+release_url = "https://github.com/Napistu69/TekTribe-Tomes/releases/tag/v0.1.0"
+download_note = "Windows only, about 23 MB. Unsigned, so Windows SmartScreen may warn."
+image = "/images/tools/tektribe-tomes.webp"
+image_alt = "TekTribe Tomes home for a sample shop. Money in this month, money out, net, amount owed, unpaid bills, and cash in the till. Biggest tabs list Lin's Bakery, the Okafor family, Rosa Méndez, and Old Tom. Latest money in and out shows sample sales, rent, and a starting cash line. The sidebar has Home, Tabs, Money in and out, Invoices, Bills, People, and Reports."
+image_width = 1240
+image_height = 800
