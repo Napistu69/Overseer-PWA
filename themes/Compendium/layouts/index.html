@@ -277,6 +277,37 @@
       outline-color: #9ED4AC;
     }
 
+    .village-pullquote {
+      max-width: 40rem;
+      margin: 8px auto 4px;
+      padding: 8px 24px 0;
+      text-align: center;
+      border: 0;
+      background: none;
+      quotes: none;
+    }
+    .village-pullquote::before,
+    .village-pullquote::after { content: none; }
+    .village-pullquote p {
+      margin: 0;
+      font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+      font-size: clamp(1.15rem, 2.4vw, 1.4rem);
+      font-style: italic;
+      font-weight: 400;
+      line-height: 1.5;
+      color: var(--text);
+    }
+    .village-pullquote cite {
+      display: block;
+      margin-top: 8px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-style: normal;
+      font-size: 0.92rem;
+      letter-spacing: 0.01em;
+      color: var(--text-light);
+    }
+    .village-pullquote + #daily .section-header { margin-top: 28px; }
+
     /* Mobile */
     @media (max-width: 768px) {
       .hero-logo { max-width: 320px; }
@@ -298,6 +329,10 @@
 
   <div class="container">
     <main>
+      <blockquote class="village-pullquote">
+        <p>“There is no greater high… than Enlightenment.” <cite>~ Napištu ॐ</cite></p>
+      </blockquote>
+
       <section id="daily" aria-labelledby="daily-heading">
         <div class="section-header">
           <h2 id="daily-heading">Daily Compendium</h2>
