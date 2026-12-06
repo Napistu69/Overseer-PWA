@@ -4,6 +4,10 @@
 # {{ .Title }}
 
 {{ .RawContent }}
+## Insights from the Archive
+
+Six threads from the archive. The UTC day picks them, so every visitor sees the same set. The `#latest` anchor still opens this section.
+
 ## Published Public Bots
 
 Setup instructions: [tektribe-public-bots]({{ site.Data.homepage.bot_showcase.repo }}).
