@@ -282,7 +282,12 @@
 
     /* Open Source Tribe Tools. Teal marks Tek; copper is the kicker.
        Text colors are pinned per theme so the card stays AA on both grounds. */
-    .tools-grid { display: grid; gap: 18px; }
+    .tools-grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+      align-items: stretch;
+    }
     .tool-card {
       --tool-heading: var(--primary);
       --tool-link: #2F6F4E;

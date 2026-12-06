@@ -45,6 +45,7 @@ static/images/*
 # first — a parent excluded by static/images/* cannot have its files re-added.
 !static/images/tools/
 !static/images/tools/tektribe-audio-converter.webp
+!static/images/tools/tektribe-oracle-viewer.webp
 
 # Deprecated content — kept locally for reference, not deployed
 deprecated/
