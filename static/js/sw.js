@@ -41,15 +41,29 @@ function withoutRedirect(response) {
   });
 }
 
-// Install event — precache everything (with error handling per URL)
+// Install event — precache everything (with error handling per URL).
+// cache: 'reload' skips the HTTP cache. A stable URL such as /css/nav.css is
+// served with a multi-hour max-age, and cache.add() would otherwise freeze
+// those stale bytes into the new cache under a new version name.
 self.addEventListener('install', function(event) {
   event.waitUntil(
     caches.open(CACHE_NAME).then(function(cache) {
       console.log('[SW] Precaching', PRECACHE_URLS.length, 'assets');
-      // Cache each URL individually so one failure doesn't break all
       return Promise.allSettled(
         PRECACHE_URLS.map(function(url) {
-          return cache.add(url).catch(function(err) {
+          return fetch(new Request(url, { cache: 'reload' })).then(function(response) {
+            if (!response || !response.ok) throw new Error('status ' + (response && response.status));
+            if (!response.redirected) return cache.put(url, response);
+            return response.blob().then(function(body) {
+              return cache.put(url, new Response(body, {
+                status: 200,
+                statusText: 'OK',
+                headers: {
+                  'Content-Type': response.headers.get('Content-Type') || 'application/octet-stream'
+                }
+              }));
+            });
+          }).catch(function(err) {
             console.warn('[SW] Failed to cache:', url, err);
           });
         })
@@ -78,7 +92,28 @@ self.addEventListener('activate', function(event) {
   );
 });
 
-// Fetch — cache-first, with a network fallback and a guaranteed offline page.
+function storeClean(request, response) {
+  if (response && response.status === 200 && !response.redirected) {
+    var clone = response.clone();
+    caches.open(CACHE_NAME).then(function(cache) {
+      cache.put(request, clone);
+    });
+  }
+}
+
+function offlineDocument() {
+  return caches.match(OFFLINE_URL).then(function(offline) {
+    if (offline) return withoutRedirect(offline);
+    return new Response(INLINE_OFFLINE_HTML, {
+      headers: { 'Content-Type': 'text/html; charset=utf-8' }
+    });
+  });
+}
+
+// Fetch — HTML is network-first so a new document cannot stay pinned to the
+// previous build. CSS and JS are fingerprinted, so a cache-first hit can only
+// be the bytes that document was built with. Offline falls back to the cache,
+// then the offline page. A redirected response is never handed to a navigation.
 self.addEventListener('fetch', function(event) {
   if (event.request.method !== 'GET') return;
 
@@ -97,30 +132,16 @@ self.addEventListener('fetch', function(event) {
   // Skip non-http requests (chrome-extension:, data:, etc.)
   if (!url.protocol.startsWith('http')) return;
 
-  // Navigations: cache, then network, then the offline page — never ERR_FAILED.
   if (event.request.mode === 'navigate') {
     event.respondWith(
-      caches.match(event.request).then(function(cached) {
-        if (cached) return withoutRedirect(cached);
-        return fetch(event.request).then(function(response) {
-          // Only store clean 200s. A redirected response would be useless (and
-          // harmful) on the next offline navigation.
-          if (response && response.status === 200 && !response.redirected) {
-            var clone = response.clone();
-            caches.open(CACHE_NAME).then(function(cache) {
-              cache.put(event.request, clone);
-            });
-          }
-          return response;
-        }).catch(function() {
-          // Network failed — serve the offline page. If even that is missing,
-          // return inline HTML so the app never shows ERR_FAILED.
-          return caches.match(OFFLINE_URL).then(function(offline) {
-            if (offline) return withoutRedirect(offline);
-            return new Response(INLINE_OFFLINE_HTML, {
-              headers: { 'Content-Type': 'text/html; charset=utf-8' }
-            });
-          });
+      fetch(event.request).then(function(response) {
+        if (response && response.redirected) return withoutRedirect(response);
+        storeClean(event.request, response);
+        return response;
+      }).catch(function() {
+        return caches.match(event.request, { ignoreSearch: true }).then(function(cached) {
+          if (cached) return withoutRedirect(cached);
+          return offlineDocument();
         });
       })
     );

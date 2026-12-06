@@ -18,6 +18,38 @@
     return isDesktop ? !storedCollapsed : !!mobileOpen;
   }
 
+  /* Block hits only when the stylesheet actually folded the bar. A stale
+     nav.css leaves the tiles on screen; inert would make them untappable
+     and the bare arrow sits inside that same panel. */
+  function trapPointerEvents(stylesReady, isDesktop, storedCollapsed, visuallyCollapsed) {
+    return !!(stylesReady && isDesktop && storedCollapsed && visuallyCollapsed);
+  }
+
+  function stylesReady() {
+    try {
+      return getComputedStyle(document.documentElement).getPropertyValue('--nav-collapse').trim() === '1';
+    } catch (err) {
+      return false;
+    }
+  }
+
+  /* The fold rule sets --nav-folded the moment the class applies. The row
+     height animates for 300ms, so the used grid-template-rows value stays
+     large during that transition and cannot be used as the signal. */
+  function foldRuleOn() {
+    try {
+      return getComputedStyle(document.documentElement).getPropertyValue('--nav-folded').trim() === '1';
+    } catch (err) {
+      return false;
+    }
+  }
+
+  function barHasClosed() {
+    var nav = document.getElementById('main-nav');
+    if (!nav || !foldRuleOn()) return false;
+    return nav.getBoundingClientRect().height < 2;
+  }
+
   function readCollapsed() {
     try {
       return isCollapsedValue(window.localStorage.getItem(KEY));
@@ -41,7 +73,8 @@
     if (html.getAttribute('data-nav-state') === '1') return;
     html.setAttribute('data-nav-state', '1');
     html.classList.add('nav-js');
-    if (readCollapsed()) html.classList.add('nav-collapsed');
+    if (stylesReady() && readCollapsed()) html.classList.add('nav-collapsed');
+    else html.classList.remove('nav-collapsed');
   }
 
   function sync() {
@@ -51,12 +84,18 @@
     var closeBtn = document.querySelector('.nav-collapse');
     var panel = document.querySelector('.nav-panel');
     if (!nav || !openBtn) return;
+    var ready = stylesReady();
     var isDesktop = desktop();
+    if (!ready) html.classList.remove('nav-collapsed');
     var storedCollapsed = html.classList.contains('nav-collapsed');
+    var folded = storedCollapsed && barHasClosed();
     var isExpanded = expanded(isDesktop, storedCollapsed, nav.classList.contains('open'));
     openBtn.setAttribute('aria-expanded', isExpanded ? 'true' : 'false');
-    if (closeBtn) closeBtn.setAttribute('aria-expanded', isDesktop && !storedCollapsed ? 'true' : 'false');
-    if (panel) panel.inert = isDesktop && storedCollapsed;
+    if (closeBtn) {
+      closeBtn.hidden = !ready;
+      closeBtn.setAttribute('aria-expanded', isDesktop && ready && !storedCollapsed ? 'true' : 'false');
+    }
+    if (panel) panel.inert = trapPointerEvents(ready, isDesktop, storedCollapsed, folded);
   }
 
   function bind() {
@@ -70,13 +109,19 @@
     sync();
 
     new MutationObserver(sync).observe(nav, { attributes: true, attributeFilter: ['class'] });
+    nav.addEventListener('transitionend', sync);
 
     closeBtn.addEventListener('click', function () {
-      if (!desktop()) return;
+      if (!desktop() || !stylesReady()) return;
       html.classList.add('nav-collapsed');
+      if (!foldRuleOn()) {
+        html.classList.remove('nav-collapsed');
+        sync();
+        return;
+      }
       writeCollapsed(true);
       sync();
-      openBtn.focus();
+      if (getComputedStyle(openBtn).display !== 'none') openBtn.focus();
     });
 
     openBtn.addEventListener('click', function () {
@@ -105,6 +150,7 @@
     KEY: KEY,
     isCollapsedValue: isCollapsedValue,
     expanded: expanded,
+    trapPointerEvents: trapPointerEvents,
     mount: mount
   };
 });

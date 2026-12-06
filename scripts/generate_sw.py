@@ -93,6 +93,10 @@ def find_cacheable_files():
 
 def generate_sw():
     """Generate the service worker with all URLs precached."""
+    from fingerprint_assets import fingerprint_tree
+    mapping = fingerprint_tree(os.path.abspath(PUBLIC_DIR))
+    print(f'Fingerprinted {len(mapping)} CSS/JS assets')
+
     with open(SW_TEMPLATE, 'r') as f:
         template = f.read()
 
