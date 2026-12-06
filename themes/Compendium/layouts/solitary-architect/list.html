@@ -152,10 +152,12 @@
     footer p { color: white; font-size: 0.95rem; margin: 8px 0; }
   </style>
   <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/tier-banner.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/page-header-tile.css" | relURL }}">
 </head>
 <body>
   {{ partial "nav.html" . }}
+  {{ partial "tier-banner.html" (dict "text" "The Protocol of the Path Walked Alone — One Weaver, One Protocol, Bound in the Open") }}
 
   <div class="container">
     {{ partial "page-header-tile.html" (dict

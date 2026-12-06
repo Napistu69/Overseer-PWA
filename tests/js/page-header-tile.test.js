@@ -59,3 +59,20 @@ test('the other core pages use the same header tile and drop the old title block
   assert.match(read('themes/Compendium/layouts/voices/list.html'), /id="voices-root"/);
   assert.match(read('themes/Compendium/layouts/voices/list.html'), /id="intake-heading"/);
 });
+
+test('Vision, Governance, and the Solitary Architect pin the Weaver bar above the tile', () => {
+  const pages = [
+    ['themes/Compendium/layouts/about/list.html', 'A Manifesto of Global Solidarity — Weaving Sovereign Tek for Terra and the Tribe'],
+    ['themes/Compendium/layouts/governance/list.html', 'Transparency of Governance, Security of Infrastructure — Open Rules, Guarded Keys'],
+    ['themes/Compendium/layouts/solitary-architect/list.html', 'The Protocol of the Path Walked Alone — One Weaver, One Protocol, Bound in the Open'],
+  ];
+  for (const [file, text] of pages) {
+    const html = read(file);
+    assert.match(html, /css\/tier-banner\.css/, file);
+    assert.ok(html.includes(text), text);
+    assert.match(html, /partial "tier-banner.html"/, file);
+    const bannerAt = html.indexOf('tier-banner.html');
+    const tileAt = html.indexOf('page-header-tile.html');
+    assert.ok(bannerAt > 0 && bannerAt < tileAt, file);
+  }
+});
