@@ -2,6 +2,12 @@
    UNIFIED NAVIGATION STYLES
    ======================================== */
 
+/* nav.js reads this. If a stale sheet is served with the new markup, the
+   variable is missing and the script leaves every tile tappable. */
+:root {
+  --nav-collapse: 1;
+}
+
 /* Theme Toggle - Fixed top right, HIGHEST z-index */
 .theme-toggle {
   position: fixed;
@@ -112,6 +118,11 @@
 @media (min-width: 769px) {
   html.nav-js .nav-collapse {
     display: inline-flex;
+  }
+  html.nav-collapsed {
+    /* Flips immediately. grid-template-rows is transitioned, so nav.js must
+       not read that used value to decide whether the fold took. */
+    --nav-folded: 1;
   }
   html.nav-collapsed #main-nav {
     grid-template-rows: 0fr;

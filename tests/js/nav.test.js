@@ -2,7 +2,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const { KEY, isCollapsedValue, expanded } = require('../../static/js/nav.js');
+const { KEY, isCollapsedValue, expanded, trapPointerEvents } = require('../../static/js/nav.js');
 
 test('only the collapsed token closes the desktop nav', () => {
   assert.equal(KEY, 'tektribe-nav');
@@ -17,6 +17,14 @@ test('desktop follows the saved choice and mobile follows the open class', () =>
   assert.equal(expanded(true, true, true), false);
   assert.equal(expanded(false, true, false), false);
   assert.equal(expanded(false, true, true), true);
+});
+
+test('a stale stylesheet cannot mark the open bar inert', () => {
+  assert.equal(trapPointerEvents(false, true, true, false), false);
+  assert.equal(trapPointerEvents(true, true, true, false), false);
+  assert.equal(trapPointerEvents(true, false, true, true), false);
+  assert.equal(trapPointerEvents(true, true, true, true), true);
+  assert.equal(trapPointerEvents(true, true, false, true), false);
 });
 
 test('the nav partial names both controls and loads the script before the bar', () => {
