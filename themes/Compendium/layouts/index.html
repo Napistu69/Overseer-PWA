@@ -280,11 +280,17 @@
     .village-pullquote {
       max-width: 40rem;
       margin: 8px auto 4px;
-      padding: 8px 24px 0;
+      padding: 28px 32px;
       text-align: center;
-      border: 0;
-      background: none;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 16px;
+      background: #1A2420;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.16);
       quotes: none;
+    }
+    [data-theme="dark"] .village-pullquote {
+      background: #1A2420;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5);
     }
     .village-pullquote::before,
     .village-pullquote::after { content: none; }
@@ -295,16 +301,28 @@
       font-style: italic;
       font-weight: 400;
       line-height: 1.5;
-      color: var(--text);
+      color: #fff;
+    }
+    .village-pullquote-line {
+      color: #fff;
+    }
+    @supports ((-webkit-background-clip: text) or (background-clip: text)) {
+      .village-pullquote-line {
+        background-image: linear-gradient(90deg, #FF4D3A 0%, #FFD84A 50%, #3DDB67 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
     }
     .village-pullquote cite {
       display: block;
-      margin-top: 8px;
+      margin-top: 10px;
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       font-style: normal;
       font-size: 0.92rem;
       letter-spacing: 0.01em;
-      color: var(--text-light);
+      color: #fff;
+      -webkit-text-fill-color: #fff;
     }
     .village-pullquote + #daily .section-header { margin-top: 28px; }
 
@@ -313,6 +331,7 @@
       .hero-logo { max-width: 320px; }
       .hero-subtitle { font-size: 1.1rem; }
       .home-grid { grid-template-columns: 1fr; }
+      .village-pullquote { padding: 22px 18px; }
     }
   </style>
 </head>
@@ -330,7 +349,7 @@
   <div class="container">
     <main>
       <blockquote class="village-pullquote">
-        <p>“There is no greater high… than Enlightenment.” <cite>~ Napištu ॐ</cite></p>
+        <p><span class="village-pullquote-line">“There is no greater high… than Enlightenment.”</span> <cite>~ Napištu ॐ</cite></p>
       </blockquote>
 
       <section id="daily" aria-labelledby="daily-heading">
