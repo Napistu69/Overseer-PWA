@@ -71,4 +71,6 @@ test('thread links stay on this site', () => {
   assert.equal(safeThreadUrl('/part1/the_continuum/'), '/part1/the_continuum/');
   assert.equal(safeThreadUrl('https://evil.example/part1/'), '/');
   assert.equal(safeThreadUrl('//evil.example/part1/'), '/');
+  assert.equal(safeThreadUrl('/\\evil.example/part1/'), '/');
+  assert.equal(safeThreadUrl('javascript:alert(1)'), '/');
 });

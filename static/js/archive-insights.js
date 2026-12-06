@@ -2,10 +2,12 @@
    Six threads, the same six for every visitor on a given UTC date.
    The day number is DailySnippet.utcDayNumber — floor(now / 86400000) —
    so this section and the Daily Compendium roll over together at UTC
-   midnight.    The day is read when the page runs. A precached copy still
+   midnight. The day is read when the page runs. A precached copy still
    changes days; generate_sw.py stamps CACHE_VERSION on each build so a
    new thread pool is not left behind an old service worker.
-   The pool is HTML text, not an inline script, so the page CSP is unchanged. */
+   The pool is the anchors Hugo already rendered. This script clones
+   those nodes. It does not read DOM text and write it back as HTML
+   or as an href. */
 (function (root, factory) {
   var api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api;
@@ -27,9 +29,7 @@
   }
 
   function safeThreadUrl(url) {
-    var shared = globalThis.DailySnippet && globalThis.DailySnippet.safeThreadUrl;
-    if (typeof shared === 'function') return shared(url);
-    if (typeof url !== 'string' || url.charAt(0) !== '/' || url.charAt(1) === '/') return '/';
+    if (typeof url !== 'string' || url.charAt(0) !== '/' || url.charAt(1) === '/' || url.charAt(1) === '\\') return '/';
     return url;
   }
 
@@ -80,23 +80,13 @@
   function render(grid, picked) {
     var frag = document.createDocumentFragment();
     for (var i = 0; i < picked.length; i++) {
-      var thread = picked[i];
-      var link = document.createElement('a');
-      link.className = 'card-link';
-      link.href = safeThreadUrl(thread.url);
-      var article = document.createElement('article');
-      article.className = 'card';
-      var heading = document.createElement('h2');
-      heading.textContent = thread.title || '';
-      var blurb = document.createElement('p');
-      blurb.textContent = thread.summary || '';
-      article.appendChild(heading);
-      article.appendChild(blurb);
-      link.appendChild(article);
-      frag.appendChild(link);
+      var node = picked[i] && picked[i].node;
+      if (!node || typeof node.cloneNode !== 'function') return false;
+      frag.appendChild(node.cloneNode(true));
     }
     while (grid.firstChild) grid.removeChild(grid.firstChild);
     grid.appendChild(frag);
+    return true;
   }
 
   function mount(options) {
@@ -105,15 +95,16 @@
     if (!grid) return;
     var poolEl = document.getElementById('archive-thread-pool');
     if (!poolEl) return;
-    var threads;
-    try {
-      threads = JSON.parse(poolEl.textContent || '');
-    } catch (err) {
-      return;
+    var anchors = poolEl.querySelectorAll('a.card-link');
+    var threads = [];
+    for (var i = 0; i < anchors.length; i++) {
+      var href = anchors[i].getAttribute('href');
+      if (safeThreadUrl(href) !== href) continue;
+      threads.push({ url: href, node: anchors[i] });
     }
     var picked = selectThreads(threads, opts.nowMs == null ? Date.now() : opts.nowMs, COUNT);
     if (picked.length !== COUNT) return;
-    render(grid, picked);
+    if (!render(grid, picked)) return;
     grid.setAttribute('data-state', 'ready');
     grid.setAttribute('data-utc-day', String(utcDayNumber(opts.nowMs == null ? Date.now() : opts.nowMs)));
   }
