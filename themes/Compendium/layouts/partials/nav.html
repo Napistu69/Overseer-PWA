@@ -1,16 +1,32 @@
-<!-- Unified Navigation Partial - Used on ALL pages -->
-<button class="theme-toggle" onclick="toggleTheme()">🌙</button>
-<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+<!-- Unified Navigation Partial - Used on ALL pages.
+     nav.js is loaded before the bar so a saved collapse is applied
+     before first paint, and again after the buttons so they bind
+     without waiting for DOMContentLoaded. -->
+<script src="/js/nav.js"></script>
+<button class="theme-toggle" type="button" onclick="toggleTheme()" aria-label="Switch color theme">🌙</button>
+<button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation">☰</button>
 
 <nav id="main-nav">
-  <div class="nav-container">
+  <div class="nav-panel">
+    <div class="nav-panel-inner">
+    <div class="nav-container">
 {{- $prev := "" }}
 {{- range site.Data.nav.items }}
 {{- if and $prev (ne $prev .group) (eq .group "compendium") }}
-    <span class="nav-divider" aria-hidden="true"></span>
+      <span class="nav-divider" aria-hidden="true"></span>
 {{- end }}
-    <a href="{{ if eq .url "/" }}{{ $.Site.BaseURL }}{{ else }}{{ .url | relURL }}{{ end }}" data-group="{{ .group }}"{{ if eq $.RelPermalink .url }} class="active"{{ end }}>{{ .label }}</a>
+      <a href="{{ if eq .url "/" }}{{ $.Site.BaseURL }}{{ else }}{{ .url | relURL }}{{ end }}" data-group="{{ .group }}"{{ if eq $.RelPermalink .url }} class="active"{{ end }}>{{ .label }}</a>
 {{- $prev = .group }}
 {{- end }}
+    </div>
+    <div class="nav-collapse-row">
+      <button class="nav-collapse" type="button" aria-controls="main-nav" aria-expanded="true" aria-label="Collapse navigation">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+          <path d="M3 10.5 L8 5.5 L13 10.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+    </div>
   </div>
 </nav>
+<script src="/js/nav.js"></script>
