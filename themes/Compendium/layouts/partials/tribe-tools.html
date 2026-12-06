@@ -1,0 +1,28 @@
+<section id="tribe-tools" aria-labelledby="tribe-tools-heading">
+  <div class="section-header">
+    <h2 id="tribe-tools-heading">Open Source Tribe Tools</h2>
+    <p>Small programs from the TekTribe, published under open licenses. The source is public. A download is listed when a release exists.</p>
+  </div>
+  <div class="tools-grid">
+    {{- range site.Data.tools.tools }}
+    <article class="card tool-card">
+      <p class="tool-kicker">{{ .license }} · {{ .platform }}</p>
+      <h3>{{ .name }}</h3>
+      <p class="scope">{{ .description }}</p>
+      <div class="tool-shot">
+        <img src="{{ .image }}" alt="{{ .image_alt }}" width="{{ .image_width }}" height="{{ .image_height }}" loading="lazy" decoding="async">
+      </div>
+      <a class="outbound" href="{{ .repo_url }}" rel="noopener noreferrer">View on GitHub</a>
+      {{- if .download_url }}
+      <a class="outbound" href="{{ .download_url }}" rel="noopener noreferrer">Download {{ .name }} for {{ .platform }}</a>
+      {{- end }}
+      {{- if .release_url }}
+      <a class="outbound" href="{{ .release_url }}" rel="noopener noreferrer">Release notes</a>
+      {{- end }}
+      {{- if .download_note }}
+      <p class="tool-note">{{ .download_note }}</p>
+      {{- end }}
+    </article>
+    {{- end }}
+  </div>
+</section>

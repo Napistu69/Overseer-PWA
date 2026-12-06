@@ -1,4 +1,4 @@
-# Shared Value addresses. Rendered as monospace cards on the homepage.
+# Shared Value addresses. Rendered as monospace cards on /sharing-is-caring/.
 # The browser copies with navigator.clipboard.writeText. No payment script.
 #
 # An asset is listed only when this address can receive it on that chain.

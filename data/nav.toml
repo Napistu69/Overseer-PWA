@@ -1,7 +1,8 @@
 # Single source of truth for the site navigation.
 #
-# Both themes/Compendium/layouts/partials/nav.html and
-# themes/Compendium/layouts/_default/section.html range over this list.
+# themes/Compendium/layouts/partials/nav.html ranges over this list.
+# themes/Compendium/layouts/_default/section.html includes that partial, so a
+# section page gets the same bar, including the compendium label.
 # A label or link is edited HERE and nowhere else — the two templates used to
 # carry hand-retyped copies, which is how "Covenant of the A.R.C." survived a
 # green build after the content title had already been corrected.
@@ -10,8 +11,9 @@
 # `label` is the navigation form. Where it intentionally differs from a Part's
 # canonical heading (shortened articles, nav-width phrasing), note it inline so
 # the divergence is a recorded decision rather than drift.
-# `group` is core, compendium, or governance. Templates paint the compendium
-# group as one block and draw the section dividers from these breaks.
+# `group` is core or compendium. Every core item comes first. The compendium
+# block is everything below the divider. Nothing follows the compendium, and
+# no core tab sits inside it.
 
 [[items]]
 label = "Village"
@@ -29,6 +31,21 @@ url = "/voices/"
 group = "core"
 
 [[items]]
+label = "Public Bot Templates"
+url = "/bot-templates/"
+group = "core"
+
+[[items]]
+label = "Open-Source Software"
+url = "/open-source-software/"
+group = "core"
+
+[[items]]
+label = "Sharing is Caring"
+url = "/sharing-is-caring/"
+group = "core"
+
+[[items]]
 label = "Oracle & Overseer"
 url = "/oracle/"
 group = "core"
@@ -36,6 +53,11 @@ group = "core"
 [[items]]
 label = "Solitary Architect"
 url = "/solitary-architect/"
+group = "core"
+
+[[items]]
+label = "Governance"
+url = "/governance/"
 group = "core"
 
 [[items]]
@@ -92,8 +114,3 @@ group = "compendium"
 label = "Beast Below & Light Within"
 url = "/part10/"
 group = "compendium"
-
-[[items]]
-label = "Governance"
-url = "/governance/"
-group = "governance"
