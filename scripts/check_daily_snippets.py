@@ -42,6 +42,7 @@ BANNED_PATHS = [
     ROOT / "themes" / "Compendium" / "layouts" / "_default" / "baseof.html",
     ROOT / "themes" / "Compendium" / "layouts" / "partials" / "audio-dock.html",
     ROOT / "static" / "js" / "daily-snippet.js",
+    ROOT / "static" / "js" / "archive-insights.js",
     ROOT / "static" / "js" / "voices.js",
     ROOT / "static" / "js" / "voices-sanitize.js",
     ROOT / "static" / "js" / "shared-value.js",

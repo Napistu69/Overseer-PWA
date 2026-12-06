@@ -14,10 +14,14 @@
     }
   }
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+  function utcDayNumber(nowMs) {
+    return Math.floor(Number(nowMs) / 86400000);
+  }
+
   function indexFor(nowMs, length) {
     var n = Number(length) || 0;
     if (n <= 0) return 0;
-    var day = Math.floor(Number(nowMs) / 86400000);
+    var day = utcDayNumber(nowMs);
     return ((day % n) + n) % n;
   }
 
@@ -60,6 +64,7 @@
   }
 
   return {
+    utcDayNumber: utcDayNumber,
     indexFor: indexFor,
     selectSnippet: selectSnippet,
     safeThreadUrl: safeThreadUrl,

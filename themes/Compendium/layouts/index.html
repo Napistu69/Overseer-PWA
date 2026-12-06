@@ -356,7 +356,7 @@
     <div class="hero-content">
       <img src="/images/TekTribe%20Chronicles%20Logo%20%5B1080%5D.png" alt="TekTribe Chronicles" class="hero-logo">
       <p class="hero-subtitle">The Compendium of the Collective — A Decentralized Archive of Awakening</p>
-      <a href="#latest" class="hero-cta">Explore the Compendium</a>
+      <a href="#insights" class="hero-cta">Explore the Compendium</a>
     </div>
   </header>
 
@@ -374,21 +374,29 @@
         </article>
       </section>
 
-      <div id="latest" class="section-header">
-        <h2>Latest from the Archive</h2>
-        <p>Recent insights from the Collective</p>
-      </div>
-      
-      <div class="home-grid">
-        {{- range first 6 .Site.RegularPages }}
-          <a href="{{ .Permalink }}" class="card-link">
+      <section id="insights" aria-labelledby="insights-heading">
+        <div id="latest" class="section-header">
+          <h2 id="insights-heading">Insights from the Archive</h2>
+          <p>Six threads from the archive. The UTC day picks them, so every visitor sees the same set.</p>
+        </div>
+
+        <div class="home-grid" id="archive-insights" data-state="static">
+          {{- range first 6 .Site.RegularPages }}
+          <a href="{{ .RelPermalink }}" class="card-link">
             <article class="card">
               <h2>{{ .Title }}</h2>
               <p>{{ .Description | default .Summary | plainify | truncate 150 }}</p>
             </article>
           </a>
+          {{- end }}
+        </div>
+        {{- $pool := slice -}}
+        {{- range .Site.RegularPages -}}
+          {{- $summary := .Description | default .Summary | plainify | truncate 150 | plainify -}}
+          {{- $pool = $pool | append (dict "title" .Title "url" .RelPermalink "summary" $summary) -}}
         {{- end }}
-      </div>
+        <div id="archive-thread-pool" hidden>{{ $pool | jsonify }}</div>
+      </section>
 
       <section id="channels" aria-labelledby="channels-heading">
         <div class="section-header">
@@ -539,6 +547,7 @@
     });
   </script>
 <script src="/js/daily-snippet.js"></script>
+<script src="/js/archive-insights.js"></script>
 <script src="/js/shared-value.js"></script>
 <script src="/js/registerSW.js"></script>
   {{ partial "audio-dock.html" . }}
