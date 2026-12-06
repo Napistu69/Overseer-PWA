@@ -75,7 +75,6 @@ test('the compendium label is a heading in the nav partial, and mobile tiles kee
 test('the tools heading writes the ampersand as text', () => {
   const files = [
     'themes/Compendium/layouts/index.html',
-    'themes/Compendium/layouts/partials/feature-document.html',
   ];
   for (const file of files) {
     const html = fs.readFileSync(path.join(__dirname, '../../', file), 'utf8');

@@ -34,11 +34,11 @@
 <body>
   {{ partial "nav.html" . }}
   {{- if eq .Section "droid-companions" }}
-  {{ partial "tier-banner.html" (dict "text" "Published Public Bots" "id" "templates-heading") }}
+  {{ partial "tier-banner.html" (dict "text" "Companions Crafted for the Whole Tribe — Published Public Bots, Free to Adopt" "id" "templates-heading") }}
   {{- else if eq .Section "tribe-tools" }}
-  {{ partial "tier-banner.html" (dict "text" "Free Open-Source Software &amp; Apps" "id" "tribe-tools-heading" "html" true) }}
+  {{ partial "tier-banner.html" (dict "text" "Tek Forged Freely for the Tribe — MIT-Licensed, Open to All" "id" "tribe-tools-heading") }}
   {{- else if eq .Section "sharing-is-caring" }}
-  {{ partial "tier-banner.html" (dict "text" "Shared Value" "id" "shared-value-heading") }}
+  {{ partial "tier-banner.html" (dict "text" "Value Shared Is Value Multiplied — The TekTribe's Shared Value Pools" "id" "shared-value-heading") }}
   {{- end }}
   <div class="container">
     <main>
