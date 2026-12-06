@@ -9,7 +9,8 @@ const read = (rel) => fs.readFileSync(path.join(root, rel), 'utf8');
 test('the three Village pages share one header tile and a single page title', () => {
   const feature = read('themes/Compendium/layouts/partials/feature-document.html');
   const tile = read('themes/Compendium/layouts/partials/page-header-tile.html');
-  const css = read('static/css/village-sections.css');
+  const css = read('static/css/page-header-tile.css');
+  assert.match(feature, /css\/page-header-tile\.css/);
   assert.equal(feature.includes('<h1>'), false);
   assert.match(tile, /<header class="page-header-tile">/);
   assert.match(tile, /<h1>\{\{ \.title \}\}<\/h1>/);
@@ -34,4 +35,26 @@ test('the three Village pages share one header tile and a single page title', ()
     assert.equal(html.includes('<h2 id="' + headingId + '"'), false);
   }
   assert.equal(/\b(?:donations?|donate|tips)\b/i.test(tile + read('themes/Compendium/layouts/partials/shared-value.html')), false);
+  assert.equal(read('themes/Compendium/layouts/index.html').includes('page-header-tile'), false);
+});
+
+test('the other core pages use the same header tile and drop the old title block', () => {
+  const pages = [
+    'themes/Compendium/layouts/about/list.html',
+    'themes/Compendium/layouts/voices/list.html',
+    'themes/Compendium/layouts/oracle/list.html',
+    'themes/Compendium/layouts/solitary-architect/list.html',
+    'themes/Compendium/layouts/governance/list.html',
+  ];
+  for (const file of pages) {
+    const html = read(file);
+    assert.match(html, /css\/page-header-tile\.css/, file);
+    assert.match(html, /partial "page-header-tile.html"/, file);
+    assert.equal(html.includes('<h1>'), false, file);
+    assert.equal(html.includes('<p class="subtitle">'), false, file);
+  }
+  assert.equal(read('themes/Compendium/layouts/voices/list.html').includes('class="lede"'), false);
+  assert.equal(read('themes/Compendium/layouts/voices/list.html').includes('class="content"'), false);
+  assert.match(read('themes/Compendium/layouts/voices/list.html'), /id="voices-root"/);
+  assert.match(read('themes/Compendium/layouts/voices/list.html'), /id="intake-heading"/);
 });

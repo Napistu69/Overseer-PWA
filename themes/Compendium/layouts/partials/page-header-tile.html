@@ -1,12 +1,19 @@
-{{- /* One raised header for the Village pages. Callers pass title, subtitle, headingID, and either paragraphs or repo. */ -}}
+{{- /* Shared raised header. Callers pass title, and any subtitle, paragraphs, repo, version, or headingID the page already had. */ -}}
 <header class="page-header-tile">
   <h1>{{ .title }}</h1>
-  <p class="page-header-subtitle" id="{{ .headingID }}">{{ .subtitle | safeHTML }}</p>
+  {{- with .subtitle }}
+  <p class="page-header-subtitle"{{ with $.headingID }} id="{{ . }}"{{ end }}>{{ . | safeHTML }}</p>
+  {{- end }}
   {{- if .repo }}
   <p class="page-header-lead">Setup instructions are in the <a href="{{ .repo }}" rel="noopener noreferrer">tektribe-public-bots</a> repository.</p>
   {{- else }}
   {{- range .paragraphs }}
+  {{- with . }}
   <p class="page-header-lead">{{ . }}</p>
   {{- end }}
+  {{- end }}
+  {{- end }}
+  {{- with .version }}
+  <p class="page-header-meta">Version {{ . }}</p>
   {{- end }}
 </header>

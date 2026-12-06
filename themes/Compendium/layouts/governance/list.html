@@ -152,18 +152,17 @@
     footer p { color: white; font-size: 0.95rem; margin: 8px 0; }
   </style>
   <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/page-header-tile.css" | relURL }}">
 </head>
 <body>
   {{ partial "nav.html" . }}
 
   <div class="container">
-    <header class="page-header">
-      <h1>{{ .Title }}</h1>
-      <p class="subtitle">{{ .Description | default .Params.summary }}</p>
-      {{- with .Params.version }}
-      <p class="doc-version">Version {{ . }}</p>
-      {{- end }}
-    </header>
+    {{ partial "page-header-tile.html" (dict
+      "title" .Title
+      "paragraphs" (slice (.Description | default .Params.summary))
+      "version" .Params.version
+    ) }}
 
     <div class="part-intro">
       {{ .Content }}
