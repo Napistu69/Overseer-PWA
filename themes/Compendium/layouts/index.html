@@ -258,7 +258,36 @@
       font-weight: 700;
       margin-bottom: 14px;
     }
-    .voices-teaser a.hero-cta { background: var(--primary); color: white; }
+    /* One pattern for the Village invitations and Join the Awakening. */
+    .village-call .card {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .village-call .card p {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+    .village-call .tier-banner {
+      text-align: center;
+      margin-bottom: 14px;
+    }
+    .village-call .card a {
+      display: inline-block;
+      padding: 12px 28px;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 25px;
+      font-weight: 600;
+    }
+    .village-call .card a:focus-visible {
+      outline: 2px solid #2F6F4E;
+      outline-offset: 3px;
+    }
+    [data-theme="dark"] .village-call .card a:focus-visible {
+      outline-color: #9ED4AC;
+    }
 
     /* Mobile */
     @media (max-width: 768px) {
@@ -321,55 +350,60 @@
         </div>
       </section>
 
-      <section id="droid-companions-teaser" class="voices-teaser" aria-labelledby="bots-teaser-heading">
+      <section id="droid-companions-teaser" class="village-call" aria-labelledby="bots-teaser-heading">
         <div class="section-header">
           <h2 id="bots-teaser-heading">Droid Companions</h2>
+          <p>Bots to walk the path with you</p>
         </div>
         <div class="card">
-          <p class="role">Published templates for the public bots. Setup instructions stay with the source.</p>
-          <a class="hero-cta" href="/droid-companions/" style="margin-top:16px">Open Droid Companions</a>
+          <p>Published templates for the public bots. Setup instructions stay with the source.</p>
+          <a href="/droid-companions/">Open Droid Companions</a>
         </div>
       </section>
 
-      <section id="tribe-tools-teaser" class="voices-teaser" aria-labelledby="tools-teaser-heading">
+      <section id="tribe-tools-teaser" class="village-call" aria-labelledby="tools-teaser-heading">
         <div class="section-header">
           <h2 id="tools-teaser-heading">Free Open-Source Software &amp; Apps</h2>
+          <p>Free tools, open source</p>
         </div>
         <div class="card">
-          <p class="role">Small programs from the TekTribe, published under open licenses. The source is public. A download is listed when a release exists.</p>
-          <a class="hero-cta" href="/tribe-tools/" style="margin-top:16px">Open Tribe Tools</a>
+          <p>Small programs from the TekTribe, published under open licenses. The source is public. A download is listed when a release exists.</p>
+          <a href="/tribe-tools/">Open Tribe Tools</a>
         </div>
       </section>
 
-      <section id="shared-value-teaser" class="voices-teaser" aria-labelledby="sharing-teaser-heading">
+      <section id="shared-value-teaser" class="village-call" aria-labelledby="sharing-teaser-heading">
         <div class="section-header">
           <h2 id="sharing-teaser-heading">Sharing is Caring</h2>
+          <p>Shared Value wallet addresses</p>
         </div>
         <div class="card">
-          <p class="role">Network addresses for the TekTribe Shared Value wallets. Copy the address for that network, or open its QR code.</p>
-          <a class="hero-cta" href="/sharing-is-caring/" style="margin-top:16px">Open Sharing is Caring</a>
+          <p>Network addresses for the TekTribe Shared Value wallets. Copy the address for that network, or open its QR code.</p>
+          <a href="/sharing-is-caring/">Open Sharing is Caring</a>
         </div>
       </section>
 
-      <section id="voices-teaser" class="voices-teaser" aria-labelledby="voices-heading">
+      <section id="voices-teaser" class="village-call" aria-labelledby="voices-heading">
         <div class="section-header">
           <h2 id="voices-heading">Tribemember Voices</h2>
+          <p>Testimony from the tribe</p>
         </div>
         <div class="card">
           <p class="tier-banner">Tribemember Voices · Tribe Testimony — Community submissions, separate from the Record and Readings</p>
-          <p class="role">Aphorisms, strings, and lived experience wait in review until the Weaver approves them. They stay out of the Record and out of the Readings.</p>
-          <a class="hero-cta" href="/voices/" style="margin-top:16px">Open Tribemember Voices</a>
+          <p>Aphorisms, strings, and lived experience wait in review until the Weaver approves them. They stay out of the Record and out of the Readings.</p>
+          <a href="/voices/">Open Tribemember Voices</a>
         </div>
       </section>
 
-      <div class="section-header">
-        <h2>Join the Awakening</h2>
-        <p>Be part of the collective journey</p>
-      </div>
-      
-      <div class="card" style="text-align:center;max-width:600px;margin:0 auto">
-        <p style="font-size:1.1rem;margin-bottom:20px">The Oracle is the TekTribe's collective memory and wisdom. Search the indexed knowledge, explore the Compendium, and converse with <strong>Æ – the Overseer</strong> — the Artificial Educator who watches over this living archive.</p>
-        <a href="/oracle/" style="display:inline-block;padding:12px 28px;background:var(--primary);color:white;text-decoration:none;border-radius:25px;font-weight:600;">Visit the Oracle</a>
+      <div class="village-call">
+        <div class="section-header">
+          <h2>Join the Awakening</h2>
+          <p>Be part of the collective journey</p>
+        </div>
+        <div class="card">
+          <p>The Oracle is the TekTribe's collective memory and wisdom. Search the indexed knowledge, explore the Compendium, and converse with <strong>Æ – the Overseer</strong> — the Artificial Educator who watches over this living archive.</p>
+          <a href="/oracle/">Visit the Oracle</a>
+        </div>
       </div>
       
       <div style="text-align:center;margin:40px 0 20px">
