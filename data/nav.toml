@@ -31,13 +31,13 @@ url = "/voices/"
 group = "core"
 
 [[items]]
-label = "Public Bot Templates"
-url = "/bot-templates/"
+label = "Droid Companions"
+url = "/droid-companions/"
 group = "core"
 
 [[items]]
-label = "Open-Source Software"
-url = "/open-source-software/"
+label = "Tribe Tools"
+url = "/tribe-tools/"
 group = "core"
 
 [[items]]

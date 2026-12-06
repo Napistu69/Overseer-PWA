@@ -29,12 +29,12 @@
     (function () {
       var hash = location.hash;
       var moved = {
-        '#templates': '/bot-templates/',
-        '#tribe-tools': '/open-source-software/',
+        '#templates': '/droid-companions/',
+        '#tribe-tools': '/tribe-tools/',
         '#shared-value': '/sharing-is-caring/'
       };
       if (moved[hash]) location.replace(moved[hash] + hash);
-      else if (hash.indexOf('#platform-') === 0) location.replace('/bot-templates/' + hash);
+      else if (hash.indexOf('#platform-') === 0) location.replace('/droid-companions/' + hash);
     })();
   </script>
   <link rel="stylesheet" href="/fonts/fonts.css">
@@ -321,23 +321,23 @@
         </div>
       </section>
 
-      <section id="bot-templates-teaser" class="voices-teaser" aria-labelledby="bots-teaser-heading">
+      <section id="droid-companions-teaser" class="voices-teaser" aria-labelledby="bots-teaser-heading">
         <div class="section-header">
-          <h2 id="bots-teaser-heading">Public Bot Templates</h2>
+          <h2 id="bots-teaser-heading">Droid Companions</h2>
         </div>
         <div class="card">
           <p class="role">Published templates for the public bots. Setup instructions stay with the source.</p>
-          <a class="hero-cta" href="/bot-templates/" style="margin-top:16px">Open Public Bot Templates</a>
+          <a class="hero-cta" href="/droid-companions/" style="margin-top:16px">Open Droid Companions</a>
         </div>
       </section>
 
       <section id="tribe-tools-teaser" class="voices-teaser" aria-labelledby="tools-teaser-heading">
         <div class="section-header">
-          <h2 id="tools-teaser-heading">Open-Source Software</h2>
+          <h2 id="tools-teaser-heading">Free Open-Source Software &amp; Apps</h2>
         </div>
         <div class="card">
           <p class="role">Small programs from the TekTribe, published under open licenses. The source is public. A download is listed when a release exists.</p>
-          <a class="hero-cta" href="/open-source-software/" style="margin-top:16px">Open Open-Source Software</a>
+          <a class="hero-cta" href="/tribe-tools/" style="margin-top:16px">Open Tribe Tools</a>
         </div>
       </section>
 

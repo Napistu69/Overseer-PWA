@@ -8,17 +8,17 @@
 
 Six threads from the archive. The UTC day picks them, so every visitor sees the same set. The `#latest` anchor still opens this section.
 
-## Public Bot Templates
+## Droid Companions
 
 Published templates for the public bots. Setup instructions stay with the source.
 
-[Open Public Bot Templates](/bot-templates/)
+[Open Droid Companions](/droid-companions/)
 
-## Open-Source Software
+## Free Open-Source Software & Apps
 
 Small programs from the TekTribe, published under open licenses.
 
-[Open Open-Source Software](/open-source-software/)
+[Open Tribe Tools](/tribe-tools/)
 
 ## Sharing is Caring
 

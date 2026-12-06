@@ -41,8 +41,8 @@ test('core tabs come first, then the compendium, and nothing follows it', () => 
     ['Village', '/'],
     ['Vision', '/about/'],
     ['Tribemember Voices', '/voices/'],
-    ['Public Bot Templates', '/bot-templates/'],
-    ['Open-Source Software', '/open-source-software/'],
+    ['Droid Companions', '/droid-companions/'],
+    ['Tribe Tools', '/tribe-tools/'],
     ['Sharing is Caring', '/sharing-is-caring/'],
     ['Oracle & Overseer', '/oracle/'],
     ['Solitary Architect', '/solitary-architect/'],
@@ -70,6 +70,18 @@ test('the compendium label is a heading in the nav partial, and mobile tiles kee
   const css = fs.readFileSync(path.join(__dirname, '../../static/css/nav.css'), 'utf8');
   const mobile = css.split('@media (max-width: 768px)')[1];
   assert.match(mobile, /\.nav-container\s*\{[^}]*gap:\s*2px/);
+});
+
+test('the tools heading writes the ampersand as text', () => {
+  const files = [
+    'themes/Compendium/layouts/index.html',
+    'themes/Compendium/layouts/partials/tribe-tools.html',
+  ];
+  for (const file of files) {
+    const html = fs.readFileSync(path.join(__dirname, '../../', file), 'utf8');
+    assert.match(html, /Free Open-Source Software &amp; Apps/);
+    assert.equal(html.includes('Free Open-Source Software & Apps'), false, file);
+  }
 });
 
 test('the nav partial names both controls and loads the script before the bar', () => {

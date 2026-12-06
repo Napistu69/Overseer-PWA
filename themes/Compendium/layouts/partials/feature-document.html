@@ -36,9 +36,9 @@
       <h1>{{ .Title }}</h1>
     </header>
     <main>
-      {{- if eq .Section "bot-templates" }}
+      {{- if eq .Section "droid-companions" }}
       {{ partial "published-bots.html" . }}
-      {{- else if eq .Section "open-source-software" }}
+      {{- else if eq .Section "tribe-tools" }}
       {{ partial "tribe-tools.html" . }}
       {{- else if eq .Section "sharing-is-caring" }}
       {{ partial "shared-value.html" . }}
