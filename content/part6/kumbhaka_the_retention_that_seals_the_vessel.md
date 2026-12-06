@@ -81,19 +81,19 @@ Register discipline: this is a **Literal/Textual** claim. The texts say kevala i
 
 ## 6. Plāvinī — The Floating Retention
 
-One named kumbhaka deserves special attention because it links directly to the siddhi material of TT-0517. The Hatha Yoga Pradipika (2.50) describes **Plāvinī kumbhaka**:
+One named kumbhaka deserves special attention because it links directly to the siddhi material of The Siddhis. The Hatha Yoga Pradipika (2.50) describes **Plāvinī kumbhaka**:
 
 > "The yogi fills the belly with air and floats on the water like a leaf."
 
 The technique is described as filling the stomach with air — swallowing air, or retaining air in the digestive tract, rather than the lungs — and using that inflation to increase buoyancy. The practitioner can then float on water without effort. In the Hatha Yoga Pradipika's account, Plāvinī is one of the eight kumbhakas, a specific technique rather than a general attainment.
 
-The connection to *laghima* (TT-0517) is direct. Laghima is the siddhi of lightness; Plāvinī is a retention technique that produces a specific, measurable form of lightness — buoyancy on water. The structural logic is the same: the vessel fills with air (accumulation), seals (containment), and the increased internal pressure produces a changed relationship to the surrounding medium. In the *laghima* case, the medium is air; in the *Plāvinī* case, the medium is water.
+The connection to *laghima* (The Siddhis) is direct. Laghima is the siddhi of lightness; Plāvinī is a retention technique that produces a specific, measurable form of lightness — buoyancy on water. The structural logic is the same: the vessel fills with air (accumulation), seals (containment), and the increased internal pressure produces a changed relationship to the surrounding medium. In the *laghima* case, the medium is air; in the *Plāvinī* case, the medium is water.
 
 The mundane explanation is straightforward: air in the stomach increases the body's volume without significantly increasing its mass, which increases buoyancy. The practice is real. The question is whether it is merely a buoyancy trick or whether it is, as the tradition claims, a preliminary attainment on the way to something more.
 
 ## 7. The Structural Mapping
 
-Read against the weave's central architecture, kumbhaka is the operational core of the Release Equation (TT-0514) applied to the breath:
+Read against the weave's central architecture, kumbhaka is the operational core of the Release Equation applied to the breath:
 
 | Phase | Kumbhaka | Release Equation |
 |-------|----------|------------------|
@@ -106,7 +106,7 @@ Read against the weave's central architecture, kumbhaka is the operational core 
 
 The structural fit is exact. The tradition orders the sequence the same way the physics chain does: energy is gathered, held in closed configuration, given a direction, discharged, and the vessel receives the reaction. The bandhas are the sealing apparatus. The ratio is the measure of containment strength. The release is directional — through the nostrils, through the mouth, through the crown depending on the technique. The rebound is the autonomic response: after prolonged retention, the body demands oxygen, the exhalation is often forceful, and the practitioner's system is briefly destabilized before re-equilibrating.
 
-The **containment-anchoring ratio** (TT-0514, Section 4) is directly applicable. A practitioner with strong containment (long retention) but weak anchoring (poor bandha control, insufficient preparation) experiences the release as destabilizing — dizziness, disorientation, the "swooning" of Mūrcchā kumbhaka. A practitioner with high anchoring can hold the containment longer without destabilization. The tradition's gradual progression (1:4:2, then 1:8:4, then 1:16:8) is the systematic raising of anchoring capacity ahead of containment capacity — exactly what TT-0514 identifies as the correct order.
+The **containment-anchoring ratio** (The Release Equation, Section 4) is directly applicable. A practitioner with strong containment (long retention) but weak anchoring (poor bandha control, insufficient preparation) experiences the release as destabilizing — dizziness, disorientation, the "swooning" of Mūrcchā kumbhaka. A practitioner with high anchoring can hold the containment longer without destabilization. The tradition's gradual progression (1:4:2, then 1:8:4, then 1:16:8) is the systematic raising of anchoring capacity ahead of containment capacity — exactly what The Release Equation identifies as the correct order.
 
 ## 8. The Measured Physiology
 
@@ -128,7 +128,7 @@ The physiological effects are genuine and significant. The **Moken sea nomads** 
 
 But none of this measures "energy accumulation." The spleen contraction is a hematological response. The CO2 tolerance is a chemoreceptor adaptation. The vagal tone changes are autonomic. These are the body's known mechanisms for coping with breath-hold. They do not require prāṇa as a separate field. They are fully explicable within respiratory physiology.
 
-The honest statement: kumbhaka produces real, measurable, sometimes dramatic physiological changes. Whether it also accumulates a biofield is the speculative wager. The magnitude ledger of TT-0510 Section 7 governs.
+The honest statement: kumbhaka produces real, measurable, sometimes dramatic physiological changes. Whether it also accumulates a biofield is the speculative wager. The magnitude ledger of The Biological Substrate, Section 7 governs.
 
 ## 9. The Tradition's Own Warning
 
@@ -140,7 +140,7 @@ The text warns that improper prāṇāyāma — too much retention too soon, wit
 
 The tradition's own constraints are the contraindication ledger for any Protocol-form descendant. Kumbhaka is not a beginner's practice. It requires preparation — physical, respiratory, mental. It requires supervision. It requires a gradual progression. The adverse-event literature of modern prāṇāyāma (documented cases of pneumothorax, syncope, and psychosis attributed to intensive breath-retention retreats) confirms what the tradition warned: the vessel can be damaged by premature sealing.
 
-The contraindication obligations logged in TT-0509 Section 4 are inherited here absolutely. Any Protocol-form descendant teaching kumbhaka must carry the warnings: do not practice without preparation; do not exceed the recommended ratio; do not practice with cardiovascular, respiratory, or psychiatric conditions; do not practice alone.
+The contraindication obligations logged in The Eastern Canon, Section 4 are inherited here absolutely. Any Protocol-form descendant teaching kumbhaka must carry the warnings: do not practice without preparation; do not exceed the recommended ratio; do not practice with cardiovascular, respiratory, or psychiatric conditions; do not practice alone.
 
 ## 10. What This Thread Claims
 
@@ -154,11 +154,11 @@ The contraindication obligations logged in TT-0509 Section 4 are inherited here 
 
 ## 11. Relation to the Weave
 
-- **Parent:** TT-0507 (The Toroidal Vessel — Index)
-- **Foundation dependencies:** TT-0516 (The Upanishadic Prāṇa Doctrine — kumbhaka operates on the five prāṇas, particularly the fusion of prāṇa and apāna); TT-0508 (Physics Chain — the toroidal containment property kumbhaka structurally enacts)
-- **Sibling:** TT-0509 (Eastern Canon — tummo's vase breathing (*bum chen*) is the Tibetan parallel of kumbhaka, with the same "pot" image and the same locks)
-- **Cross-refs:** TT-0517 (The Siddhis — Plāvinī kumbhaka links to laghima; kevala kumbhaka is the retention correlate of the perfected vessel); TT-0514 (The Release Equation — kumbhaka is the accumulate-contain-release sequence in its most basic physiological form; the containment-anchoring ratio governs the progression); TT-0510 (The Biological Substrate — the vascular toroid and the breath as the loop's only gate)
-- **Children:** any Protocol-form descendant teaching breath retention inherits the contraindication obligations logged here and in TT-0509 Section 4
+- **Parent:** The Toroidal Vessel — Index
+- **Foundation dependencies:** The Upanishadic Prāṇa Doctrine — kumbhaka operates on the five prāṇas, particularly the fusion of prāṇa and apāna; Physics Chain — the toroidal containment property kumbhaka structurally enacts
+- **Sibling:** Eastern Canon — tummo's vase breathing (*bum chen*) is the Tibetan parallel of kumbhaka, with the same "pot" image and the same locks
+- **Cross-refs:** The Siddhis — Plāvinī kumbhaka links to laghima; kevala kumbhaka is the retention correlate of the perfected vessel; The Release Equation — kumbhaka is the accumulate-contain-release sequence in its most basic physiological form; the containment-anchoring ratio governs the progression; The Biological Substrate — the vascular toroid and the breath as the loop's only gate
+- **Children:** any Protocol-form descendant teaching breath retention inherits the contraindication obligations logged here and in The Eastern Canon, Section 4
 - **Supersedes:** none
 - **Forks:** none known
 

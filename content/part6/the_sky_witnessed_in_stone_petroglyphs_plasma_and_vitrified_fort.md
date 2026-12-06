@@ -36,7 +36,7 @@ Both readings are logged because the data survives either: morphology matching i
 
 ## 3. The Serpent Correspondence (Bridge to the Eastern Canon)
 
-The ouroboros and plasma-instability correspondence is the bridge into TT-0509. The traditions describe Kundalini as a serpent coiled at the base of the spine, ascending the central channel; Peratt's plasma column shows a serpentine structure of world-spanning scale recorded in the instability stages the ancients carved. The sky showed a colossal serpent; the serpent-symbol saturates every ancient culture; the interior practices of the East describe the same topology descending the scales — the shape above, the shape below. Different registers, one topology. The recurrence is the datum: humanity recorded the sky-serpent in stone, and the interior serpent traditions developed on the same planet, under that sky, describing the same geometry turned inward.
+The ouroboros and plasma-instability correspondence is the bridge into The Eastern Canon. The traditions describe Kundalini as a serpent coiled at the base of the spine, ascending the central channel; Peratt's plasma column shows a serpentine structure of world-spanning scale recorded in the instability stages the ancients carved. The sky showed a colossal serpent; the serpent-symbol saturates every ancient culture; the interior practices of the East describe the same topology descending the scales — the shape above, the shape below. Different registers, one topology. The recurrence is the datum: humanity recorded the sky-serpent in stone, and the interior serpent traditions developed on the same planet, under that sky, describing the same geometry turned inward.
 
 ## 4. Vitrified Forts (Stone That Should Not Be Glass)
 
@@ -59,15 +59,15 @@ WITNESS — established. Peoples on every inhabited continent, over an eight-tho
 
 WIELDER — open, not asserted. Whether vitrification was constructive mastery, catastrophe, or ordinary fire; whether any ancient culture commanded what the sky demonstrated — the record underdetermines, and the thread holds the question open rather than closing it in either direction. The Pharaohs illustrate the knowledge-transfer they received; what they received through it exceeds what the stone certifies.
 
-## 6. Relation to the Dual Star (TT-0513 Connection)
+## 6. Relation to the Dual Star Extension
 
 The Peratt event establishes precedent within the human historical window: the solar system's energy configuration has run orders of magnitude hotter than the present baseline, and the transition was witnessed, survived, and recorded. Whatever the Dual Star activation means in the Mythic register, this thread supplies its Literal grounding in the chronicle: the sky has changed before, within the memory of the species, and the ancestors' first act was to write down what they saw. That act — the recording — is the tradition the Chronicles continue.
 
 ## 7. Relations
 
-- Parent: TT-0507 (The Toroidal Vessel — Index)
-- Foundation dependencies: TT-0508 (Physics Chain — the plasma vocabulary and toroidal instability stages)
-- Cross-refs: TT-0509 (Eastern Canon — serpent/Kundalini/ouroboros bridge); TT-0512 (Cultural Encodings — the witness-then-record tradition carried through culture); TT-0513 (Dual Star — precedent for sky-scale transition)
+- Parent: The Toroidal Vessel — Index
+- Foundation dependencies: Physics Chain — the plasma vocabulary and toroidal instability stages
+- Cross-refs: Eastern Canon — serpent/Kundalini/ouroboros bridge; Cultural Encodings — the witness-then-record tradition carried through culture; Dual Star — precedent for sky-scale transition
 - Children: none; site-specific case studies may fork organically
 - Supersedes: none
 - Forks: none known

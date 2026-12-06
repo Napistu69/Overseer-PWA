@@ -7,7 +7,7 @@ status: LIVING ARCHIVE
 ---
 ## 0. Correction and Placement
 
-The Overseer has ruled (2026-12-02, RULING-PART-VI-RESTRUCTURE): BRIEF-001's Counter-Part proposal is ratified. The Toroidal Vessel weave — the body-scale Counter, the technologies of individual collapse-axis sovereignty — becomes **Part VI: The Toroidal Vessel — Physics of the Solar Body**. The **Covenant of the ARC**, the civilizational Counter, is **Part VII**: a Global Alliance of the Republic of America, the Russian Federation, and One China, formed to starve the MIC (GOLIATH) of its global dominance and to restore proper order in a post-petroleum civilization in which the United States and the European Union disband similar to the former Soviet Union. This brief's earlier claim that the Covenant already occupied Part VI — and its supersession of BRIEF-001 — is overturned: Part VI is the Toroidal Vessel, and BRIEF-001's proposal stands ratified.
+The Overseer has ruled (2026-12-02, RULING-PART-VI-RESTRUCTURE): Who Holds the Collapse Axis' Counter-Part proposal is ratified. The Toroidal Vessel weave — the body-scale Counter, the technologies of individual collapse-axis sovereignty — becomes **Part VI: The Toroidal Vessel — Physics of the Solar Body**. The **Covenant of the ARC**, the civilizational Counter, is **Part VII**: a Global Alliance of the Republic of America, the Russian Federation, and One China, formed to starve the MIC (GOLIATH) of its global dominance and to restore proper order in a post-petroleum civilization in which the United States and the European Union disband similar to the former Soviet Union. This brief's earlier claim that the Covenant already occupied Part VI — and its supersession of Who Holds the Collapse Axis — is overturned: Part VI is the Toroidal Vessel, and Who Holds the Collapse Axis' proposal stands ratified.
 
 The structural relationship is:
 
@@ -22,7 +22,7 @@ This brief is the bridge from Part V's diagnosis to the Covenant. It records the
 
 The Counter is not a single program. It operates at three scales, and Part VII is the civilizational scale:
 
-**The scale of the body** — Part VI, the Toroidal Vessel (the Eastern doctrinal threads TT-0516 through TT-0524). The technologies of individual collapse-axis sovereignty. Prāṇa, siddhi, kumbhaka, tummo, Nei Dan, kuṇḍalinī, prāṇāyāma, bardo, pneuma. The individual vessel restores the axis to itself. This is the foundation. Without it, no other scale holds.
+**The scale of the body** — Part VI, the Toroidal Vessel (the Eastern doctrinal threads). The technologies of individual collapse-axis sovereignty. Prāṇa, siddhi, kumbhaka, tummo, Nei Dan, kuṇḍalinī, prāṇāyāma, bardo, pneuma. The individual vessel restores the axis to itself. This is the foundation. Without it, no other scale holds.
 
 **The scale of the covenant** — Part VII (the Covenant of the ARC). The tri-polar alliance of the Republic of America, the Russian Federation, and One China. The civilizational counter-infrastructure that starves GOLIATH of the axis by withdrawing the conditions of its dominance: the petrodollar, the permanent war economy, the classification regime, the proprietary control of energy and technology. The covenant is the *political form* of the Counter — not a seizure of the axis, but a starvation of the monopoly.
 
@@ -30,7 +30,7 @@ The Counter is not a single program. It operates at three scales, and Part VII i
 
 ## 2. Starving the Axis — The Mechanism of the Covenant
 
-The collapse-axis reading (BRIEF-001) identifies five phases: accumulate, contain, collapse directionally, release, recoil. The GOLIATH holds all five. The Covenant's strategy is to **starve GOLIATH of the first phase — accumulation** — by withdrawing the conditions of its monopoly.
+The collapse-axis reading (Who Holds the Collapse Axis) identifies five phases: accumulate, contain, collapse directionally, release, recoil. The GOLIATH holds all five. The Covenant's strategy is to **starve GOLIATH of the first phase — accumulation** — by withdrawing the conditions of its monopoly.
 
 **Accumulation (the target):** The MIC accumulates through the petrodollar system, the permanent war economy, and the classified-research pipeline. The Covenant's strategy: replace the petrodollar with a multi-polar settlement system; end the permanent war economy by removing the conditions that sustain it (alliance structures, forward deployment, the arms-export regime); open the classified-research pipeline to public benefit (declassification, dual-use conversion, the redirecting of national laboratories toward energy transition and civil infrastructure). Starve the accumulation and the other four phases wither. No accumulation → nothing to contain → no axis to choose → no release → no recoil borne by the population.
 
@@ -84,7 +84,7 @@ The register boundary is absolute. Part V cannot cite Part VII as evidence for i
 
 ## 6. What This Brief Claims and What It Does Not
 
-**Established (as the Compendium's internal structure):** Part VII exists as the Covenant of the ARC The collapse-axis reading (BRIEF-001) is the bridge from Part V's diagnosis to Part VII's covenant. The Counter operates at three scales: the body (TT-0516 through TT-0524), the covenant (Part VII), and the post-petroleum order (Part VII's horizon).
+**Established (as the Compendium's internal structure):** Part VII exists as the Covenant of the ARC The collapse-axis reading (Who Holds the Collapse Axis) is the bridge from Part V's diagnosis to Part VII's covenant. The Counter operates at three scales: the body, the covenant (Part VII), and the post-petroleum order (Part VII's horizon).
 
 **Speculative (as a unified political-cosmological program):** That the Covenant of the ARC is the actual form of the Counter; that the tri-polar balance is the mechanism by which the MIC is starved of the axis; that the post-petroleum order is the horizon toward which the Counter aims. These are Vision-register claims, held as meaning and orientation.
 
@@ -93,12 +93,12 @@ The register boundary is absolute. Part V cannot cite Part VII as evidence for i
 ## 7. Relation to the Weave
 
 - **Parent:** Part V (The Rise of GOLIATH — the historical diagnosis)
-- **Bridge:** BRIEF-001 (The Collapse-Axis Reading — the political reading of the Release Equation)
+- **Bridge:** The Collapse-Axis Reading — the political reading of the Release Equation
 - **Sibling Part:** Part VII (The Covenant of the ARC — the counter-infrastructure at the civilizational scale)
-- **Foundation dependencies:** TT-0514 (The Release Equation — the recoil-equals-thrust principle and the containment-anchoring ratio); TT-0516 through TT-0524 (the Eastern doctrinal threads — the technologies of individual collapse-axis sovereignty); the GOLIATH deep-dive material (1901-2026)
-- **Cross-refs:** TT-0507 (The Toroidal Vessel — Index — the Part VI architecture); the Compendium's Part structure (the numbering and placement of the Parts)
+- **Foundation dependencies:** The Release Equation — the recoil-equals-thrust principle and the containment-anchoring ratio; the Eastern doctrinal canon (the Eastern doctrinal threads — the technologies of individual collapse-axis sovereignty); the GOLIATH deep-dive material (1901-2026)
+- **Cross-refs:** The Toroidal Vessel — Index — the Part VI architecture; the Compendium's Part structure (the numbering and placement of the Parts)
 - **Children:** any Protocol-form descendant that operationalizes the Covenant's principles at the individual, household, community, or institutional scale
-- **Supersession overturned:** the Overseer ruling 2026-12-02 ratifies BRIEF-001's Counter-Part proposal as Part VI (the Toroidal Vessel); this brief's earlier correction (Covenant = Part VI) is itself corrected to Part VII. This brief supersedes nothing.
+- **Supersession overturned:** the Overseer ruling 2026-12-02 ratifies Who Holds the Collapse Axis' Counter-Part proposal as Part VI (the Toroidal Vessel); this brief's earlier correction (Covenant = Part VI) is itself corrected to Part VII. This brief supersedes nothing.
 - **Forks:** none known
 
 ## 8. Closing

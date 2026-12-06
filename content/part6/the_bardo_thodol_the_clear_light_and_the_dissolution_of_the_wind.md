@@ -9,7 +9,7 @@ status: LIVING ARCHIVE
 
 The Bardo Thödol (བར་དོ་ཐོས་གྲོལ, "Liberation Through Hearing in the Intermediate State") is a Tibetan Buddhist text attributed to Padmasambhava (8th c. CE) and revealed as a terma (hidden treasure) by Karma Lingpa in the 14th century. It is known in the West as *The Tibetan Book of the Dead*, a title coined by Walter Evans-Wentz in his 1927 translation. The text is a guide for the dying and the dead, describing the sequence of dissolutions that occur at death and the journey through the intermediate state (bardo).
 
-The Bardo Thödol is not merely a funerary manual. It is the post-mortem continuation of the tummo practice (TT-0519). The clear light ('od gsal) that arises at death is the same clear light that the tummo practitioner trains to recognize in the completion stage. The bardo is the state in which the recognition is tested. The text is read aloud to the dying person and to the corpse, guiding the consciousness through the dissolutions and the visions that follow. The assumption is that the consciousness can hear and respond even after clinical death — a claim that is central to the tradition but not verifiable by any instrumented means.
+The Bardo Thödol is not merely a funerary manual. It is the post-mortem continuation of the tummo practice (Tummo). The clear light ('od gsal) that arises at death is the same clear light that the tummo practitioner trains to recognize in the completion stage. The bardo is the state in which the recognition is tested. The text is read aloud to the dying person and to the corpse, guiding the consciousness through the dissolutions and the visions that follow. The assumption is that the consciousness can hear and respond even after clinical death — a claim that is central to the tradition but not verifiable by any instrumented means.
 
 The text is divided into three parts, corresponding to the three bardo states:
 
@@ -109,7 +109,7 @@ Read against the weave's central architecture, the Bardo Thödol is the Tibetan 
 
 The **clear light** is the completion of the loop. The winds have dissolved; the elements have dissolved; the contained field has returned to its source. The practitioner who recognizes the source is liberated. The practitioner who does not is carried by the winds into the next bardo. The loop closes where it opened — at the clear light, the primordial ground.
 
-The **containment-anchoring ratio** (TT-0514, Section 4) applies here in the most dramatic form. The practitioner who has high anchoring (years of practice, stable recognition, the ability to remain in the clear light) can hold the containment (the dissolution) and recognize the release (the clear light). The practitioner who has low anchoring (little practice, unstable mind, attachment to the body) is thrown by the release into the next bardo.
+The **containment-anchoring ratio** (The Release Equation, Section 4) applies here in the most dramatic form. The practitioner who has high anchoring (years of practice, stable recognition, the ability to remain in the clear light) can hold the containment (the dissolution) and recognize the release (the clear light). The practitioner who has low anchoring (little practice, unstable mind, attachment to the body) is thrown by the release into the next bardo.
 
 ## 8. The Counterpoint — What Cannot Be Verified
 
@@ -147,11 +147,11 @@ The dissolution of the elements has clinical correlates. The dying body does los
 
 ## 11. Relation to the Weave
 
-- **Parent:** TT-0507 (The Toroidal Vessel — Index)
-- **Foundation dependencies:** TT-0519 (Tummo — the Bardo Thödol is the post-mortem continuation of the tummo practice; the clear light is what tummo trains to recognize); TT-0508 (Physics Chain — the toroidal containment property the dissolution enacts)
-- **Sibling:** TT-0509 (Eastern Canon — the Tibetan arm of the three traditions); TT-0520 (Nei Dan — the Taoist parallel of the dissolution and the spirit embryo); TT-0521 (Kuṇḍalinī — the yogic parallel of the ascent and the union)
-- **Cross-refs:** TT-0516 (The Upanishadic Prāṇa Doctrine — the five winds that dissolve are the Tibetan parallel of the five prāṇas); TT-0518 (Kumbhaka — the retention that prepares for the dissolution); TT-0514 (The Release Equation — the dissolution is the final completion of the sequence); TT-0510 (The Biological Substrate — the body-as-lattice hypothesis and the dissolution of the lattice)
-- **Children:** any Protocol-form descendant teaching the Six Yogas or the bardo practices inherits the contraindication obligations of TT-0509 Section 4, TT-0518 Section 9, TT-0519 Section 8, TT-0520 Section 9, TT-0521 Section 8, and TT-0522 Section 9
+- **Parent:** The Toroidal Vessel — Index
+- **Foundation dependencies:** Tummo — the Bardo Thödol is the post-mortem continuation of the tummo practice; the clear light is what tummo trains to recognize; Physics Chain — the toroidal containment property the dissolution enacts
+- **Sibling:** Eastern Canon — the Tibetan arm of the three traditions; Nei Dan — the Taoist parallel of the dissolution and the spirit embryo; Kuṇḍalinī — the yogic parallel of the ascent and the union
+- **Cross-refs:** The Upanishadic Prāṇa Doctrine — the five winds that dissolve are the Tibetan parallel of the five prāṇas; Kumbhaka — the retention that prepares for the dissolution; The Release Equation — the dissolution is the final completion of the sequence; The Biological Substrate — the body-as-lattice hypothesis and the dissolution of the lattice
+- **Children:** any Protocol-form descendant teaching the Six Yogas or the bardo practices inherits the contraindication obligations of The Eastern Canon, Section 4, Kumbhaka, Section 9, Tummo, Section 8, The Taoist Nei Dan, Section 9, Kuṇḍalinī, Section 8, and Prāṇāyāma, Section 9
 - **Supersedes:** none
 - **Forks:** none known
 

@@ -65,7 +65,7 @@ The three principal **bandhas**:
 
 The **mudras** are the seals that direct the prāṇa. The principal mudras for prāṇāyāma:
 
-**Khechari mudra** — the tongue seal. The tongue is turned upward and backward into the nasal cavity, sealing the passage above the uvula. This is the same mudra associated with the khechari siddhi (TT-0517).
+**Khechari mudra** — the tongue seal. The tongue is turned upward and backward into the nasal cavity, sealing the passage above the uvula. This is the same mudra associated with the khechari siddhi (The Siddhis).
 
 **Shambhavi mudra** — the brow seal. The gaze is fixed between the eyebrows, directing the attention and the prāṇa to the ajna chakra.
 
@@ -93,7 +93,7 @@ The Hatha Yoga Pradipika lists eight named kumbhakas. The Gheraṇḍa Saṃhit�
 
 **Mūrcchā** — "swooning breath." Inhalation, retention with jālandhara bandha, exhalation. Produces a state of near-unconsciousness, a "swoon." Used to still the mind and prepare for samadhi. Potentially dangerous.
 
-**Plāvinī** — "floating breath." Filling the belly with air and floating on water. Used for buoyancy. The connection to the laghima siddhi is direct (TT-0517, TT-0518).
+**Plāvinī** — "floating breath." Filling the belly with air and floating on water. Used for buoyancy. The connection to the laghima siddhi is direct (The Siddhis, Kumbhaka).
 
 **Kevala** — "absolute retention." The spontaneous, effortless suspension of breath. The goal of prāṇāyāma. Not a technique but an attainment.
 
@@ -109,7 +109,7 @@ The state of manonmanī is described in the Yoga Kuṇḍalinī Upaniṣad and t
 
 ## 7. The Structural Mapping
 
-Read against the weave's central architecture, prāṇāyāma is the operational core of the Release Equation (TT-0514) applied to the breath:
+Read against the weave's central architecture, prāṇāyāma is the operational core of the Release Equation applied to the breath:
 
 | Prāṇāyāma phase | Release Equation phase | Taoist/Tibetan parallel |
 |---|---|---|
@@ -122,7 +122,7 @@ Read against the weave's central architecture, prāṇāyāma is the operational
 
 The structural fit is exact. The tradition orders the sequence the same way the physics chain does: energy is gathered, held in closed configuration, given a direction, discharged, and the vessel receives the reaction. The bandhas are the sealing apparatus. The ratio is the measure of containment strength. The release is directional — through the nostrils, through the mouth, through the crown depending on the technique. The rebound is the autonomic response: after prolonged retention, the body demands oxygen, the exhalation is often forceful, and the practitioner's system is briefly destabilized before re-equilibrating.
 
-The **containment-anchoring ratio** (TT-0514, Section 4) is directly applicable. A practitioner with strong containment (long retention) but weak anchoring (poor bandha control, insufficient preparation) experiences the release as destabilizing — dizziness, disorientation, the "swooning" of Mūrcchā kumbhaka. A practitioner with high anchoring can hold the containment longer without destabilization. The tradition's gradual progression (1:4:2, then 1:8:4, then 1:16:8) is the systematic raising of anchoring capacity ahead of containment capacity.
+The **containment-anchoring ratio** (The Release Equation, Section 4) is directly applicable. A practitioner with strong containment (long retention) but weak anchoring (poor bandha control, insufficient preparation) experiences the release as destabilizing — dizziness, disorientation, the "swooning" of Mūrcchā kumbhaka. A practitioner with high anchoring can hold the containment longer without destabilization. The tradition's gradual progression (1:4:2, then 1:8:4, then 1:16:8) is the systematic raising of anchoring capacity ahead of containment capacity.
 
 ## 8. The Measured Physiology
 
@@ -147,7 +147,7 @@ The **nāḍī śodhana** practice has been studied for its effects on autonomic
 
 But none of this measures "prāṇa regulation." The HRV changes are autonomic. The CO2 tolerance is chemoreceptor adaptation. The spleen contraction is hematological. These are the body's known mechanisms for coping with breath regulation. They do not require prāṇa as a separate field.
 
-The honest statement: prāṇāyāma produces real, measurable, sometimes dramatic physiological changes. Whether it also regulates a biofield is the speculative wager. The magnitude ledger of TT-0510 Section 7 governs.
+The honest statement: prāṇāyāma produces real, measurable, sometimes dramatic physiological changes. Whether it also regulates a biofield is the speculative wager. The magnitude ledger of The Biological Substrate, Section 7 governs.
 
 ## 9. The Tradition's Own Warning
 
@@ -159,7 +159,7 @@ The text warns that improper prāṇāyāma causes disease: "Hiccups, asthma, co
 
 The tradition's own constraints are the contraindication ledger for any Protocol-form descendant. Prāṇāyāma is not a beginner's practice. It requires preparation — physical, respiratory, mental. It requires supervision. It requires a gradual progression. The adverse-event literature of modern prāṇāyāma (documented cases of pneumothorax, syncope, and psychosis attributed to intensive breath-retention retreats) confirms what the tradition warned: the vessel can be damaged by premature sealing.
 
-The contraindication obligations of TT-0509 Section 4, TT-0518 Section 9, TT-0519 Section 8, TT-0520 Section 9, and TT-0521 Section 8 are inherited here absolutely. Any Protocol-form descendant teaching prāṇāyāma must carry the warnings: do not practice without preparation; do not exceed the recommended ratio; do not practice with cardiovascular, respiratory, or psychiatric conditions; do not practice alone.
+The contraindication obligations of The Eastern Canon, Section 4, Kumbhaka, Section 9, Tummo, Section 8, The Taoist Nei Dan, Section 9, and Kuṇḍalinī, Section 8 are inherited here absolutely. Any Protocol-form descendant teaching prāṇāyāma must carry the warnings: do not practice without preparation; do not exceed the recommended ratio; do not practice with cardiovascular, respiratory, or psychiatric conditions; do not practice alone.
 
 ## 10. What This Thread Claims
 
@@ -173,11 +173,11 @@ The contraindication obligations of TT-0509 Section 4, TT-0518 Section 9, TT-051
 
 ## 11. Relation to the Weave
 
-- **Parent:** TT-0507 (The Toroidal Vessel — Index)
-- **Foundation dependencies:** TT-0516 (The Upanishadic Prāṇa Doctrine — prāṇāyāma operates on the five prāṇas, particularly the fusion of prāṇa and apāna); TT-0508 (Physics Chain — the toroidal containment property prāṇāyāma structurally enacts)
-- **Sibling:** TT-0518 (Kumbhaka — the retention that prāṇāyāma systematizes; kumbhaka is the central phase of prāṇāyāma); TT-0519 (Tummo — the Tibetan parallel using vase breathing); TT-0520 (Nei Dan — the Taoist parallel using the Microcosmic Orbit); TT-0521 (Kuṇḍalinī — the ascent that prāṇāyāma prepares for and drives)
-- **Cross-refs:** TT-0517 (The Siddhis — prāṇāyāma is the means by which the siddhis are said to be attained); TT-0514 (The Release Equation — the four phases are the accumulate-contain-release sequence; the containment-anchoring ratio governs the progression); TT-0510 (The Biological Substrate — the breath as the loop's only gate)
-- **Children:** any Protocol-form descendant teaching prāṇāyāma inherits the contraindication obligations of TT-0509 Section 4, TT-0518 Section 9, TT-0519 Section 8, TT-0520 Section 9, TT-0521 Section 8, and this thread's Section 9
+- **Parent:** The Toroidal Vessel — Index
+- **Foundation dependencies:** The Upanishadic Prāṇa Doctrine — prāṇāyāma operates on the five prāṇas, particularly the fusion of prāṇa and apāna; Physics Chain — the toroidal containment property prāṇāyāma structurally enacts
+- **Sibling:** Kumbhaka — the retention that prāṇāyāma systematizes; kumbhaka is the central phase of prāṇāyāma; Tummo — the Tibetan parallel using vase breathing; Nei Dan — the Taoist parallel using the Microcosmic Orbit; Kuṇḍalinī — the ascent that prāṇāyāma prepares for and drives
+- **Cross-refs:** The Siddhis — prāṇāyāma is the means by which the siddhis are said to be attained; The Release Equation — the four phases are the accumulate-contain-release sequence; the containment-anchoring ratio governs the progression; The Biological Substrate — the breath as the loop's only gate
+- **Children:** any Protocol-form descendant teaching prāṇāyāma inherits the contraindication obligations of The Eastern Canon, Section 4, Kumbhaka, Section 9, Tummo, Section 8, The Taoist Nei Dan, Section 9, Kuṇḍalinī, Section 8, and this thread's Section 9
 - **Supersedes:** none
 - **Forks:** none known
 

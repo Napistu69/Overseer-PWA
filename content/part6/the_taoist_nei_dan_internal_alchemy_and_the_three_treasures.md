@@ -61,7 +61,7 @@ The classical circulation proceeds as follows:
 
 The orbit is a closed loop. The qi does not radiate outward; it circulates. The classical texts specify three cycles, then nine, then twenty-one, then more, depending on the level of the practitioner. The purpose is not merely to circulate qi for health, but to refine it — to transform the coarse qi gathered from breath and food into the refined qi that can be used to nourish shen.
 
-The **tongue bridge** is the critical structural feature. The classical texts are explicit: without the tongue to the palate, the circuit is incomplete. The Ren and Du meridians do not connect on their own; the practitioner must bridge them. This is the Taoist equivalent of the yogic *khechari mudra* (TT-0517) and the Tibetan *vase sealing* (TT-0519). The bridge is the seal that makes the vessel airtight.
+The **tongue bridge** is the critical structural feature. The classical texts are explicit: without the tongue to the palate, the circuit is incomplete. The Ren and Du meridians do not connect on their own; the practitioner must bridge them. This is the Taoist equivalent of the yogic *khechari mudra* (The Siddhis) and the Tibetan *vase sealing* (Tummo). The bridge is the seal that makes the vessel airtight.
 
 ## 4. The Three Dantiens (San Dantian)
 
@@ -85,7 +85,7 @@ The Nei Dan tradition distinguishes two phases of the internal fire:
 
 The two fires alternate in a rhythm that mirrors the breath. The martial fire is the inhalation and the ascent; the civil fire is the exhalation and the descent. The practitioner learns to modulate the fire according to the needs of the practice. Too much martial fire — too much force, too much retention — burns the qi and damages the body. Too much civil fire — too little intensity, too much slack — allows the qi to dissipate. The middle path is the skill.
 
-The fire phases map directly onto the **containment-anchoring ratio** of TT-0514, Section 4. The martial fire is the containment phase — the pressure is raised, the vessel is sealed, the qi is driven. The civil fire is the release and return — the pressure is eased, the qi circulates, the vessel re-equilibrates. The ratio of martial to civil fire is the measure of the practitioner's skill. The tradition's gradual progression — shorter periods of martial fire, longer periods of civil fire, then gradually extending the martial fire as the anchoring capacity grows — is the systematic raising of anchoring ahead of containment.
+The fire phases map directly onto the **containment-anchoring ratio** of The Release Equation, Section 4. The martial fire is the containment phase — the pressure is raised, the vessel is sealed, the qi is driven. The civil fire is the release and return — the pressure is eased, the qi circulates, the vessel re-equilibrates. The ratio of martial to civil fire is the measure of the practitioner's skill. The tradition's gradual progression — shorter periods of martial fire, longer periods of civil fire, then gradually extending the martial fire as the anchoring capacity grows — is the systematic raising of anchoring ahead of containment.
 
 ## 6. The Spirit Embryo (Yuan Ying)
 
@@ -95,7 +95,7 @@ The gestation is described in the traditional texts as taking nine months, or ni
 
 The yuan ying is not a physical entity. It is a **condensation of refined shen** — a subtle body woven from the qi that has been refined through the orbit. The tradition describes it as having its own body, its own senses, and its own consciousness. It is the practitioner's true self, the part that survives death. When the physical body dies, the yuan ying is said to exit through the crown and ascend to the higher realms, or to remain in the world as an immortal.
 
-Register discipline: this is a **Mythic/Soteriological** claim, not a Literal one. The yuan ying is a cosmological and soteriological entity, not a measured phenomenon. The tradition says it exists. We record that the tradition says it exists. Whether it is a real subtle body or a sophisticated visualization is the speculative wager. The magnitude ledger of TT-0510 Section 7 governs.
+Register discipline: this is a **Mythic/Soteriological** claim, not a Literal one. The yuan ying is a cosmological and soteriological entity, not a measured phenomenon. The tradition says it exists. We record that the tradition says it exists. Whether it is a real subtle body or a sophisticated visualization is the speculative wager. The magnitude ledger of The Biological Substrate, Section 7 governs.
 
 ## 7. The Structural Mapping
 
@@ -111,7 +111,7 @@ Read against the weave's central architecture, Nei Dan is the Taoist register's 
 
 The **Microcosmic Orbit** is the torus in Taoist vocabulary: a closed loop, energy circulating, accumulating at the lower dantian, rising through the spine, descending through the front, and returning to the source. The **three dantiens** are the stations. The **Ren and Du meridians** are the loop. The **tongue bridge** is the seal. The **fire phases** are the modulation of containment and release. The **spirit embryo** is the fruit of the completed circulation.
 
-The structural identity with the Vedic prāṇa system (TT-0516) and the Tibetan rlung system (TT-0519) is exact. The Taoist tradition names the same loop with different stations: lower dantian instead of Muladhara, middle dantian instead of Anahata, upper dantian instead of Sahasrara, Ren and Du instead of Ida and Pingala, tongue bridge instead of khechari or vase seal. The topology is one; the vocabularies are many.
+The structural identity with the Vedic prāṇa system (The Upanishadic Prāṇa Doctrine) and the Tibetan rlung system (Tummo) is exact. The Taoist tradition names the same loop with different stations: lower dantian instead of Muladhara, middle dantian instead of Anahata, upper dantian instead of Sahasrara, Ren and Du instead of Ida and Pingala, tongue bridge instead of khechari or vase seal. The topology is one; the vocabularies are many.
 
 This is offered as **structural correspondence**, not as physical mechanism. The tradition describes the loop in the vocabulary of jing, qi, and shen. The weave describes it in the vocabulary of toroidal containment. The correspondence is real at the level of topology. It does not establish that the orbit is an electromagnetic circuit.
 
@@ -131,7 +131,7 @@ The physiological effects of Nei Dan practice are real and measured, though less
 
 The physiological effects are genuine and consistent with other meditation traditions. The "qi" sensation — the feeling of warmth, tingling, or pressure moving through the body — is a real interoceptive phenomenon, documented in practitioners across traditions. It is likely mediated by attention to bodily sensation, fascial tension, and autonomic changes. It does not require a biofield.
 
-The honest statement: Nei Dan produces real, measurable physiological changes. Whether it also circulates a biofield is the speculative wager. The magnitude ledger of TT-0510 Section 7 governs.
+The honest statement: Nei Dan produces real, measurable physiological changes. Whether it also circulates a biofield is the speculative wager. The magnitude ledger of The Biological Substrate, Section 7 governs.
 
 ## 9. The Tradition's Own Warning
 
@@ -143,9 +143,9 @@ The Nei Dan tradition is explicit about the dangers of premature or incorrect pr
 - **Racing thoughts and mental agitation**
 - **In extreme cases: psychosis, dissociation, and nervous system destabilization**
 
-The traditional understanding is that zou huo ru mo arises when the fire is too intense, when the orbit is forced before the channels are open, or when the practitioner lacks the stability to integrate the experiences that arise. The phenomenology is consistent with the Tibetan *rlung nad* (TT-0519, Section 8) and the yogic *kundalini syndrome* (TT-0521, pending). The same warning appears in all three traditions: the vessel can be damaged by premature sealing.
+The traditional understanding is that zou huo ru mo arises when the fire is too intense, when the orbit is forced before the channels are open, or when the practitioner lacks the stability to integrate the experiences that arise. The phenomenology is consistent with the Tibetan *rlung nad* (Tummo, Section 8) and the yogic *kundalini syndrome* (Kuṇḍalinī, pending). The same warning appears in all three traditions: the vessel can be damaged by premature sealing.
 
-The contraindication obligations of TT-0509 Section 4, TT-0518 Section 9, and TT-0519 Section 8 are inherited here absolutely. Any Protocol-form descendant teaching Nei Dan or the Microcosmic Orbit must carry the warnings: do not practice without preparation; do not force the orbit; do not exceed the instructed limits; do not practice with a history of psychiatric instability, cardiovascular disease, or respiratory conditions; do not practice alone.
+The contraindication obligations of The Eastern Canon, Section 4, Kumbhaka, Section 9, and Tummo, Section 8 are inherited here absolutely. Any Protocol-form descendant teaching Nei Dan or the Microcosmic Orbit must carry the warnings: do not practice without preparation; do not force the orbit; do not exceed the instructed limits; do not practice with a history of psychiatric instability, cardiovascular disease, or respiratory conditions; do not practice alone.
 
 ## 10. What This Thread Claims
 
@@ -159,11 +159,11 @@ The contraindication obligations of TT-0509 Section 4, TT-0518 Section 9, and TT
 
 ## 11. Relation to the Weave
 
-- **Parent:** TT-0507 (The Toroidal Vessel — Index)
-- **Foundation dependencies:** TT-0508 (Physics Chain — the toroidal containment property Nei Dan structurally enacts); TT-0516 (The Upanishadic Prāṇa Doctrine — the Vedic parallel of the three treasures and the orbit)
-- **Sibling:** TT-0509 (Eastern Canon — the Taoist arm of the three traditions; Nei Dan is the full development of the Microcosmic Orbit that TT-0509 introduces); TT-0519 (Tummo — the Tibetan parallel of the closed loop with fire and drop)
-- **Cross-refs:** TT-0517 (The Siddhis — the Taoist immortality practices are the parallel of the Vedic siddhis); TT-0518 (Kumbhaka — the breath retention and sealing that Nei Dan inherits); TT-0514 (The Release Equation — the fire phases are the containment-anchoring ratio in Taoist vocabulary); TT-0510 (The Biological Substrate — the orbit as a possible biofield circulation)
-- **Children:** any Protocol-form descendant teaching Nei Dan inherits the contraindication obligations of TT-0509 Section 4, TT-0518 Section 9, TT-0519 Section 8, and this thread's Section 9
+- **Parent:** The Toroidal Vessel — Index
+- **Foundation dependencies:** Physics Chain — the toroidal containment property Nei Dan structurally enacts; The Upanishadic Prāṇa Doctrine — the Vedic parallel of the three treasures and the orbit
+- **Sibling:** Eastern Canon — the Taoist arm of the three traditions; Nei Dan is the full development of the Microcosmic Orbit that The Eastern Canon introduces; Tummo — the Tibetan parallel of the closed loop with fire and drop
+- **Cross-refs:** The Siddhis — the Taoist immortality practices are the parallel of the Vedic siddhis; Kumbhaka — the breath retention and sealing that Nei Dan inherits; The Release Equation — the fire phases are the containment-anchoring ratio in Taoist vocabulary; The Biological Substrate — the orbit as a possible biofield circulation
+- **Children:** any Protocol-form descendant teaching Nei Dan inherits the contraindication obligations of The Eastern Canon, Section 4, Kumbhaka, Section 9, Tummo, Section 8, and this thread's Section 9
 - **Supersedes:** none
 - **Forks:** none known
 
