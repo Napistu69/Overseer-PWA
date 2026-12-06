@@ -84,6 +84,16 @@ self.addEventListener('fetch', function(event) {
 
   var url = new URL(event.request.url);
 
+  // The installed-app name is /manifest.json. Always read it from the network
+  // and do not store it. A cache-first hit keeps the previous launcher name,
+  // and cache.add during install is intercepted by the still-active worker,
+  // so a precached copy can be the old file. start_url is unchanged, so this
+  // stays the same install. The manifest URL stays /manifest.json (no query).
+  if (url.pathname === '/manifest.json') {
+    event.respondWith(fetch(event.request, { cache: 'no-store' }));
+    return;
+  }
+
   // Skip non-http requests (chrome-extension:, data:, etc.)
   if (!url.protocol.startsWith('http')) return;
 
