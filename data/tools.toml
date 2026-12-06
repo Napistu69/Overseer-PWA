@@ -17,3 +17,17 @@ image = "/images/tools/tektribe-audio-converter.webp"
 image_alt = "TekTribe Audio Converter window. A source-masters track list, track details with lyrics, and a status log. Album tags with cover art, format presets for M4A, MP3, Opus, and FLAC, an output folder, and convert progress. The header shows ffmpeg status, About, and Settings."
 image_width = 1280
 image_height = 780
+
+[[tools]]
+name = "TekTribe Oracle Viewer"
+description = "A free Windows app that searches and browses a local Chroma vector database (the Oracle and agent memory), read-only. Version 0.1.0 works offline apart from an optional update check."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekTribe-Oracle-Viewer"
+download_url = "https://github.com/Napistu69/TekTribe-Oracle-Viewer/releases/latest/download/TekTribeOracleViewer.exe"
+release_url = "https://github.com/Napistu69/TekTribe-Oracle-Viewer/releases/tag/v0.1.0"
+download_note = "Windows only, about 19 MB. Unsigned, so Windows SmartScreen may warn."
+image = "/images/tools/tektribe-oracle-viewer.webp"
+image_alt = "TekTribe Oracle Viewer window. A read-only search of sample passages in a local Chroma database. The query is the word lantern. Results list a notes file and two chunks from The Lantern Keeper's Almanac. The detail pane shows the selected passage, highlighted matches, and fields such as collection, source, and content. The header shows Recent databases, Open database, Find database in folder, About, and Settings."
+image_width = 1240
+image_height = 800
