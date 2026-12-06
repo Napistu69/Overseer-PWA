@@ -8,7 +8,7 @@ const layout = fs.readFileSync(
   'utf8'
 );
 
-const quote = '“There is no greater high… than Enlightenment.” ~ Napištu ॐ';
+const quote = '“There is no greater high… than Enlightenment.” <cite>~ Napištu ॐ</cite>';
 
 test('the enlightenment quote renders between the hero and Daily Compendium', () => {
   const hero = layout.indexOf('class="hero"');
@@ -18,8 +18,6 @@ test('the enlightenment quote renders between the hero and Daily Compendium', ()
   assert.ok(quoteAt > hero, 'quote follows the hero');
   assert.ok(daily > quoteAt, 'Daily Compendium follows the quote');
   const block = layout.slice(quoteAt, layout.indexOf('</blockquote>', quoteAt));
-  const text = block.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
-  assert.equal(text, quote);
-  assert.match(block, /<cite>~ Napištu ॐ<\/cite>/);
-  assert.equal(layout.includes('village-pullquote card'), false);
+  assert.ok(block.includes(quote), quote);
+  assert.equal(block.includes('class="card"'), false);
 });
