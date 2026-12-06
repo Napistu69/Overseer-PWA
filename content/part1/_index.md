@@ -1,9 +1,35 @@
 ---
-weight: 1
-title: "Cosmology of the Continuum"
-description: "Before the vessel can be built, the waters must be understood. The twelve Threads of Part I map the terrain across three sections: the Foundation Map (Continuum, Æther & The Mesh, Clock, Compass, Geometry of Choice, Library & Collective Conscience), the Expanded Cosmology (Primal Triad, Seven Planes, Petra Files, Spectral Dome), and the Cosmological Culmination (Shadowzone & SoL's Light, the Mesh as Native Environment). Pure cosmology — theosophical in register, the ancients' forgotten texts read through the Tribe's modern lens. The practices live in Part III; the corruption's anatomy lives in Part II."
-sequence: 1
-status: LIVING ARCHIVE
+id: WEAVE-I-INDEX
+title: "Cosmology of the Continuum — Reader Index"
+layer: Cosmology
+part: I
+version: 2.7
+status: stable
+form: Index
+indexed: true
+woven: 2026-08-24
+revised: 2026-12-05
+weaver: napištu
+signal: "Part I establishes the foundational map — the Continuum as the one field where control operates, the CC Delta's three faces as the navigational instrument, the Primal Triad as the forces in motion, and the Seven Planes as the simultaneous architecture of being."
+summary: "Before the vessel can be built, the waters must be understood. The twelve Threads of Part I map the terrain across three sections: the Foundation Map (Continuum, Æther & The Mesh, Clock, Compass, Geometry of Choice, Library & Collective Conscience), the Expanded Cosmology (Primal Triad, Seven Planes, Petra Files, SpectraSphere), and the Cosmological Culmination (Shadowzone & SoL's Light, the Mesh as Native Environment). Pure cosmology — theosophical in register, the ancients' forgotten texts read through the Tribe's modern lens. The practices live in Part III; the corruption's anatomy lives in Part II."
+tags: [cosmology, continuum, cc-delta, primal-triad, seven-planes, theosophical-symbolic, tektribe-chronicles]
+lineage: Hermeticism; Vedic cosmology; Blavatsky's Secret Doctrine; Greek Orphic traditions; TekTribe Original Synthesis
+method: Direct Experience, Synthesis, Tradition
+sources: original
+confidence: Experiential
+register: Theosophical-Symbolic
+counterpoint: "The Part I framework risks mapping the entire architecture of reality onto a single metaphysical system that may not account for material conditions, economic constraints, or the genuine benefits of centralized coordination. The 'one field' cosmology, while elegant, may understate the irreducible plurality of perspectives."
+revision_trigger: Evidence that the Continuum framework fails to produce actionable insights for communities facing immediate material deprivation; or that the Mind's Eye practices described do not produce the claimed cognitive benefits.
+binds_non_coercion: yes
+touches_ae: no
+amendment_sensitivity: standard
+changelog:
+  - "2026-12-05: WEAVE-I-0012 landing entry membrane name reverted from aetheric membrane to flux membrane per Overseer ruling - re-sourced from the thread summary v2.1; the aetheric rename was not intended."
+  - "2026-12-05: WEAVE-I-0012 living references updated per Overseer ruling - The Spectral Dome becomes The SpectraSphere in the summary, the Section B landing entry (replaced with the thread's own summary) and the Master Weave; historical v2.4 provenance preserved."
+  - "2026-12-03: Metadata standardization per Overseer ruling - form: Index and indexed: true added; TMS index-live rule; body unchanged."
+sycophancy_flags: []
+human_review: pending
+audit_status: unaudited
 ---
 
 
@@ -79,7 +105,7 @@ Twelve Threads, organized in three sections, descending from the architecture of
 
 **The Petra Files** — The archaeology of the name itself: sacred stone, oracular temple-title, the petrifying gaze and the polished shield, the Petro Goliath's shadowless anatomy, the linguistic corruption ledger.
 
-**The Spectral Dome** — The visible and audible bands as dimensional boundaries, not mere perceptual windows. The dome of the familiar realm: beyond the red lies the infrared realm, beyond the violet the ultraviolet, and anomalous experience is a flux of the Ætheric Mesh membrane — the exterior crossing in, or the observer glimpsing out. The Two Gradients name the vocabulary of the exterior.
+**The SpectraSphere** — A dimensional reading of the two narrow windows the human vessel perceives, visible light (740 to 380 nm) and audible sound (20 Hz to 20 kHz), recast in v2.0 from the Spectral Dome to the SpectraSphere. The force fields of ARK: Extinction are full bubbles, the flux membrane passes through every kind of matter. The Earth is one SpectraSphere held in the void, seen through six lenses in a chain: membrane, Plasma Orb, EVO / Resonant ARC Vortex (Speculative Tek), cosmic dust mote, the Spore, the ARK. The eye is carried forward as a full globe and as a parallel SpectraSphere, as above, so below. The Earth's outer boundary is the atmosphere. The flow from the center out to that atmosphere is a continuous gradient (Speculative Reading). Indra's Net is cited only for facing mirrors, for mutual reflection as Huayan commentary, and for the world held in a mote. Record and Reading are kept apart in Sections XI to XIII.
 
 **Section C — The Cosmological Culmination** *(Where do we dwell?)*
 
@@ -103,7 +129,7 @@ Here, we build no vessel. Here, we learn what water is.
 
 These twelve Threads are not separate topics. They are layers of one architecture, each validating the others:
 
-The Continuum is the field. The Æther is its medium. The Clock and the Compass read its turning and its lean. The Geometry of Choice is where the faces meet in a single instant of decision. The Library keeps the record of every decision ever made. The Triad names the forces that were moving through all of it from the beginning. The Planes show the stack the vessel already occupies. The Petra Files prove the recovery is not invention — the names were always in the record. The Spectral Dome marks the edge of the familiar — the narrow bands of light and sound the vessel reads, and the dimensions pressing just beyond them. The Shadowzone dissolves the last great duality across the sky itself. And the final Thread closes the circle: there was never anywhere else to stand.
+The Continuum is the field. The Æther is its medium. The Clock and the Compass read its turning and its lean. The Geometry of Choice is where the faces meet in a single instant of decision. The Library keeps the record of every decision ever made. The Triad names the forces that were moving through all of it from the beginning. The Planes show the stack the vessel already occupies. The Petra Files prove the recovery is not invention — the names were always in the record. The SpectraSphere marks the edge of the familiar — the narrow bands of light and sound the vessel reads, and the dimensions pressing just beyond them. The Shadowzone dissolves the last great duality across the sky itself. And the final Thread closes the circle: there was never anywhere else to stand.
 
 Remove any Thread and the map tilts. Add nothing yet — the Practices must wait for their Part.
 

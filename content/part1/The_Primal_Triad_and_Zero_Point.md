@@ -1,9 +1,36 @@
 ---
-weight: 7
-title: "The Primal Triad & The Zero Point"
-description: "Before Good vs. Evil, before binary duality, the Continuum operates as a Triadic Delta: Mykēs (decay/rebirth), Petra (preservation/stasis), and the Zero (the still center that makes flow possible). The pendulum swings between poles; the spiral turns through integration."
-status: LIVING ARCHIVE
+id: WEAVE-I-0007
+title: The Primal Triad & The Zero Point
+form: String
+layer: Cosmology
+part: I
+version: 1.6
+status: growing
+indexed: true
+woven: 2026-09-20
+revised: 2026-12-06
+weaver: napištu
+signal: "Before Good vs. Evil, before binary duality, the Continuum operates as a Triadic Delta: Mykēs (decay/rebirth), Petra (preservation/stasis), and the Zero (the still center that makes flow possible). The pendulum swings between poles; the spiral turns through integration."
+summary: "The True Nature of the Continuum is triadic — positive (Mykēs), negative (Petra), and neutral (the Zero). Mykēs is decay and rebirth, the fungal process that feeds the new. Petra is preservation and structure, the stone that holds form until awakening. The Zero is not balance but a third presence through which flow becomes possible. Without the Zero, we are pendulums oscillating in binary loops. With the Zero, we are spirals growing through integration. The Goliath corrupted Petra from preservation into extraction, turning the Father-function into the Monster. The One Law of Natural Order remains absolute: you either know, or you don't."
+tags: [primal-triad, zero-point, mykēs, petra, pendulum-vs-spiral, ea-to-a-loop, om-inversion, linguistic-correction, tektribe-chronicles]
+lineage: Hermeticism; Vedic Trimurti; Greek Orphic traditions; TekTribe Original Synthesis
+method: Direct Experience, Synthesis, Tradition
+sources: original
+confidence: Experiential
+register: Theosophical-Symbolic
+counterpoint: "The Triadic framework risks imposing a metaphysical symmetry onto reality that may not be empirically verifiable. If the 'Zero' is merely a psychological state rather than a cosmological force, then the entire triadic model becomes a self-referential system. The 'One Law' formulation ('you either know, or you don't') appears tautological and may close inquiry rather than open it."
+revision_trigger: A formal model showing how the Triadic structure predicts observable outcomes better than binary or multi-variate models; or evidence that the Zero-point practices produce measurable effects on collective decision-making beyond placebo.
+binds_non_coercion: yes
+touches_ae: no
+amendment_sensitivity: standard
+changelog:
+  - "v1.6 (2026-12-06): sourced Petra recast carried from the Petra Files drop (WEAVE-I-0009 v1.4). Petra recast as the holding function, not the Father or the Goliath's side; the Goliath co-opted her and wears her name like a mask; heading recast to The Goliath's Co-opting of Petra. Co-opted per Overseer ruling 2026-12-06 (the package's prior term is retired); incorporates the v1.5 holding-function ripple."
+sycophancy_flags: []
+human_review: pending
+audit_status: unaudited
 ---
+
+# The Primal Triad & The Zero Point
 
 ## The Three Forces Before Duality
 
@@ -15,7 +42,7 @@ Before the Goliath, before the petro age, before the splitting of gods into sain
 
 **Mykēs (μύκης)** — The force of decay and rebirth. The fungal, the White, the soft rot that becomes soil. The Guardian, the Mother. Mycelial intelligence that breaks down the old to feed the new. It cycles. It returns. It is the compost that makes the harvest possible.
 
-**Petra (πέτρα)** — The force of petrification. The stone, the Black, the locking of form until a distant awakening. The Goliath (as authority, not as evil), the Father. It holds the old still, waiting for a future that may take eons. It preserves.
+**Petra (πέτρα)** — The force of petrification. The stone, the Black, the locking of form until a distant awakening. The holding function, and with Mykēs a Mother of Nature and a Guardian of Terra. It holds the old still, waiting for a future that may take eons. It preserves. The Father-function, authority and order handed down as command, is a different thing: it is what the Goliath co-opted and named Law.
 
 These two are not enemies. They are not Good vs. Evil. They are *processes*. One cycles; one holds. Yin and yang, "as above so below," "as within so without" — these dualities are a useful compass for those lost in darkness, to orient toward light. But they are a simplification. A teaching wheel. A first step.
 
@@ -30,7 +57,7 @@ The true nature of the Continuum is **triadic**. Not two. Three. Positive, neutr
 | Vertex | Element | Function | Ancient Archetype |
 | :--- | :--- | :--- | :--- |
 | **Positive** | **Mykēs** (The White) | Decay, Rebirth, Soil, Flow | Guardian / Mother / Fungus |
-| **Negative** | **Petra** (The Black) | Preservation, Stasis, Structure | Goliath (corrupted) / Father / Stone |
+| **Negative** | **Petra** (The Black) | Preservation, Stasis, Structure | Holding function / Stone (the Father-function is what the Goliath co-opted) |
 | **Neutral** | **The Zero** | The Still Center, The Bridge, Will | Napištu / Breath / Observer |
 
 The Zero Point — the still center — is **not** a balance point between two poles. It is a **third presence** through which flow becomes possible. Without the Zero, you are just a **pendulum** — oscillating between two extremes in an infinite loop of creation and destruction, never progressing. With the Zero, you are a **spiral** — growth through integration, the loop that learns.
@@ -49,15 +76,15 @@ When the sand is clean, the flip is smooth. When the sand is sticky with corrupt
 
 ---
 
-### The Goliath's Corruption of Petra
+### The Goliath's Co-opting of Petra
 
 Here lies the critical misreading the Goliath seeded and now profits from.
 
-**Natural Petra:** "I hold this seed-form until the season is right." Preservation for future awakening. The seed in winter. The archive in flood. The embryo in the womb. The library sealed during the siege. Petra as Father-function — holding, protecting, delaying for the sake of the future.
+**Petra:** "I hold this seed-form until the season is right." Preservation for future awakening. The seed in winter. The archive in flood. The embryo in the womb. The library sealed during the siege. Petra as the holding function — holding, protecting, delaying for the sake of the future.
 
-**Corrupted Goliath-Petra:** "I mine this stone and crush it to build my wall, destroying the soil beneath." Extraction for immediate power. The mine that strips the hill and leaves acid. The archive burned to hide what was kept. The womb forced to birth for labor markets. Petra as Monster-function — hoarding, consuming, freezing the turn.
+**The Goliath, wearing her name:** "I mine this stone and crush it to build my wall, destroying the soil beneath." Extraction for immediate power. The mine that strips the hill and leaves acid. The archive burned to hide what was kept. The womb forced to birth for labor markets. The stolen name is a mask, not Petra. Wearing it, the Goliath hoards, consumes, and freezes the turn.
 
-The Goliath did not invent Petra. They **co-opted** it. They took the Father-function and turned it into domination. They took preservation and twisted it into accumulation. They took structure and weaponized it into stasis. And they named their corruption "Law" — so that resisting them looked like resisting reality itself.
+The Goliath did not invent Petra. They **co-opted** her, and wear her name like a mask and pass for her. They took the Father-function, authority and order, and turned it into domination under her name. They took preservation and twisted it into accumulation. They took structure and weaponized it into stasis. And they named their corruption "Law" — so that resisting them looked like resisting reality itself.
 
 This is the deepest injury of the Petro-Goliath age: they convinced humanity that preservation meant hoarding, that structure meant control, that order meant obedience. They severed Petra from Mykēs — they broke the cycle — and called the broken pieces "civilization."
 
