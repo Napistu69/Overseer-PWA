@@ -26,6 +26,7 @@
   <meta name="twitter:image:alt" content="TekTribe emblem — a green diamond above an upturned green crescent, over a carved tau running gold through orange to red, centred on a dark ground">
   <link rel="stylesheet" href="/fonts/fonts.css">
   <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/tier-banner.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/page-header-tile.css" | relURL }}">
   <style>
     @font-face {
@@ -324,9 +325,10 @@
 </head>
 <body>
   {{ partial "nav.html" . }}
+  {{ partial "tier-banner.html" (dict "text" .Description) }}
 
   <div class="container">
-    {{ partial "page-header-tile.html" (dict "title" .Title "subtitle" .Description) }}
+    {{ partial "page-header-tile.html" (dict "title" .Title) }}
 
     <!-- Oracle Search -->
     <div class="oracle-search-box">

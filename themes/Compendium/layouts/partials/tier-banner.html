@@ -1,0 +1,2 @@
+{{- /* One colored bar. Callers pass text. Optional id keeps an existing heading anchor. html is only for a layout string that already contains an entity. */ -}}
+<p class="tier-banner"{{ with .id }} id="{{ . }}"{{ end }}>{{ if .html }}{{ .text | safeHTML }}{{ else }}{{ .text }}{{ end }}</p>

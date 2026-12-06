@@ -27,11 +27,19 @@
   <meta name="twitter:image:alt" content="TekTribe emblem — a green diamond above an upturned green crescent, over a carved tau running gold through orange to red, centred on a dark ground">
   <link rel="stylesheet" href="/fonts/fonts.css">
   <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/tier-banner.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/page-header-tile.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/village-sections.css" | relURL }}">
 </head>
 <body>
   {{ partial "nav.html" . }}
+  {{- if eq .Section "droid-companions" }}
+  {{ partial "tier-banner.html" (dict "text" "Published Public Bots" "id" "templates-heading") }}
+  {{- else if eq .Section "tribe-tools" }}
+  {{ partial "tier-banner.html" (dict "text" "Free Open-Source Software &amp; Apps" "id" "tribe-tools-heading" "html" true) }}
+  {{- else if eq .Section "sharing-is-caring" }}
+  {{ partial "tier-banner.html" (dict "text" "Shared Value" "id" "shared-value-heading") }}
+  {{- end }}
   <div class="container">
     <main>
       {{- if eq .Section "droid-companions" }}

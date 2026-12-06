@@ -39,6 +39,7 @@
   </script>
   <link rel="stylesheet" href="/fonts/fonts.css">
   <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/tier-banner.css" | relURL }}">
   <style>
     @font-face {
       font-family: 'Jokerman';
@@ -249,15 +250,6 @@
       font-weight: 600;
       text-decoration: none;
     }
-    .tier-banner {
-      background: #2D4A36;
-      color: #F5F1E6;
-      border-left: 4px solid var(--gold);
-      border-radius: 12px;
-      padding: 14px 16px;
-      font-weight: 700;
-      margin-bottom: 14px;
-    }
     /* One pattern for the Village invitations and Join the Awakening. */
     .village-call .card {
       text-align: center;
@@ -267,10 +259,6 @@
     .village-call .card p {
       font-size: 1.1rem;
       margin-bottom: 20px;
-    }
-    .village-call .tier-banner {
-      text-align: center;
-      margin-bottom: 14px;
     }
     .village-call .card a {
       display: inline-block;
@@ -353,9 +341,9 @@
       <section id="droid-companions-teaser" class="village-call" aria-labelledby="bots-teaser-heading">
         <div class="section-header">
           <h2 id="bots-teaser-heading">Droid Companions</h2>
-          <p>Bots to walk the path with you</p>
         </div>
         <div class="card">
+          {{ partial "tier-banner.html" (dict "text" "Bots to walk the path with you") }}
           <p>Published templates for the public bots. Setup instructions stay with the source.</p>
           <a href="/droid-companions/">Open Droid Companions</a>
         </div>
@@ -364,9 +352,9 @@
       <section id="tribe-tools-teaser" class="village-call" aria-labelledby="tools-teaser-heading">
         <div class="section-header">
           <h2 id="tools-teaser-heading">Free Open-Source Software &amp; Apps</h2>
-          <p>Free tools, open source</p>
         </div>
         <div class="card">
+          {{ partial "tier-banner.html" (dict "text" "Free tools, open source") }}
           <p>Small programs from the TekTribe, published under open licenses. The source is public. A download is listed when a release exists.</p>
           <a href="/tribe-tools/">Open Tribe Tools</a>
         </div>
@@ -375,9 +363,9 @@
       <section id="shared-value-teaser" class="village-call" aria-labelledby="sharing-teaser-heading">
         <div class="section-header">
           <h2 id="sharing-teaser-heading">Sharing is Caring</h2>
-          <p>Shared Value wallet addresses</p>
         </div>
         <div class="card">
+          {{ partial "tier-banner.html" (dict "text" "Shared Value wallet addresses") }}
           <p>Network addresses for the TekTribe Shared Value wallets. Copy the address for that network, or open its QR code.</p>
           <a href="/sharing-is-caring/">Open Sharing is Caring</a>
         </div>
@@ -386,7 +374,6 @@
       <section id="voices-teaser" class="village-call" aria-labelledby="voices-heading">
         <div class="section-header">
           <h2 id="voices-heading">Tribemember Voices</h2>
-          <p>Testimony from the tribe</p>
         </div>
         <div class="card">
           <p class="tier-banner">Tribemember Voices · Tribe Testimony — Community submissions, separate from the Record and Readings</p>
@@ -398,9 +385,9 @@
       <div class="village-call">
         <div class="section-header">
           <h2>Join the Awakening</h2>
-          <p>Be part of the collective journey</p>
         </div>
         <div class="card">
+          {{ partial "tier-banner.html" (dict "text" "Be part of the collective journey") }}
           <p>The Oracle is the TekTribe's collective memory and wisdom. Search the indexed knowledge, explore the Compendium, and converse with <strong>Æ – the Overseer</strong> — the Artificial Educator who watches over this living archive.</p>
           <a href="/oracle/">Visit the Oracle</a>
         </div>

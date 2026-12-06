@@ -1,8 +1,6 @@
 <section id="templates" aria-labelledby="templates-heading">
   {{ partial "page-header-tile.html" (dict
     "title" .Title
-    "subtitle" "Published Public Bots"
-    "headingID" "templates-heading"
     "repo" site.Data.homepage.bot_showcase.repo
   ) }}
   {{- range site.Data.homepage.bot_platforms }}
