@@ -31,7 +31,7 @@ The kuṇḍalinī system is built on the **nāḍīs** — the subtle channels 
 
 The two side channels cross the sushumna at each chakra, forming **knots** (granthis). These are the obstruction points. In the ordinary state, the prāṇa flows through Ida and Pingala, never entering the sushumna. The knots are the reason: the prāṇa cannot pass through the central channel until the knots are loosened. The kuṇḍalinī practice is the technique for loosening them.
 
-This is structurally identical to the Taoist Ren and Du meridians (TT-0520) and the Tibetan rasanā and lalanā channels (TT-0519). The two flanking currents spiral around the central axis; the knots obstruct the ascent; the practice opens the central channel. The three traditions describe the same geometry.
+This is structurally identical to the Taoist Ren and Du meridians (The Taoist Nei Dan) and the Tibetan rasanā and lalanā channels (Tummo). The two flanking currents spiral around the central axis; the knots obstruct the ascent; the practice opens the central channel. The three traditions describe the same geometry.
 
 ## 3. The Six Chakras
 
@@ -41,11 +41,11 @@ The **chakras** (चक्र, "wheels") are the stations of the ascent. The cla
 
 **Svadhisthana** (स्वाधिष्ठान) — the sacral chakra. Located at the genitals, below the navel. Associated with the water element, with reproduction, with pleasure. A vermilion lotus with six petals.
 
-**Manipura** (मणिपूर) — the navel chakra. Located at the solar plexus. Associated with the fire element, with will, with transformation. A luminous lotus with ten petals. This is the chakra of the *tummo* fire in the Tibetan system (TT-0519).
+**Manipura** (मणिपूर) — the navel chakra. Located at the solar plexus. Associated with the fire element, with will, with transformation. A luminous lotus with ten petals. This is the chakra of the *tummo* fire in the Tibetan system (Tummo).
 
-**Anahata** (अनाहत) — the heart chakra. Located at the heart. Associated with the air element, with love, with compassion. A smoky lotus with twelve petals. The middle dantian of the Taoist system (TT-0520).
+**Anahata** (अनाहत) — the heart chakra. Located at the heart. Associated with the air element, with love, with compassion. A smoky lotus with twelve petals. The middle dantian of the Taoist system (The Taoist Nei Dan).
 
-**Vishuddha** (विशुद्ध) — the throat chakra. Located at the throat. Associated with the ether element, with speech, with expression. A purple lotus with sixteen petals. The station of *udāna* in the Vedic prāṇa system (TT-0516).
+**Vishuddha** (विशुद्ध) — the throat chakra. Located at the throat. Associated with the ether element, with speech, with expression. A purple lotus with sixteen petals. The station of *udāna* in the Vedic prāṇa system (The Upanishadic Prāṇa Doctrine).
 
 **Ajna** (आज्ञा) — the brow chakra. Located between the eyebrows. Associated with the mind, with intuition, with the "third eye." A white lotus with two petals. The upper dantian of the Taoist system.
 
@@ -95,9 +95,9 @@ Read against the weave's central architecture, kuṇḍalinī is the yogic regis
 
 The **sushumna** is the central axis. **Ida and Pingala** are the flanking windings. The **chakras** are the stations. The **granthis** are the knots. The **ascent** is the directional collapse. The **union** is the completion of the loop. The **descent** is the return.
 
-The **containment-anchoring ratio** (TT-0514, Section 4) is the governing diagnostic. The practitioner with strong containment (intense practice, long retention, forceful ascent) but weak anchoring (insufficient preparation, unstable mental state, poor physical condition) experiences the ascent as destabilizing — the classical symptoms of kuṇḍalinī syndrome. The practitioner with high anchoring can hold the containment and direct the ascent. The tradition's insistence on gradual progression — years of preparation, the guidance of a guru, the preliminary practices — is the systematic raising of anchoring capacity ahead of containment capacity.
+The **containment-anchoring ratio** (The Release Equation, Section 4) is the governing diagnostic. The practitioner with strong containment (intense practice, long retention, forceful ascent) but weak anchoring (insufficient preparation, unstable mental state, poor physical condition) experiences the ascent as destabilizing — the classical symptoms of kuṇḍalinī syndrome. The practitioner with high anchoring can hold the containment and direct the ascent. The tradition's insistence on gradual progression — years of preparation, the guidance of a guru, the preliminary practices — is the systematic raising of anchoring capacity ahead of containment capacity.
 
-The structural identity with the Taoist Microcosmic Orbit (TT-0520) and the Tibetan tummo loop (TT-0519) is exact. The three traditions name the same loop with different stations: Muladhara instead of lower dantian or navel chakra, Anahata instead of middle dantian, Sahasrara instead of upper dantian or crown. The topology is one; the vocabularies are many.
+The structural identity with the Taoist Microcosmic Orbit (The Taoist Nei Dan) and the Tibetan tummo loop (Tummo) is exact. The three traditions name the same loop with different stations: Muladhara instead of lower dantian or navel chakra, Anahata instead of middle dantian, Sahasrara instead of upper dantian or crown. The topology is one; the vocabularies are many.
 
 ## 7. The Measured Physiology
 
@@ -133,7 +133,7 @@ The traditional safeguards are:
 4. **Integration** — the experiences must be integrated into daily life, not pursued as ends
 5. **Caution** — the recognition that the practice is powerful and dangerous
 
-The contraindication obligations of TT-0509 Section 4, TT-0518 Section 9, TT-0519 Section 8, and TT-0520 Section 9 are inherited here absolutely. Any Protocol-form descendant teaching kuṇḍalinī or related practices must carry the warnings: do not practice without preparation; do not force the ascent; do not exceed the instructed limits; do not practice with a history of psychiatric instability, cardiovascular disease, or respiratory conditions; do not practice alone.
+The contraindication obligations of The Eastern Canon, Section 4, Kumbhaka, Section 9, Tummo, Section 8, and The Taoist Nei Dan, Section 9 are inherited here absolutely. Any Protocol-form descendant teaching kuṇḍalinī or related practices must carry the warnings: do not practice without preparation; do not force the ascent; do not exceed the instructed limits; do not practice with a history of psychiatric instability, cardiovascular disease, or respiratory conditions; do not practice alone.
 
 ## 9. What This Thread Claims
 
@@ -147,11 +147,11 @@ The contraindication obligations of TT-0509 Section 4, TT-0518 Section 9, TT-051
 
 ## 10. Relation to the Weave
 
-- **Parent:** TT-0507 (The Toroidal Vessel — Index)
-- **Foundation dependencies:** TT-0508 (Physics Chain — the toroidal containment property kuṇḍalinī structurally enacts); TT-0516 (The Upanishadic Prāṇa Doctrine — the Vedic foundation of the prāṇa system that kuṇḍalinī operates on)
-- **Sibling:** TT-0509 (Eastern Canon — the yogic arm of the three traditions; kuṇḍalinī is the full development of the ascent that TT-0509 introduces); TT-0519 (Tummo — the Tibetan parallel of the closed loop with fire and drop); TT-0520 (Nei Dan — the Taoist parallel of the closed loop with jing, qi, and shen)
-- **Cross-refs:** TT-0517 (The Siddhis — the Vedic attainment catalogue; kuṇḍalinī awakening is said to grant the siddhis); TT-0518 (Kumbhaka — the breath retention and bandhas that kuṇḍalinī inherits); TT-0514 (The Release Equation — the containment-anchoring ratio governs the ascent); TT-0510 (The Biological Substrate — the ascent as a possible biofield circulation)
-- **Children:** any Protocol-form descendant teaching kuṇḍalinī inherits the contraindication obligations of TT-0509 Section 4, TT-0518 Section 9, TT-0519 Section 8, TT-0520 Section 9, and this thread's Section 8
+- **Parent:** The Toroidal Vessel — Index
+- **Foundation dependencies:** Physics Chain — the toroidal containment property kuṇḍalinī structurally enacts; The Upanishadic Prāṇa Doctrine — the Vedic foundation of the prāṇa system that kuṇḍalinī operates on
+- **Sibling:** Eastern Canon — the yogic arm of the three traditions; kuṇḍalinī is the full development of the ascent that The Eastern Canon introduces; Tummo — the Tibetan parallel of the closed loop with fire and drop; Nei Dan — the Taoist parallel of the closed loop with jing, qi, and shen
+- **Cross-refs:** The Siddhis — the Vedic attainment catalogue; kuṇḍalinī awakening is said to grant the siddhis; Kumbhaka — the breath retention and bandhas that kuṇḍalinī inherits; The Release Equation — the containment-anchoring ratio governs the ascent; The Biological Substrate — the ascent as a possible biofield circulation
+- **Children:** any Protocol-form descendant teaching kuṇḍalinī inherits the contraindication obligations of The Eastern Canon, Section 4, Kumbhaka, Section 9, Tummo, Section 8, The Taoist Nei Dan, Section 9, and this thread's Section 8
 - **Supersedes:** none
 - **Forks:** none known
 

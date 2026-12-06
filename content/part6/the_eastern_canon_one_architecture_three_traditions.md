@@ -7,7 +7,7 @@ status: LIVING ARCHIVE
 ---
 ## 1. Why This Layer Exists Before the Biology Thread
 
-TT-0508 establishes the physics. TT-0510 will propose the biological substrate. Between them stands this fact: humans were working with this architecture experientially for at least fifteen centuries before anyone wrote an equation for it. This thread documents what those traditions actually claim and what has actually been measured. It does not adjudicate between traditional cosmology and physiology; it keeps the two registers separate so TT-0510 can cite either without contaminating both.
+The Physics Chain establishes the physics. The Biological Substrate will propose the biological substrate. Between them stands this fact: humans were working with this architecture experientially for at least fifteen centuries before anyone wrote an equation for it. This thread documents what those traditions actually claim and what has actually been measured. It does not adjudicate between traditional cosmology and physiology; it keeps the two registers separate so The Biological Substrate can cite either without contaminating both.
 
 ## 2. Taoist Internal Alchemy — The Microcosmic Orbit
 
@@ -23,7 +23,7 @@ Component of the Six Yogas of Naropa, Vajrayana Buddhism. "Gtum-mo" translates r
 
 Measured effects have been instrumented. Benson et al. (Nature, 1981) found three g-tummo practitioners in the Himalayas raised finger and toe temperature by up to 8.3 C, modest navel-region skin increase around 1.9 C, and rectal core temperature unchanged. The monks' surrounding environment showed near-dry sheets steaming in cold Himalayan air. Kozhevnikov et al. (PLoS ONE, 2013) found expert practitioners using the full forceful-breathing-plus-visualization regime raised core body temperature into the mild-fever range around 38 C. Breathing alone (without the visualization component) produced peripheral warming but core temperatures stayed in normal range. The neurocognitive component was load-bearing, not decorative. The 2013 study distinguished two practice modes: fire breathing (drives the heat rise) and global breathing (sustains it). EEG correlates showed engagement of attention networks and the default mode network respectively.
 
-Retention leads to pressure leading to release is the accumulate-contain-release sequence in miniature (cf. TT-0514). The claimed mechanism in traditional texts is prana moving in the central channel, melting the chakra knots. Register: traditional cosmology. The measurable mechanism is autonomic and metabolic. Both descriptions are recorded here; neither is deleted.
+Retention leads to pressure leading to release is the accumulate-contain-release sequence in miniature (cf. The Release Equation). The claimed mechanism in traditional texts is prana moving in the central channel, melting the chakra knots. Register: traditional cosmology. The measurable mechanism is autonomic and metabolic. Both descriptions are recorded here; neither is deleted.
 
 ## 4. Yogic Kundalini — The Serpent Power
 
@@ -31,7 +31,7 @@ Source tradition: the tantric corpus; formalized in hatha yoga texts including t
 
 Structurally, Ida/Pingala around Sushumna is formally the same geometry as a toroidal winding around a central axis — two streams in opposite rotation about one core. The seven-chakra ladder runs from root (survival, grounding) to crown (integration, release) — the same vertical refine-upward axis as the Taoist jing to qi to shen, with the same association of the lower abdomen with generative force and the crown with transcendence. The prana model includes five directional airs, including Udana (upward-moving, governing the throat and speech) — the exit gates are named in the tradition: crown and mouth.
 
-The documented hazards, which the tradition itself emphasizes: classical texts (Hatha Yoga Pradipika and the later kundalini literature) warn that premature or unsupervised activation produces destabilization — the tradition's own term is kundalini syndrome in modern parlance, and adverse-event reports exist in the psychiatric literature. The practices were designed for gradual progression under supervision. This is logged because TT-0507's index promise includes recording contraindications, and this thread feeds the Protocol-form descendants that will require them.
+The documented hazards, which the tradition itself emphasizes: classical texts (Hatha Yoga Pradipika and the later kundalini literature) warn that premature or unsupervised activation produces destabilization — the tradition's own term is kundalini syndrome in modern parlance, and adverse-event reports exist in the psychiatric literature. The practices were designed for gradual progression under supervision. This is logged because The Toroidal Vessel — Index's index promise includes recording contraindications, and this thread feeds the Protocol-form descendants that will require them.
 
 ## 5. The Convergence Table
 
@@ -54,14 +54,14 @@ Established, with instruments: practitioners of these traditions demonstrably al
 
 Established by textual record: the traditions describe an identical loop-topology of practice — root accumulation, spinal ascent, containment through seals, integration or release above — with named danger states and explicit gradual-progression protocols.
 
-Not established: that the "energy" moved by these practices is electromagnetic field circulation matching TT-0508's chain. That extension is TT-0510's proposition and carries Speculative confidence there. This thread's counterpoint holds the line: known autonomic and biomechanical mechanisms may fully account for the measured effects.
+Not established: that the "energy" moved by these practices is electromagnetic field circulation matching the Physics Chain. That extension is The Biological Substrate's proposition and carries Speculative confidence there. This thread's counterpoint holds the line: known autonomic and biomechanical mechanisms may fully account for the measured effects.
 
 ## 7. Relations
 
-- Parent: TT-0507 (The Toroidal Vessel — Index)
-- Sibling foundation: TT-0508 (The Physics Chain)
-- Children: TT-0510 (The Biological Substrate) will claim this thread's practices as operational tests of the substrate
-- Cross-refs: TT-0803 (Salt Restoration Ritual — shared register of somatic practice); TT-0514 (The Release Equation — tummo retention and kumbhaka as the accumulate-contain-release sequence)
+- Parent: The Toroidal Vessel — Index
+- Sibling foundation: The Physics Chain
+- Children: The Biological Substrate will claim this thread's practices as operational tests of the substrate
+- Cross-refs: Salt Restoration Ritual — shared register of somatic practice; The Release Equation — tummo retention and kumbhaka as the accumulate-contain-release sequence
 - Pending fork: any Protocol-form descendant teaching breath retention inherits the contraindication obligations logged in section 4
 - Supersedes: none
 - Forks: none known

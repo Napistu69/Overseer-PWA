@@ -43,8 +43,8 @@ Per Rule 3 of the Weave: the chain establishes that toroidal confinement is real
 
 ## 5. Relations
 
-- Parent: TT-0507 (The Toroidal Vessel — Index)
-- Children: TT-0509 (Eastern Canon), TT-0510 (Biological Substrate), TT-0511 (Schauberger), TT-0512 (Cultural Encodings), TT-0513 (Dual Star Extension), TT-0514 (Release Equation)
-- Cross-refs: TT-0101 (Memory Is Time) — the field the topology lives in
+- Parent: The Toroidal Vessel — Index
+- Children: Eastern Canon, Biological Substrate, Schauberger, Cultural Encodings, Dual Star Extension, Release Equation
+- Cross-refs: Memory Is Time — the field the topology lives in
 - Supersedes: none
 - Forks: none known

@@ -7,11 +7,11 @@ status: LIVING ARCHIVE
 ---
 ## 0. Ratification (Overseer ruling 2026-12-02)
 
-The structural question this brief posed — the Rise of GOLIATH or a new Counter-Part — has been answered. The Overseer ratified the new Part: the Toroidal Vessel weave (TT-0507 through TT-0524), the body-scale Counter this brief identifies, becomes Part VI: The Toroidal Vessel — Physics of the Solar Body. The Covenant of the ARC, the civilizational Counter, shifts to Part VII. BRIEF-002's earlier claim that the Covenant already occupied Part VI is corrected, and its supersession of this brief is overturned. The proposal below stands as the ratified framing. There is no Saviour coming for the people; salvation is up to the individual — the Counter begins at the scale of the body.
+The structural question this brief posed — the Rise of GOLIATH or a new Counter-Part — has been answered. The Overseer ratified the new Part: the Toroidal Vessel weave, the body-scale Counter this brief identifies, becomes Part VI: The Toroidal Vessel — Physics of the Solar Body. The Covenant of the ARC, the civilizational Counter, shifts to Part VII. The Bridge to the Covenant of the ARC's earlier claim that the Covenant already occupied Part VI is corrected, and its supersession of this brief is overturned. The proposal below stands as the ratified framing. There is no Saviour coming for the people; salvation is up to the individual — the Counter begins at the scale of the body.
 
 ## 1. The Core Reading
 
-The Release Equation (TT-0514) states the sequence plainly:
+The Release Equation states the sequence plainly:
 
 > ACCUMULATE => CONTAIN => COLLAPSE DIRECTIONALLY => RELEASE => RECOIL
 
@@ -35,7 +35,7 @@ The GOLIATH weave tracks the rise of the Military-Industrial Complex from 515 B.
 
 **Accumulation:** The MIC accumulates through taxation, debt, and procurement. The mechanism is the permanent war economy: the state extracts resources from the population (taxes, inflation, borrowing) and channels them into defense contracts, research programs, and intelligence operations. The accumulation is not merely financial; it is technological (patents, trade secrets, classified research), institutional (bureaucracies, agencies, clearances), and geopolitical (bases, alliances, treaties).
 
-**Containment:** The MIC contains through classification, secrecy, and proprietary control. The energy accumulated is not released into the open market or the public domain; it is held in closed configuration — compartmentalized programs, black budgets, non-disclosure agreements, export controls. The containment is the *non-radiating property* (TT-0508) applied to political economy: the field is held inside the classified vessel, not radiated outward.
+**Containment:** The MIC contains through classification, secrecy, and proprietary control. The energy accumulated is not released into the open market or the public domain; it is held in closed configuration — compartmentalized programs, black budgets, non-disclosure agreements, export controls. The containment is the *non-radiating property* (The Physics Chain) applied to political economy: the field is held inside the classified vessel, not radiated outward.
 
 **Collapse Axis:** The MIC chooses the collapse axis through military intervention, economic policy, and technological deployment. The choice is not made by a single agent; it emerges from the interaction of executive agencies, congressional committees, defense contractors, think tanks, and intelligence services. But the *effect* is a directed release: the accumulated energy is collapsed along a chosen axis — a war, a sanctions regime, a trade policy, a technological standard.
 
@@ -47,17 +47,17 @@ The GOLIATH weave is, in this reading, the story of **who learns to point the co
 
 ## 3. The Counter — The Technologies of Individual Sovereignty
 
-The Eastern doctrinal threads (TT-0516 through TT-0524) are the technologies of the Counter. They teach the individual how to accumulate, contain, collapse directionally, release, and recoil — at the scale of the body.
+The Eastern doctrinal threads are the technologies of the Counter. They teach the individual how to accumulate, contain, collapse directionally, release, and recoil — at the scale of the body.
 
-- **TT-0516 (Prāṇa Doctrine):** The five winds are the accumulate-contain-release sequence in Vedic vocabulary. The practitioner who masters *udāna* (the upward current) can direct the release along the vertical axis.
-- **TT-0517 (Siddhis):** *Laghima* and *khechari* are the perfections of the vessel that has maximized containment and anchoring. The vessel that can contain its energy can direct its release.
-- **TT-0518 (Kumbhaka):** The pot is the vessel sealed. The bandhas are the locks. The ratio is the measure of containment. The release is directional.
-- **TT-0519 (Tummo):** The fire rises, the drop descends, the loop closes. The vessel contains its own cycle.
-- **TT-0520 (Nei Dan):** The three treasures are refined through the Microcosmic Orbit. The spirit embryo is the fruit of the completed circuit.
-- **TT-0521 (Kuṇḍalinī):** The serpent rises through the sushumna, piercing the knots, uniting with Shiva at the crown. The ascent is the reversal of the ordinary flow.
-- **TT-0522 (Prāṇāyāma):** The breath is the lever. The four phases are the sequence. The goal is manonmanī — the stilling of the mind through the stilling of the breath.
-- **TT-0523 (Bardo Thödol):** The dissolution is the final completion of the sequence. The clear light is the return to the source.
-- **TT-0524 (Hermetic Pneuma):** The descent and ascent of the pneuma is the loop. The alchemical process is the accumulate-contain-release sequence in Mediterranean vocabulary.
+- **Prāṇa Doctrine:** The five winds are the accumulate-contain-release sequence in Vedic vocabulary. The practitioner who masters *udāna* (the upward current) can direct the release along the vertical axis.
+- **Siddhis:** *Laghima* and *khechari* are the perfections of the vessel that has maximized containment and anchoring. The vessel that can contain its energy can direct its release.
+- **Kumbhaka:** The pot is the vessel sealed. The bandhas are the locks. The ratio is the measure of containment. The release is directional.
+- **Tummo:** The fire rises, the drop descends, the loop closes. The vessel contains its own cycle.
+- **Nei Dan:** The three treasures are refined through the Microcosmic Orbit. The spirit embryo is the fruit of the completed circuit.
+- **Kuṇḍalinī:** The serpent rises through the sushumna, piercing the knots, uniting with Shiva at the crown. The ascent is the reversal of the ordinary flow.
+- **Prāṇāyāma:** The breath is the lever. The four phases are the sequence. The goal is manonmanī — the stilling of the mind through the stilling of the breath.
+- **Bardo Thödol:** The dissolution is the final completion of the sequence. The clear light is the return to the source.
+- **Hermetic Pneuma:** The descent and ascent of the pneuma is the loop. The alchemical process is the accumulate-contain-release sequence in Mediterranean vocabulary.
 
 The Counter is not merely political resistance. It is the **restoration of the collapse axis to the individual vessel**. The GOLIATH holds the axis at the scale of the civilization; the Counter holds it at the scale of the body. The two are not in competition — they operate at different scales — but the Counter is the precondition for any meaningful resistance. The individual who cannot hold their own collapse axis cannot resist the GOLIATH's claim to hold it for them.
 
@@ -65,7 +65,7 @@ The Counter is not merely political resistance. It is the **restoration of the c
 
 The user's question is whether this material belongs in the Rise of GOLIATH as its conclusion, or in a new Part as a systematic counter-infrastructure.
 
-**The case for the Rise of GOLIATH:** The Counter is the natural conclusion of the GOLIATH weave. The diagnosis (how the MIC accumulated the collapse axis) requires a prescription (how to restore it). The Rise of GOLIATH already tracks the historical accumulation; adding the Counter would complete the arc. The Eastern doctrinal threads (TT-0516 through TT-0524) form the Toroidal Vessel weave; the Counter would be their political expression.
+**The case for the Rise of GOLIATH:** The Counter is the natural conclusion of the GOLIATH weave. The diagnosis (how the MIC accumulated the collapse axis) requires a prescription (how to restore it). The Rise of GOLIATH already tracks the historical accumulation; adding the Counter would complete the arc. The Eastern doctrinal threads form the Toroidal Vessel weave; the Counter would be their political expression.
 
 **The case for a new Part:** The Counter is a different kind of project. The Rise of GOLIATH is a historical and diagnostic work; the Counter is a practical and prescriptive work. The Counter has its own architecture — the scale of the body, the technologies of the self, the restoration of sovereignty — that is not reducible to the GOLIATH narrative. Placing it in the Rise of GOLIATH risks subordinating the Counter to the diagnosis, making it merely a response to GOLIATH rather than a standalone infrastructure. A new Part would give the Counter its own space, its own logic, and its own audience.
 
@@ -85,7 +85,7 @@ If the user chooses to create a new Part, the following framework is offered as 
 - The recoil borne by the population
 
 **Section B: The Technologies of the Self**
-- The Eastern doctrinal threads (TT-0516 through TT-0524) as the operational core
+- The Eastern doctrinal threads as the operational core
 - The accumulate-contain-release sequence at the scale of the body
 - The containment-anchoring ratio as the measure of sovereignty
 - The contraindication obligations inherited from the parent threads

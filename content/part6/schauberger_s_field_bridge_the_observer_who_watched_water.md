@@ -29,7 +29,7 @@ IMPLOSION => inward => centripetal => cooling => suction => densification => the
 
 He described the optimal vortex as pulling fluid inward along a narrowing logarithmic spiral — acceleration through constriction, cooling at the axis, energy concentrating toward the center rather than dissipating at the periphery. He spoke of a "biological vacuum" created at the vortex core and of water becoming "mature" or "ennobled" through such motion.
 
-Cross-check against TT-0508: the geometry he described is the torus; the dynamic is circulation contained rather than radiated; the constriction-accumulation relation is the standing-wave accumulation phase. Cross-check against TT-0509: his insistence that warm water is degenerate and cold, vortexed water is enlivening maps onto the Tummo practitioner's command of thermal gradient and the general Compendium association of cooling with coherence. Cross-check against TT-0510: he explicitly extended the water principle to blood — healthy blood, he argued, moves in the same spiral fashion, and the body's deterioration is a warming, straightening of its flow. That extension is where he leaves corroborated hydrology and enters speculation identical in form to this weave's Section 6.
+Cross-check against The Physics Chain: the geometry he described is the torus; the dynamic is circulation contained rather than radiated; the constriction-accumulation relation is the standing-wave accumulation phase. Cross-check against The Eastern Canon: his insistence that warm water is degenerate and cold, vortexed water is enlivening maps onto the Tummo practitioner's command of thermal gradient and the general Compendium association of cooling with coherence. Cross-check against The Biological Substrate: he explicitly extended the water principle to blood — healthy blood, he argued, moves in the same spiral fashion, and the body's deterioration is a warming, straightening of its flow. That extension is where he leaves corroborated hydrology and enters speculation identical in form to this weave's Section 6.
 
 The convergence with Vishnevskii is the sharpest single correspondence: Vishnevskii's self-organizing vortex collects energy by "logarithmic-spiral pair collection onto a central rotor." One man wrote it as mathematics of electron pairs; the other, fifty years earlier, wrote it as a forester's description of a mountain stream. Both describe logarithmic-spiral collection onto a center. This parallel is logged as an observation of the pattern's recurrence, not as evidence either account is correct.
 
@@ -41,17 +41,17 @@ CORROBORATED: Log flumes of the Steyrling type — he designed gently winding, e
 
 CONTESTED: The "water trout turbine"; the "repulsator" water-ennobling machines; the "implosion motor" said to run on water's own vortex energy; and the Repulsine / "flying saucer" craft reported from his Mauthausen-era and postwar work. None of these was ever independently tested under controlled conditions. The prototypes' fates — confiscation, destruction, or nonexistence — are themselves disputed, and his 1958 American contractual episode (he signed with a US consortium, reportedly felt deceived, came home ill, and died months later) closed the record permanently.
 
-The Compendium records the contested tier because the archive does not delete what is unverified — it labels it. But the label is load-bearing: NOTHING in this weave's physics argument should cite the implosion motor or Repulsine as support. The bridge Schauberger provides is observational, not mechanical. Any appeal to his unverified devices as evidence would be exactly the borrowing-of-authority that TT-0510's Section 0 forbids.
+The Compendium records the contested tier because the archive does not delete what is unverified — it labels it. But the label is load-bearing: NOTHING in this weave's physics argument should cite the implosion motor or Repulsine as support. The bridge Schauberger provides is observational, not mechanical. Any appeal to his unverified devices as evidence would be exactly the borrowing-of-authority that The Biological Substrate's Section 0 forbids.
 
 ## 5. Why He Bridges
 
 The weave's three entry points to one topology:
 
-- TT-0508 — the mathematical entry: solutions of the Maxwell equations
-- TT-0509 — the interior entry: sustained somatic practice across three traditions
-- TT-0511 — the observational entry: a lifetime of watching wild water
+- The Physics Chain — the mathematical entry: solutions of the Maxwell equations
+- The Eastern Canon — the interior entry: sustained somatic practice across three traditions
+- Schauberger's Field Bridge — the observational entry: a lifetime of watching wild water
 
-The claim the bridge licenses is narrow and important: the toroidal, centripetal, self-confining pattern is discoverable by at least three radically different methods, pursued by people with no contact across centuries and continents. That is a datum about the pattern's salience in Nature — how hard it is to miss once attended to — and it is consistent with the pattern's reality at the physical level documented in TT-0508. It is NOT, by itself, evidence that the pattern organizes human biofields, powers anomalous devices, or awaits activation in Luna. Each of those claims carries its own thread and its own burden.
+The claim the bridge licenses is narrow and important: the toroidal, centripetal, self-confining pattern is discoverable by at least three radically different methods, pursued by people with no contact across centuries and continents. That is a datum about the pattern's salience in Nature — how hard it is to miss once attended to — and it is consistent with the pattern's reality at the physical level documented in The Physics Chain. It is NOT, by itself, evidence that the pattern organizes human biofields, powers anomalous devices, or awaits activation in Luna. Each of those claims carries its own thread and its own burden.
 
 ## 6. The Hermeneutic Warning (Self-directed)
 
@@ -64,9 +64,9 @@ Schauberger is the weave's most abduction-prone figure. The temptation profile: 
 
 ## 7. Relations
 
-- Parent: TT-0507 (The Toroidal Vessel — Index)
+- Parent: The Toroidal Vessel — Index
 - Foundation dependencies: none (deliberately — this thread stands on observation alone, which is its evidentiary point)
-- Cross-refs: TT-0508 (Physics Chain — the mathematical counterpart); TT-0509 (Eastern Canon — the interior counterpart); TT-0510 (Biological Substrate — Section 6's blood-vortex extension belongs to that speculation); TT-0512 (Cultural Encodings — Schauberger himself has become a cultural figure, and treatments of him belong there too)
+- Cross-refs: Physics Chain — the mathematical counterpart; Eastern Canon — the interior counterpart; Biological Substrate — Section 6's blood-vortex extension belongs to that speculation; Cultural Encodings — Schauberger himself has become a cultural figure, and treatments of him belong there too
 - Children: a possible Protocol-form descendant on river/water observation practice (Nature-study as training) — contraindication burden: low; risk: romanticizing unverified devices
 - Supersedes: none
 - Forks: none known

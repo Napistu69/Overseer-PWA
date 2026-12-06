@@ -41,7 +41,7 @@ Read against the weave's toroidal architecture, the siddhis describe the capabil
 
 **Khechari** is the correlate of directional release. The vessel that can contain its energy can also *direct* it — upward, through the crown, through the sealed palate, into the sky. The *mudra* is the physical seal that prevents downward dissipation; the *siddhi* is the upward release that becomes possible when the seal is perfect.
 
-The **containment-anchoring ratio** (TT-0514, Section 4) is the diagnostic. A vessel with high containment and low anchoring is thrown by its own release. A vessel with high anchoring and high containment can direct the release upward — *udāna* — and ride the vector. The yogi who has mastered *laghima* and *khechari* is, in this reading, a vessel that has maximized both containment and anchoring, and can therefore orient its release along the vertical axis.
+The **containment-anchoring ratio** (The Release Equation, Section 4) is the diagnostic. A vessel with high containment and low anchoring is thrown by its own release. A vessel with high anchoring and high containment can direct the release upward — *udāna* — and ride the vector. The yogi who has mastered *laghima* and *khechari* is, in this reading, a vessel that has maximized both containment and anchoring, and can therefore orient its release along the vertical axis.
 
 This is offered as **structural correspondence**, not as physical mechanism. The texts describe the attainments in the vocabulary of elemental mastery. The weave describes them in the vocabulary of toroidal containment. The correspondence is real at the level of topology. It does not establish that the yogi is manipulating electromagnetic fields.
 
@@ -55,11 +55,11 @@ This is the tradition's own register discipline. The siddhis are **signs of prog
 
 ## 6. The Siddhis and the Physics Chain
 
-The weave's physics chain (TT-0508) establishes that toroidal configurations contain energy rather than radiating it. The siddhis, read structurally, describe what a **biological vessel** can do when it achieves that same containment.
+The weave's physics chain establishes that toroidal configurations contain energy rather than radiating it. The siddhis, read structurally, describe what a **biological vessel** can do when it achieves that same containment.
 
 But the register boundary is absolute. The physics chain is **Literal**: instrumented, reproducible, checkable. The siddhis are **Literal/Textual**: the texts say X, and we record that the texts say X. The claim that the siddhis are *descriptions of the same phenomenon* is **Speculative**. It is the wager the weave holds — that the Vedic seers were describing, in their own vocabulary, the same topology the physics chain documents in equations — but it is not a demonstrated equivalence.
 
-The honest position: the siddhis are **data about what the tradition claims a perfected vessel can do**. They are not **data about what the vessel actually does**. The magnitude ledger of TT-0510 Section 7 governs this thread absolutely. No instrumented demonstration of levitation or flight exists. The khechari mudra is a real physical practice with documented anatomical risks. The *siddhi* of flight is a textual claim with no independent verification.
+The honest position: the siddhis are **data about what the tradition claims a perfected vessel can do**. They are not **data about what the vessel actually does**. The magnitude ledger of The Biological Substrate, Section 7 governs this thread absolutely. No instrumented demonstration of levitation or flight exists. The khechari mudra is a real physical practice with documented anatomical risks. The *siddhi* of flight is a textual claim with no independent verification.
 
 ## 7. What This Thread Claims
 
@@ -73,10 +73,10 @@ The honest position: the siddhis are **data about what the tradition claims a pe
 
 ## 8. Relation to the Weave
 
-- **Parent:** TT-0507 (The Toroidal Vessel — Index)
-- **Foundation dependencies:** TT-0516 (The Upanishadic Prāṇa Doctrine — the *udāna* current is the physiological correlate of the upward release that *khechari* claims to perfect); TT-0508 (Physics Chain — the toroidal containment property the siddhis structurally describe)
-- **Sibling:** TT-0509 (Eastern Canon — the kundalini and tummo traditions share the siddhi logic: mastery of the closed loop grants powers)
-- **Cross-refs:** TT-0514 (The Release Equation — the containment-anchoring ratio and the recoil-equals-thrust principle are the structural vocabulary for the siddhis); TT-0518 (Kumbhaka — the retention practices that seal the vessel); TT-0519 (Tummo — the Buddhist parallel, where the *ṛddhi* replace the *siddhi*)
+- **Parent:** The Toroidal Vessel — Index
+- **Foundation dependencies:** The Upanishadic Prāṇa Doctrine — the *udāna* current is the physiological correlate of the upward release that *khechari* claims to perfect; Physics Chain — the toroidal containment property the siddhis structurally describe
+- **Sibling:** Eastern Canon — the kundalini and tummo traditions share the siddhi logic: mastery of the closed loop grants powers
+- **Cross-refs:** The Release Equation — the containment-anchoring ratio and the recoil-equals-thrust principle are the structural vocabulary for the siddhis; Kumbhaka — the retention practices that seal the vessel; Tummo — the Buddhist parallel, where the *ṛddhi* replace the *siddhi*
 - **Supersedes:** none
 - **Forks:** none known
 

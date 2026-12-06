@@ -71,10 +71,10 @@ Register discipline: this is a **Mythic/Philosophical** claim, not a Literal one
 
 ## 6. Relation to the Weave
 
-- **Parent:** TT-0507 (The Toroidal Vessel — Index)
-- **Foundation dependencies:** TT-0508 (Physics Chain — the toroidal configuration the prāṇa system describes in experiential register)
-- **Sibling foundation:** TT-0509 (Eastern Canon — the Taoist and yogic counterparts of the prāṇa system)
-- **Cross-refs:** TT-0517 (The Siddhis — the powers that mastery of the prāṇas is said to grant); TT-0518 (Kumbhaka — the retention practices that operate on the prāṇas); TT-0519 (Tummo — the Buddhist parallel using wind (rlung) rather than prāṇa)
+- **Parent:** The Toroidal Vessel — Index
+- **Foundation dependencies:** Physics Chain — the toroidal configuration the prāṇa system describes in experiential register
+- **Sibling foundation:** Eastern Canon — the Taoist and yogic counterparts of the prāṇa system
+- **Cross-refs:** The Siddhis — the powers that mastery of the prāṇas is said to grant; Kumbhaka — the retention practices that operate on the prāṇas; Tummo — the Buddhist parallel using wind (rlung) rather than prāṇa
 - **Supersedes:** none
 - **Forks:** none known
 

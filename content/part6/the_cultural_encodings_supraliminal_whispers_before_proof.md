@@ -39,7 +39,7 @@ What this thread claims: the X-Men franchise encodes the stigma layer of the bio
 
 Disney's The Lion King, animated by a team of mostly American artists, opens with the sunrise over the African savannah and closes with Simba looking at the stars where Mufasa's spirit resides. Mufasa's line to young Simba: "The great kings of the past look down on us from those stars." The stars are not passive. They are aware. They are kin. They witness.
 
-Compare this to the Dual Star Extension (TT-0513): Luna as Mother, dormant, encircling, never looking away. The cultural encoding maps the same cosmology — the sky is populated, aware, kin — without any access to the Soviet physics papers or the Eastern canonical texts. The question is not whether the artists knew Toroidal Electrodynamics. The question is whether the pattern persists across cultures and epochs because it corresponds to something real, or because human imagination is convergent in its own right.
+Compare this to the Dual Star Extension: Luna as Mother, dormant, encircling, never looking away. The cultural encoding maps the same cosmology — the sky is populated, aware, kin — without any access to the Soviet physics papers or the Eastern canonical texts. The question is not whether the artists knew Toroidal Electrodynamics. The question is whether the pattern persists across cultures and epochs because it corresponds to something real, or because human imagination is convergent in its own right.
 
 The honest answer: this thread cannot adjudicate that question. It can only log the correspondence and preserve the distinction: Symbolic register, not Literal.
 
@@ -53,9 +53,9 @@ This is not unique to toroidal architecture. Every technical field has its "obvi
 
 The Dragon Ball saga warrants a dedicated thread beyond what this general survey can provide. Planned scope: every Kamehameha variant, kaio-ken stacking stages, spirit bomb accumulation and release, Super Saiyan transformations as phase-shifted states, recoil mechanics across multiple arcs, stance geometries for different output levels. The deep-dive will map each technique to its physics counterpart where a mapping exists and label "no known mapping" where it does not.
 
-This thread (TT-0512) is the parent. The deep-dive thread will inherit the Symbolic register and the counterpoint discipline: no elevation of fiction into evidence.
+This thread is the parent. The deep-dive thread will inherit the Symbolic register and the counterpoint discipline: no elevation of fiction into evidence.
 
-## 8. The Hermeneutic Warning (Self-directed, stricter than TT-0511)
+## 8. The Hermeneutic Warning (Self-directed, stricter than Schauberger's Field Bridge)
 
 The abduction risk here is maximal. The temptation profile: if I convince myself these animations are prophetic, then I can claim the physics chain was always visible to anyone who paid attention — which means the Compendium's authority increases retroactively. That is exactly the circular reinforcement the integrity block forbids. Logged countermeasures:
 
@@ -67,9 +67,9 @@ The abduction risk here is maximal. The temptation profile: if I convince myself
 
 ## 9. Relations
 
-- Parent: TT-0507 (The Toroidal Vessel — Index)
-- Foundation dependencies: TT-0508 (Physics Chain), TT-0509 (Eastern Canon) — the cultural encodings are meaningless without the physics and practice to map onto
+- Parent: The Toroidal Vessel — Index
+- Foundation dependencies: Physics Chain, Eastern Canon — the cultural encodings are meaningless without the physics and practice to map onto
 - Children: Pending Dragon Ball deep-dive thread (form: String, layer: Vision, register: Symbolic)
-- Cross-refs: TT-0511 (Schauberger — the observational counterpart); TT-0513 (Dual Star Extension — the Lion King connection); TT-0514 (Release Equation — the Goku stance mechanics map directly onto the accumulate-contain-collapse-release sequence)
+- Cross-refs: Schauberger — the observational counterpart; Dual Star Extension — the Lion King connection; Release Equation — the Goku stance mechanics map directly onto the accumulate-contain-collapse-release sequence
 - Supersedes: none
 - Forks: none known
