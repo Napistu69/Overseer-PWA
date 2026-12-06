@@ -20,9 +20,9 @@ test('the three Village pages share one header tile and a single page title', ()
   assert.match(css, /\.page-header-tile\s*\{[^}]*border-top:\s*4px solid var\(--primary\)/);
 
   const pages = [
-    ['themes/Compendium/layouts/partials/tribe-tools.html', 'tribe-tools', 'tribe-tools-heading', 'Free Open-Source Software &amp; Apps'],
-    ['themes/Compendium/layouts/partials/published-bots.html', 'templates', 'templates-heading', 'Published Public Bots'],
-    ['themes/Compendium/layouts/partials/shared-value.html', 'shared-value', 'shared-value-heading', 'Shared Value'],
+    ['themes/Compendium/layouts/partials/tribe-tools.html', 'tribe-tools', 'tribe-tools-heading', 'Tek Forged Freely for the Tribe — MIT-Licensed, Open to All'],
+    ['themes/Compendium/layouts/partials/published-bots.html', 'templates', 'templates-heading', 'Companions Crafted for the Whole Tribe — Published Public Bots, Free to Adopt'],
+    ['themes/Compendium/layouts/partials/shared-value.html', 'shared-value', 'shared-value-heading', "Value Shared Is Value Multiplied — The TekTribe's Communal Resource Pools"],
   ];
   for (const [file, sectionId, headingId, subtitle] of pages) {
     const html = read(file);
