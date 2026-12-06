@@ -46,6 +46,7 @@ static/images/*
 !static/images/tools/
 !static/images/tools/tektribe-audio-converter.webp
 !static/images/tools/tektribe-oracle-viewer.webp
+!static/images/tools/tektribe-text-viewer.webp
 
 # Deprecated content — kept locally for reference, not deployed
 deprecated/

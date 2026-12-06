@@ -31,3 +31,17 @@ image = "/images/tools/tektribe-oracle-viewer.webp"
 image_alt = "TekTribe Oracle Viewer window. A read-only search of sample passages in a local Chroma database. The query is the word lantern. Results list a notes file and two chunks from The Lantern Keeper's Almanac. The detail pane shows the selected passage, highlighted matches, and fields such as collection, source, and content. The header shows Recent databases, Open database, Find database in folder, About, and Settings."
 image_width = 1240
 image_height = 800
+
+[[tools]]
+name = "TekTribe Text Viewer"
+description = "A free Windows app that opens text files read-only, with tabs and Plain, Syntax and Rendered (formatted Markdown) views. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekTribe-Text-Viewer"
+download_url = "https://github.com/Napistu69/TekTribe-Text-Viewer/releases/latest/download/TekTribeTextViewer.exe"
+release_url = "https://github.com/Napistu69/TekTribe-Text-Viewer/releases/tag/v0.1.0"
+download_note = "Windows only, about 22 MB. Unsigned, so Windows SmartScreen may warn."
+image = "/images/tools/tektribe-text-viewer.webp"
+image_alt = "TekTribe Text Viewer window in Rendered view. Three sample tabs: readme.md, notes.md, and garden.py. The readme is a sample Garden Planner, with headings, a numbered list, a table of beds, a code block, and checkboxes. The bar shows Plain, Syntax, and Rendered, with Rendered selected, plus Open, Recent, Settings, and About."
+image_width = 1240
+image_height = 800
