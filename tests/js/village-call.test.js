@@ -21,22 +21,23 @@ test('the five Village invitations share one class and no copied pill styles', (
   assert.match(layout, /\.village-call \.card \{[^}]*max-width: 600px/);
 });
 
-test('teaser subtitles sit under the headings and the old links stay', () => {
+test('teaser lines sit in the shared bar and the old links stay', () => {
   const expected = [
     ['bots-teaser-heading">Droid Companions', 'Bots to walk the path with you', 'href="/droid-companions/">Open Droid Companions'],
     ['tools-teaser-heading">Free Open-Source Software &amp; Apps', 'Free tools, open source', 'href="/tribe-tools/">Open Tribe Tools'],
     ['sharing-teaser-heading">Sharing is Caring', 'Shared Value wallet addresses', 'href="/sharing-is-caring/">Open Sharing is Caring'],
-    ['voices-heading">Tribemember Voices', 'Testimony from the tribe', 'href="/voices/">Open Tribemember Voices'],
+    ['voices-heading">Tribemember Voices', 'class="tier-banner">Tribemember Voices', 'href="/voices/">Open Tribemember Voices'],
+    ['<h2>Join the Awakening</h2>', 'Be part of the collective journey', 'href="/oracle/">Visit the Oracle'],
   ];
-  for (const [heading, subtitle, link] of expected) {
+  for (const [heading, bar, link] of expected) {
     const at = layout.indexOf(heading);
     assert.ok(at > 0, heading);
-    const slice = layout.slice(at, at + 700);
-    assert.ok(slice.includes(subtitle), subtitle);
+    const slice = layout.slice(at, at + 900);
+    assert.ok(slice.includes(bar), bar);
+    assert.ok(slice.includes('tier-banner'), heading);
     assert.ok(slice.includes(link), link);
   }
-  assert.match(layout, /class="tier-banner">Tribemember Voices/);
-  assert.match(layout, /<p>Be part of the collective journey<\/p>/);
-  assert.match(layout, /href="\/oracle\/">Visit the Oracle/);
+  assert.equal(layout.includes('Testimony from the tribe'), false);
+  assert.match(layout, /partial "tier-banner.html"/);
   assert.equal(/\b(?:donations?|donate|tips)\b/i.test(layout), false);
 });

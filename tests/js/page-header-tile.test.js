@@ -28,11 +28,12 @@ test('the three Village pages share one header tile and a single page title', ()
     const html = read(file);
     assert.match(html, new RegExp('id="' + sectionId + '"'));
     assert.match(html, new RegExp('aria-labelledby="' + headingId + '"'));
-    assert.match(html, new RegExp('"headingID" "' + headingId + '"'));
-    assert.ok(html.includes(subtitle), subtitle);
     assert.match(html, /partial "page-header-tile.html"/);
+    assert.equal(html.includes('"subtitle"'), false, file);
     assert.equal(html.includes('<h1'), false);
     assert.equal(html.includes('<h2 id="' + headingId + '"'), false);
+    assert.ok(feature.includes(subtitle), subtitle);
+    assert.match(feature, new RegExp('"id" "' + headingId + '"'));
   }
   assert.equal(/\b(?:donations?|donate|tips)\b/i.test(tile + read('themes/Compendium/layouts/partials/shared-value.html')), false);
   assert.equal(read('themes/Compendium/layouts/index.html').includes('page-header-tile'), false);
