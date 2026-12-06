@@ -1,8 +1,10 @@
 <section id="templates" aria-labelledby="templates-heading">
-  <div class="section-header">
-    <h2 id="templates-heading">Published Public Bots</h2>
-    <p>Setup instructions are in the <a href="{{ site.Data.homepage.bot_showcase.repo }}" rel="noopener noreferrer">tektribe-public-bots</a> repository.</p>
-  </div>
+  {{ partial "page-header-tile.html" (dict
+    "title" .Title
+    "subtitle" "Published Public Bots"
+    "headingID" "templates-heading"
+    "repo" site.Data.homepage.bot_showcase.repo
+  ) }}
   {{- range site.Data.homepage.bot_platforms }}
   {{- $platform := . }}
   <section id="platform-{{ .id }}" aria-labelledby="platform-{{ .id }}-heading">

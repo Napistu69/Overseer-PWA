@@ -1,0 +1,12 @@
+{{- /* One raised header for the Village pages. Callers pass title, subtitle, headingID, and either paragraphs or repo. */ -}}
+<header class="page-header-tile">
+  <h1>{{ .title }}</h1>
+  <p class="page-header-subtitle" id="{{ .headingID }}">{{ .subtitle | safeHTML }}</p>
+  {{- if .repo }}
+  <p class="page-header-lead">Setup instructions are in the <a href="{{ .repo }}" rel="noopener noreferrer">tektribe-public-bots</a> repository.</p>
+  {{- else }}
+  {{- range .paragraphs }}
+  <p class="page-header-lead">{{ . }}</p>
+  {{- end }}
+  {{- end }}
+</header>

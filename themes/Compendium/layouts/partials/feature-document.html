@@ -32,9 +32,6 @@
 <body>
   {{ partial "nav.html" . }}
   <div class="container">
-    <header class="page-header">
-      <h1>{{ .Title }}</h1>
-    </header>
     <main>
       {{- if eq .Section "droid-companions" }}
       {{ partial "published-bots.html" . }}
