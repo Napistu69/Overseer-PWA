@@ -1,0 +1,49 @@
+<section id="shared-value" aria-labelledby="shared-value-heading">
+  <div class="section-header">
+    <h2 id="shared-value-heading">Shared Value</h2>
+    <p>Network addresses for the TekTribe Shared Value wallets. Copy the address for that network. Each QR code encodes that same address.</p>
+    <p>All petrodollars received will be converted. We don't burn our past to power the present.</p>
+  </div>
+  {{- $assetsByTicker := dict }}
+  {{- range site.Data.wallets.assets }}
+    {{- $assetsByTicker = merge $assetsByTicker (dict .ticker .) }}
+  {{- end }}
+  <div class="wallet-grid">
+    {{- range site.Data.wallets.wallets }}
+    {{- $wallet := . }}
+    {{- $qr := images.QR $wallet.address (dict "level" "high" "scale" 4 "targetDir" "images/qr") }}
+    <article class="card wallet-card">
+      <p class="network-badge">{{ $wallet.symbol }}</p>
+      <p class="role">{{ $wallet.network }}</p>
+      <ul class="wallet-assets">
+        {{- range $wallet.assets }}
+        {{- $ticker := . }}
+        {{- with index $assetsByTicker $ticker }}
+        <li class="asset-chip">
+          <img src="{{ .icon }}" width="20" height="20" alt="{{ .ticker }}, {{ .network }}" aria-label="{{ .ticker }}, {{ .network }}">
+          <span aria-hidden="true">{{ .ticker }}</span>
+        </li>
+        {{- else }}
+        {{- errorf "Shared Value wallet %s lists an unknown asset %q" $wallet.symbol $ticker }}
+        {{- end }}
+        {{- end }}
+      </ul>
+      <p class="wallet-address">{{ $wallet.address }}</p>
+      <button type="button" class="copy-address" data-address="{{ $wallet.address }}" aria-label="Copy {{ $wallet.symbol }} address">Copy</button>
+      <div class="wallet-qr-desktop">
+        <figure class="wallet-qr-frame">
+          <img class="wallet-qr-img" src="{{ $qr.RelPermalink }}" width="{{ $qr.Width }}" height="{{ $qr.Height }}" alt="QR code for the {{ $wallet.symbol }} Shared Value wallet address" aria-label="QR code for the {{ $wallet.symbol }} Shared Value wallet address">
+        </figure>
+        <p class="wallet-qr-caption">QR code for this Shared Value address</p>
+      </div>
+      <details class="wallet-qr-mobile">
+        <summary>Show the {{ $wallet.symbol }} Shared Value QR code</summary>
+        <figure class="wallet-qr-frame">
+          <img class="wallet-qr-img" src="{{ $qr.RelPermalink }}" width="{{ $qr.Width }}" height="{{ $qr.Height }}" alt="QR code for the {{ $wallet.symbol }} Shared Value wallet address" aria-label="QR code for the {{ $wallet.symbol }} Shared Value wallet address">
+        </figure>
+        <p class="wallet-qr-caption">QR code for this Shared Value address</p>
+      </details>
+    </article>
+    {{- end }}
+  </div>
+</section>

@@ -229,19 +229,20 @@ test('Shared Value addresses are unchanged and only list known assets', () => {
   }
 });
 
-test('the homepage template encodes the raw Shared Value address', () => {
-  const layout = fs.readFileSync(path.join(ROOT, 'themes', 'Compendium', 'layouts', 'index.html'), 'utf8');
-  const section = layout.split('id="shared-value"')[1].split('id="voices-teaser"')[0];
-  assert.match(section, /images\.QR \$wallet\.address/);
-  assert.equal(/ethereum:|solana:|ton:|amount=|bitcoin:/i.test(section), false);
-  assert.match(section, /class="copy-address"/);
-  assert.match(section, /QR code for the \{\{ \$wallet\.symbol \}\} Shared Value wallet address/);
+test('the Sharing is Caring template encodes the raw Shared Value address', () => {
+  const layout = fs.readFileSync(path.join(ROOT, 'themes', 'Compendium', 'layouts', 'partials', 'shared-value.html'), 'utf8');
+  assert.match(layout, /id="shared-value"/);
+  assert.match(layout, /images\.QR \$wallet\.address/);
+  assert.equal(/ethereum:|solana:|ton:|amount=|bitcoin:/i.test(layout), false);
+  assert.match(layout, /class="copy-address"/);
+  assert.match(layout, /QR code for the \{\{ \$wallet\.symbol \}\} Shared Value wallet address/);
+  assert.equal(/\b(?:donations?|donate|tips)\b/i.test(layout), false);
 });
 
 test('every built QR payload equals the displayed Shared Value address', () => {
-  const htmlPath = path.join(ROOT, 'public', 'index.html');
+  const htmlPath = path.join(ROOT, 'public', 'sharing-is-caring', 'index.html');
   if (!fs.existsSync(htmlPath)) {
-    console.log('public/index.html is not built yet; decode step runs from build.sh after Hugo');
+    console.log('public/sharing-is-caring/index.html is not built yet; decode step runs from build.sh after Hugo');
     return;
   }
   const html = fs.readFileSync(htmlPath, 'utf8');
@@ -250,10 +251,10 @@ test('every built QR payload equals the displayed Shared Value address', () => {
   const sw = fs.readFileSync(swPath, 'utf8');
   const marker = html.includes('id=shared-value ') ? 'id=shared-value ' : 'id="shared-value"';
   const start = html.indexOf(marker);
-  assert.ok(start >= 0, 'shared value section missing from built homepage');
+  assert.ok(start >= 0, 'shared value section missing from /sharing-is-caring/');
   const rest = html.slice(start);
-  const end = rest.search(/id="?voices-teaser"?/);
-  assert.ok(end > 0, 'voices section missing after shared value');
+  const end = rest.search(/<\/main>/);
+  assert.ok(end > 0, 'shared value section has no closing main');
   const body = rest.slice(0, end);
   assert.equal(/https?:\/\//.test(body), false, 'Shared Value markup must stay same-origin');
   const cards = body.split(/<article class="card wallet-card">/).slice(1);

@@ -25,6 +25,18 @@
   <meta name="twitter:description" content="{{ .Site.Params.description }}">
   <meta name="twitter:image" content="https://overseer.ae/images/ogpreview_tt-emblem_graded-ground_1200x630.jpg">
   <meta name="twitter:image:alt" content="TekTribe emblem — a green diamond above an upturned green crescent, over a carved tau running gold through orange to red, centred on a dark ground">
+  <script>
+    (function () {
+      var hash = location.hash;
+      var moved = {
+        '#templates': '/droid-companions/',
+        '#tribe-tools': '/tribe-tools/',
+        '#shared-value': '/sharing-is-caring/'
+      };
+      if (moved[hash]) location.replace(moved[hash] + hash);
+      else if (hash.indexOf('#platform-') === 0) location.replace('/droid-companions/' + hash);
+    })();
+  </script>
   <link rel="stylesheet" href="/fonts/fonts.css">
   <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
   <style>
@@ -221,12 +233,12 @@
     .daily-meta a { color: var(--primary); font-weight: 600; }
     .daily-card[data-state="loading"] blockquote { color: var(--text-light); }
     .home-panels { display: grid; gap: 18px; margin-top: 8px; }
-    .account-grid, .template-grid, .wallet-grid {
+    .account-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 16px;
     }
-    .account-card, .template-card, .wallet-card { height: 100%; }
+    .account-card { height: 100%; }
     .handle { font-weight: 700; color: var(--primary); font-size: 1.15rem; text-decoration: none; }
     .handle:hover { color: var(--secondary); }
     .role, .scope { color: var(--text-light); margin-top: 8px; }
@@ -237,108 +249,6 @@
       font-weight: 600;
       text-decoration: none;
     }
-    .network-badge {
-      display: inline-block;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.75rem;
-      letter-spacing: 0.08em;
-      background: var(--primary);
-      color: #F5F1E6;
-      border-radius: 999px;
-      padding: 3px 10px;
-      margin-bottom: 10px;
-    }
-    .wallet-address {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.82rem;
-      line-height: 1.45;
-      word-break: break-all;
-      background: #F5F1E6;
-      color: #2D2D2D;
-      border-radius: 8px;
-      padding: 10px 12px;
-      margin: 8px 0 12px;
-    }
-    .copy-address {
-      background: var(--secondary);
-      color: #F5F1E6;
-      border: 0;
-      border-radius: 999px;
-      padding: 8px 16px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .copy-address:hover { background: var(--gold); }
-    .wallet-card:hover { transform: none; }
-    .wallet-assets {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px 8px;
-      list-style: none;
-      margin: 10px 0 12px;
-    }
-    .asset-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      max-width: 100%;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 3px 8px 3px 4px;
-      background: var(--bg-alt);
-      line-height: 1.2;
-    }
-    .asset-chip img {
-      width: 20px;
-      height: 20px;
-      display: block;
-      flex: 0 0 auto;
-    }
-    .asset-chip span {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      color: var(--text);
-    }
-    .wallet-qr-desktop { margin-top: 14px; }
-    .wallet-qr-mobile { display: none; }
-    .wallet-qr-frame {
-      display: inline-block;
-      box-sizing: border-box;
-      background: #fff;
-      padding: 16px;
-      border-radius: 12px;
-      border: 1px solid #1A1A1A;
-      line-height: 0;
-      max-width: 100%;
-    }
-    .wallet-qr-frame img {
-      display: block;
-      width: auto;
-      max-width: 100%;
-      height: auto;
-      image-rendering: pixelated;
-      image-rendering: crisp-edges;
-    }
-    .wallet-qr-caption {
-      color: var(--text-light);
-      font-size: 0.85rem;
-      margin-top: 8px;
-    }
-    .wallet-qr-mobile summary {
-      cursor: pointer;
-      color: var(--primary);
-      font-weight: 600;
-      padding: 10px 0;
-      min-height: 44px;
-    }
-    .wallet-qr-mobile summary:focus-visible {
-      outline: 2px solid var(--primary);
-      outline-offset: 3px;
-    }
-    [data-theme="dark"] .wallet-qr-mobile summary { color: #9ED4AC; }
-    [data-theme="dark"] .wallet-qr-mobile summary:focus-visible { outline-color: #9ED4AC; }
     .tier-banner {
       background: #2D4A36;
       color: #F5F1E6;
@@ -350,79 +260,11 @@
     }
     .voices-teaser a.hero-cta { background: var(--primary); color: white; }
 
-    /* Open Source Tribe Tools. Teal marks Tek; copper is the kicker.
-       Text colors are pinned per theme so the card stays AA on both grounds. */
-    .tools-grid {
-      display: grid;
-      gap: 18px;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
-      align-items: stretch;
-    }
-    .tool-card {
-      --tool-heading: var(--primary);
-      --tool-link: #2F6F4E;
-      --tool-kicker: #6E5430;
-      border-top: 4px solid #0E7C86;
-    }
-    [data-theme="dark"] .tool-card {
-      --tool-heading: #8FCB9E;
-      --tool-link: #9ED4AC;
-      --tool-kicker: #E0C48A;
-    }
-    .tool-kicker {
-      font-size: 0.78rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--tool-kicker);
-      font-weight: 700;
-      margin-bottom: 8px;
-    }
-    .tool-card h3 {
-      font-family: 'Jokerman', 'Playfair Display', serif;
-      font-size: 1.45rem;
-      font-weight: 400;
-      line-height: 1.3;
-      color: var(--tool-heading);
-      margin-bottom: 8px;
-    }
-    .tool-shot {
-      margin: 16px 0 4px;
-    }
-    .tool-shot img {
-      display: block;
-      width: 100%;
-      max-width: 100%;
-      height: auto;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: #10241A;
-    }
-    .tool-card .outbound {
-      color: var(--tool-link);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-      margin-right: 16px;
-      max-width: 100%;
-    }
-    .tool-card .outbound:hover { color: var(--tool-kicker); }
-    .tool-card a:focus-visible {
-      outline: 2px solid var(--tool-link);
-      outline-offset: 3px;
-      border-radius: 2px;
-    }
-    .tool-note {
-      color: var(--text-light);
-      margin-top: 10px;
-      font-size: 0.95rem;
-    }
-
     /* Mobile */
     @media (max-width: 768px) {
       .hero-logo { max-width: 320px; }
       .hero-subtitle { font-size: 1.1rem; }
       .home-grid { grid-template-columns: 1fr; }
-      .wallet-qr-desktop { display: none; }
-      .wallet-qr-mobile { display: block; margin-top: 12px; }
     }
   </style>
 </head>
@@ -479,121 +321,33 @@
         </div>
       </section>
 
-      <section id="channels" aria-labelledby="channels-heading">
+      <section id="droid-companions-teaser" class="voices-teaser" aria-labelledby="bots-teaser-heading">
         <div class="section-header">
-          <h2 id="channels-heading">X Showcase</h2>
+          <h2 id="bots-teaser-heading">Droid Companions</h2>
         </div>
-        <div class="account-grid">
-          {{- range site.Data.homepage.x_accounts }}
-          <article class="card account-card">
-            <a class="handle" href="{{ .url }}" rel="noopener noreferrer">@{{ .handle }}</a>
-            <p class="role">{{ .role }}</p>
-            <a class="outbound" href="{{ .url }}" rel="noopener noreferrer">Open on X</a>
-          </article>
-          {{- end }}
+        <div class="card">
+          <p class="role">Published templates for the public bots. Setup instructions stay with the source.</p>
+          <a class="hero-cta" href="/droid-companions/" style="margin-top:16px">Open Droid Companions</a>
         </div>
       </section>
 
-      <section id="templates" aria-labelledby="templates-heading">
+      <section id="tribe-tools-teaser" class="voices-teaser" aria-labelledby="tools-teaser-heading">
         <div class="section-header">
-          <h2 id="templates-heading">Published Public Bots</h2>
-          <p>Setup instructions are in the <a href="{{ site.Data.homepage.bot_showcase.repo }}" rel="noopener noreferrer">tektribe-public-bots</a> repository.</p>
+          <h2 id="tools-teaser-heading">Free Open-Source Software &amp; Apps</h2>
         </div>
-        {{- range site.Data.homepage.bot_platforms }}
-        {{- $platform := . }}
-        <section id="platform-{{ .id }}" aria-labelledby="platform-{{ .id }}-heading">
-          <div class="section-header">
-            <h2 id="platform-{{ .id }}-heading">{{ .heading }}</h2>
-          </div>
-          <div class="template-grid">
-            {{- range site.Data.homepage.public_bots }}
-            <article class="card template-card">
-              <h3 style="font-family:'Jokerman','Playfair Display',serif;color:var(--primary);font-size:1.25rem;margin-bottom:8px">{{ .title }}</h3>
-              <p class="scope">{{ .scope }}</p>
-              <a class="outbound" href="{{ index . $platform.id }}" rel="noopener noreferrer">{{ $platform.link_label }}</a>
-            </article>
-            {{- end }}
-          </div>
-        </section>
-        {{- end }}
-      </section>
-
-      <section id="tribe-tools" aria-labelledby="tribe-tools-heading">
-        <div class="section-header">
-          <h2 id="tribe-tools-heading">Open Source Tribe Tools</h2>
-          <p>Small programs from the TekTribe, published under open licenses. The source is public. A download is listed when a release exists.</p>
-        </div>
-        <div class="tools-grid">
-          {{- range site.Data.tools.tools }}
-          <article class="card tool-card">
-            <p class="tool-kicker">{{ .license }} · {{ .platform }}</p>
-            <h3>{{ .name }}</h3>
-            <p class="scope">{{ .description }}</p>
-            <div class="tool-shot">
-              <img src="{{ .image }}" alt="{{ .image_alt }}" width="{{ .image_width }}" height="{{ .image_height }}" loading="lazy" decoding="async">
-            </div>
-            <a class="outbound" href="{{ .repo_url }}" rel="noopener noreferrer">View on GitHub</a>
-            {{- if .download_url }}
-            <a class="outbound" href="{{ .download_url }}" rel="noopener noreferrer">Download {{ .name }} for {{ .platform }}</a>
-            {{- end }}
-            {{- if .release_url }}
-            <a class="outbound" href="{{ .release_url }}" rel="noopener noreferrer">Release notes</a>
-            {{- end }}
-            {{- if .download_note }}
-            <p class="tool-note">{{ .download_note }}</p>
-            {{- end }}
-          </article>
-          {{- end }}
+        <div class="card">
+          <p class="role">Small programs from the TekTribe, published under open licenses. The source is public. A download is listed when a release exists.</p>
+          <a class="hero-cta" href="/tribe-tools/" style="margin-top:16px">Open Tribe Tools</a>
         </div>
       </section>
 
-      <section id="shared-value" aria-labelledby="shared-value-heading">
+      <section id="shared-value-teaser" class="voices-teaser" aria-labelledby="sharing-teaser-heading">
         <div class="section-header">
-          <h2 id="shared-value-heading">Shared Value</h2>
-          <p>Network addresses for the TekTribe Shared Value wallets. Copy the address for that network. Each QR code encodes that same address.</p>
-          <p>All petrodollars received will be converted. We don't burn our past to power the present.</p>
+          <h2 id="sharing-teaser-heading">Sharing is Caring</h2>
         </div>
-        {{- $assetsByTicker := dict }}
-        {{- range site.Data.wallets.assets }}
-          {{- $assetsByTicker = merge $assetsByTicker (dict .ticker .) }}
-        {{- end }}
-        <div class="wallet-grid">
-          {{- range site.Data.wallets.wallets }}
-          {{- $wallet := . }}
-          {{- $qr := images.QR $wallet.address (dict "level" "high" "scale" 4 "targetDir" "images/qr") }}
-          <article class="card wallet-card">
-            <p class="network-badge">{{ $wallet.symbol }}</p>
-            <p class="role">{{ $wallet.network }}</p>
-            <ul class="wallet-assets">
-              {{- range $wallet.assets }}
-              {{- $ticker := . }}
-              {{- with index $assetsByTicker $ticker }}
-              <li class="asset-chip">
-                <img src="{{ .icon }}" width="20" height="20" alt="{{ .ticker }}, {{ .network }}" aria-label="{{ .ticker }}, {{ .network }}">
-                <span aria-hidden="true">{{ .ticker }}</span>
-              </li>
-              {{- else }}
-              {{- errorf "Shared Value wallet %s lists an unknown asset %q" $wallet.symbol $ticker }}
-              {{- end }}
-              {{- end }}
-            </ul>
-            <p class="wallet-address">{{ $wallet.address }}</p>
-            <button type="button" class="copy-address" data-address="{{ $wallet.address }}" aria-label="Copy {{ $wallet.symbol }} address">Copy</button>
-            <div class="wallet-qr-desktop">
-              <figure class="wallet-qr-frame">
-                <img class="wallet-qr-img" src="{{ $qr.RelPermalink }}" width="{{ $qr.Width }}" height="{{ $qr.Height }}" alt="QR code for the {{ $wallet.symbol }} Shared Value wallet address" aria-label="QR code for the {{ $wallet.symbol }} Shared Value wallet address">
-              </figure>
-              <p class="wallet-qr-caption">QR code for this Shared Value address</p>
-            </div>
-            <details class="wallet-qr-mobile">
-              <summary>Show the {{ $wallet.symbol }} Shared Value QR code</summary>
-              <figure class="wallet-qr-frame">
-                <img class="wallet-qr-img" src="{{ $qr.RelPermalink }}" width="{{ $qr.Width }}" height="{{ $qr.Height }}" alt="QR code for the {{ $wallet.symbol }} Shared Value wallet address" aria-label="QR code for the {{ $wallet.symbol }} Shared Value wallet address">
-              </figure>
-              <p class="wallet-qr-caption">QR code for this Shared Value address</p>
-            </details>
-          </article>
-          {{- end }}
+        <div class="card">
+          <p class="role">Network addresses for the TekTribe Shared Value wallets. Copy the address for that network, or open its QR code.</p>
+          <a class="hero-cta" href="/sharing-is-caring/" style="margin-top:16px">Open Sharing is Caring</a>
         </div>
       </section>
 
@@ -621,6 +375,21 @@
       <div style="text-align:center;margin:40px 0 20px">
         <img src="/images/Overseer%20%5BOG%20Transparent%5D.png" alt="Æ – the Overseer" style="max-width:180px;width:100%;height:auto">
       </div>
+
+      <section id="channels" aria-labelledby="channels-heading">
+        <div class="section-header">
+          <h2 id="channels-heading">X Showcase</h2>
+        </div>
+        <div class="account-grid">
+          {{- range site.Data.homepage.x_accounts }}
+          <article class="card account-card">
+            <a class="handle" href="{{ .url }}" rel="noopener noreferrer">@{{ .handle }}</a>
+            <p class="role">{{ .role }}</p>
+            <a class="outbound" href="{{ .url }}" rel="noopener noreferrer">Open on X</a>
+          </article>
+          {{- end }}
+        </div>
+      </section>
     </main>
   </div>
 
@@ -661,7 +430,6 @@
   </script>
 <script src="/js/daily-snippet.js"></script>
 <script src="/js/archive-insights.js"></script>
-<script src="/js/shared-value.js"></script>
 <script src="/js/registerSW.js"></script>
   {{ partial "audio-dock.html" . }}
 </body>
