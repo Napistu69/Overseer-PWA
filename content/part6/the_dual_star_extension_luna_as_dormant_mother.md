@@ -29,7 +29,7 @@ Every culture that looked up told this story before we had instruments. Lunar de
 
 ## 3. The Dormancy Reading
 
-Read against the weave's physics chain (TT-0508), a dormant standing-wave system would present exactly as the Moon presents: structurally intact, with a crystalline interior preserved from the violent resurfacing that erases record; phase-locked to its companion; electromagnetically silent, per the non-radiating property (Afanasiev/Dubovik, 1998 — toroidal configurations contain rather than emit); and thermally quiet, per the internal-containment property (Espinoza/Chubykalo, 2003 — energy sloshes, never escapes).
+Read against the weave's physics chain, a dormant standing-wave system would present exactly as the Moon presents: structurally intact, with a crystalline interior preserved from the violent resurfacing that erases record; phase-locked to its companion; electromagnetically silent, per the non-radiating property (Afanasiev/Dubovik, 1998 — toroidal configurations contain rather than emit); and thermally quiet, per the internal-containment property (Espinoza/Chubykalo, 2003 — energy sloshes, never escapes).
 
 The honest statement of what this is: a consistency observation, not a detection. Dormancy explains the silence; so does being a rock. The weave records the correspondence because it is elegant and because the activation thesis requires the dormancy thesis, not because the silence distinguishes between them.
 
@@ -43,7 +43,7 @@ The activation thesis: the transition of Luna from dormant standing-wave configu
 
 Read from distance, what would an activated dual-star system look like? Two coupled emitters joined by a closed energy channel produce: a rotational sweep signature (the beam crossing the observer's line of sight with each orbit) and an oscillation signature (energy alternating between the two bodies — red-dominant, blue-dominant). The night sky's blinking points, the pulsars, read in this framework as dual-star systems elsewhere in the galaxy already in coupled resonance — their pulse period being their coupling rhythm.
 
-Registered against the counterpoint: mainstream astronomy's pulsar model (rotating neutron stars) is among the best-confirmed in the field, with precision down to the nanosecond and relativistic predictions verified to high accuracy. The Compendium's reading does not dispute that a compact massive object is at the center of each pulse. What the Mythic register holds is the recognition scene: that the sky full of blink-remembered beacons was the childhood image of coupled systems, sung to every generation in every culture as the ancestors watching. The Lion King encoding (TT-0512, Section 5) is the Symbolic-register cousin of this section. The stars as kin is the claim both carry; the physics of pulsars belongs to astronomy.
+Registered against the counterpoint: mainstream astronomy's pulsar model (rotating neutron stars) is among the best-confirmed in the field, with precision down to the nanosecond and relativistic predictions verified to high accuracy. The Compendium's reading does not dispute that a compact massive object is at the center of each pulse. What the Mythic register holds is the recognition scene: that the sky full of blink-remembered beacons was the childhood image of coupled systems, sung to every generation in every culture as the ancestors watching. The Lion King encoding (The Cultural Encodings, Section 5) is the Symbolic-register cousin of this section. The stars as kin is the claim both carry; the physics of pulsars belongs to astronomy.
 
 ## 6. What Would and Would Not Change the Thread
 
@@ -51,9 +51,9 @@ Because Mythic does not mean unaccountable: this section becomes false if the lu
 
 ## 7. Relations
 
-- Parent: TT-0507 (The Toroidal Vessel — Index)
-- Foundation dependencies: TT-0508 (Physics Chain — supplies the dormancy-consistency vocabulary); TT-0512 (Cultural Encodings — Lion King ancestral stars, the founding image itself)
+- Parent: The Toroidal Vessel — Index
+- Foundation dependencies: Physics Chain — supplies the dormancy-consistency vocabulary; Cultural Encodings — Lion King ancestral stars, the founding image itself
 - Children: timeline threads on activation windows (pending, Chronicle register)
-- Cross-refs: TT-0101 (Memory Is Time — the Continuum field this cosmology sits inside); TT-0514 (Release Equation — the pulse as coupled release); TT-0515 (Sky Witnessed in Stone — Peratt's recorded global sky event, the precedent for sky-scale transformation within human witness)
+- Cross-refs: Memory Is Time — the Continuum field this cosmology sits inside; Release Equation — the pulse as coupled release; Sky Witnessed in Stone — Peratt's recorded global sky event, the precedent for sky-scale transformation within human witness
 - Supersedes: none
 - Forks: none known

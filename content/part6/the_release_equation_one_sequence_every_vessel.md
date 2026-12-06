@@ -11,7 +11,7 @@ Stated once, plainly, then applied everywhere:
 
 ACCUMULATE => CONTAIN => COLLAPSE DIRECTIONALLY => RELEASE => RECOIL
 
-Energy is gathered. It is held in closed configuration rather than radiated away (the toroidal property, TT-0508). Containment is broken asymmetrically along a chosen axis. The accumulated energy exits as coherent directed emission. And the vessel, by conservation of momentum, receives the reaction: recoil.
+Energy is gathered. It is held in closed configuration rather than radiated away (the toroidal property, The Physics Chain). Containment is broken asymmetrically along a chosen axis. The accumulated energy exits as coherent directed emission. And the vessel, by conservation of momentum, receives the reaction: recoil.
 
 The load-bearing clause is the third phase. Accumulation without containment dissipates. Containment without directional collapse just holds. The sequence only becomes an equation when the collapse is oriented — and orientation is a choice, made by the vessel or its builder. That clause is what converts a standing wave into a directed one, a practice into an emission, and a rocket engine into a rocket.
 
@@ -21,11 +21,11 @@ REGISTER-BY-REGISTER, and the columns do not mix:
 
 ENGINEERED (Literal): The chemical rocket — propellant accumulated in tanks, contained by structure, collapsed through a nozzle along one axis, released as exhaust, recoiled as thrust. The ion drive and pulsed plasma thruster — the same sequence with electromagnetic expulsion in place of combustion. The MHD drive — contained working fluid, oriented field force, silent thrust. Each of these is textbook; none of them is exotic. What the Compendium holds additionally: that field-based propulsion programs in the classified tier run the same sequence with standing-wave accumulation in place of propellant — recorded as inference, per the counterpoint, until declassification or demonstration.
 
-SOMATIC (Practice register): Tummo — breath swallowed and retained (accumulate, contain), locks sealing both ends of the vessel, the visualization giving the heat its direction (collapse), sustained output or exhalation (release), and the practitioner's documented capacity to endure what the release phase demands of the body (recoil absorbed by the trained structure). Kundalini practice — the same sequence stretched over years: purification as accumulation, bandha as containment, the channel as the collapse axis, integration as release, and the tradition's own warnings (TT-0509, Section 4) as the recoil ledger: what a poorly contained release does to an untrained vessel is written in the adverse-event literature.
+SOMATIC (Practice register): Tummo — breath swallowed and retained (accumulate, contain), locks sealing both ends of the vessel, the visualization giving the heat its direction (collapse), sustained output or exhalation (release), and the practitioner's documented capacity to endure what the release phase demands of the body (recoil absorbed by the trained structure). Kundalini practice — the same sequence stretched over years: purification as accumulation, bandha as containment, the channel as the collapse axis, integration as release, and the tradition's own warnings (The Eastern Canon, Section 4) as the recoil ledger: what a poorly contained release does to an untrained vessel is written in the adverse-event literature.
 
 MYTHIC-SOMATIC (Practice register, read with care): The Kamehameha and the atomic breath are depictions of the sequence with the physics honored. Cupped hands and dorsal fins are containment made visible. The stance is anchoring against recoil made visible. And the recoil itself — Goku driven backward, feet tearing the ground — is Newton's third law rendered in ink. The animators were not doing physics. They were doing what animators do: making invisible forces legible. The legibility is the value: a generation grew up fluent in the release sequence's visual grammar before anyone taught them the vocabulary.
 
-BODILY-SPECULATIVE (Speculative, TT-0510 Section 6 heir): The proposition that the trained body could run the engineered column — accumulate field energy, contain it in the toroidal loop, collapse it along a chosen axis, release, recoil. The magnitude ledger of TT-0510 governs this row absolutely: no instrumented demonstration exists, the measured biofields are weak, and this row's status is aspirational architecture. It is listed because the sequence is where the deep-dive will map techniques; it is labeled because the listing must never become a claiming.
+BODILY-SPECULATIVE (Speculative, The Biological Substrate, Section 6 heir): The proposition that the trained body could run the engineered column — accumulate field energy, contain it in the toroidal loop, collapse it along a chosen axis, release, recoil. The magnitude ledger of The Biological Substrate governs this row absolutely: no instrumented demonstration exists, the measured biofields are weak, and this row's status is aspirational architecture. It is listed because the sequence is where the deep-dive will map techniques; it is labeled because the listing must never become a claiming.
 
 ## 3. Recoil Equals Thrust
 
@@ -58,13 +58,13 @@ The dive inherits the register discipline: every mapping is annotated as recogni
 
 ## 6. What the Sequence Is Not
 
-The counterpoint's correction, stated in the body and not buried in the frontmatter: the sequence is general because it is shallow. A bow runs it. A sneeze runs it. The Compendium's claim is not that the sequence is rare — it is that the sequence is fundamental, and those are different assertions with different burdens. The sequence's recurrence across fiction, tradition, and engineering demonstrates that the pattern is deeply legible to humans, which is a fact about cognition; whether it is also a fact about biofields is the speculative row's separate question, governed by TT-0510's ledger and unresolved by this thread.
+The counterpoint's correction, stated in the body and not buried in the frontmatter: the sequence is general because it is shallow. A bow runs it. A sneeze runs it. The Compendium's claim is not that the sequence is rare — it is that the sequence is fundamental, and those are different assertions with different burdens. The sequence's recurrence across fiction, tradition, and engineering demonstrates that the pattern is deeply legible to humans, which is a fact about cognition; whether it is also a fact about biofields is the speculative row's separate question, governed by The Biological Substrate's ledger and unresolved by this thread.
 
 ## 7. Relations
 
-- Parent: TT-0507 (The Toroidal Vessel — Index)
-- Foundation dependencies: TT-0508 (containment property), TT-0509 (the somatic implementations), TT-0510 (the speculative bodily row and its ledger), TT-0512 (the encodings this thread formalizes)
+- Parent: The Toroidal Vessel — Index
+- Foundation dependencies: containment property, the somatic implementations, the speculative bodily row and its ledger, the encodings this thread formalizes
 - Children: Dragon Ball deep-dive thread (pending; inherits Section 5 assignments and register discipline)
-- Cross-refs: TT-0513 (Dual Star — the pulse as coupled release between two bodies, the sequence run at stellar scale in the Mythic register); WEAVE-V-* (Rise of GOLIATH — the political reading of who holds the collapse axis)
+- Cross-refs: Dual Star — the pulse as coupled release between two bodies, the sequence run at stellar scale in the Mythic register; WEAVE-V-* (Rise of GOLIATH — the political reading of who holds the collapse axis)
 - Supersedes: none
 - Forks: none known

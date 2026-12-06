@@ -11,11 +11,11 @@ This thread has a hard internal boundary. Sections 1 through 5 are Established �
 
 ## 1. The Oscillator — Heart as Electromagnetic Source (Established)
 
-The sinoatrial node is a self-exciting pacemaker: it depolarizes autonomously, initiating a conduction wave through the atria, the AV node, the bundle of His, and the Purkinje fibers. The mechanical beat follows the electrical wave; it does not precede it. In the strict sense, the heart is an oscillator whose mechanical pumping is a downstream conversion. The heart is also the body's strongest source of continuous electromagnetic field. Its electrical activity is measurable as the ECG at the skin; its magnetic activity is measurable at a distance via magnetocardiography. Both facts are standard clinical cardiology. What is NOT established: that this field organizes into a toroidal standing-wave configuration. The field is real; its topology as a contained resonance is TT-0507's proposition. The counterpoint's magnitude problem stands: real and strong FOR AN ORGAN is not strong in absolute terms.
+The sinoatrial node is a self-exciting pacemaker: it depolarizes autonomously, initiating a conduction wave through the atria, the AV node, the bundle of His, and the Purkinje fibers. The mechanical beat follows the electrical wave; it does not precede it. In the strict sense, the heart is an oscillator whose mechanical pumping is a downstream conversion. The heart is also the body's strongest source of continuous electromagnetic field. Its electrical activity is measurable as the ECG at the skin; its magnetic activity is measurable at a distance via magnetocardiography. Both facts are standard clinical cardiology. What is NOT established: that this field organizes into a toroidal standing-wave configuration. The field is real; its topology as a contained resonance is The Toroidal Vessel — Index's proposition. The counterpoint's magnitude problem stands: real and strong FOR AN ORGAN is not strong in absolute terms.
 
 ## 2. The Loop — Vasculature as Closed Plasma Circuit (Established)
 
-The vascular system is topologically a closed torus: arterial outflow, capillary bed, venous return, through the heart and lungs, endlessly. The fluid it carries is genuinely plasma in the physical sense — an electrolyte solution carrying charge-bearing species, including iron-laden hemoglobin at extraordinary density. Blood is conductive; this is why defibrillation works and why ECG electrodes read anywhere on the torso. The lungs are the only external interface on the loop — the point where the circuit opens to atmosphere. Noted here because breath practices (TT-0509) act on exactly this interface, and because the loop's single gate being respiratory is a structural fact the traditions appear to have exploited. What is NOT established: coherent circulation of field energy around this loop, as distinct from ordinary hemodynamics.
+The vascular system is topologically a closed torus: arterial outflow, capillary bed, venous return, through the heart and lungs, endlessly. The fluid it carries is genuinely plasma in the physical sense — an electrolyte solution carrying charge-bearing species, including iron-laden hemoglobin at extraordinary density. Blood is conductive; this is why defibrillation works and why ECG electrodes read anywhere on the torso. The lungs are the only external interface on the loop — the point where the circuit opens to atmosphere. Noted here because breath practices (The Eastern Canon) act on exactly this interface, and because the loop's single gate being respiratory is a structural fact the traditions appear to have exploited. What is NOT established: coherent circulation of field energy around this loop, as distinct from ordinary hemodynamics.
 
 ## 3. The Lattice — Bone as Crystalline Substrate (Established)
 
@@ -40,7 +40,7 @@ Everything above is parts inventory. This section is the engine drawing, and it 
  ROUTING NET ...... mycobiome network archetype (sec. 5) 
  GATE ......... the breath, at the loop's only aperture
   
-The proposal, resting on Vishnevskii (2008): coherent organization does not require an external crystal lattice because a suitably structured current system constitutes its own lattice. Applied here: the body requires no implanted or external crystal because the apatite-collagen composite IS the crystal, the blood IS the current system, the heart IS the phase driver, and the breath IS the gate control. The practices of TT-0509 then read as operational procedures for this hardware:
+The proposal, resting on Vishnevskii (2008): coherent organization does not require an external crystal lattice because a suitably structured current system constitutes its own lattice. Applied here: the body requires no implanted or external crystal because the apatite-collagen composite IS the crystal, the blood IS the current system, the heart IS the phase driver, and the breath IS the gate control. The practices of The Eastern Canon then read as operational procedures for this hardware:
 
 Microcosmic Orbit => deliberate circulation around the closed loop, tongue completing the circuit at the junction of the two great nerve-channel arcs (neck/vagus territory). Tummo vase breath => pressure accumulation inside the sealed loop; retention = containment phase; measured thermal output = demonstrated conversion. Kundalini ascension => sequential activation along the spinal axis — which is, structurally, the lattice's primary column, where bone marrow (the blood-cell factory) and the vagal trunk both live. This mapping is the reason the Eastern canon felt like the physics chain. It is offered as interpretive architecture, not as demonstrated mechanism. The counterpoint stands unrefuted and is expected to stand for some time.
 
@@ -72,9 +72,9 @@ Until one of these lands, confidence remains Speculative and the register bounda
 
 ## 9. Relations
 
-- Parent: TT-0507 (The Toroidal Vessel — Index)
-- Foundation dependencies: TT-0508 (Physics Chain), TT-0509 (Eastern Canon — supplies the operational procedures and the measured practice effects this thread interprets)
-- Children: any Protocol-form descendant teaching body-based practice inherits the contraindication obligations of TT-0509 section 4 plus this thread's section 7 ledger
-- Cross-refs: TT-0803 (Salt Restoration Ritual — the lattice demands its mineral substrate); TT-0511 (Schauberger — the observation-first path to the same assembly); TT-0514 (Release Equation — the output end of the architecture)
+- Parent: The Toroidal Vessel — Index
+- Foundation dependencies: Physics Chain, Eastern Canon — supplies the operational procedures and the measured practice effects this thread interprets
+- Children: any Protocol-form descendant teaching body-based practice inherits the contraindication obligations of The Eastern Canon, Section 4 plus this thread's section 7 ledger
+- Cross-refs: Salt Restoration Ritual — the lattice demands its mineral substrate; Schauberger — the observation-first path to the same assembly; Release Equation — the output end of the architecture
 - Supersedes: none
 - Forks: none known

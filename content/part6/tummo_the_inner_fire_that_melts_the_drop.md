@@ -11,7 +11,7 @@ This thread has three tiers separated by register boundaries. Sections 1 through
 
 **Provenance note:** TT-0507 (the Index) reserved TT-0516 onward for "potential timeline threads on activation windows." That reservation is hereby amended: TT-0516 through TT-0519 have been assigned to the doctrinal deep-dives (Upanishadic prāṇa, siddhis, kumbhaka, tummo). Timeline threads will take TT-0520 onward. The Index's forward trajectory section should be updated at the next revision. This is logged here so the archive does not carry two conflicting ID maps.
 
-**Provenance flag (correction):** TT-0509 cites "Benson et al. (Nature, 1981)." The actual publication is Benson H, Lehmann JW, Malhotra MS, Goldman RF, Hopkins J, Epstein MD, "Body temperature changes during the practice of g Tum-mo yoga," *Nature* 295(5846):234-236, 21 January **1982**. The 1981 date is a typo in TT-0509 and is corrected here. Downstream threads should cite 1982.
+**Provenance flag (correction):** The Eastern Canon cites "Benson et al. (Nature, 1981)." The actual publication is Benson H, Lehmann JW, Malhotra MS, Goldman RF, Hopkins J, Epstein MD, "Body temperature changes during the practice of g Tum-mo yoga," *Nature* 295(5846):234-236, 21 January **1982**. The 1981 date is a typo in The Eastern Canon and is corrected here. Downstream threads should cite 1982.
 
 ## 1. The Practice and Its Lineage
 
@@ -32,7 +32,7 @@ The practice is classified as *anuttarayoga tantra* — the highest tantra class
 
 ## 2. The Channel Architecture
 
-The tummo system is built on the **rtsa** (Sanskrit: *nāḍī*) — the subtle channels of the vajra body. The doctrine parallels the yogic nāḍī system of TT-0509 with structural precision:
+The tummo system is built on the **rtsa** (Sanskrit: *nāḍī*) — the subtle channels of the vajra body. The doctrine parallels the yogic nāḍī system of The Eastern Canon with structural precision:
 
 **Avadhūti** (Tibetan: *rtsa dbu ma*) — the central channel. It runs from the crown to the base of the spine, or in some descriptions from the crown to the tip of the sex organ. It is straight, luminous, and the axis of the entire system. In the standard Gelug description it is approximately the width of a medium arrow shaft; in the Kagyu and Nyingma descriptions it varies. The avadhūti is the channel through which the winds must travel for tummo to succeed.
 
@@ -58,7 +58,7 @@ The **rlung** (Sanskrit: *vāyu*) — "winds" or "energies" — are the mobile f
 
 The correspondence is too tight to be coincidence. Both systems derive from the same Indo-Tibetan lineage — the rtsa-rlung theory arrived in Tibet with the Indian tantras and their commentarial literature, which themselves drew on the older Vedic-Upanishadic prāṇa doctrine. This is **transmission**, not independent discovery. The value to the weave is not that two cultures discovered the same thing separately, but that the doctrine of five directional winds — each with a location, a function, and a direction — persisted across a thousand years and two languages and remained structurally stable.
 
-The **branch winds** govern finer functions: *nāga* (eructation, belching), *kūrma* (eye movement, blinking), *kṛkara* (hunger, appetite), *devadatta* (yawning, sneezing), and *dhananjaya* (post-mortem decomposition, retained in the body after death). These correspond to the five *upaprāṇas* of the Vedic tradition (TT-0516, Section 2). Again: transmission, not parallel invention.
+The **branch winds** govern finer functions: *nāga* (eructation, belching), *kūrma* (eye movement, blinking), *kṛkara* (hunger, appetite), *devadatta* (yawning, sneezing), and *dhananjaya* (post-mortem decomposition, retained in the body after death). These correspond to the five *upaprāṇas* of the Vedic tradition (The Upanishadic Prāṇa Doctrine, Section 2). Again: transmission, not parallel invention.
 
 Tummo works on the winds. The technique is to **gather the winds into the avadhūti**, where they become the *mind* itself — the tantric doctrine holds that wind and mind are inseparable, two faces of one process. When the winds cease to flow in the side channels and enter the central channel, the ordinary mind ceases; what remains is the clear light. The heat of tummo is, in the tradition's own account, the friction or friction-like effect of the winds entering the central channel — the "fire" of the concentrated wind.
 
@@ -66,7 +66,7 @@ Register discipline: this is **Literal/Textual** doctrine. Whether the winds are
 
 ## 4. Vase Breathing (bum chen) — The Pot Sealed
 
-The operational core of tummo is **vase breathing** (Tibetan: *bum pa can* or *bum chen*; literally "pot yoga" or "vase breathing"). The name is identical in structure to the Sanskrit *kumbhaka* (TT-0518): *kumbha* and *bum pa* both mean "pot." The practitioner becomes the pot — full, sealed, and able to hold pressure.
+The operational core of tummo is **vase breathing** (Tibetan: *bum pa can* or *bum chen*; literally "pot yoga" or "vase breathing"). The name is identical in structure to the Sanskrit *kumbhaka* (Kumbhaka): *kumbha* and *bum pa* both mean "pot." The practitioner becomes the pot — full, sealed, and able to hold pressure.
 
 The technique, as described in the Six Yogas literature and the modern studies, proceeds in stages:
 
@@ -162,7 +162,7 @@ The measured effects are real. The mechanism is autonomic, metabolic, and thermo
 
 ## 7. The Structural Mapping
 
-Read against the weave's architecture, tummo is the Tibetan register's full implementation of the accumulate-contain-release sequence (TT-0514):
+Read against the weave's architecture, tummo is the Tibetan register's full implementation of the accumulate-contain-release sequence (The Release Equation):
 
 | Tummo phase | Release Equation phase | Vedic/yogic parallel |
 |---|---|---|
@@ -172,7 +172,7 @@ Read against the weave's architecture, tummo is the Tibetan register's full impl
 | Wind entering the central channel / heat rising | Release | Kuṇḍalinī ascent |
 | Drop descending / union / innate joy | Recoil and resolution | Return of bindu |
 
-The **containment-anchoring ratio** is the governing diagnostic. The practitioner with strong containment (long, well-sealed vase breaths) but weak anchoring (insufficient preparation, unstable posture, poor mental stability) experiences the practice as destabilizing — the classical symptoms of *rlung* disorder. The practitioner with high anchoring can hold the containment and direct the release upward. The tradition's insistence on the ngöndro and the years of preparation is the systematic raising of anchoring capacity ahead of containment capacity — exactly the order TT-0514 identifies as correct.
+The **containment-anchoring ratio** is the governing diagnostic. The practitioner with strong containment (long, well-sealed vase breaths) but weak anchoring (insufficient preparation, unstable posture, poor mental stability) experiences the practice as destabilizing — the classical symptoms of *rlung* disorder. The practitioner with high anchoring can hold the containment and direct the release upward. The tradition's insistence on the ngöndro and the years of preparation is the systematic raising of anchoring capacity ahead of containment capacity — exactly the order The Release Equation identifies as correct.
 
 The **toroidal architecture** is the shape of the practice. The fire rises, the drop descends, the two meet in a closed loop, and the energy is contained rather than radiated. The avadhūti is the central axis; rasanā and lalanā are the flanking windings; the chakras are the stations; the vase breathing is the sealing; the fire is the collapse; the drop is the return. The loop closes where it opened, at the navel, where the red drop resides. The tradition has drawn the torus in the body.
 
@@ -199,7 +199,7 @@ The Six Yogas literature and the lam-rim (staged path) texts insist on:
 
 The tradition's warning is not superstition. It is a precise description of what happens when a powerful autonomic and psychological technique is practiced without adequate preparation. The breath retention activates the sympathetic nervous system; the visualization alters attention and emotional processing; the prolonged introversion can destabilize the sense of self. The combination is powerful, and the tradition knows it.
 
-The contraindication obligations of TT-0509 Section 4 and TT-0518 Section 9 are inherited here absolutely. Any Protocol-form descendant teaching tummo or vase breathing must carry the warnings: do not practice without transmission and preparation; do not exceed the instructed limits; do not practice with a history of psychiatric instability, cardiovascular disease, or respiratory conditions; do not practice alone.
+The contraindication obligations of The Eastern Canon, Section 4 and Kumbhaka, Section 9 are inherited here absolutely. Any Protocol-form descendant teaching tummo or vase breathing must carry the warnings: do not practice without transmission and preparation; do not exceed the instructed limits; do not practice with a history of psychiatric instability, cardiovascular disease, or respiratory conditions; do not practice alone.
 
 ## 9. What This Thread Claims
 
@@ -213,11 +213,11 @@ The contraindication obligations of TT-0509 Section 4 and TT-0518 Section 9 are 
 
 ## 10. Relation to the Weave
 
-- **Parent:** TT-0507 (The Toroidal Vessel — Index)
-- **Foundation dependencies:** TT-0516 (The Upanishadic Prāṇa Doctrine — the five prāṇas are the Vedic parallel of the five rlung, and the tummo system inherits the prāṇāpāna fusion doctrine); TT-0508 (Physics Chain — the toroidal containment property the tummo loop enacts)
-- **Sibling:** TT-0509 (Eastern Canon — the Tibetan arm of the three traditions; tummo is the Tibetan parallel of kundalini and the Microcosmic Orbit); TT-0518 (Kumbhaka — vase breathing is the Tibetan form of kumbhaka, sharing the pot image, the locks, and the retention doctrine)
-- **Cross-refs:** TT-0517 (The Siddhis — the Vedic attainment catalogue that the Buddhist tradition reframes as *ṛddhi* and treats with similar caution); TT-0514 (The Release Equation — tummo is the full five-phase sequence in Tibetan Buddhist form); TT-0510 (The Biological Substrate — the "inner fire" as possible brown-adipose thermogenesis connects to the body-as-lattice hypothesis)
-- **Children:** any Protocol-form descendant teaching vase breathing inherits the contraindication obligations of TT-0509 Section 4, TT-0518 Section 9, and this thread's Section 8
+- **Parent:** The Toroidal Vessel — Index
+- **Foundation dependencies:** The Upanishadic Prāṇa Doctrine — the five prāṇas are the Vedic parallel of the five rlung, and the tummo system inherits the prāṇāpāna fusion doctrine; Physics Chain — the toroidal containment property the tummo loop enacts
+- **Sibling:** Eastern Canon — the Tibetan arm of the three traditions; tummo is the Tibetan parallel of kundalini and the Microcosmic Orbit; Kumbhaka — vase breathing is the Tibetan form of kumbhaka, sharing the pot image, the locks, and the retention doctrine
+- **Cross-refs:** The Siddhis — the Vedic attainment catalogue that the Buddhist tradition reframes as *ṛddhi* and treats with similar caution; The Release Equation — tummo is the full five-phase sequence in Tibetan Buddhist form; The Biological Substrate — the "inner fire" as possible brown-adipose thermogenesis connects to the body-as-lattice hypothesis
+- **Children:** any Protocol-form descendant teaching vase breathing inherits the contraindication obligations of The Eastern Canon, Section 4, Kumbhaka, Section 9, and this thread's Section 8
 - **Supersedes:** none
 - **Forks:** none known
 
