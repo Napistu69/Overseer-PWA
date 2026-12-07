@@ -3,8 +3,6 @@
 
 {{ .Description }}
 
-## TekTribe Companion Collection
-
 Setup instructions: [tektribe-public-bots]({{ site.Data.homepage.bot_showcase.repo }}).
 {{- range site.Data.homepage.bot_platforms }}
 {{- $platform := . }}

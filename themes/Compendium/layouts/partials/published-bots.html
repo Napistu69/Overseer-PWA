@@ -3,9 +3,6 @@
     "title" .Title
     "repo" site.Data.homepage.bot_showcase.repo
   ) }}
-  <div class="section-header">
-    <h2 id="companion-collection-heading">TekTribe Companion Collection</h2>
-  </div>
   {{- range site.Data.homepage.bot_platforms }}
   {{- $platform := . }}
   <section id="platform-{{ .id }}" aria-labelledby="platform-{{ .id }}-heading">
