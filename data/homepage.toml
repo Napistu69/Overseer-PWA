@@ -57,6 +57,8 @@ deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/
 title = "Celestial Cartographer · Master of the Night Sky"
 scope = "Tells you what's in the night sky over your location and exactly when and where to look: Moon, planets, conjunctions, eclipses, meteor showers, and bright stars, with cloud checks. It also identifies objects in your sky photos and sketches."
 grok = "https://x.ai/bot/zB-BLV30z6D1hUPRtxovw"
+hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/celestial-cartographer"
+deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/celestial-cartographer"
 
 [[public_bots]]
 title = "Akashic Advisor · Master of Ancestral Wisdom"

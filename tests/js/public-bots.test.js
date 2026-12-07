@@ -25,6 +25,8 @@ const bots = [
     title: 'Celestial Cartographer · Master of the Night Sky',
     scope: "Tells you what's in the night sky over your location and exactly when and where to look: Moon, planets, conjunctions, eclipses, meteor showers, and bright stars, with cloud checks. It also identifies objects in your sky photos and sketches.",
     grok: 'https://x.ai/bot/zB-BLV30z6D1hUPRtxovw',
+    hermes: 'profiles/celestial-cartographer',
+    deepseek: 'harness/celestial-cartographer',
   },
 ];
 
@@ -52,7 +54,8 @@ test('the companion collection adds the three published bots in newest-first ord
     if (bot.hermes) assert.ok(data.includes(bot.hermes), bot.hermes);
     if (bot.deepseek) assert.ok(data.includes(bot.deepseek), bot.deepseek);
   }
-  assert.equal(data.includes('celestial-cartographer'), false);
+  assert.ok(data.includes('profiles/celestial-cartographer'));
+  assert.ok(data.includes('harness/celestial-cartographer'));
   assert.equal(data.includes('TechTribe'), false);
 });
 
