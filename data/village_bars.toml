@@ -1,0 +1,14 @@
+# One line for each Village page bar and its matching landing teaser card.
+# Both read this list through partials/village-bar-line.html.
+
+[[bars]]
+key = "droid-companions"
+text = "Companions Crafted for the Whole Tribe — Published Public Bots, Free to Adopt"
+
+[[bars]]
+key = "tribe-tools"
+text = "Tek Forged Freely for the Tribe — MIT-Licensed, Open to All"
+
+[[bars]]
+key = "sharing-is-caring"
+text = "Value Shared Is Value Multiplied — The TekTribe's Communal Resource Pools"

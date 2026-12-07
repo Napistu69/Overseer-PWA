@@ -1,0 +1,4 @@
+{{- $key := . -}}
+{{- range site.Data.village_bars.bars -}}
+{{- if eq .key $key }}{{ .text }}{{ end -}}
+{{- end -}}
