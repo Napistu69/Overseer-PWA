@@ -59,16 +59,18 @@ test('the companion collection adds the three published bots in newest-first ord
   assert.equal(data.includes('TechTribe'), false);
 });
 
-test('the showcase heading is TekTribe Companion Collection and the page identity stays', () => {
+test('the page keeps its title and drops the shoved-in collection heading', () => {
   const html = read('themes/Compendium/layouts/partials/published-bots.html');
   const markdown = read('themes/Compendium/layouts/droid-companions/list.markdown.md');
-  assert.match(html, /id="companion-collection-heading">TekTribe Companion Collection</);
-  assert.match(markdown, /## TekTribe Companion Collection/);
-  assert.equal(html.includes('Published Public Bots'), false);
-  assert.equal(markdown.includes('Published Public Bots'), false);
+  const home = read('themes/Compendium/layouts/index.html');
+  assert.equal(html.includes('TekTribe Companion Collection'), false);
+  assert.equal(html.includes('companion-collection-heading'), false);
+  assert.equal(markdown.includes('TekTribe Companion Collection'), false);
   assert.match(html, /if \$url/);
   assert.match(markdown, /if \$url/);
   assert.match(read('content/droid-companions/_index.md'), /title: "Droid Companions"/);
-  assert.match(read('data/nav.toml'), /label = "Droid Companions"/);
+  assert.match(read('data/nav.toml'), /label = "Companion Collection"/);
+  assert.match(read('data/nav.toml'), /url = "\/droid-companions\/"/);
+  assert.match(home, /bots-teaser-heading">Droid Companions/);
   assert.match(read('data/village_bars.toml'), /Companions Crafted for the Whole Tribe — Published Public Bots, Free to Adopt/);
 });
