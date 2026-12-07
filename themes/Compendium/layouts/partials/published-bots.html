@@ -3,6 +3,9 @@
     "title" .Title
     "repo" site.Data.homepage.bot_showcase.repo
   ) }}
+  <div class="section-header">
+    <h2 id="companion-collection-heading">TekTribe Companion Collection</h2>
+  </div>
   {{- range site.Data.homepage.bot_platforms }}
   {{- $platform := . }}
   <section id="platform-{{ .id }}" aria-labelledby="platform-{{ .id }}-heading">
@@ -11,11 +14,14 @@
     </div>
     <div class="template-grid">
       {{- range site.Data.homepage.public_bots }}
+      {{- $url := index . $platform.id }}
+      {{- if $url }}
       <article class="card template-card">
         <h3 style="font-family:'Jokerman','Playfair Display',serif;color:var(--primary);font-size:1.25rem;margin-bottom:8px">{{ .title }}</h3>
         <p class="scope">{{ .scope }}</p>
-        <a class="outbound" href="{{ index . $platform.id }}" rel="noopener noreferrer">{{ $platform.link_label }}</a>
+        <a class="outbound" href="{{ $url }}" rel="noopener noreferrer">{{ $platform.link_label }}</a>
       </article>
+      {{- end }}
       {{- end }}
     </div>
   </section>
