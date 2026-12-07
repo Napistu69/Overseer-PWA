@@ -1,4 +1,5 @@
 ---
+draft: true
 weight: 10
 title: "The Dual Star Extension — Luna as Dormant Mother"
 description: "This thread extends the toroidal architecture to the planetary and stellar scale. The established facts: the Moon is proportionally enormous among moons, shares Earth's isotopic signature, is tidally locked in perpetual gaze, stabilizes Earth's axial tilt, and orbits a barycenter buried just beneath our crust — structurally a binary companion, not a satellite. The Mythic reading: Luna as progenitor body in dormant standing-wave configuration, her activation constituting the transition from single-star to dual-star system, observable from distance as the color-oscillating pulse we catalog as pulsars. The astronomical facts are Literal; the Mother-framing and the activation thesis are Mythic, and the register boundary between them is the thread's central structure.

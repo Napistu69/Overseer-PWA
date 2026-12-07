@@ -1,8 +1,7 @@
 ---
 weight: 9
 title: "The Jihad Misconception: Inversion Case Study"
-description: "The word jihad derives from jahada, 'to strive,' and the Quran prescribes no worldly punishment for apostasy — punishment is deferred to God on Judgment Day. The death penalty for apostasy rests on a solitary hadith chain insufficient under classical evidence standards, and modern scholarship finds no reliable case of the Prophet executing anyone for belief-change alone; the doctrine was codified by jurists and exploited by rulers as a weapon against dissent, including against scholars who resisted tyrants. Modern global jihadism descends not from classical Islam but from Sayyid Qutb's mid-century fusion of takfir with vanguard revolutionary theory, incubated in Saudi Arabia and weaponized with US-Saudi-Pakistani funding during the Afghan war. 'Death to America' is a 1979 Iranian revolutionary political slogan with a documented CIA-coup grievance origin, not an Islamic doctrine. The Western reception machine then compressed all of this into a single security frame, with measurable polling deterioration. The case study demonstrates the corrupted-vs-original inversion mechanism: institutional layer overwriting source teaching, on both Islamic and Western sides, with each corrupted layer feeding the other.
-"
+description: "Jihad derives from jahada, 'to strive'; the Quran prescribes no worldly punishment for apostasy. The death penalty rests on a solitary hadith chain, codified by jurists and weaponized by rulers against dissent. Modern jihadism descends from Qutb's takfir-vanguard fusion, not classical Islam; 'Death to America' is a 1979 political slogan, not doctrine. The case demonstrates the corrupted-versus-original inversion mechanism, each corrupted layer feeding the other."
 status: LIVING ARCHIVE
 ---
 

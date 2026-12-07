@@ -1,4 +1,5 @@
 ---
+draft: true
 weight: 8
 title: "The Biological Substrate — The Body as Lattice"
 description: "The body contains a crystalline mineral lattice (bone apatite), a piezoelectric transducer mesh (collagen), a conductive plasma in a closed toroidal loop (blood vasculature), an electrical oscillator driving it (the heart), a distributed network optimizer (the mycobiome), and a scaffolding order that repairs its own lattice in response to electrical signal (bone remodeling). Each of these statements is textbook physiology or materials science. The Feldspar MycoRhizAnimal reading proposes that together they constitute the self-organizing lattice Vishnevskii said coherent pairing does not require — that the biology IS the lattice. That assembly is this thread's speculative vertex, and it is labeled as such throughout.

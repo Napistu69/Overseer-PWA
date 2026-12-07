@@ -1,4 +1,5 @@
 ---
+description: "The True Nature of the Continuum is triadic — positive (Mykēs, decay and rebirth), negative (Petra, preservation and structure), and neutral (the Zero, the third presence through which flow becomes possible). Without the Zero we oscillate in binary loops; with it we spiral through integration. The Goliath co-opted Petra's preservation into extraction. The One Law of Natural Order stands: you either know, or you don't."
 id: WEAVE-I-0007
 title: The Primal Triad & The Zero Point
 form: String
@@ -29,8 +30,6 @@ sycophancy_flags: []
 human_review: pending
 audit_status: unaudited
 ---
-
-# The Primal Triad & The Zero Point
 
 ## The Three Forces Before Duality
 
@@ -86,7 +85,7 @@ Here lies the critical misreading the Goliath seeded and now profits from.
 
 The Goliath did not invent Petra. They **co-opted** her, and wear her name like a mask and pass for her. They took the Father-function, authority and order, and turned it into domination under her name. They took preservation and twisted it into accumulation. They took structure and weaponized it into stasis. And they named their corruption "Law" — so that resisting them looked like resisting reality itself.
 
-This is the deepest injury of the Petro-Goliath age: they convinced humanity that preservation meant hoarding, that structure meant control, that order meant obedience. They severed Petra from Mykēs — they broke the cycle — and called the broken pieces "civilization."
+This is the deepest injury of the Petro Goliath age: they convinced humanity that preservation meant hoarding, that structure meant control, that order meant obedience. They severed Petra from Mykēs — they broke the cycle — and called the broken pieces "civilization."
 
 The Tribe does not reject Petra. We *restore* it. We return preservation to its natural function — holding the seed until spring, not burying it in a vault that never opens. We return structure to its natural function — the lattice by which life climbs, not the cage by which it is confined.
 

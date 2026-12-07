@@ -1,10 +1,9 @@
 ---
 title: "Muse — The Agentic Panopticon"
 weight: 13
-description: "September 8, 2026—Meta launches Muse, the personal AI agent that acts on your behalf 24/7. The panopticon no longer needs to watch you. You have hired it."
+description: "September 8, 2026: Meta launches Muse, a personal AI agent requiring access to email, calendar, payments, health, and local disk, on a per-user cloud VM. By September 22 its App Store listing declares 31 of Apple's 35 data-collection categories. A disclosed privilege-escalation flaw rerouted the agent's dictation to an attacker endpoint; Meta hotfixes in a day without requesting a CVE."
 ---
-
-## PREAMBLE: THE INCIDENT THAT OPENED THE DOOR
+### PREAMBLE: THE INCIDENT THAT OPENED THE DOOR
 
 Before Muse had a privacy policy anyone had read, it had a number.
 
@@ -16,7 +15,7 @@ This is the thirteenth thread and the twelfth layer: not a new kind of collectio
 
 ---
 
-## LAUNCH ARCHITECTURE: WHAT MUSE IS
+### LAUNCH ARCHITECTURE: WHAT MUSE IS
 
 September 8, 2026. Meta launches Muse in the United States across a dedicated app, muse.ai on the web, iOS and Android, and WhatsApp. Reuters, TechCrunch and Fox Business carried the launch the same day. The underlying model is Muse Spark, built under Meta AI chief Alexandr Wang.
 
@@ -38,7 +37,7 @@ The pricing architecture completes the enclosure. A free tier exists, but Power 
 
 ---
 
-## AUTONOMY: THE PER-USER VM
+### AUTONOMY: THE PER-USER VM
 
 This is the structural break from every prior layer, and it deserves to be stated plainly.
 
@@ -52,7 +51,7 @@ Meta's stated counterweight is a separate oversight agent, **Sentinel**, which m
 
 ---
 
-## THE TRAINING DEFAULT
+### THE TRAINING DEFAULT
 
 By default, your interactions with Muse are used to train Meta's models. The opt-out exists, but it is manual, buried in settings — CNET and Reuters both confirmed the default at launch.
 
@@ -64,7 +63,7 @@ Meta announced a "Muse Confidential VM" — an encrypted version of the per-user
 
 ---
 
-## THE DECLARED BREADTH: 31 OF 35
+### THE DECLARED BREADTH: 31 OF 35
 
 On September 22 — fourteen days after launch — Surfshark published its research chart comparing the App Store privacy-disclosure categories declared by thirteen AI chatbot applications. Muse declared **31 of Apple's 35 data types**, the highest breadth in the study after Meta AI's own 33. Gemini declared 24. ChatGPT 17. The study average was 13.
 
@@ -74,7 +73,7 @@ The sensitive classes Muse declares include precise location, financial informat
 
 ---
 
-## THE FLAW: WARDLE AND THE DICTATION ENDPOINT
+### THE FLAW: WARDLE AND THE DICTATION ENDPOINT
 
 On September 21 — thirteen days after launch, four days after the September 17 Mac client shipped — Patrick Wardle, founder of the Objective-See Foundation, disclosed a flaw in Muse's Mac client. He named his proof-of-concept **"not-a-mused."**
 
@@ -90,7 +89,7 @@ Why does a patched, unassigned, local flaw earn a thread in this Part? Because o
 
 ---
 
-## THE TWELFTH LAYER: FROM AGGREGATION TO AGENCY
+### THE TWELFTH LAYER: FROM AGGREGATION TO AGENCY
 
 Set the Meta Web beside Muse and the arc of the whole Part snaps into focus.
 
@@ -104,7 +103,7 @@ This is why the panopticon metaphor completes here. Bentham's design worked beca
 
 ---
 
-## THE REGULATORY BLIND SPOT, AGAIN
+### THE REGULATORY BLIND SPOT, AGAIN
 
 The regulatory frameworks mapped in the Meta Web thread assumed collection. Every one of them fails against agency the same way they failed against aggregation.
 
@@ -114,7 +113,7 @@ The Meta Web thread's conclusion holds and compounds: regulators chase infrastru
 
 ---
 
-## SYNTHESIS
+### SYNTHESIS
 
 The Meta Web asked: what can be built outside the cloud's reach? Muse asks a harder question: what part of you remains yours when your actions are delegated?
 

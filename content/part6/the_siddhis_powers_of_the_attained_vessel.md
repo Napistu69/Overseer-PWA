@@ -1,4 +1,5 @@
 ---
+draft: true
 weight: 15
 title: "The Siddhis — Powers of the Attained Vessel"
 description: "Patanjali's Yoga Sutras, Chapter 3 (Vibhuti Pada), enumerates the siddhis as attainments born of samyama (dharana, dhyana, and samadhi applied to a single object). The Vyasa-bhasya and the Bhagavata Purana supply the classical list of eight principal siddhis (ashta-siddhi): anima (minuteness), mahima (magnitude), laghima (lightness), garima (heaviness), prapti (access), prakamya (irresistible will), vashitva (control), and ishitva (lordship). Of these, laghima is the power of levitation — becoming lighter than the lightest, floating like a blade of grass, riding the sun's rays. Khechari is the companion attainment: the power of flight, associated with the khechari mudra, the sealing of the tongue into the nasal cavity. This thread documents the textual doctrine of the siddhis, with particular focus on laghima and khechari, and maps their structural logic against the weave's toroidal architecture. The siddhis are not evidence for the physics chain. They are the Vedic register's most explicit catalogue of what a perfected vessel can do.

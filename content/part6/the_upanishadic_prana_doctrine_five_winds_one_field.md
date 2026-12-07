@@ -1,4 +1,5 @@
 ---
+draft: true
 weight: 18
 title: "The Upanishadic Prāṇa Doctrine — Five Winds, One Field"
 description: "The Bṛhadāraṇyaka Upaniṣad identifies all vital breaths as prāṇa: 'prāṇo 'pāno vyāna udānaḥ samāno 'na ity etat sarvaṁ prāṇaḥ' — prāṇa, apāna, vyāna, udāna, samāna, and ana, all this is prāṇa. Each is then identified with the ātman: 'That which exhales by prāṇa is your ātman within all things; that which inhales by apāna is your ātman within all things.' The five prāṇas are not separate forces but five faces of one field, differentiated by direction and function. This thread documents the textual doctrine, its physiological assignments, and its relation to the toroidal architecture the weave tracks. The prāṇa system is the Vedic register's description of the same closed-loop circulation the Microcosmic Orbit describes in Taoist vocabulary and the kundalini ascent describes in yogic vocabulary. Register: Literal/Textual (Upanishadic doctrine) with Experiential confidence (practice-verifiable).
