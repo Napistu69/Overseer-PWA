@@ -4,7 +4,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.join(__dirname, '../..');
-const imageName = 'ogpreview_tt-emblem_enlightenment_1200x630.jpg';
+const imageName = 'ogpreview_tt-emblem_enlightenment-v2_1200x630.jpg';
+const previousName = 'ogpreview_tt-emblem_enlightenment_1200x630.jpg';
 const quote = '“There is no greater high… than Enlightenment.”';
 
 function walk(dir, out) {
@@ -37,6 +38,8 @@ test('the link preview is a new 1200x630 card with the enlightenment line', () =
 
   const ignore = fs.readFileSync(path.join(root, '.gitignore'), 'utf8');
   assert.ok(ignore.includes('!static/images/' + imageName));
+  assert.equal(ignore.includes(previousName), false);
+  assert.equal(fs.existsSync(path.join(root, 'static/images', previousName)), false);
 
   const script = fs.readFileSync(path.join(root, 'scripts/generate_og_preview.py'), 'utf8');
   assert.ok(script.includes(quote));
@@ -50,6 +53,7 @@ test('the link preview is a new 1200x630 card with the enlightenment line', () =
   for (const layout of layouts) {
     const text = fs.readFileSync(layout, 'utf8');
     assert.equal(text.includes('ogpreview_tt-emblem_graded-ground_1200x630.jpg'), false, layout);
+    assert.equal(text.includes(previousName), false, layout);
     if (text.includes('og:image') || text.includes('twitter:image')) {
       assert.ok(text.includes(imageName), layout);
     }

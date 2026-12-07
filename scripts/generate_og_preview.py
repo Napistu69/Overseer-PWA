@@ -16,7 +16,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "static/images/ogpreview_tt-emblem_graded-ground_1200x630.jpg"
-OUTPUT = ROOT / "static/images/ogpreview_tt-emblem_enlightenment_1200x630.jpg"
+OUTPUT = ROOT / "static/images/ogpreview_tt-emblem_enlightenment-v2_1200x630.jpg"
 
 WIDTH = 1200
 HEIGHT = 630
@@ -56,6 +56,7 @@ def gradient_color(t):
 
 
 def emblem_box(image):
+    """The black square that holds the glyph, not the brown ground around it."""
     pixels = image.load()
     width, height = image.size
     min_x, min_y, max_x, max_y = width, height, 0, 0
@@ -68,13 +69,22 @@ def emblem_box(image):
                 min_y = min(min_y, y)
                 max_x = max(max_x, x)
                 max_y = max(max_y, y)
-    pad = 18
-    return (
-        max(0, min_x - pad),
-        max(0, min_y - pad),
-        min(width, max_x + pad + 1),
-        min(height, max_y + pad + 1),
-    )
+    left = max(0, min_x - 30)
+    top = max(0, min_y - 30)
+    right = min(width - 1, max_x + 30)
+    bottom = min(height - 1, max_y + 30)
+    box_l, box_t, box_r, box_b = right, bottom, left, top
+    for y in range(top, bottom + 1):
+        for x in range(left, right + 1):
+            r, g, b = pixels[x, y]
+            peak = max(r, g, b)
+            saturated = peak > 80 and peak - min(r, g, b) > 35
+            if saturated or r + g + b < 12:
+                box_l = min(box_l, x)
+                box_t = min(box_t, y)
+                box_r = max(box_r, x)
+                box_b = max(box_b, y)
+    return (box_l, box_t, box_r + 1, box_b + 1)
 
 
 def fit_font(text, path, max_width, start):
@@ -143,34 +153,39 @@ def main():
 
     canvas = graded_ground(source).convert("RGBA")
     crop = source.crop(emblem_box(source))
-    emblem_height = 300
+    # A little larger than the first card, still clear of the rounded
+    # 1.91:1 crop X and Discord put on the frame.
+    emblem_height = 348
+    glyph_gap = 20
+    edge = 44
     scale = emblem_height / crop.height
     emblem = crop.resize((int(crop.width * scale), emblem_height), Image.Resampling.LANCZOS)
-    emblem_x = (WIDTH - emblem.width) // 2
-    emblem_y = 18
-    canvas.paste(emblem, (emblem_x, emblem_y))
 
-    card_left = 78
-    card_right = WIDTH - 78
-    inner_width = card_right - card_left - 72
-    quote_font = fit_font(QUOTE, SERIF_ITALIC, inner_width, 42)
+    card_left = edge
+    card_right = WIDTH - edge
+    inner_width = card_right - card_left - 80
+    quote_font = fit_font(QUOTE, SERIF_ITALIC, inner_width, 50)
     quote_mask, _, _ = text_mask(QUOTE, quote_font)
-    latin_font = ImageFont.truetype(SANS, 28)
-    om_font = ImageFont.truetype(DEVANAGARI, 34)
+    latin_font = ImageFont.truetype(SANS, 33)
+    om_font = ImageFont.truetype(DEVANAGARI, 40)
     latin_mask, latin_left, latin_top = text_mask(ATTR_LATIN, latin_font)
     om_mask, om_left, om_top = text_mask(ATTR_OM, om_font)
 
-    pad_x = 36
-    pad_top = 22
-    gap = 10
-    pad_bottom = 18
+    pad_top = 26
+    gap = 12
+    pad_bottom = 22
     card_height = pad_top + quote_mask.size[1] + gap + max(latin_mask.size[1], om_mask.size[1]) + pad_bottom
-    card_top = emblem_y + emblem.height + 22
+    group_height = emblem.height + glyph_gap + card_height
+    # Equal space above the glyph and below the card.
+    emblem_y = (HEIGHT - group_height) // 2
+    if emblem_y < edge:
+        raise SystemExit(f"group is too tall for a {edge}px margin: top {emblem_y}")
+    emblem_x = (WIDTH - emblem.width) // 2
+    canvas.paste(emblem, (emblem_x, emblem_y))
+
+    card_top = emblem_y + emblem.height + glyph_gap
     card_bottom = card_top + card_height
-    if card_bottom > HEIGHT - 16:
-        card_top = HEIGHT - 16 - card_height
-        card_bottom = card_top + card_height
-    rounded_card(canvas, (card_left, card_top, card_right, card_bottom), 28, CARD)
+    rounded_card(canvas, (card_left, card_top, card_right, card_bottom), 32, CARD)
 
     quote_width = quote_mask.size[0]
     paint_gradient_text(canvas, QUOTE, quote_font, ((WIDTH - quote_width) // 2, card_top + pad_top))
@@ -199,7 +214,8 @@ def main():
 
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     canvas.convert("RGB").save(OUTPUT, "JPEG", quality=92, optimize=True)
-    print(f"wrote {OUTPUT.relative_to(ROOT)} {WIDTH}x{HEIGHT}")
+    bottom = HEIGHT - card_bottom
+    print(f"wrote {OUTPUT.relative_to(ROOT)} {WIDTH}x{HEIGHT} margins {emblem_y}/{bottom}")
 
 
 if __name__ == "__main__":
