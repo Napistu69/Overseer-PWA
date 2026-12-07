@@ -36,6 +36,30 @@ id = "deepseek"
 heading = "DeepSeek Harness"
 link_label = "Open harness"
 
+# scope is the published x.ai/bot description, copied as written.
+# A platform URL is omitted when that mirror is not in tektribe-public-bots yet.
+
+[[public_bots]]
+title = "Harmonizing Healer · Master of Health & Longevity"
+scope = "Bring a health, wellness, or longevity goal and get a sourced, safe home protocol drawn from herbs, fungi, the microbiome, Ayurveda, Unani, bodywork, and hot and cold therapies, checked against your private health profile and tagged by strength of evidence."
+grok = "https://x.ai/bot/sHyKFuEf2RAaMxsrmSnEL"
+hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/harmonizing-healer"
+deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/harmonizing-healer"
+
+[[public_bots]]
+title = "Stone Studier · Master of Mineral Identification"
+scope = "Identifies rocks, minerals, gems, fossils, and meteorites from your photos. It ranks the likely candidates, gives you safe home tests to tell them apart, and then confirms the ID with hardness, workability, care, and safety notes."
+grok = "https://x.ai/bot/DWVDExL15zHu0WRnZBz1K"
+hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/stone-studier"
+deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/stone-studier"
+
+[[public_bots]]
+title = "Celestial Cartographer · Master of the Night Sky"
+scope = "Tells you what's in the night sky over your location and exactly when and where to look: Moon, planets, conjunctions, eclipses, meteor showers, and bright stars, with cloud checks. It also identifies objects in your sky photos and sketches."
+grok = "https://x.ai/bot/zB-BLV30z6D1hUPRtxovw"
+hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/celestial-cartographer"
+deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/celestial-cartographer"
+
 [[public_bots]]
 title = "Akashic Advisor · Master of Ancestral Wisdom"
 scope = "Decodes ancient Eastern & Near Eastern texts"

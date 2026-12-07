@@ -1,0 +1,74 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const root = path.join(__dirname, '../..');
+const read = (rel) => fs.readFileSync(path.join(root, rel), 'utf8');
+
+const bots = [
+  {
+    title: 'Harmonizing Healer · Master of Health & Longevity',
+    scope: 'Bring a health, wellness, or longevity goal and get a sourced, safe home protocol drawn from herbs, fungi, the microbiome, Ayurveda, Unani, bodywork, and hot and cold therapies, checked against your private health profile and tagged by strength of evidence.',
+    grok: 'https://x.ai/bot/sHyKFuEf2RAaMxsrmSnEL',
+    hermes: 'profiles/harmonizing-healer',
+    deepseek: 'harness/harmonizing-healer',
+  },
+  {
+    title: 'Stone Studier · Master of Mineral Identification',
+    scope: 'Identifies rocks, minerals, gems, fossils, and meteorites from your photos. It ranks the likely candidates, gives you safe home tests to tell them apart, and then confirms the ID with hardness, workability, care, and safety notes.',
+    grok: 'https://x.ai/bot/DWVDExL15zHu0WRnZBz1K',
+    hermes: 'profiles/stone-studier',
+    deepseek: 'harness/stone-studier',
+  },
+  {
+    title: 'Celestial Cartographer · Master of the Night Sky',
+    scope: "Tells you what's in the night sky over your location and exactly when and where to look: Moon, planets, conjunctions, eclipses, meteor showers, and bright stars, with cloud checks. It also identifies objects in your sky photos and sketches.",
+    grok: 'https://x.ai/bot/zB-BLV30z6D1hUPRtxovw',
+    hermes: 'profiles/celestial-cartographer',
+    deepseek: 'harness/celestial-cartographer',
+  },
+];
+
+test('the companion collection adds the three published bots in newest-first order', () => {
+  const data = read('data/homepage.toml');
+  const titles = [
+    'Harmonizing Healer · Master of Health & Longevity',
+    'Stone Studier · Master of Mineral Identification',
+    'Celestial Cartographer · Master of the Night Sky',
+    'Akashic Advisor · Master of Ancestral Wisdom',
+    'Elemental Alchemist · Master of Clean Molecular Conversion',
+    'The De-Scryptor · Reverse Transcription Scribe',
+    'Mantra Master · Chakra, Sound & Breathwork Guide',
+    'Tablet Tutor · Akkadian & Sumerian',
+  ];
+  let at = -1;
+  for (const title of titles) {
+    const next = data.indexOf('title = "' + title + '"');
+    assert.ok(next > at, title);
+    at = next;
+  }
+  for (const bot of bots) {
+    assert.ok(data.includes(bot.scope), bot.title);
+    assert.ok(data.includes(bot.grok), bot.grok);
+    if (bot.hermes) assert.ok(data.includes(bot.hermes), bot.hermes);
+    if (bot.deepseek) assert.ok(data.includes(bot.deepseek), bot.deepseek);
+  }
+  assert.ok(data.includes('profiles/celestial-cartographer'));
+  assert.ok(data.includes('harness/celestial-cartographer'));
+  assert.equal(data.includes('TechTribe'), false);
+});
+
+test('the showcase heading is TekTribe Companion Collection and the page identity stays', () => {
+  const html = read('themes/Compendium/layouts/partials/published-bots.html');
+  const markdown = read('themes/Compendium/layouts/droid-companions/list.markdown.md');
+  assert.match(html, /id="companion-collection-heading">TekTribe Companion Collection</);
+  assert.match(markdown, /## TekTribe Companion Collection/);
+  assert.equal(html.includes('Published Public Bots'), false);
+  assert.equal(markdown.includes('Published Public Bots'), false);
+  assert.match(html, /if \$url/);
+  assert.match(markdown, /if \$url/);
+  assert.match(read('content/droid-companions/_index.md'), /title: "Droid Companions"/);
+  assert.match(read('data/nav.toml'), /label = "Droid Companions"/);
+  assert.match(read('data/village_bars.toml'), /Companions Crafted for the Whole Tribe — Published Public Bots, Free to Adopt/);
+});

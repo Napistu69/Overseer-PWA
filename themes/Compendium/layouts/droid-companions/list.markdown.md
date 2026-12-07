@@ -3,7 +3,7 @@
 
 {{ .Description }}
 
-## Published Public Bots
+## TekTribe Companion Collection
 
 Setup instructions: [tektribe-public-bots]({{ site.Data.homepage.bot_showcase.repo }}).
 {{- range site.Data.homepage.bot_platforms }}
@@ -11,6 +11,9 @@ Setup instructions: [tektribe-public-bots]({{ site.Data.homepage.bot_showcase.re
 
 ## {{ .heading }}
 {{- range site.Data.homepage.public_bots }}
-- [{{ .title }}]({{ index . $platform.id }}) — {{ .scope }}
+{{- $url := index . $platform.id }}
+{{- if $url }}
+- [{{ .title }}]({{ $url }}) — {{ .scope }}
+{{- end }}
 {{- end }}
 {{- end }}
