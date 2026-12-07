@@ -22,22 +22,43 @@ test('the five Village invitations share one class and no copied pill styles', (
 });
 
 test('teaser lines sit in the shared bar and the old links stay', () => {
-  const expected = [
-    ['bots-teaser-heading">Droid Companions', 'Bots to walk the path with you', 'href="/droid-companions/">Open Droid Companions'],
-    ['tools-teaser-heading">Free Open-Source Software &amp; Apps', 'Free tools, open source', 'href="/tribe-tools/">Open Tribe Tools'],
-    ['sharing-teaser-heading">Sharing is Caring', 'Shared Value wallet addresses', 'href="/sharing-is-caring/">Open Sharing is Caring'],
+  const bars = fs.readFileSync(
+    path.join(__dirname, '../../data/village_bars.toml'),
+    'utf8'
+  );
+  const shared = [
+    ['bots-teaser-heading">Droid Companions', 'partial "village-bar-line.html" "droid-companions"', 'Companions Crafted for the Whole Tribe — Published Public Bots, Free to Adopt', 'href="/droid-companions/">Open Droid Companions'],
+    ['tools-teaser-heading">Free Open-Source Software &amp; Apps', 'partial "village-bar-line.html" "tribe-tools"', 'Tek Forged Freely for the Tribe — MIT-Licensed, Open to All', 'href="/tribe-tools/">Open Tribe Tools'],
+    ['sharing-teaser-heading">Sharing is Caring', 'partial "village-bar-line.html" "sharing-is-caring"', "Value Shared Is Value Multiplied — The TekTribe's Communal Resource Pools", 'href="/sharing-is-caring/">Open Sharing is Caring'],
+  ];
+  for (const [heading, call, line, link] of shared) {
+    const at = layout.indexOf(heading);
+    assert.ok(at > 0, heading);
+    const slice = layout.slice(at, at + 900);
+    assert.ok(slice.includes(call), call);
+    assert.equal(layout.includes(line), false, line);
+    assert.ok(bars.includes(line), line);
+    assert.ok(slice.includes('tier-banner'), heading);
+    assert.ok(slice.includes(link), link);
+  }
+  const kept = [
     ['voices-heading">Tribemember Voices', 'class="tier-banner">Tribemember Voices', 'href="/voices/">Open Tribemember Voices'],
     ['<h2>Join the Awakening</h2>', 'Be part of the collective journey', 'href="/oracle/">Visit the Oracle'],
   ];
-  for (const [heading, bar, link] of expected) {
+  for (const [heading, bar, link] of kept) {
     const at = layout.indexOf(heading);
     assert.ok(at > 0, heading);
     const slice = layout.slice(at, at + 900);
     assert.ok(slice.includes(bar), bar);
-    assert.ok(slice.includes('tier-banner'), heading);
     assert.ok(slice.includes(link), link);
   }
+  assert.equal(layout.includes('Bots to walk the path with you'), false);
+  assert.equal(layout.includes('Free tools, open source'), false);
+  assert.equal(layout.includes('Shared Value wallet addresses'), false);
   assert.equal(layout.includes('Testimony from the tribe'), false);
   assert.match(layout, /partial "tier-banner.html"/);
+  const css = fs.readFileSync(path.join(__dirname, '../../static/css/tier-banner.css'), 'utf8');
+  assert.match(css, /\.village-call \.tier-banner \{[^}]*text-wrap: balance/);
+  assert.match(css, /\.village-call \.tier-banner \{[^}]*overflow-wrap: break-word/);
   assert.equal(/\b(?:donations?|donate|tips)\b/i.test(layout), false);
 });

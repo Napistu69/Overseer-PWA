@@ -19,12 +19,13 @@ test('the three Village pages share one header tile and a single page title', ()
   assert.match(css, /\.page-header-tile\s*\{[^}]*border-radius:\s*16px/);
   assert.match(css, /\.page-header-tile\s*\{[^}]*border-top:\s*4px solid var\(--primary\)/);
 
+  const bars = read('data/village_bars.toml');
   const pages = [
-    ['themes/Compendium/layouts/partials/tribe-tools.html', 'tribe-tools', 'tribe-tools-heading', 'Tek Forged Freely for the Tribe — MIT-Licensed, Open to All'],
-    ['themes/Compendium/layouts/partials/published-bots.html', 'templates', 'templates-heading', 'Companions Crafted for the Whole Tribe — Published Public Bots, Free to Adopt'],
-    ['themes/Compendium/layouts/partials/shared-value.html', 'shared-value', 'shared-value-heading', "Value Shared Is Value Multiplied — The TekTribe's Communal Resource Pools"],
+    ['themes/Compendium/layouts/partials/tribe-tools.html', 'tribe-tools', 'tribe-tools-heading', 'tribe-tools', 'Tek Forged Freely for the Tribe — MIT-Licensed, Open to All'],
+    ['themes/Compendium/layouts/partials/published-bots.html', 'templates', 'templates-heading', 'droid-companions', 'Companions Crafted for the Whole Tribe — Published Public Bots, Free to Adopt'],
+    ['themes/Compendium/layouts/partials/shared-value.html', 'shared-value', 'shared-value-heading', 'sharing-is-caring', "Value Shared Is Value Multiplied — The TekTribe's Communal Resource Pools"],
   ];
-  for (const [file, sectionId, headingId, subtitle] of pages) {
+  for (const [file, sectionId, headingId, barKey, subtitle] of pages) {
     const html = read(file);
     assert.match(html, new RegExp('id="' + sectionId + '"'));
     assert.match(html, new RegExp('aria-labelledby="' + headingId + '"'));
@@ -32,7 +33,9 @@ test('the three Village pages share one header tile and a single page title', ()
     assert.equal(html.includes('"subtitle"'), false, file);
     assert.equal(html.includes('<h1'), false);
     assert.equal(html.includes('<h2 id="' + headingId + '"'), false);
-    assert.ok(feature.includes(subtitle), subtitle);
+    assert.ok(bars.includes(subtitle), subtitle);
+    assert.equal(feature.includes(subtitle), false, subtitle);
+    assert.match(feature, new RegExp('partial "village-bar-line.html" "' + barKey + '"'));
     assert.match(feature, new RegExp('"id" "' + headingId + '"'));
   }
   assert.equal(/\b(?:donations?|donate|tips)\b/i.test(tile + read('themes/Compendium/layouts/partials/shared-value.html')), false);
