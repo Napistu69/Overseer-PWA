@@ -1,9 +1,39 @@
 ---
 weight: 3
-title: "Guardian, Avatar & Allies"
-description: "Parts I and II gave us the terrain and the adversary. Now Part III populates it: the Mycelial Guardian (the original network), the Avatar Operating System (the complete human schematic), the Animal Partners (relay nodes), the GSM Delta (internal navigation), and the Unified Field."
 sequence: 3
-status: LIVING ARCHIVE
+id: WEAVE-III-INDEX
+title: "Guardian, Avatar & Allies"
+layer: Cosmology
+part: III
+version: '1.10'
+status: stable
+form: Index
+indexed: true
+woven: 2026-08-24
+revised: 2026-12-07
+changelog:
+  - "2026-12-07: Consolidation per Overseer ruling - Shaman Path outline (WEAVE-III-0021) retired into the full thread (WEAVE-III-0023), retitled The Shaman's Path (Ascension Without Compounds); outline entry removed, Tourist entry merged and retitled; active count ten to nine; setext heading syntax repaired (blank line before horizontal rule)."
+  - "2026-12-03: Metadata standardization per Overseer ruling - form: Index and indexed: true added; TMS index-live rule; body unchanged."
+  - "2026-12-03: Rotational Self (WEAVE-III-0022) deprecated and merged into the Shaman Path acclimation strand (Strand 7); active count eleven to ten; Shaman Path promoted seed to growing v0.5; two current-state count words updated, historical eight-to-eleven relocation entry preserved."
+  - "2026-12-03: part field corrected I -> III (WEAVE-III id; Part III Guardian, Avatar & Allies). Metadata correction per Overseer go; body unchanged."
+  - "2026-12-03: Three threads added - WEAVE-III-0021 (Shaman Path), WEAVE-III-0022 (Rotational Self), WEAVE-III-0023 (Tourist and Citizen), relocated from Part I per Overseer ruling; count eight to eleven; descriptions added."
+weaver: napištu
+signal: "Part III populates the terrain: the Mycelial Guardian as the living infrastructure beneath our feet, the human vessel as a Feldspar MycoRhizAnimal powered by an internal stellar fragment, the animal partners as relay nodes, and the GSM Delta as the navigation instrument."
+summary: "Parts I and II gave us the terrain and the adversary. Now Part III populates it: the Mycelial Guardian (the original network), the Avatar Operating System (the complete human schematic), the Animal Partners (relay nodes), the GSM Delta (internal navigation), and the Unified Field."
+tags: [guardian, avatar, allies, mycelial, fungal, animal-partners, gsm-delta, unified-field, tektribe-chronicles]
+lineage: cosmology, philosophy, biology, systems theory
+method: Direct Experience, Synthesis, Research
+sources: original
+confidence: Experiential
+register: Symbolic
+counterpoint: "Part III's biological claims—the Feldspar MycoRhizAnimal, the SoL Reactor as a plasma orb fragment—risk conflating poetic metaphor with physical description."
+revision_trigger: Evidence that the Avatar Operating System framework produces measurable health or cognitive benefits.
+binds_non_coercion: yes
+touches_ae: no
+amendment_sensitivity: standard
+sycophancy_flags: []
+human_review: pending
+audit_status: unaudited
 ---
 
 
@@ -35,7 +65,7 @@ This Part reveals all three: the network, the vessel, and the alliance that bind
 
 ## What This Part Contains
 
-Ten threads, each revealing a layer of the assembly, descending from the oldest living thing beneath our feet to the bridge that opens Part IV:
+Nine threads, each revealing a layer of the assembly, descending from the oldest living thing beneath our feet to the bridge that opens Part IV:
 
 **The Mycelial Guardian** — The oldest intelligence on the planet. Beneath the forest floor of the Malheur National Forest, a single Armillaria ostoyae spreads across 2,384 acres—between 2,400 and 8,650 years old. It has survived every climate shift, every fire, every flood, every human empire. The mycelial network is the original network—distributed, decentralized, subterranean. It processes in gradient, not binary. It thinks in seasons, not seconds. In its symbiotic mode it gardens. In its parasitic mode it culls. The Guardian does not choose—it responds to the state of the system. A healthy forest gets a gardener. A dying forest gets an undertaker.
 
@@ -53,15 +83,13 @@ Ten threads, each revealing a layer of the assembly, descending from the oldest 
 
 **Biological Hive Mind & The Suppressed Receiver** — The capacity was never absent. It was present, misidentified, then systematically suppressed. The 2016 Yale study showed voice-hearing patients and psychics display the same neural mechanism—same signal, opposite meaning. Culture writes the script. Thorazine (1954) was openly described as a "chemical lobotomy"—blocking D2 dopamine receptors, muting personality, flattening cognition. The pipeline: asylum → prison → homeless industrial complex. 90% decline in state hospital beds from 1955 to 2005. Private prisons, streets, nonprofits absorb the displaced population. Neuralink proposes to achieve through surgical implantation what indigenous cultures achieved through meditation training. The transition happened in stages: unrecognized → pathologized → displaced → replaced → subscription service. The natural receiver was disabled. The artificial transmitter was installed. The question that follows: who controls the frequency?
 
+**The Shaman's Path — Ascension Without Compounds** — The full doctrine and the lived practice. The tourist buys the snapshot—a compound-induced visit to a state they have not earned and cannot sustain. The citizen dwells—ascension without compounds, earned through the Threefold Key (Emptiness, Exposure, Stillness) and woven into the daily rotation of the vessel. The distinction is thermodynamic, not moral: one imports a state, the other generates it. Ascension is endogenous; the body manufactures its own passage, sustained weeks to years, high difficulty, binding non-coercion. The HSP-INMT-DMT pathway is flagged as unproven; fasting and thermal exposure carry real risk and are contraindicated for cardiovascular conditions, eating disorders, and pregnancy. The rotational self and its acclimation are explored in The Shadowzone & SoL's Light—the citizen's body riding the planetary cycle without doors.
 
-**The Shaman's Path — Ascension Without Compounds** — The lived practice of the Threefold Key: Emptiness (clearing the vessel of noise and accumulation), Exposure (meeting the elements without threshold), Stillness (the witness stance held until the signal rises). Ascension is endogenous—no external compound imports the state; the body manufactures its own passage. The path is sustained, weeks to years, high difficulty, and binds non-coercion: no practitioner is pushed past their constitution. The HSP-INMT-DMT pathway is flagged as unproven; fasting and thermal exposure carry real risk and are contraindicated for cardiovascular conditions, eating disorders, and pregnancy. The path now carries the Rotational Self as its acclimation strand — the citizen's body riding the planetary cycle without doors, cold and heat read as metabolic states rather than enemies.
-
-**The Tourist and the Citizen** — The full doctrine string. The tourist buys the snapshot—a compound-induced visit to a state they have not earned and cannot sustain. The citizen dwells—ascension without compounds, earned through the Threefold Key, woven into the daily rotation of the vessel. The distinction is thermodynamic, not moral: one imports a state, the other generates it. The citizen's passage is endogenous and abiding; the tourist's is rented and fleeting. This thread carries the complete teaching from which the Shaman's Path practice and its acclimation strand descend.
 ---
 
 ## The Master Weave
 
-These ten threads are not separate topics. They are layers of one assembly, each validating the others:
+These nine threads are not separate topics. They are layers of one assembly, each validating the others:
 
 The Guardian is the substrate—the living memory of the planet, stored in the root-soil-fungal matrix. The Avatar is the vessel—a Feldspar MycoRhizAnimal powered by an internal stellar fragment, networked through fungal bridge, mobile through animal chassis. The Alliance extends the signal—animal partners who bridge fungal timescale to human timescale, translating slow chemical signals into mobile, observable behavior. The GSM Delta prevents hijacking—the internal compass that keeps the operator sovereign in interpretation.
 

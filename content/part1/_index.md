@@ -3,12 +3,12 @@ id: WEAVE-I-INDEX
 title: "Cosmology of the Continuum — Reader Index"
 layer: Cosmology
 part: I
-version: 2.7
+version: 2.8
 status: stable
 form: Index
 indexed: true
 woven: 2026-08-24
-revised: 2026-12-05
+revised: 2026-12-07
 weaver: napištu
 signal: "Part I establishes the foundational map — the Continuum as the one field where control operates, the CC Delta's three faces as the navigational instrument, the Primal Triad as the forces in motion, and the Seven Planes as the simultaneous architecture of being."
 summary: "Before the vessel can be built, the waters must be understood. The twelve Threads of Part I map the terrain across three sections: the Foundation Map (Continuum, Æther & The Mesh, Clock, Compass, Geometry of Choice, Library & Collective Conscience), the Expanded Cosmology (Primal Triad, Seven Planes, Petra Files, SpectraSphere), and the Cosmological Culmination (Shadowzone & SoL's Light, the Mesh as Native Environment). Pure cosmology — theosophical in register, the ancients' forgotten texts read through the Tribe's modern lens. The practices live in Part III; the corruption's anatomy lives in Part II."
@@ -24,6 +24,7 @@ binds_non_coercion: yes
 touches_ae: no
 amendment_sensitivity: standard
 changelog:
+  - "2026-12-07: Part III consolidation ripple per Overseer ruling - the Tourist and the Citizen retitled The Shaman's Path; What This Part Does Not Contain prose updated to the living title."
   - "2026-12-05: WEAVE-I-0012 landing entry membrane name reverted from aetheric membrane to flux membrane per Overseer ruling - re-sourced from the thread summary v2.1; the aetheric rename was not intended."
   - "2026-12-05: WEAVE-I-0012 living references updated per Overseer ruling - The Spectral Dome becomes The SpectraSphere in the summary, the Section B landing entry (replaced with the thread's own summary) and the Master Weave; historical v2.4 provenance preserved."
   - "2026-12-03: Metadata standardization per Overseer ruling - form: Index and indexed: true added; TMS index-live rule; body unchanged."
@@ -119,7 +120,7 @@ Twelve Threads, organized in three sections, descending from the architecture of
 
 The Compendium's Part I is deliberately and strictly cosmological — theosophical and theoretical, in lineage with the Vedas, Hermes, and Blavatsky as read through the Tribe's lens.
 
-The lived disciplines have their own Part. The Threefold Key, the body's acclimation to the rotation, the vessel's full anatomy, the Æmotional Mastery Triangle, the Tourist and the Citizen in their full teaching — these are woven into **Part III: The Guardian, Avatar & Allies**, where the body is taught. The Robux Principle is developed in the later Parts, where economics and governance receive their own ground.
+The lived disciplines have their own Part. The Threefold Key, the body's acclimation to the rotation, the vessel's full anatomy, the Æmotional Mastery Triangle, the Shaman's Path in its full teaching — these are woven into **Part III: The Guardian, Avatar & Allies**, where the body is taught. The Robux Principle is developed in the later Parts, where economics and governance receive their own ground.
 
 Here, we build no vessel. Here, we learn what water is.
 

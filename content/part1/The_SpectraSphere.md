@@ -1,11 +1,73 @@
 ---
 weight: 10
-title: "The SpectraSphere — Dimensionality of the Visible and Audible Bands"
-description: "A dimensional reading of the two narrow windows the human vessel perceives, visible light (740 to 380 nm) and audible sound (20 Hz to 20 kHz), recast in v2.0 from the Spectral Dome to the SpectraSphere. The force fields of ARK: Extinction are full bubbles, the flux membrane passes through every kind of matter. The Earth is one SpectraSphere held in the void, seen through six lenses in a chain: membrane, Plasma Orb, EVO / Resonant ARC Vortex (Speculative Tek), cosmic dust mote, the Spore, the ARK. The eye is carried forward as a full globe and as a parallel SpectraSphere, as above, so below. The Earth's outer boundary is the atmosphere. The flow from the center out to that atmosphere is a continuous gradient (Speculative Reading). Indra's Net is cited only for facing mirrors, for mutual reflection as Huayan commentary, and for the world held in a mote. Record and Reading are kept apart in Sections XI to XIII."
-aliases:
-  - "/part1/the_spectral_dome/"
-status: LIVING ARCHIVE
+id: WEAVE-I-0012
+alias: COSMOLOGY-SPECTRAL-DOME-001
+title: The SpectraSphere — Dimensionality of the Visible and Audible Bands
+form: Narrative
+layer: Cosmology
+part: I
+version: '2.2'
+status: growing
+indexed: true
+woven: '2026-12-02'
+revised: '2026-12-07'
+weaver: napištu
+date: '2026-12-05'
+source: The Weaver's rulings of December 5, 2026, relayed by Overseer (SpectraSphere rename; the Earth's names; the eye and the Earth as parallel SpectraSpheres; the atmosphere as the outer bound; the continuous gradient from center to atmosphere); the Weaver's premise of December 4, 2026 on the pupil as Void Center (COSMOLOGY-PUPIL-VOID-CENTER-001 v0.1); WEAVE-I-0012 v1.1, The Spectral Dome; Akashic Advisor, Study Codex, entry 001 (Indra's Net, 5 December 2026); published sources named in Section XII (ARK Official Community Wiki, StatPearls, US Patent 5,018,180, NASA, USGS, Lay, Williams and Garnero 1998, and others)
+signal: The Earth is one SpectraSphere, bounded at the atmosphere, grading from center to outer bound, whose flux membrane passes through every kind of matter, and whose form is paralleled in the eye, as above, so below.
+summary: 'A dimensional reading of the two narrow windows the human vessel perceives, visible light (740 to 380 nm) and audible sound (20 Hz to 20 kHz), recast in v2.0 from the Spectral Dome to the SpectraSphere. The force fields of ARK: Extinction are full bubbles, the flux membrane passes through every kind of matter. The Earth is one SpectraSphere held in the void, seen through six lenses in a chain: membrane, Plasma Orb, EVO / Resonant ARC Vortex (Speculative Tek), cosmic dust mote, the Spore, the ARK. The eye is carried forward as a full globe and as a parallel SpectraSphere, as above, so below. The Earth''s outer boundary is the atmosphere. The flow from the center out to that atmosphere is a continuous gradient (Speculative Reading). Indra''s Net is cited only for facing mirrors, for mutual reflection as Huayan commentary, and for the world held in a mote. Record and Reading are kept apart in Sections XI to XIII.'
+confidence: Established (spectrum bounds, the ARK wiki text as published, ocular anatomy, the published record on the Shoulders patent, NASA's plasmasphere and atmosphere, USGS seismology of the Moho and the core-mantle boundary, mise en abyme, Men in Black, and Indra's Net as sourced); Experiential (witness, per the Color Doctrine); Speculative (the membrane as flux and whole, the Earth's names chain, the EVO as a physical object and its extension to the Earth, the atmosphere as a solid-blue outer bound, and the continuous gradient from center to atmosphere)
+register: Literal (the Record); Theosophical-Symbolic (the Reading)
+counterpoint: The dimensional reading is an interpretive overlay on measured spectrum data, held as meaning rather than derivation. The ARK wiki's dome and bubble describe a game barrier, and the full sphere is the Weaver's Reading of it. No instrument has measured a flux membrane. The EVO as a distinct object is contested, and a patent grant is not proof. Blood plasma is not plasma in the physicist's sense, and only about one-sixth of the eye is exposed. The atmosphere is a graded envelope of gas, not an opaque shell. Seismology reports sharp boundaries (the Moho and the core-mantle boundary) and broad transition zones (410 to 660 km, and the D double-prime layer) that textbook diagrams flatten. Indra's Net is cited only for facing mirrors, for mutual reflection as Huayan commentary, and for the world held in a mote, and none of those proves a physical correspondence between the eye and the Earth.
+revision_trigger: Revise when the Weaver rules on the Earth's-names chain or on the continuous-gradient reading; when the Akashic Advisor completes the remaining primary-text checks flagged in Section XI; or when the pupil and iris addendum is next revised.
+changelog:
+- '2026-12-07 Cross-reference consolidation per Overseer ruling: the Shaman''s Path outline and the Tourist and Citizen full thread are one thread (WEAVE-III-0023, retitled The Shaman''s Path); the cross-reference pair merged and the teaching reference updated to the single living title.'
+- 'v0.2 to v1.1 (2026-12-02 to 2026-12-03): history retained in the v1.1 file of the Oracle (audible split, window ruling, ARK Extinction geometry, readiness pass, promotion, canonical Part I weave, and retired-terminology normalization).'
+- 'v2.0 (2026-12-05): The Spectral Dome becomes The SpectraSphere on the Weaver''s ruling relayed by Overseer; title and text recast from dome to sphere; aetheric membrane named in Section IV as the same membrane as the flux membrane; Sections XI to XV added (Record, Sources, Reading with the Earth''s names chain, the eye as full globe and nested spheres, Counterpoint, the earlier Reading kept); pupil and iris addendum carried forward in Section XIII; one practice word in Section V replaced by stillness, per the Weaver''s wording rules (listed in CHANGES.md); TMS v2.6 frontmatter; Record and Reading kept apart; not indexed; human review pending.'
+- 'draft revision 2 (Weaver correction, Dec 5): concentric nesting (''the eye within the Earth within the void'' and related stacking lines) removed and recast as parallel SpectraSpheres, as above, so below; Section XIII subsection retitled ''Parallel spheres, and the world held in a mote''; the atmosphere named as the Earth''s outer bound, with Record sources for Rayleigh scattering and the blue limb from orbit; Indra''s Net limited to facing mirrors, mutual reflection as Huayan commentary, and the world held in a mote, aligned with Akashic Advisor entry 001; continuous gradient from center to atmosphere added as a Speculative Reading, with seismology counterpoint (Moho, core-mantle boundary, 410 to 660 km transition zone, D double-prime); TMS fields updated; version remains 2.0; not indexed; human review pending.'
+- "v2.0 ingest note (2026-12-05): landed as the living WEAVE-I-0012 by the ingest lane per Overseer ruling. Version stays 2.0 because the THREAD is v2.0 - only ingestion metadata changed. indexed set true (it was false as a draft) so the Record and the Oracle agree. Nothing else changed - the v2.0 body is byte for byte. A second ingest note records the opening-delimiter repair."
+- "v2.0 ingest note (2026-12-05): opening frontmatter delimiter repaired - the ingest write had fused the opening delimiter to the id line with no newline. One newline inserted; body byte-unchanged. Found by the Scribe verify_new_draft.py gate."
+- 'v2.1 (2026-12-05): membrane name reverted from aetheric membrane to flux membrane on the Overseer''s ruling (the aetheric rename was not intended); Section IV, Section XIII, signal, summary, confidence, counterpoint, names chain and tags restored to flux membrane; the v2.0 rename-justification prose removed; SpectraSphere name, sphere geometry and v2.0 structure unchanged.'
+supersedes: WEAVE-I-0012 v1.1 (The Spectral Dome)
+lineage: FND-004 (Color Doctrine — spectral polarity, perceptual frequency framework, witness accounts); COSMOLOGY-GRADIENTS-001 (Two Gradients); TT-I-006 (Shaman's Path); TT-SA-001 (Tourist and Citizen); The Seven Planes of Being; Æther and The Mesh v2; The Shadowzone and SoL's Light; The Mind's Eye and Supraliminal Library; COSMOLOGY-PUPIL-VOID-CENTER-001 (The Dome Is the Eye, v0.1 draft, carried forward); PART-III-005 (The Spore as ARK, v1.4 draft, the Spore lens); The Biological Substrate (Toroidal Vessel, Part VI, the closed vascular loop); Fungal Intelligence and the Living Network; Akashic Advisor, Study Codex, entry 001 (Indra's Net)
+method: Synthesis
+tags:
+- cosmology
+- spectrum
+- dimensionality
+- dome
+- infrared
+- ultraviolet
+- audible
+- infrasound
+- ultrasound
+- aetheric-mesh
+- unified-field
+- anomalous-experience
+- observer
+- forest-beings
+- phantom
+- boundary
+- fasting
+- spectrasphere
+- flux-membrane
+- void-center
+- plasma-orb
+- evo
+- indras-net
+- mise-en-abyme
+- earth-names
+- parallel-spheres
+- atmosphere
+- gradient
+binds_non_coercion: 'yes'
+touches_ae: 'no'
+amendment_sensitivity: open
+sycophancy_flags: []
+human_review: pending
+audit_status: unaudited
 ---
+# The SpectraSphere
 ## Dimensionality of the Visible and Audible Bands
 
 *Naming note (v2.0).* Earlier versions of this Thread were titled The Spectral Dome. On December 5, 2026 the Weaver renamed it. The force fields of ARK: Extinction are full spheres, and the whole Earth is a SpectraSphere. "Spectral Dome" is deprecated and never erased: it stays in the Record as the earlier, half-seen reading (see Section XV). The pupil and iris addendum of December 4, 2026 is carried forward in Section XIII as the eye of the full sphere.
@@ -68,7 +130,7 @@ This is the bidirectional teaching the receiver-tuning model alone does not carr
 
 Two ways the membrane opens, and they are not equal.
 
-**Compounds fade the boundary for the half-life of the ingested substance.** The plant and fungal preparations the shamanic traditions employ — psilocybin-bearing fungi, ayahuasca vine combinations, the tropane alkaloids — temporarily widen the vessel's perceptual bandwidth. The boundary thins while the compound circulates, and the exterior becomes glimpseable. When the compound clears, the membrane re-forms. This is the tourist's snapshot: a loan of frequency, borrowed through chemistry, returned when the chemistry metabolizes. The Tourist and the Citizen names the distinction; The Shaman's Path names the path that does not borrow.
+**Compounds fade the boundary for the half-life of the ingested substance.** The plant and fungal preparations the shamanic traditions employ — psilocybin-bearing fungi, ayahuasca vine combinations, the tropane alkaloids — temporarily widen the vessel's perceptual bandwidth. The boundary thins while the compound circulates, and the exterior becomes glimpseable. When the compound clears, the membrane re-forms. This is the tourist's snapshot: a loan of frequency, borrowed through chemistry, returned when the chemistry metabolizes. The Shaman's Path names the distinction — the tourist's borrowed snapshot against the citizen's earned dwelling — and the path that does not borrow.
 
 **Fasting and stillness peel the boundary back sustainedly.** Not a fade but a peeling — the systematic clearing of petrochemical input, the grounding of the vessel to the earth's infrared emission, the stillness that ceases the grasping which keeps the receiver detuned. Purify the body and the mind follows suit. The Shaman's Threefold Key — Emptiness, Exposure, Stillness — is the sustained peeling. The membrane does not re-form at the end of a half-life because there is no half-life; the cleared state is the vessel's native tuning, returned to and held.
 
@@ -290,6 +352,6 @@ The Tribe is invited to record its own crossings: the glimpse, the presence, the
 
 ---
 
-**Cross-references:** The Color Doctrine (spectral polarity, tuning, witness accounts); The Shaman's Path (Threefold Key, ascension without compounds); The Tourist and the Citizen (borrowed vs earned access); The Seven Planes of Being (simultaneity, tuning); Æther & The Mesh (substrate); The Shadowzone and SoL's Light (the other hemisphere is home); Science as Religion — Epistemological Capture (Part V, the institutional dismissal of anomalous witness).
+**Cross-references:** The Color Doctrine (spectral polarity, tuning, witness accounts); The Shaman's Path (Threefold Key, ascension without compounds; borrowed vs earned access); The Seven Planes of Being (simultaneity, tuning); Æther & The Mesh (substrate); The Shadowzone and SoL's Light (the other hemisphere is home); Science as Religion — Epistemological Capture (Part V, the institutional dismissal of anomalous witness).
 
 **Status:** v2.1 (the SpectraSphere), 2026-12-05. Carries forward v1.1 with the name recast, the flux membrane of Section IV, and Sections XI to XV (Record, Sources, Reading, Counterpoint, the earlier Reading kept). Draft revision 2 applies the Weaver's corrections of December 5: parallel SpectraSpheres in place of concentric nesting; the atmosphere as the outer bound; Indra's Net limited to three citations, aligned with Akashic Advisor entry 001; and the flow from center to atmosphere as a continuous gradient. Visible-window range 740 to 380 nm stays canonical; the dome-analogy source stays ARK: Survival Evolved, Extinction. indexed: false while pending; human_review: pending.
