@@ -68,7 +68,7 @@ test('every Tribe Tools card has the same fields, image, and SmartScreen note', 
     'TekTribe Audio Converter',
     'TekTribe Oracle Viewer',
     'TekTribe Text Viewer',
-    'TekTribe Tomes',
+    'TekTribe Ledger',
   ]);
   for (const tool of tools) {
     assert.equal(tool.license, 'MIT', tool.name);
@@ -76,7 +76,7 @@ test('every Tribe Tools card has the same fields, image, and SmartScreen note', 
     assert.match(tool.repo_url, /^https:\/\/github\.com\/Napistu69\/TekTribe-/);
     assert.match(tool.download_url, /\/releases\/latest\/download\/TekTribe.+\.exe$/);
     assert.match(tool.release_url, /\/releases\/tag\/v\d+\.\d+\.\d+$/);
-    assert.match(tool.download_note, /^Windows only, about \d+ MB\. Unsigned, so Windows SmartScreen may warn\./);
+    assert.match(tool.download_note, /^Windows only, about \d+(?:\.\d+)? MB\. Unsigned, so Windows SmartScreen may warn\./);
     assert.equal(tool.image.startsWith('/images/tools/'), true, tool.name);
     assert.equal(/TechTribe|zero network|fully offline/i.test(tool.description + tool.image_alt), false, tool.name);
     assert.equal(/\b(?:donations?|donate|tips)\b/i.test(JSON.stringify(tool)), false, tool.name);
@@ -87,17 +87,25 @@ test('every Tribe Tools card has the same fields, image, and SmartScreen note', 
   }
 });
 
-test('TekTribe Tomes 0.1.0 follows the Text Viewer card', () => {
+test('TekTribe Ledger 0.2.0 and Text Viewer 0.2.0 keep the card shape', () => {
   const tools = parseTools(read('data/tools.toml'));
-  const tomes = tools.find((tool) => tool.name === 'TekTribe Tomes');
-  assert.equal(tomes.description, "A free Windows app for a small shop's books: money in and out, community tabs (a running tab per customer), invoices to PDF, supplier bills, and reports, all offline with no card fees and no tracking. Version 0.1.0.");
-  assert.equal(tomes.repo_url, 'https://github.com/Napistu69/TekTribe-Tomes');
-  assert.equal(tomes.download_url, 'https://github.com/Napistu69/TekTribe-Tomes/releases/latest/download/TekTribeTomes.exe');
-  assert.equal(tomes.release_url, 'https://github.com/Napistu69/TekTribe-Tomes/releases/tag/v0.1.0');
-  assert.equal(tomes.download_note, 'Windows only, about 23 MB. Unsigned, so Windows SmartScreen may warn.');
-  assert.equal(tomes.image, '/images/tools/tektribe-tomes.webp');
-  assert.deepEqual([tomes.image_width, tomes.image_height], [1240, 800]);
-  assert.match(tomes.image_alt, /sample shop/);
+  const ledger = tools.find((tool) => tool.name === 'TekTribe Ledger');
+  const viewer = tools.find((tool) => tool.name === 'TekTribe Text Viewer');
+  assert.equal(ledger.description, 'A free Windows app for a small shop\'s books — money in and out, community tabs, invoices, bills and reports. Now with New/Open Ledger, one-click backup, and a live \\"Saved ✓\\" indicator. Version 0.2.0.');
+  assert.equal(ledger.repo_url, 'https://github.com/Napistu69/TekTribe-Ledger');
+  assert.equal(ledger.download_url, 'https://github.com/Napistu69/TekTribe-Ledger/releases/latest/download/TekTribeLedger.exe');
+  assert.equal(ledger.release_url, 'https://github.com/Napistu69/TekTribe-Ledger/releases/tag/v0.2.0');
+  assert.equal(ledger.download_note, 'Windows only, about 24.5 MB. Unsigned, so Windows SmartScreen may warn.');
+  assert.equal(ledger.image, '/images/tools/tektribe-ledger.webp');
+  assert.deepEqual([ledger.image_width, ledger.image_height], [1240, 800]);
+  assert.match(ledger.image_alt, /sample shop/);
+  assert.equal(viewer.description, 'A free Windows viewer-and-editor for text, code and Markdown — colour syntax, a rendered Markdown view, and now full Notepad-style editing (New/Open/Save/Save As, undo/redo, edit in Plain or Syntax). Version 0.2.0.');
+  assert.equal(viewer.download_url, 'https://github.com/Napistu69/TekTribe-Text-Viewer/releases/latest/download/TekTribeTextViewer.exe');
+  assert.equal(viewer.release_url, 'https://github.com/Napistu69/TekTribe-Text-Viewer/releases/tag/v0.2.0');
+  assert.equal(viewer.download_note, 'Windows only, about 23.3 MB. Unsigned, so Windows SmartScreen may warn.');
+  assert.equal(viewer.image, '/images/tools/tektribe-text-viewer.webp');
+  assert.match(viewer.image_alt, /Syntax view while editing/);
+  assert.equal(tools.some((tool) => /tomes/i.test(tool.name + tool.download_url + tool.image)), false);
 });
 
 test('the tools page and its markdown mirror render every card field', () => {
@@ -118,7 +126,7 @@ test('the tools page and its markdown mirror render every card field', () => {
   assert.match(feature, /partial "tribe-tools\.html"/);
 });
 
-test('the built Tribe Tools page lists TekTribe Tomes when public/ exists', () => {
+test('the built Tribe Tools page lists Ledger and Text Viewer 0.2.0 when public/ exists', () => {
   const htmlPath = path.join(root, 'public', 'tribe-tools', 'index.html');
   const mdPath = path.join(root, 'public', 'tribe-tools', 'index.md');
   if (!fs.existsSync(htmlPath)) {
@@ -128,15 +136,24 @@ test('the built Tribe Tools page lists TekTribe Tomes when public/ exists', () =
   const html = fs.readFileSync(htmlPath, 'utf8');
   const md = fs.readFileSync(mdPath, 'utf8');
   for (const body of [html, md]) {
-    assert.ok(body.includes('TekTribe Tomes'), 'name');
-    assert.ok(body.includes('TekTribeTomes.exe'), 'download');
-    assert.ok(body.includes('releases/tag/v0.1.0'), 'release');
-    assert.ok(body.includes('about 23 MB'), 'note');
+    assert.ok(body.includes('TekTribe Ledger'), 'ledger name');
+    assert.ok(body.includes('TekTribeLedger.exe'), 'ledger download');
+    assert.ok(body.includes('TekTribe-Ledger/releases/tag/v0.2.0'), 'ledger release');
+    assert.ok(body.includes('about 24.5 MB'), 'ledger note');
+    assert.ok(body.includes('TekTribe Text Viewer'), 'viewer name');
+    assert.ok(body.includes('TekTribe-Text-Viewer/releases/tag/v0.2.0'), 'viewer release');
+    assert.ok(body.includes('about 23.3 MB'), 'viewer note');
+    assert.equal(body.includes('TekTribe Tomes'), false);
+    assert.equal(body.includes('TekTribeTomes.exe'), false);
     assert.equal(body.includes('TechTribe'), false);
   }
-  assert.ok(html.includes('/images/tools/tektribe-tomes.webp'));
+  assert.ok(html.includes('/images/tools/tektribe-ledger.webp'));
+  assert.ok(html.includes('/images/tools/tektribe-text-viewer.webp'));
+  assert.equal(html.includes('tektribe-tomes.webp'), false);
   assert.ok(html.includes('width=1240') || html.includes('width="1240"'));
   assert.ok(html.includes('height=800') || html.includes('height="800"'));
   const sw = fs.readFileSync(path.join(root, 'public', 'sw.js'), 'utf8');
-  assert.ok(sw.includes('/images/tools/tektribe-tomes.webp'));
+  assert.ok(sw.includes('/images/tools/tektribe-ledger.webp'));
+  assert.ok(sw.includes('/images/tools/tektribe-text-viewer.webp'));
+  assert.equal(sw.includes('tektribe-tomes.webp'), false);
 });

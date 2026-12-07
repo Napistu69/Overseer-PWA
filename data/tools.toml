@@ -34,28 +34,28 @@ image_height = 800
 
 [[tools]]
 name = "TekTribe Text Viewer"
-description = "A free Windows app that opens text files read-only, with tabs and Plain, Syntax and Rendered (formatted Markdown) views. Version 0.1.0."
+description = "A free Windows viewer-and-editor for text, code and Markdown — colour syntax, a rendered Markdown view, and now full Notepad-style editing (New/Open/Save/Save As, undo/redo, edit in Plain or Syntax). Version 0.2.0."
 license = "MIT"
 platform = "Windows"
 repo_url = "https://github.com/Napistu69/TekTribe-Text-Viewer"
 download_url = "https://github.com/Napistu69/TekTribe-Text-Viewer/releases/latest/download/TekTribeTextViewer.exe"
-release_url = "https://github.com/Napistu69/TekTribe-Text-Viewer/releases/tag/v0.1.0"
-download_note = "Windows only, about 22 MB. Unsigned, so Windows SmartScreen may warn."
+release_url = "https://github.com/Napistu69/TekTribe-Text-Viewer/releases/tag/v0.2.0"
+download_note = "Windows only, about 23.3 MB. Unsigned, so Windows SmartScreen may warn."
 image = "/images/tools/tektribe-text-viewer.webp"
-image_alt = "TekTribe Text Viewer window in Rendered view. Three sample tabs: readme.md, notes.md, and garden.py. The readme is a sample Garden Planner, with headings, a numbered list, a table of beds, a code block, and checkboxes. The bar shows Plain, Syntax, and Rendered, with Rendered selected, plus Open, Recent, Settings, and About."
+image_alt = "TekTribe Text Viewer window in Syntax view while editing a sample file. Two tabs, notes.md marked unsaved and garden.py. The notes are a Seed Notes list with a heading, a to-do, a quote, and a short Python block. The bar shows File, Edit, Save, Recent, Plain, Syntax, and Rendered, with Syntax selected. The status line says unsaved changes."
 image_width = 1240
 image_height = 800
 
 [[tools]]
-name = "TekTribe Tomes"
-description = "A free Windows app for a small shop's books: money in and out, community tabs (a running tab per customer), invoices to PDF, supplier bills, and reports, all offline with no card fees and no tracking. Version 0.1.0."
+name = "TekTribe Ledger"
+description = "A free Windows app for a small shop's books — money in and out, community tabs, invoices, bills and reports. Now with New/Open Ledger, one-click backup, and a live \"Saved ✓\" indicator. Version 0.2.0."
 license = "MIT"
 platform = "Windows"
-repo_url = "https://github.com/Napistu69/TekTribe-Tomes"
-download_url = "https://github.com/Napistu69/TekTribe-Tomes/releases/latest/download/TekTribeTomes.exe"
-release_url = "https://github.com/Napistu69/TekTribe-Tomes/releases/tag/v0.1.0"
-download_note = "Windows only, about 23 MB. Unsigned, so Windows SmartScreen may warn."
-image = "/images/tools/tektribe-tomes.webp"
-image_alt = "TekTribe Tomes home for a sample shop. Money in this month, money out, net, amount owed, unpaid bills, and cash in the till. Biggest tabs list Lin's Bakery, the Okafor family, Rosa Méndez, and Old Tom. Latest money in and out shows sample sales, rent, and a starting cash line. The sidebar has Home, Tabs, Money in and out, Invoices, Bills, People, and Reports."
+repo_url = "https://github.com/Napistu69/TekTribe-Ledger"
+download_url = "https://github.com/Napistu69/TekTribe-Ledger/releases/latest/download/TekTribeLedger.exe"
+release_url = "https://github.com/Napistu69/TekTribe-Ledger/releases/tag/v0.2.0"
+download_note = "Windows only, about 24.5 MB. Unsigned, so Windows SmartScreen may warn."
+image = "/images/tools/tektribe-ledger.webp"
+image_alt = "TekTribe Ledger home for a sample shop. The header reads TekTribe Ledger and shop.tekledger, with all changes saved. Money in this month, money out, net, amount owed, unpaid bills, and cash in the till. Biggest tabs list Lin's Bakery, the Okafor family, Rosa Méndez, and Old Tom. Latest money in and out shows sample sales, rent, and a starting cash line. The sidebar has Home, Tabs, Money in and out, Invoices, Bills, People, and Reports."
 image_width = 1240
 image_height = 800
