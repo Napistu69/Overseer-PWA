@@ -1,4 +1,5 @@
 ---
+draft: true
 weight: 9
 title: "The Cultural Encodings — Supraliminal Whispers Before Proof"
 description: "Godzilla (1954), Dragon Ball's Kamehameha sequence (1984), The X-Men franchise (1963 onward), and The Lion King (1994) each encode elements of the toroidal architecture: dorsal-fin cascade along the spine, cupped containment before release, recoil mechanics, ancestral stars that watch. These are not evidence for the physics chain. They ARE data points about pattern salience in human imagination. The working hypothesis is 'supraliminal whispering' — visual/structural patterns that prime recognition decades before the referent arrives, which is why the Dragon Ball saga warrants a dedicated DeepSeek deep-dive thread. The counterpoint holds: pattern recurrence across fiction is compelling as a datum but carries zero causal weight for the underlying physics.

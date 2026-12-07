@@ -1,4 +1,5 @@
 ---
+draft: true
 weight: 16
 title: "The Sky Witnessed in Stone — Petroglyphs, Plasma, and Vitrified Forts"
 description: "This thread documents two classes of archaeological record connected by the theme of energy at extreme scale preserved in stone: (1) Anthony Peratt's research establishing that approximately 84 petroglyph morphologies from every inhabited continent match high-current Z-pinch plasma instability shapes from laboratory experiments — recorded with observational fidelity by ancient witnesses to an intense sky event; (2) vitrified hill forts across Europe whose walls are fused into glass by heat that experimental reconstructions have difficulty replicating at scale. The petroglyph morphology match is published, checkable data. The vitrification anomaly is real with competing interpretations. The institutional provenance (Los Alamos, DOE) is logged under both readings: contamination and disclosure-timing. The serpent/ouroboros correspondence bridges this thread to the Kundalini material of TT-0509. Witness is established; wielder remains open.

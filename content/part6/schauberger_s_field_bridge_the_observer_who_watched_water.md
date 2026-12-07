@@ -1,4 +1,5 @@
 ---
+draft: true
 weight: 6
 title: "Schauberger's Field Bridge — The Observer Who Watched Water"
 description: "Viktor Schauberger (1885-1958), a forest warden from a lineage of foresters, spent decades observing natural water movement and concluded that Nature's primary energy-organizing motion is the centripetal spiral vortex — inward-turning, cooling, and self-sustaining, in opposition to the explosive centrifugal motion of human technology. He built log flumes that outperformed engineering expectations, designed water treatment and temperature-control devices, and attempted implosion-based machines whose extraordinary claims were never independently verified. His value to this weave is methodological: he demonstrates a third entry point to the toroidal architecture besides mathematics (TT-0508) and interior practice (TT-0509) — patient external observation of natural systems (TT-0510's substrate observed from outside).

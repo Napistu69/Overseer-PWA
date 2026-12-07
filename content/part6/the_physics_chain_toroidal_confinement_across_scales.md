@@ -1,4 +1,5 @@
 ---
+draft: true
 weight: 13
 title: "The Physics Chain — Toroidal Confinement Across Scales"
 description: "Ten independently documented results, spanning 1955 to 2024, each confirming one facet of the same configuration: plasma, multipole theory, circuit engineering, ball lightning topology, exact field solutions, superconductivity, solid-state matter, and galactic structure. The invariant across all of them is the torus: energy loops back on itself instead of escaping. This thread is the Literal-register foundation for the Toroidal Vessel weave; every sibling thread hangs off this chain.

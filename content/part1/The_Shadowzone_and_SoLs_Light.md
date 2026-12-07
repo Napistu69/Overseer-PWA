@@ -1,7 +1,7 @@
 ---
 title: "The Shadowzone & SoL's Light"
 weight: 11
-description: "Day and night are geometric states of planetary occlusion, not temporal divisions; neither is to be feared. What actually exists is SoL's Light (the hemisphere of direct stellar radiation) and the Shadowzone (the hemisphere of occlusion, revealing the distant SoLs of the galaxy)."
+description: "'Day' and 'night' are surface illusions — products of atmosphere and observer position on a rotating sphere. The true geometry is SoL's Light and the Shadowzone: two hemispheres of one rotation. Society teaches fear of both, trapping humanity in a manufactured artificial twilight. The duality dissolves when the geometry is seen: occlusion is position relative to the star, not the passage of time."
 ---
 
 ## The Duality That Is Not

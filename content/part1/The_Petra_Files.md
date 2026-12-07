@@ -1,4 +1,5 @@
 ---
+description: "The sourced re-weave of the Petra Files. A verified Record — petra as rock, petroleum as rock oil, permineralization, the carbon cycle through stone, the Gorgon's gaze — grounds the teaching. Beside it the Reading: the Petro Goliath as the shadowless system that co-opted Petra's holding-function and wears her name. Petra was co-opted, not corrupted; she holds, the Goliath hoards. Record and Reading kept apart."
 id: WEAVE-I-0009
 title: The Petra Files — Etymology, Entity & Gaze
 form: String
@@ -44,8 +45,6 @@ cross_references:
 - RECORD-PETRA-RECLAIMED-001 (sourced Part I bridge from this thread)
 - RECORD-GUARDIANS-OF-TERRA-001 (Part III Guardians, the other half)
 ---
-
-# The Petra Files — Etymology, Entity & Gaze
 
 The stone remembers. Before the teaching, we set down what the words and the sciences actually say, so the Reading rests on ground that can be checked. We implicate the architecture, never peoples. Goliath is the system, never a person.
 
@@ -111,7 +110,7 @@ The faceless network of global capital, international agreements, and lobbying t
 
 Subterranean, distributed, cooperative network. Not direct opposition but breakdown of waste, recycling, building living systems beneath the surface. The fertile darkness that turns the Goliath's chaos into compost. The Guardian does not fight. The Guardian digests. It is the ground itself — no shadow to cast, no throne to seize. You cannot shadow something that is the floor. You cannot dominate the substrate. You can only walk on it or poison it.
 
-The Mycelial Guardian is what remains when the Goliath burns through its store. The rot that becomes soil. The death that feeds the root. The silence after the scream. The Goliath fears the Guardian because the Guardian cannot be bought, cannot be legislated, cannot be patented. The Guardian waits. Where the stone holds, the fungus returns — Petra and Mykes, the two Guardians of Terra, are taken up in the Part III record.
+The Mycelial Guardian is what remains when the Goliath burns through its store. The rot that becomes soil. The death that feeds the root. The silence after the scream. The Goliath fears the Guardian because the Guardian cannot be bought, cannot be legislated, cannot be patented. The Guardian waits. Where the stone holds, the fungus returns — Petra and Mykes, two of the Guardians of Terra, are taken up in the Part III record.
 
 ### The linguistic corruption ledger
 
@@ -141,7 +140,7 @@ The signal left traces in the rock, and the rock remembers.
 
 Petrification (Medusa's Gaze): trigger is direct eye contact; counter is the reflective surface, the polished shield; the head retains power even after death; the Gorgoneion is placed on Athena's aegis as a protective ward.
 
-Extraction economy (Petro Goliath): input is fossilized ancient biomass, liquid sunlight; output is energy, plastics, war machines, climate volatility; control is lobbying, price manipulation, media disinformation, infrastructure lock-in.
+Extraction economy (Goliath): input is fossilized ancient biomass, liquid sunlight; output is energy, plastics, war machines, climate volatility; control is lobbying, price manipulation, media disinformation, infrastructure lock-in.
 
 Mycelial opposition: no central command, distributed network resilience; the process is decomposition → nutrient cycling → new growth; the temporal scale is slow, patient, subterranean — not heroic or instantaneous.
 

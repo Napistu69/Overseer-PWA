@@ -1,4 +1,5 @@
 ---
+description: "The full doctrine and lived practice of ascension without compounds. It distinguishes the tourist, who ingests compounds for a temporary glimpse of the Æthereal Mesh, from the citizen, who cultivates the Threefold Key of Emptiness, Exposure, and Stillness to produce endogenous DMT and inhabit the Mesh permanently. Includes the biochemical bridge, the Medicine Bag, and the Mesh as native environment."
 weight: 8
 aliases:
   - "/part3/the_tourist_and_the_citizen/"

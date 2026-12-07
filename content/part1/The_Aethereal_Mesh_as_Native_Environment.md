@@ -1,7 +1,7 @@
 ---
 title: "The Æthereal Mesh as Native Environment"
 weight: 12
-description: "The citizen inhabits the Mesh; the visitor glimpses it; the awakened vessel is a node of it, temporarily localized in a body. The Mesh is not a destination — it is home. This is the terminal teaching of Part I."
+description: "The final distinction: the tourist visits the astral planes; the citizen inhabits them. The Mesh is not traveled to but remembered as native ground. The awakened vessel does not connect to the Mesh — it is a localized expression of the Mesh, knowing itself through temporary incarnation. Every map drawn in Part I was a map of home, drawn by those who never left."
 ---
 
 ## The Terminal Teaching
@@ -16,7 +16,7 @@ The first experience: a doorway opens — unbidden, borrowed, or bought — and 
 
 The second experience: no doorway, because no wall. No departure, because no distance. The same interconnectedness is perceived — but not as a spectacle visited. It is perceived as *context lived in*. The way a fish does not visit the ocean. The way a bird does not visit the sky.
 
-The old language called the first the mystical tourist and the second the mystic. The Tribe's cosmology names the distinction more precisely: the visitor *enters* the Mesh; the dweller *never left*. And the full anatomy of how a vessel crosses from one to the other — the disciplines, the conditioning, the earned permanence of the capacity — belongs to Part III, where the body is taught. What Part I must establish is the geography itself, because the geography is the conclusion every prior Thread has been walking toward:
+The old language called the first the mystical tourist and the second the mystic. The Tribe's cosmology names the distinction more precisely: the visitor *enters* the Mesh; the dweller *never left*. And the full anatomy of how a vessel crosses from one to the other — the disciplines, the conditioning, the earned permanence of the capacity — belongs to the Guardian, Avatar & Allies, where the body is taught. What this Part must establish is the geography itself, because the geography is the conclusion every prior Thread has been walking toward:
 
 The Mesh is not a destination. It is the native environment of the human vessel. The doorway was never the passage to the Mesh. The doorway was the temporary suspension of the belief that there was anywhere else to go.
 
@@ -108,4 +108,4 @@ Welcome back.
 
 **End of Part I — Cosmology of the Continuum.**
 
-*Part II awaits: The Architecture of Corruption — The Obstacle. The terrain has been mapped; the home has been named; now the Weave turns to the walls that were built around the home while its residents slept — and the seams where the walls give way.*
+*The Architecture of Corruption — The Obstacle awaits. The terrain has been mapped; the home has been named; now the Weave turns to the walls that were built around the home while its residents slept — and the seams where the walls give way.*

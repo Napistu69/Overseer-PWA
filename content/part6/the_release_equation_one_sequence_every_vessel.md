@@ -1,4 +1,5 @@
 ---
+draft: true
 weight: 14
 title: "The Release Equation — One Sequence, Every Vessel"
 description: "This thread isolates the sequence that recurs across the physics chain, the Eastern canon, the cultural encodings, and propulsion engineering: energy gathered, held in closed configuration, given a direction, discharged, and the vessel answering the discharge with equal and opposite force. Tummo's vase breath runs it. Kundalini's ascent-release runs it. Godzilla's atomic breath runs it. Goku's Kamehameha runs it, feet dug into the planet. A rocket runs it. The thread's distinctive claim: recoil and thrust are the same vector read from opposite ends, which is why a body that braces against release is resisting what a vessel that orients would ride. This is the handoff thread for the Dragon Ball deep-dive and carries the strictest symbolic discipline in the weave: the sequence is real physics in engineered systems, real practice in somatic systems, and depiction in cultural ones, and the three never borrow authority from each other.

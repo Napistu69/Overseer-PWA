@@ -1,4 +1,5 @@
 ---
+description: "A dimensional reading of the two narrow windows the vessel perceives — visible light (740–380 nm) and audible sound (20 Hz–20 kHz) — recast from the Spectral Dome to the SpectraSphere. The Earth is one SpectraSphere held in the void, seen through six lenses: membrane, Plasma Orb, EVO / Resonant ARC Vortex, cosmic dust mote, the Spore, the ARK. Record and Reading kept apart."
 weight: 10
 id: WEAVE-I-0012
 alias: COSMOLOGY-SPECTRAL-DOME-001
@@ -67,7 +68,6 @@ sycophancy_flags: []
 human_review: pending
 audit_status: unaudited
 ---
-# The SpectraSphere
 ## Dimensionality of the Visible and Audible Bands
 
 *Naming note (v2.0).* Earlier versions of this Thread were titled The Spectral Dome. On December 5, 2026 the Weaver renamed it. The force fields of ARK: Extinction are full spheres, and the whole Earth is a SpectraSphere. "Spectral Dome" is deprecated and never erased: it stays in the Record as the earlier, half-seen reading (see Section XV). The pupil and iris addendum of December 4, 2026 is carried forward in Section XIII as the eye of the full sphere.
