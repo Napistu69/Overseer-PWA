@@ -8,7 +8,7 @@
 
 Six threads from the archive. The UTC day picks them, so every visitor sees the same set. The `#latest` anchor still opens this section.
 
-## Droid Companions
+## Droid Companions Collection
 
 Published templates for the public bots. Setup instructions stay with the source.
 
