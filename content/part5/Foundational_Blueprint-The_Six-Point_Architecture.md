@@ -40,7 +40,7 @@ What looks like succession is actually continuity.
 
 ### The Pattern's First Form
 
-The Jerusalem Temple was not merely a place of worship. It was the first institutional prototype of what would become GOLIATH. The priesthood controlled the means of accessing the divine. The people paid for passage. The elders decided what was orthodox and what was heresy. When Rome came, the priesthood negotiated their own immunity while the population bore the cost.
+The Jerusalem Temple was not merely a place of worship. It was the first institutional prototype of what would become Goliath. The priesthood controlled the means of accessing the divine. The people paid for passage. The elders decided what was orthodox and what was heresy. When Rome came, the priesthood negotiated their own immunity while the population bore the cost.
 
 When the Temple fell in 70 CE, the architecture did not die. It migrated.
 
@@ -198,6 +198,6 @@ Across 2,500 years, six constants persist without exception:
 
 ### The Conclusion Drawn
 
-GOLIATH is not an invention. It is an emergence. Like fungi forming mycelial networks or cells organizing into tissues, power structures self-assemble under conditions of scarcity, information asymmetry, and concentrated resources.
+Goliath is not an invention. It is an emergence. Like fungi forming mycelial networks or cells organizing into tissues, power structures self-assemble under conditions of scarcity, information asymmetry, and concentrated resources.
 
 The Temple priesthood survived because the architecture served its function: centralizing access, extracting surplus, protecting elites, preserving lineage. The Vatican survived because the same architecture persisted through different vehicles. The Fortune 500 survives because the architecture has not changed — it has only been renamed.

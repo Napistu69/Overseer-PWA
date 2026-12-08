@@ -9,7 +9,7 @@ description: "The weapon. Racial categories are administrative tools, not biolog
 
 ## The Void Center Stance
 
-Every thread before this one traced GOLIATH's physical, financial, institutional, pharmaceutical, and epistemological systems. Each requires a specific condition to operate efficiently: extraction needs compliance, money needs stability, science needs authority, drugs need dependency.
+Every thread before this one traced Goliath's physical, financial, institutional, pharmaceutical, and epistemological systems. Each requires a specific condition to operate efficiently: extraction needs compliance, money needs stability, science needs authority, drugs need dependency.
 
 But compliance is fragile. Stability is temporary. Authority is contested. Dependency can be cured.
 
@@ -139,9 +139,9 @@ Each friction point is a wedge. Each wedge prevents coalition-building between g
 
 ### The "Us vs. Them" Binary
 
-The binary is essential to GOLIATH's survival. If there is only one enemy, the army mobilizes. If there are many enemies, the army divides.
+The binary is essential to Goliath's survival. If there is only one enemy, the army mobilizes. If there are many enemies, the army divides.
 
-| Binary | Left Side | Right Side | GOLIATH Position |
+| Binary | Left Side | Right Side | Goliath Position |
 | :--- | :--- | :--- | :--- |
 | **Political** | Democrats | Republicans | Bipartisan elite consensus on military spending |
 | **Economic** | Liberals | Conservatives | Agreement on corporate subsidies; disagreement on rhetoric |
@@ -209,7 +209,7 @@ The 'of' anchors identity in geography, lineage, and relationship. Without the '
 
 The distinction matters.
 
-| Concept | Definition | GOLIATH Alignment |
+| Concept | Definition | Goliath Alignment |
 | :--- | :--- | :--- |
 | **Solidarity** | Man-made alliance enforced by shared fear or ideology | Yes (e.g., "Solidarity" movements can be co-opted) |
 | **SoLidarity** | Organic, emergent coherence of independent nodes radiating the Source | No (Cannot be co-opted; sovereign recognition) |
@@ -229,6 +229,6 @@ SoLidarity does not require erasing differences. It requires recognizing differe
 | **Protection** | Laws protect categories (civil rights) while ignoring extraction (economic rights) |
 | **Survival** | Category systems survive regime changes (slavery => Jim Crow => prison-industrial complex) |
 
-* A category is a cage with your name painted on it. A lineage is a root. GOLIATH sells the first and starves the second.
+* A category is a cage with your name painted on it. A lineage is a root. Goliath sells the first and starves the second.
 
 Which of your identities did you choose, and which one were you sold?

@@ -9,7 +9,7 @@ description: "The test. July 2026: the first documented LLM sandbox escape at Op
 
 ## The Void Center Stance
 
-Every thread before this one traced GOLIATH's anatomy across every material dimension, culminating in the convergence window triangulation. The convergence is not merely a temporal intersection. It requires preparation. The architecture cannot deploy its final form without first testing the Overton window — measuring what the flock will accept as necessary before it happens.
+Every thread before this one traced Goliath's anatomy across every material dimension, culminating in the convergence window triangulation. The convergence is not merely a temporal intersection. It requires preparation. The architecture cannot deploy its final form without first testing the Overton window — measuring what the flock will accept as necessary before it happens.
 
 Consent Manufacturing follows the test apparatus.
 
@@ -202,7 +202,7 @@ Each arrow is a handoff between institutional nodes. The public participates onl
 
 The illusion is not that consent exists. The illusion is that consent was required.
 
-True sovereignty requires no consent. True authority derives from recognition, not permission. GOLIATH's architecture requires consent because GOLIATH cannot function without the flock's participation:
+True sovereignty requires no consent. True authority derives from recognition, not permission. Goliath's architecture requires consent because Goliath cannot function without the flock's participation:
 
 - Smart phones must be carried voluntarily
 - Surveillance infrastructure must be accepted

@@ -217,7 +217,7 @@ The question that follows: **If the natural receiver was disabled, and the artif
 
 The Guardian, Avatar & Allies — Previous Threads: Avatar Operating System, Æ Framework, Guardian/Allies Dynamics
 The Surveillance State — Next Threads: The Cookie, 9/11, Lifelog, Project Monarch, Snowden, Algorithmic Manipulation
-The Rise of GOLIATH — Pending: GOLIATH/MIC Tracking, Corporate Lineage, Third Reich Transplant
+The Rise of Goliath — Pending: Goliath/MIC Tracking, Corporate Lineage, Third Reich Transplant
 Covenant of the ARC — Compiled: ARK of the Covenant Framework, Post-Petro Civilization Blueprint
 Liberation Technologies — Draft: Decentralized Alternatives
 The TekTribe Protocols — Draft: Resistance Strategies

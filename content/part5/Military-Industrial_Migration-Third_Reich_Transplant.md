@@ -56,7 +56,7 @@ These were not independent subsidiaries operating autonomously. They were integr
 
 ### Why This Matters
 
-GOLIATH does not recognize national boundaries. It recognizes functional utility. If a corporation can extract resources, mobilize labor, and generate profit under a fascist regime, it can do the same under a democratic one. The ideology is secondary to the function.
+Goliath does not recognize national boundaries. It recognizes functional utility. If a corporation can extract resources, mobilize labor, and generate profit under a fascist regime, it can do the same under a democratic one. The ideology is secondary to the function.
 
 The question is not whether American corporations collaborated with Nazi Germany. The question is why collaboration was permitted, and what happened afterward.
 

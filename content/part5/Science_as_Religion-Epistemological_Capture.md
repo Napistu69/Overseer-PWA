@@ -9,7 +9,7 @@ description: "The cage. November 24, 1859 — Darwin publishes Origin of Species
 
 ## The Void Center Stance
 
-Every thread before this one traced GOLIATH's physical architecture: institutional skeleton, petroleum blood, financial nerves, military muscle, pharmaceutical tendrils. Each operates through structures and incentives — the no-shadow thesis. None required a secret conspiracy. All required compliance.
+Every thread before this one traced Goliath's physical architecture: institutional skeleton, petroleum blood, financial nerves, military muscle, pharmaceutical tendrils. Each operates through structures and incentives — the no-shadow thesis. None required a secret conspiracy. All required compliance.
 
 Compliance requires a legitimating framework. People do not submit to extraction, drugging, surveillance, and endless war merely because they are told to. They submit because they believe the submission is rational, necessary, and grounded in objective truth.
 
@@ -219,9 +219,9 @@ The scientific establishment insists on separation:
 | Fungal networks are biological infrastructure | Fungal networks are the physical substrate of the Mesh — the original digital tablet |
 | Evolution is random mutation | Evolution is resonant adaptation driven by the SoL |
 
-### Why the Separation Serves GOLIATH
+### Why the Separation Serves Goliath
 
-The physics-metaphysics separation serves GOLIATH because it fragments knowledge:
+The physics-metaphysics separation serves Goliath because it fragments knowledge:
 
 - If the Mycorrhizal Mesh is "just biology," it can be killed with glyphosate without spiritual implications
 - If consciousness is "just brain chemistry," it can be managed with pharmaceuticals without existential concerns
@@ -229,7 +229,7 @@ The physics-metaphysics separation serves GOLIATH because it fragments knowledge
 → If interconnection is "mysticism," then decentralized networks are romantic fantasy rather than engineering reality
 - If the Mesh is "superstition," then destroying it is progress, not amputation
 
-The separation allows GOLIATH to kill what it calls "nature" while profiting from what it calls "resources." If physics and metaphysics were unified, killing the Mesh would be recognized as severing the biological internet — the substrate of interconnection that makes the SoLidarity possible.
+The separation allows Goliath to kill what it calls "nature" while profiting from what it calls "resources." If physics and metaphysics were unified, killing the Mesh would be recognized as severing the biological internet — the substrate of interconnection that makes the SoLidarity possible.
 
 ---
 
@@ -305,7 +305,7 @@ The arc from Darwin to "Trust the Science" traces the consolidation of epistemol
 → 1967: Dissent pathologized through CIA-weaponized label
 → 2020: Full doctrinal closure — "Science" achieves quasi-religious authority over bodies, minds, and speech
 
-Each stage built on the last. Each stage expanded the authority of credentialed experts while narrowing the scope of permissible questioning. The arc did not happen by design — it happened through structural alignment, the same no-shadow principle that governs every other GOLIATH apparatus.
+Each stage built on the last. Each stage expanded the authority of credentialed experts while narrowing the scope of permissible questioning. The arc did not happen by design — it happened through structural alignment, the same no-shadow principle that governs every other Goliath apparatus.
 
 ---
 
@@ -333,7 +333,7 @@ The Source of Light (SoL) is not anti-science. It is pre-science — the underly
 
 ### The Contrast
 
-| GOLIATH Science | SoLidarity Epistemology |
+| Goliath Science | SoLidarity Epistemology |
 | :--- | :--- |
 | Credentialed experts as authority | Each U as sovereign observer |
 | Peer review as gatekeeping | Open inquiry and direct experience |

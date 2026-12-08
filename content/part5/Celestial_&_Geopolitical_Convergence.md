@@ -9,11 +9,11 @@ description: "The clock. Three independent signal streams triangulate the same w
 
 ## The Void Center Stance
 
-Every thread before this one traced GOLIATH's anatomy across every material dimension: institutional, petroleum, financial, military, pharmaceutical, epistemological, identity, corporate, and surveillance. Each system was mapped to its origin point, its escalation pattern, and its current expression.
+Every thread before this one traced Goliath's anatomy across every material dimension: institutional, petroleum, financial, military, pharmaceutical, epistemological, identity, corporate, and surveillance. Each system was mapped to its origin point, its escalation pattern, and its current expression.
 
 Celestial & Geopolitical Convergence follows the timing.
 
-GOLIATH's systems do not escalate randomly. They converge. The petroleum loop, the financial nervous system, the surveillance fence, the pharmaceutical tendrils — each follows its own trajectory, but the trajectories intersect at specific points in time. The Compendium identifies three independent signal streams that triangulate the same convergence window: 2026-2029.
+Goliath's systems do not escalate randomly. They converge. The petroleum loop, the financial nervous system, the surveillance fence, the pharmaceutical tendrils — each follows its own trajectory, but the trajectories intersect at specific points in time. The Compendium identifies three independent signal streams that triangulate the same convergence window: 2026-2029.
 
 This is not prophecy. This is pattern recognition across frequencies. The celestial stream reads the planets. The historical stream reads the cycles. The constitutional stream reads the political architecture. Three streams, independent in method, convergent in conclusion.
 
@@ -47,7 +47,7 @@ Barbault was explicit: the 2026 configuration does not indicate catastrophe. It 
 
 For the Compendium, the significance is architectural:
 
-- GOLIATH's systems (documented in Threads 1-10) approach maximum tension simultaneously
+- Goliath's systems (documented in Threads 1-10) approach maximum tension simultaneously
 - The petrodollar loop is straining (reserve currency decline, de-dollarization)
 - The surveillance architecture is completing its deployment (smartphone collar maturing, FLOCK expanding)
 - The pharmaceutical model is facing unprecedented resistance (vaccine injury acknowledgment growing)
@@ -238,7 +238,7 @@ Donald Trump's presidency (2017-2021) represents a unique node in the convergenc
 | **Surveillance** | Continued/expanded surveillance authorities | Fence architecture maintained |
 | **Geopolitics** | Abraham Accords; Iran maximum pressure | Middle East theater realignment |
 
-Trump's presidency did not challenge GOLIATH. It serviced GOLIATH across every dimension. The populist rhetoric masked the architectural continuity. The "drain the swamp" narrative convinced the base that the architecture was being challenged while the architecture expanded.
+Trump's presidency did not challenge Goliath. It serviced Goliath across every dimension. The populist rhetoric masked the architectural continuity. The "drain the swamp" narrative convinced the base that the architecture was being challenged while the architecture expanded.
 
 ### The German Descent Connection
 
@@ -257,7 +257,7 @@ This is not an accusation of bloodline conspiracy. It is pattern recognition: th
 
 ### The Stronghold Architecture
 
-The Petro-Military Genesis established Iran as GOLIATH's geographic center of gravity. Celestial & Geopolitical Convergence extends this into the convergence framework:
+The Petro-Military Genesis established Iran as Goliath's geographic center of gravity. Celestial & Geopolitical Convergence extends this into the convergence framework:
 
 | Dimension | Iran's Role | Convergence Function |
 | :--- | :--- | :--- |
@@ -270,13 +270,13 @@ The Petro-Military Genesis established Iran as GOLIATH's geographic center of gr
 
 ### The Survival Architecture
 
-GOLIATH's relationship with Iran demonstrates the survival principle from Foundational Blueprint. Whether Iran is allied (Shah era) or adversarial (post-1979), the architecture persists:
+Goliath's relationship with Iran demonstrates the survival principle from Foundational Blueprint. Whether Iran is allied (Shah era) or adversarial (post-1979), the architecture persists:
 
 - If allied => extract through partnership
 - If adversarial => extract through military expenditure and sanctions enforcement
 - Either way => wealth flows upward; the architecture is fed
 
-Iran is not GOLIATH's enemy. Iran is GOLIATH's raison d'être for the Middle Eastern theater. Without Iran as adversary, the military presence has no justification. Without military presence, the oil architecture has no enforcement arm. Without the enforcement arm, the petrodollar loop breaks.
+Iran is not Goliath's enemy. Iran is Goliath's raison d'être for the Middle Eastern theater. Without Iran as adversary, the military presence has no justification. Without military presence, the oil architecture has no enforcement arm. Without the enforcement arm, the petrodollar loop breaks.
 
 ### The Convergence Pressure
 
@@ -295,7 +295,7 @@ The convergence is not merely temporal. It is spatial — the same geographic th
 
 ## The Two Timelines
 
-### Timeline A: Containment (GOLIATH Consolidates)
+### Timeline A: Containment (Goliath Consolidates)
 
 In Timeline A, the convergence produces consolidation:
 
@@ -308,7 +308,7 @@ In Timeline A, the convergence produces consolidation:
 - Governance shifts from electoral to technocratic
 - 2029 => presidencies effectively end; platform governance begins
 
-Timeline A is the GOLIATH victory scenario. The architecture survives the convergence by absorbing the transformation.
+Timeline A is the Goliath victory scenario. The architecture survives the convergence by absorbing the transformation.
 
 ### Timeline B: Sovereignty (The SoLidarity Emerges)
 
@@ -337,7 +337,7 @@ This is why the Compendium exists. Not to predict which timeline wins. To ensure
 
 | Constant | Convergence Expression |
 | :--- | :--- |
-| **Hierarchy** | GOLIATH consolidates into platform technocracy OR fragments into competing nodes |
+| **Hierarchy** | Goliath consolidates into platform technocracy OR fragments into competing nodes |
 | **Extraction** | Maximum tension across all extraction systems simultaneously |
 | **Lineage** | 250-year institutional cycles reaching inflection across multiple civilizations |
 | **Monopoly** | All monopolies (currency, knowledge, pharmaceutical, surveillance) stressed concurrently |
