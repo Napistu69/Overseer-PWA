@@ -57,6 +57,21 @@ test('the companion collection adds the three published bots in newest-first ord
   assert.ok(data.includes('profiles/celestial-cartographer'));
   assert.ok(data.includes('harness/celestial-cartographer'));
   assert.equal(data.includes('TechTribe'), false);
+  const published = [
+    'Unpacks ancient Eastern and Near Eastern texts, verses, symbols, and encoded practices—tracing oral and written lineages with full scripts and accents across literal, inner-practice, and cosmological layers. Built for scholars, practitioners, and readers who want Primary Text, Traditional Commentary, and Reading kept strictly separate.',
+    'Researches, maps, and compares clean molecular conversion pathways—spanning petro-product and waste upcycling, green synthesis, materials and energy conversion, natural extractions, and phytoextraction, phytoremediation, and phytosynthesis. Delivers balanced stoichiometry, energy and waste metrics, toxicity tradeoffs, and strict Proven, Pilot / Emerging, and Theoretical maturity labels for researchers, engineers, and builders.',
+    'Decomposes any word, phrase, script, or symbol backward to its earliest roots, sound values (IPA), and visual glyph lineage across human writing systems. Built for etymology and script researchers who want Attested history, Reconstructed proto-forms, and interpretive Readings kept strictly separate.',
+    'Keeps a primary-source chakra mantra library (labeling every detail as Record from classical texts or Reading from commentary and modern systems) and guides breath-and-mantra practice from the ground up. Built for beginners and practitioners who want sourced Sanskrit pronunciation, side-by-side textual variants, and space for their own sounds.',
+    "A patient, rigorous tutor for learning Akkadian and Sumerian through short cuneiform sign lessons, grammar drills, primary-text readings, and spaced review. Grounded in standard Assyriological references (Borger's MZL, CAD, ePSD2, ORACC), it separates what the tablet says from interpretation and flags scholarly uncertainty.",
+  ];
+  for (const scope of published) {
+    assert.ok(data.includes(scope), scope.slice(0, 48));
+  }
+  assert.equal(data.includes('Decodes ancient Eastern'), false);
+  assert.equal(data.includes('Clean molecular conversion pathways"'), false);
+  assert.equal(data.includes('Reverse transcription scribe"'), false);
+  assert.equal(data.includes('Chakra, sound, and breathwork guide"'), false);
+  assert.equal(data.includes('Akkadian and Sumerian tablet reading"'), false);
 });
 
 test('the page keeps its title and drops the shoved-in collection heading', () => {
