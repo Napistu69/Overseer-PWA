@@ -19,8 +19,8 @@ test('each Village teaser shows three items with the archive day shuffle', () =>
   assert.match(layout, /range first 3 site\.Data\.homepage\.public_bots/);
   assert.match(layout, /range first 3 site\.Data\.tools\.tools/);
   assert.match(layout, /-webkit-line-clamp: 3/);
-  assert.match(layout, /bots-teaser-heading">Droid Companions Collection/);
-  assert.match(layout, /href="\/droid-companions\/">Open Droid Companions/);
+  assert.match(layout, /bots-teaser-heading">Silicon Companions Collection/);
+  assert.match(layout, /href="\/droid-companions\/">Open Silicon Companions/);
   assert.match(layout, /tools-teaser-heading">Free Open-Source Software &amp; Apps/);
   assert.match(layout, /href="\/tribe-tools\/">Open Tribe Tools/);
   assert.match(script, /selectThreads\(items, nowMs == null \? Date\.now\(\) : nowMs, COUNT\)/);
