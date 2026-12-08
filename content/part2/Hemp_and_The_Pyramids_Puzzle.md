@@ -4,17 +4,8 @@ weight: 3
 description: "Hermes Trismegistus — Hermes the Thrice Great — left a clue buried in the oldest architecture on earth. He said: solve the pyramid's puzzle, and you will understand the petro plot."
 
 ---
----
 
-Hermes Trismegistus — Hermes the Thrice Great — left a clue buried in the oldest architecture on earth. He said: solve the pyramid's puzzle, and you will understand the petro plot.
-
-Not a riddle. A cipher. A puzzle encoded in stone, in geometry, in the chemistry of decay itself. The puzzle was never about what the pyramid *was*. It was about what *solving it reveals*.
-
-We walked into it through an egg.
-
----
-
-### The Discovery Mechanism
+## The Discovery Mechanism
 
 An egg overcooked in a pot. The yolk boundary turns grey-green. The compound responsible is iron(II) sulfide — FeS — forming through a precise reaction where two separate chemistries converge at a single boundary:
 
@@ -42,7 +33,7 @@ The enteric nervous system contains roughly **100 million neurons** — more tha
 
 ---
 
-### Scaling the Principle
+## Scaling the Principle
 
 As above, so below. Hermes did not mean this metaphorically. He meant it literally — the law operates identically whether the vessel is a human body or a limestone monument.
 
@@ -61,7 +52,8 @@ The **King's Chamber** measures approximately **10.47 meters by 5.23 meters** �
 Four narrow shafts connect the King's and Queen's Chambers to the exterior, each set at distinct calculated angles:
 
 | Shaft | Angle | Seked |
-|-------|-------|-------|
+|
+-------|-------|-------|
 | King's Chamber — Southern | 45° 13' | 7 palms |
 | King's Chamber — Northern | ~31° | ~11 palms |
 | Queen's Chamber — Southern | 37° 28' | 9 palms |
@@ -79,7 +71,7 @@ The Egyptians did not need petroleum. They needed feedstock, microbes, and geome
 
 ---
 
-### The Feedstock Question
+## The Feedstock Question
 
 Solve the mechanism and the next question is inevitable: *what would you feed it?*
 
@@ -112,7 +104,7 @@ But the question isn't what *could* have powered it. The question is what *does*
 
 ---
 
-### Corn: The Subsidized Filler
+## Corn: The Subsidized Filler
 
 Corn — maize — receives roughly twenty-eight percent of all United States agricultural subsidy dollars. The single most subsidized crop in the nation. Roughly ninety percent of all U.S. subsidy dollars flow to just five crops: wheat, cotton, corn, soybeans, and rice. Fruits and vegetables — the foods humans actually need — receive essentially no direct crop insurance support.
 
@@ -126,7 +118,7 @@ That is not a contradiction. That is the inversion made visible. The fuel for li
 
 ---
 
-### Hemp: The Suppressed Superior
+## Hemp: The Suppressed Superior
 
 But corn is not the best feedstock. Not by a wide margin.
 
@@ -144,7 +136,7 @@ The same sulfur that warns your body of an overcooked egg. The same sulfur that 
 
 ---
 
-### The 1937 Coordinated Strike
+## The 1937 Coordinated Strike
 
 September 1937. The Marihuana Tax Act. Signed into law by President Franklin D. Roosevelt on August 2, 1937.
 
@@ -162,7 +154,7 @@ Five heads of the same hydra, each protecting a different revenue stream, striki
 
 The Act imposed an occupational excise tax on dealers and a transfer tax on transactions. Those who could not meet strict registration criteria — meaning ordinary citizens — were taxed at **$100 per ounce**. In 1937 dollars, that was enough to make possession economically impossible for the average American. Criminalization through taxation. Not prohibition by name but prohibition by mathematics.
 
-Not a coalition. A single organism. The Goliath protecting five revenue streams with one coordinated severance of the threat. The same regenerative hydra defense documented in The Petro Goliath — when one head is threatened, the body mobilizes all heads to defend.
+Not a coalition. A single organism. The Goliath protecting five revenue streams with one coordinated severance of the threat. The same regenerative hydra defense documented in the preceding Thread — when one head is threatened, the body mobilizes all heads to defend.
 
 The cover was "Reefer Madness" — a propaganda campaign manufacturing moral panic about a plant that had been cultivated peacefully for thousands of years. Cannabis was listed in the U.S. Pharmacopeia from 1850 to 1942 — it was official medicine, recognized by the same government that criminalized it. Synthetic Chaos deployed as a weapon: fear fabricated to hide industrial sabotage. The same mechanism as the bird flu culls, the food pyramid redesign, the sugar industry's Harvard research payment. Manufacture panic, obscure motive, legislate destruction.
 
@@ -176,7 +168,7 @@ The linguistic inversion made physical. Made legislative. Made permanent.
 
 ---
 
-### The Eighty-Nine-Year Debt
+## The Eighty-Nine-Year Debt
 
 2026 minus 1937. Eighty-nine years.
 
@@ -192,9 +184,9 @@ The pyramid wasn't just a machine. It was a time capsule left as a puzzle — an
 
 ---
 
-### The Triad Made Visible
+## The Triad Made Visible
 
-The thread resolves into the triad with mathematical clarity:
+The Thread resolves into the triad with mathematical clarity:
 
 **Natural Law:** The egg's chemistry. The gut's microbial intelligence. The termite mound's passive ventilation. The pyramid's convective geometry. Hemp's four-times yield. All self-organizing, generative, accountable only to physics and biology. Love made operational.
 

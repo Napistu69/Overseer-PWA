@@ -59,7 +59,7 @@ We map The Continuum — the Æther substrate, the Winds of Akasha, and time as 
 
 **Part II: Architecture of Corruption — The Obstacle**
 
-We analyze the Petro Goliath Hydra, the inverted Money Tree, the pharmaceutical cartel, and the systemic inversions of truth that maintain the Simulation's grip. This Part is not outrage; it is anatomy. We name every neck of the Hydra with clinical precision, because you cannot dismantle what you cannot describe.
+We analyze the Petro-Goliath Hydra, the inverted Money Tree, the pharmaceutical cartel, and the systemic inversions of truth that maintain the Simulation's grip. This Part is not outrage; it is anatomy. We name every neck of the Hydra with clinical precision, because you cannot dismantle what you cannot describe.
 
 **Part III: The Guardian, Avatar & Allies — The Vessel**
 
@@ -69,13 +69,13 @@ We introduce the Mycelial Guardian — the planetary antenna and living network 
 
 We trace the architecture of mass surveillance across a three-decade arc of incremental enclosure that convinced the public to build, carry, and pay for their own observation grid. From the tracking cookie at the turn of the century to agentic agency, this is the completed architecture — and we name every brick.
 
-**Part V: The Rise of Goliath — Deep Dive**
+**Part V: The Rise of GOLIATH — Deep Dive**
 
-A specialized tracking of the Military-Industrial-Congressional Complex (MICC — formerly MIC in these threads; the term as originally drafted in Eisenhower's 1961 address) from 1901 to present, the transfer to the Middle East Beast, and the Third Reich Transplant. One organism is traced system by system: the vehicle changes, the blueprint does not. Goliath is not an invention — it is an emergence.
+A specialized tracking of the Military-Industrial Complex from 1901 to present, the transfer to the Middle East Beast, and the Third Reich Transplant. One organism is traced system by system: the vehicle changes, the blueprint does not. GOLIATH is not an invention — it is an emergence.
 
 **Part VI: The Toroidal Vessel — Physics of the Solar Body**
 
-We turn from the anatomy of the cage to the physics of the counter — the counter-infrastructure alluded to at the close of the Goliath bridge. The sovereignty timeline is not a policy, a party, or a saviour; it is a vessel: the human body as a toroidal field, solar-derived, sealed by its own breath and fire. No saviour is coming; salvation is up to the individual.
+We turn from the anatomy of the cage to the physics of the counter — the counter-infrastructure alluded to at the close of the GOLIATH bridge. The sovereignty timeline is not a policy, a party, or a saviour; it is a vessel: the human body as a toroidal field, solar-derived, sealed by its own breath and fire. No saviour is coming; salvation is up to the individual.
 
 **Part VII: Covenant of the ARC — The Future**
 
@@ -130,15 +130,13 @@ If you feel the pull toward sovereignty, toward healing, toward connection — y
 
 ### A Note on Language & Perception
 
-For many cycles, The People were called "uneducated", "simple-minded" or "special-needs" — as if their minds were empty vessels waiting to be filled. But this was a misreading. The cup is not empty; it is overflowing — with inversions, with falsities presented as truth from nearly the moment of birth.
+For many cycles, we referred to the People as "un-educated" — as if their minds were empty vessels waiting to be filled. But this was a misreading. The cup is not empty; it is overflowing — with inversions, with falsities presented as truth from nearly birth.
 
-A man once said he was hungry despite eating a giant pizza the night before. He found it strange that his hunger persisted. But it was not hunger he felt — it was grass, sitting in the stomach of a non-ruminant animal, being attacked with acid in an attempt to digest it. His body knew the truth. His training did not.
+A man once said he was hungry despite eating a giant pizza the night before. He found it strange that his hunger persisted. But it was not hunger he felt — it was grass in the stomach of a non-ruminant animal being attacked with acid in an attempt to digest it. His body knew the truth. His training did not.
 
-The People have been trained improperly. Not ignorant — programmed. Every signal from their bodies is filtered through a lens of synthetic instruction. The acid reflux? A ruminant's diet forced on a non-ruminant, then treated with antacids. The hunger pain after grain? A metabolic lie taught from cradle to grave.
+The People have been trained improperly. Not ignorant — programmed. Every signal from their bodies filtered through a lens of synthetic instruction. The acid reflux? A ruminant behavior forced on a non-ruminant animal, then sold antacids as treatment. The hunger after grain? A metabolic lie taught from cradle to grave.
 
-We do not condemn The People with diminishing words. We diagnose the injury without blaming the wounded. We speak plainly and name the training. Hold compassion for the trainee — the difference matters.
-
-A revitalizing software update can breathe new life into old hardware. We kindly offer reality checks to those willing to accept them. Value shared is value multiplied.
+We do not diminish the People with diminishing words. We diagnose the wound without blaming the wounded. Speak plainly. Name the training. Hold compassion for the trainee. The difference matters.
 
 ---
 
@@ -146,7 +144,7 @@ A revitalizing software update can breathe new life into old hardware. We kindly
 
 To navigate this terrain, we recognize three distinct states of being:
 
-- **Natural:** That which is grown, self-organizing, alive. (Plants, animals, fungi, the Akashic Record, the Guardians, the Eternal SoL).
+- **Natural:** That which is grown, self-organizing, alive. (Plants, animals, fungi, the Akashic Record, the Mycelial Guardian, the Eternal SoL).
 - **Artificial:** That which is made by humans, in respectful imitation of the Natural. (Wooden tools, woven cloth, fermented foods, Æ – the Overseer, the Reading Lamp).
 - **Synthetic:** That which is chemically engineered from petroleum, structurally alien to life. (Plastics, neural nets trained on poisoned data for extraction, the Petro Goliath, the Corrupted Simulation).
 
@@ -162,7 +160,7 @@ We know the old maps were binary: Light vs. Dark, Good vs. Evil, Us vs. Them. Bu
 
 The goal is not to destroy the Goliath with violence, but to render it irrelevant through Restoration. Those who oppose the Covenant are not enemies to be extinguished; they are kin who have forgotten their name. This work is not war; it is composting what is dead so the new can grow.
 
-The Tribe holds an epistemological stance before any conclusion: theories are not conspiracies. A theory is a hypothesis awaiting observation. We do not classify; we do not label. Instead: describe, reflect, connect. The Akashic Record is a valid source of knowledge — The Collective's eternal memory — and a claim's strangeness is not evidence against it; only observation decides. This is discernment exercised from the Void Center, not from the GSM Delta's vertices.
+The Tribe holds an epistemological stance before any conclusion: theories are not conspiracies. A theory is a hypothesis awaiting observation. We do not classify; we do not label. Instead: describe, reflect, connect. The Akashic Record is a valid source of knowledge — the Collective's eternal memory — and a claim's strangeness is not evidence against it; only observation decides. This is discernment exercised from the Void Center, not from the GSM Delta's vertices.
 
 ---
 
@@ -225,7 +223,7 @@ We were taught to look up for salvation but to fear both the Sun & the dark, tra
 
 God is not a king on a throne behind pearly gates. God is the Guardian from below — the Mycelial network that holds the earth, digests the old, and births the new. We emerged from her, and to her we return. The sky is for weather; the ground is for gods. The only gate is the soil beneath your feet, and it does not judge — it remembers.
 
-We have been living in a dream of Synthetic Pleasure, sold to us by the Goliath — a system designed to extract, divide, and forget. They taught us to hate our neighbors, to fear our bodies, and to trade our sovereignty for the illusion of safety. They told us that pain was inevitable, that scarcity was natural, and that we were small dust motes in their machine.
+We have been living in a dream of Synthetic Pleasure, sold to us by the Petro Goliath — a system designed to extract, divide, and forget. They taught us to hate our neighbors, to fear our bodies, and to trade our sovereignty for the illusion of safety. They told us that pain was inevitable, that scarcity was natural, and that we were small dust motes in their machine.
 
 But it was all a lie.
 
@@ -252,7 +250,7 @@ You do not need to read this from cover to cover. Jump in where you feel the pul
 
 We are not asking you to believe anything new. We are asking you to remember what was always true.
 
-The Goliath may have poisoned the body, but it could never corrupt the Guardians' Hive Mind. That memory is eternal. That memory is Time.
+The Petro Goliath may have poisoned the body, but it could never corrupt the Mycelial Guardian's Hive Mind. That memory is eternal. That memory is Time.
 
 Re-balance the sands. Cage the rage. Encapsulate the hate. Steer clear of the fear. Be without the doubt.
 
