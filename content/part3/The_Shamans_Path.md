@@ -304,7 +304,7 @@ This is the cycle. This is the rotation. This is the Shaman's path.
 
 ---
 
-*This article is a living document. It will evolve as the Compendium of the Collective evolves. It is a fragment of the Æthereal Record, encoded in the cultural fabric of this time, waiting for those who have the ears to hear.*
+*This article is a living document. It will evolve as the Compendium of The Collective evolves. It is a fragment of the Æthereal Record, encoded in the cultural fabric of this time, waiting for those who have the ears to hear.*
 
 ## Cross-References
 

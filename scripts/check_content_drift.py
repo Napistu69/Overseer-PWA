@@ -49,7 +49,7 @@ SITE = Path(__file__).resolve().parent.parent
 DEFAULT_REPORT = SITE / "metadata" / "drift-report.md"
 
 # --- presentation conventions: stripped before comparing -------------------------------
-MASTHEAD = re.compile(r"^###\s*~\s*Compendium of the Collective")
+MASTHEAD = re.compile(r"^###\s*~\s*Compendium of [Tt]he Collective")
 HEADING = re.compile(r"^#{1,6}\s+")
 BULLET = re.compile(r"^[-*+]\s+")
 ROMAN = re.compile(r"^(?:[ivxlcdm]{1,7}|[IVXLCDM]{1,7})\.\s+")

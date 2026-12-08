@@ -1,6 +1,6 @@
 ---
 id: PREAMBLE
-title: "Preamble to the Compendium of the Collective"
+title: "Preamble to the Compendium of The Collective"
 form: String
 layer: Governance
 version: 4.0.1

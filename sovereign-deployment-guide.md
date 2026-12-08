@@ -213,7 +213,7 @@ title = "TekTribe Chronicles"
 
 [params]
   author = "TekTribe"
-  description = "Compendium of the Collective"
+  description = "Compendium of The Collective"
 ```
 
 ### 2. Update `netlify.toml` (optional, for reference):

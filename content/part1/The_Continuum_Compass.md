@@ -4,7 +4,7 @@ weight: 4
 description: "The Compass points. The Clock turns. The Conscience remembers."
 ---
 
-### ~ Compendium of the Collective ~ Thread: Directional Sovereignty
+### ~ Compendium of The Collective ~ Thread: Directional Sovereignty
 
 ---
 

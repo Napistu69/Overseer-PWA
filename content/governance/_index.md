@@ -1,6 +1,6 @@
 ---
 id: GOVERNANCE
-title: "Governance Appendix to the Compendium of the Collective"
+title: "Governance Appendix to the Compendium of The Collective"
 form: Protocol
 layer: Governance
 version: "3.9"
