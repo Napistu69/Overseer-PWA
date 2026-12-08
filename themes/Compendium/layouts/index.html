@@ -303,6 +303,14 @@
       transform: translateY(-4px);
       box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
     }
+    .showcase-card .relic {
+      width: 96px;
+      height: 96px;
+      object-fit: cover;
+      border-radius: 16px;
+      display: block;
+      margin: 0 0 10px;
+    }
     .showcase-card h3 {
       font-family: 'Jokerman', 'Playfair Display', serif;
       color: var(--primary);
@@ -454,13 +462,13 @@
         </div>
         <div class="village-showcase" id="companion-showcase" data-state="static" data-count="3">
           {{- range first 3 site.Data.homepage.public_bots }}
-          {{ partial "village-showcase-item.html" (dict "title" .title "text" .scope "href" .grok "label" "Open template") }}
+          {{ partial "village-showcase-item.html" (dict "title" .title "text" .scope "href" .grok "label" "Open template" "image" .image "image_alt" .image_alt "image_width" .image_width "image_height" .image_height) }}
           {{- end }}
         </div>
         <div id="companion-showcase-pool" hidden>
           {{- range site.Data.homepage.public_bots }}
           {{- if .grok }}
-          {{ partial "village-showcase-item.html" (dict "title" .title "text" .scope "href" .grok "label" "Open template") }}
+          {{ partial "village-showcase-item.html" (dict "title" .title "text" .scope "href" .grok "label" "Open template" "image" .image "image_alt" .image_alt "image_width" .image_width "image_height" .image_height) }}
           {{- end }}
           {{- end }}
         </div>

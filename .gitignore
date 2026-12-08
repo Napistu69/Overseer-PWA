@@ -49,6 +49,21 @@ static/images/*
 !static/images/tools/tektribe-oracle-viewer.webp
 !static/images/tools/tektribe-text-viewer.webp
 !static/images/tools/tektribe-ledger.webp
+# Companion relic portraits and the handoff mesh.
+!static/images/companions/
+!static/images/companions/feathered-shepherd-relic-384.webp
+!static/images/companions/furry-shepherd-relic-384.webp
+!static/images/companions/harmonizing-healer-relic-384.webp
+!static/images/companions/purge-protocol-relic-384.webp
+!static/images/companions/mantra-master-relic-384.webp
+!static/images/companions/de-scryptor-relic-384.webp
+!static/images/companions/tablet-tutor-relic-384.webp
+!static/images/companions/akashic-advisor-relic-384.webp
+!static/images/companions/stone-studier-relic-384.webp
+!static/images/companions/celestial-cartographer-relic-384.webp
+!static/images/companions/elemental-alchemist-relic-384.webp
+!static/images/companions/silicon-companions-mesh-1200.webp
+!static/images/companions/silicon-companions-mesh-full.webp
 
 # Deprecated content — kept locally for reference, not deployed
 deprecated/
