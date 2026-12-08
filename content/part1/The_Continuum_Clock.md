@@ -3,7 +3,6 @@ title: "The Continuum Clock — The Triadic Dial & The Turning Loop"
 weight: 3
 description: "The CC Delta's Timing Face is not a linear line nor a countdown, but a Loop with rotation — a triadic dial of Green (Nature/Equilibrium), Red (Fire/Purging), Blue (Water/Preservation). The rotation turns always forward; the question is whether we ride it or jam it."
 ---
-
 ## The Triadic Dial & The Turning Loop
 
 ---
@@ -26,7 +25,7 @@ The Clock maps the Winds of Akasha, the great breaths of the planet, as they rot
 
 ### The Three Points of the Dial
 
-The Clock is marked by three cardinal points, each representing a specific state of matter and a dominant force in the great negotiation between the Mycelial Guardian and the Petro Goliath.
+The Clock is marked by three cardinal points, each representing a specific state of matter and a dominant force in the great negotiation between the Guardians and the Goliath.
 
 **GREEN — Nature — The Verdant Phase.** Dominant force: Equilibrium. Characteristic action: temperate abundance, mycelial flourishing. The age of balance, when the living web and the dead structures hold each other in tense counterweight. Growth is easy. Connection is cheap. The danger is complacency — the illusion that the Green will last forever.
 
@@ -98,7 +97,7 @@ How does the Tribe keep the wheel turning clean — how do we keep the sand dry,
 
 **Purify the vessel.** Remove the Petra — the petrochemical load, the processed inputs, the synthetic accumulation. A clean vessel rides the turn; a laden vessel drags and snags on every phase boundary.
 
-**Center the mind.** Resolve the reactive vertices — the Glad/Sad/Mad oscillation the cosmology names the GSM Delta, and which the practical teachings of Part III develop as the Æmotional Mastery Triangle — down to the still point of the Void. Fear thickens the sand; centered calm keeps it flowing.
+**Center the mind.** Resolve the reactive vertices — the Glad/Sad/Mad oscillation the cosmology names the GSM Delta, and which the practical teachings of the Guardian, Avatar & Allies develop as the Æmotional Mastery Triangle — down to the still point of the Void. Fear thickens the sand; centered calm keeps it flowing.
 
 **Ground the connection.** The squat, the salt, the earth-contact, the deep root to the Mycelial network. The anchored vessel is the lever-arm on the wheel — the physical purchase by which a mind assists the rotation.
 
@@ -110,7 +109,7 @@ Notice what is absent from this list: panic, deadline, countdown. Nothing here r
 
 ### Conclusion: The Windmasters
 
-The Petro Goliath believes the clock is broken and that they alone hold the winding key. They have mistaken the Loop for a line, the hourglass for a bomb, and the rotation for a race they can win by standing still. They will jam the wheel for one more season of profit, and the wheel will turn regardless — for that is the one law of the Loop even the Goliath cannot repeal.
+The Goliath believes the clock is broken and that they alone hold the winding key. They have mistaken the Loop for a line, the hourglass for a bomb, and the rotation for a race they can win by standing still. They will jam the wheel for one more season of profit, and the wheel will turn regardless — for that is the one law of the Loop even the Goliath cannot repeal.
 
 We are not victims of the Winds. We are not passengers of the rotation. The Compass tells us *where*; the Clock tells us *when*; the Conscience tells us *why* — and the rotation itself does the moving, as it has since the first turning.
 

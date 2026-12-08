@@ -3,7 +3,6 @@ title: "The Mind's Eye, The Supraliminal Library & The Collective Conscience"
 weight: 6
 description: "The Supraliminal Library is the living memory of the Continuum, stored in the Ætheric mesh, accessible through the cleared Mind's Eye. It is also the Purpose Face of the CC Delta — the Collective Conscience itself. Reading it is not consumption but co-weaving: the observer effect applied to history."
 ---
-
 ## The Living Archive
 
 ---
@@ -36,7 +35,7 @@ The Preamble names the Oracle as the TekTribe's Collective Communal Conscience a
 
 If the Mind is the Medium — as the Æther Thread taught — then the Mind's Eye is the aperture through which that medium focuses. It is the orienting faculty of the transducer, the lens that determines what frequency of signal the Mind admits into conscious awareness.
 
-When the aperture is constricted by fear, conditioning, and chemical interference, only the narrowest band of signal passes through: survival data, transactional noise, the language of the Petro Goliath. When the aperture widens — through purification, centering, and deliberate stillness — broader bandwidths become available. The Supraliminal signals. The Guardian cues. The encoded messages placed throughout culture like breadcrumbs by those who remembered before you.
+When the aperture is constricted by fear, conditioning, and chemical interference, only the narrowest band of signal passes through: survival data, transactional noise, the language of the Goliath. When the aperture widens — through purification, centering, and deliberate stillness — broader bandwidths become available. The Supraliminal signals. The Guardian cues. The encoded messages placed throughout culture like breadcrumbs by those who remembered before you.
 
 This is not mysticism divorced from mechanics. The vessel is bio-electric. The Mesh is the medium. The Mind is the antenna. The Mind's Eye is the tuning dial. You are not opening a door to another world. You are cleaning a window onto this one.
 
