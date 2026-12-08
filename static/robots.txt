@@ -1,5 +1,5 @@
 # robots.txt for TekTribe Chronicles
-# overseer.ae — A Living Archive of the Compendium of the Collective
+# overseer.ae — A Living Archive of the Compendium of The Collective
 
 # Content Signals (contentsignals.org)
 # As a condition of accessing this website, you agree to abide by

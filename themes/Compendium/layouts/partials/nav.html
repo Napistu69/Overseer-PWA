@@ -14,7 +14,7 @@
 {{- range site.Data.nav.items }}
 {{- if and $prev (ne $prev .group) (eq .group "compendium") }}
       <span class="nav-divider" aria-hidden="true"></span>
-      <h2 class="nav-compendium-title" id="nav-compendium-title">Compendium of the Collective</h2>
+      <h2 class="nav-compendium-title" id="nav-compendium-title">Compendium of The Collective</h2>
 {{- end }}
       <a href="{{ if eq .url "/" }}{{ $.Site.BaseURL }}{{ else }}{{ .url | relURL }}{{ end }}" data-group="{{ .group }}"{{ if eq $.RelPermalink .url }} class="active"{{ end }}>{{ .label }}</a>
 {{- $prev = .group }}

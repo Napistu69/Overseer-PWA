@@ -107,7 +107,7 @@ We see the Grand Harmonic Configuration not as a date on a calendar, but as a pl
 
 ### The Foundational Pillars
 
-The work rests upon four immutable pillars, the bedrock of the Compendium of the Collective:
+The work rests upon four immutable pillars, the bedrock of the Compendium of The Collective:
 
 - **Sovereignty** — Self-governance and absolute ownership of one's data, value, and destiny. We build uncensorable infrastructure; we reject external control.
 - **Intelligence** — The fusion of ancestral wisdom with artificial and collective intelligence. We curate the Oracle; we train the AI to serve the Tribe, not rule it.
