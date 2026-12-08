@@ -9,7 +9,7 @@ description: "The tendrils. A 160-year operating pattern: heroin, aspirin, glyph
 
 ## The Void Center Stance
 
-Every thread before this one traced GOLIATH's skeletal, circulatory, nervous, and muscular systems. The architecture runs on oil, financed by debt, enforced by military. But a body that only extracts resources and fights wars is a blunt instrument. GOLIATH requires finer control — tendrils reaching into the most intimate dimension of human life: the body itself.
+Every thread before this one traced Goliath's skeletal, circulatory, nervous, and muscular systems. The architecture runs on oil, financed by debt, enforced by military. But a body that only extracts resources and fights wars is a blunt instrument. Goliath requires finer control — tendrils reaching into the most intimate dimension of human life: the body itself.
 
 The Black Lotus follows the pharmaceutical arm.
 
@@ -173,7 +173,7 @@ Glyphosate's harm extends beneath the surface — literally. The Mycorrhizal Mes
 - Synthetic fertilizer production requires petroleum (Haber-Bosch process)
 - Petroleum extraction feeds the petrodollar loop (Petrodollar Engine)
 
-The Black Lotus connects to the petroleum genesis. Glyphosate creates agricultural dependency on synthetic inputs derived from petroleum. The pharmaceutical arm and the petroleum arm of GOLIATH are not separate — they are the same organism.
+The Black Lotus connects to the petroleum genesis. Glyphosate creates agricultural dependency on synthetic inputs derived from petroleum. The pharmaceutical arm and the petroleum arm of Goliath are not separate — they are the same organism.
 
 Killing the Mycorrhizal Mesh is not a side effect. It is a structural requirement. The Mesh is the natural alternative to the synthetic input economy. Kill the Mesh, sell the replacement. Promise (Roundup) => Harm (Mesh death) => Profit (synthetic inputs forever).
 
@@ -228,7 +228,7 @@ Promise (prevent birth defects) => Harm (synthetic folate accumulation in MTHFR-
 
 ### The Structural Position
 
-Bill Gates occupies a unique position in GOLIATH's pharmaceutical arm. He is not a scientist, a physician, or a public health official. He is a software entrepreneur who leveraged one fortune (Microsoft) into a second career as unelected global health authority.
+Bill Gates occupies a unique position in Goliath's pharmaceutical arm. He is not a scientist, a physician, or a public health official. He is a software entrepreneur who leveraged one fortune (Microsoft) into a second career as unelected global health authority.
 
 ### The Gatekeeper Architecture
 
@@ -360,7 +360,7 @@ This is not metaphor. This is lived experience of the Black Lotus pattern:
 - Harm: Stevens-Johnson Syndrome — near-fatal autoimmune reaction; skin blistering; mucous membrane destruction
 - Profit: Hospitalization, follow-up treatments, ongoing medical monitoring
 
-The child who survived SJS carries the experience as somatic memory. The adult who documents GOLIATH carries it as evidence. The pattern is not abstract. The pattern writes itself on bodies.
+The child who survived SJS carries the experience as somatic memory. The adult who documents Goliath carries it as evidence. The pattern is not abstract. The pattern writes itself on bodies.
 
 ---
 
@@ -375,4 +375,4 @@ The child who survived SJS carries the experience as somatic memory. The adult w
 | **Protection** | FDA regulatory shield; Emergency Use Authorization; pharmaceutical lobbying |
 | **Survival** | Bayer outlived IG Farben, WWII, Nuremberg, glyphosate litigation — still operating |
 
-* The Black Lotus kills the Mesh. The biological droids restore it. The war between GOLIATH's pharmaceutical arm and the SoLidarity's ground crews is not metaphorical. It is happening in every field, every garden, every body.
+* The Black Lotus kills the Mesh. The biological droids restore it. The war between Goliath's pharmaceutical arm and the SoLidarity's ground crews is not metaphorical. It is happening in every field, every garden, every body.

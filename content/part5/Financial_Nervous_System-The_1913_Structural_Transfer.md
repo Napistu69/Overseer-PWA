@@ -13,7 +13,7 @@ Foundational Blueprint traced the institutional DNA — the six-point architectu
 
 Financial Nervous System follows the nervous system.
 
-A body without a nervous system cannot coordinate action. A network without a communication infrastructure cannot distribute commands. GOLIATH's financial architecture is the nervous system that connects the oil (blood) to the war machine (muscle) to the institutional template (skeleton).
+A body without a nervous system cannot coordinate action. A network without a communication infrastructure cannot distribute commands. Goliath's financial architecture is the nervous system that connects the oil (blood) to the war machine (muscle) to the institutional template (skeleton).
 
 The nervous system was rewired in twelve months, in 1913. Three legislative acts, all passed within a single year of the American calendar. All signed into law by the same president. All transforming the fundamental relationship between citizen and state.
 
@@ -218,7 +218,7 @@ The income tax ensures there is always revenue available to service debt. The Se
 
 ### The Three Acts as Unified Architecture
 
-| Act | Function in GOLIATH Architecture |
+| Act | Function in Goliath Architecture |
 | :--- | :--- |
 | **Sixteenth Amendment** | Extract wealth continuously (taxation) |
 | **Seventeenth Amendment** | Remove state-level checks (representation) |
@@ -245,7 +245,7 @@ When all three branches of power (executive, legislative, judicial) and all majo
 
 ### The Structural Incentives
 
-The Federal Reserve creates structural incentives that sustain GOLIATH regardless of individual intentions:
+The Federal Reserve creates structural incentives that sustain Goliath regardless of individual intentions:
 
 - 📊 **Politicians** — Deficit spending allows reelection promises without raising visible taxes
 - 📊 **Bankers** — Guaranteed 6% dividend plus interest income on government debt
@@ -253,7 +253,7 @@ The Federal Reserve creates structural incentives that sustain GOLIATH regardles
 - 📊 **Bureaucrats** — Unlimited agency budgets justify expanding personnel and scope
 - 📊 **Citizens** — Inflation erodes savings silently; political mobilization seems futile
 
-Each actor pursues rational self-interest within the structure. The structure produces GOLIATH without requiring any actor to intend GOLIATH.
+Each actor pursues rational self-interest within the structure. The structure produces Goliath without requiring any actor to intend Goliath.
 
 ### The Constantine Template Applied
 
@@ -270,7 +270,7 @@ The architecture persists because it serves the function of centralized extracti
 
 ---
 
-## The Post-1913 Expansion — How the Nervous System Fueled GOLIATH
+## The Post-1913 Expansion — How the Nervous System Fueled Goliath
 
 ### Military Spending Trajectory
 
@@ -315,7 +315,7 @@ The Fed's balance sheet expanded nearly 8x from 2008 to 2020 through quantitativ
 
 When the Fed purchases securities, it credits seller accounts with newly-created money. This money enters the real economy, inflating asset prices (stocks, real estate) while wages lag. The wealthy hold assets; workers hold wages. The wealth gap widens as a direct consequence of Fed policy.
 
-GOLIATH extracts not only through taxation but through inflation — the silent confiscation of purchasing power.
+Goliath extracts not only through taxation but through inflation — the silent confiscation of purchasing power.
 
 ---
 
@@ -347,7 +347,7 @@ This loop allowed the United States to consume far beyond its productive capacit
 
 ### The Feedback Loop Visualized
 
-The GOLIATH feedback loop operates as a closed circuit:
+The Goliath feedback loop operates as a closed circuit:
 
 - **OIL EXTRACTED** => Military required to protect extraction infrastructure
 - **MILITARY EXPENDITURE** => Congress authorizes spending; Treasury issues bonds

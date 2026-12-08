@@ -125,7 +125,7 @@ None of this is classical Islam. Scholars across the spectrum are explicit: bin 
 | 1979-1989 | Afghan jihad: billions in "financing, weaponry, and intelligence" jointly supplied; madrasa network in Pakistan hybridizing Deobandi doctrine with Saudi-financed Salafism; "supply line for jihad" | United States, Saudi Arabia, Pakistan |
 | 1988+ | Al-Qaeda's founding cadre emerges from the Afghan Arab pipeline | Blowback |
 
-The throughline: the ideology that became global jihadism was incubated by a US-allied petroleum monarchy hosting exiled revolutionaries, then armed by the same superpower it would later turn against. GOLIATH's own machinery (petroleum, armaments, and covert finance in mutual lockstep) manufactured the threat that justified its next expansion.
+The throughline: the ideology that became global jihadism was incubated by a US-allied petroleum monarchy hosting exiled revolutionaries, then armed by the same superpower it would later turn against. Goliath's own machinery (petroleum, armaments, and covert finance in mutual lockstep) manufactured the threat that justified its next expansion.
 
 ## Layer 5: "Death to America" — What It Actually Is
 

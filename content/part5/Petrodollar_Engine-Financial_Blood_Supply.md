@@ -70,7 +70,7 @@ The standard narrative frames Nixon's decision as pragmatic economic management.
 - The Federal Reserve's money-printing capacity was now unconstrained by gold reserves
 - Global financial architecture was unmoored from any physical anchor
 
-From this moment, GOLIATH's nervous system (the Fed) was freed from all external discipline. The only constraint was inflation — and inflation could be exported globally through reserve currency status, as long as global demand for dollars persisted.
+From this moment, Goliath's nervous system (the Fed) was freed from all external discipline. The only constraint was inflation — and inflation could be exported globally through reserve currency status, as long as global demand for dollars persisted.
 
 The problem: how to sustain global demand for a currency backed by nothing.
 
@@ -237,7 +237,7 @@ Foundational Blueprint introduced the no-shadow thesis: alignment emerges from s
 - 📊 When oil lanes are secured, oil flows in dollars
 - 📊 [Loop closes]
 
-No one in this chain needs to conspire with anyone else. Each actor follows rational self-interest. The structure produces GOLIATH.
+No one in this chain needs to conspire with anyone else. Each actor follows rational self-interest. The structure produces Goliath.
 
 ---
 
@@ -285,7 +285,7 @@ The seizure of approximately $300 billion in Russian dollar reserves (2022) was 
 → The weapon used to enforce dollar dominance undermined trust in the dollar
 - The petrodollar loop's enforcement mechanism is eroding its foundation
 
-This is the architecture eating itself. The enforcement arm (sanctions, seizures) undermines the foundation (trust in dollar reserves). GOLIATH's muscle is crushing its own bones.
+This is the architecture eating itself. The enforcement arm (sanctions, seizures) undermines the foundation (trust in dollar reserves). Goliath's muscle is crushing its own bones.
 
 ---
 
@@ -293,7 +293,7 @@ This is the architecture eating itself. The enforcement arm (sanctions, seizures
 
 ### The Bait-and-Switch
 
-The petrodollar is approaching its terminal phase. GOLIATH does not collapse when a system dies. GOLIATH transitions to a new vehicle. The ancient architecture adapts.
+The petrodollar is approaching its terminal phase. Goliath does not collapse when a system dies. Goliath transitions to a new vehicle. The ancient architecture adapts.
 
 The transition now visible:
 

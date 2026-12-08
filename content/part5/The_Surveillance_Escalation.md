@@ -9,13 +9,13 @@ description: "The fence. Cookies => Y2K threshold => 9/11 => Facebook => smartph
 
 ## The Void Center Stance
 
-Every thread before this one mapped GOLIATH's institutional skeleton, petroleum blood, financial nerves, military muscle, pharmaceutical tendrils, epistemological capture, identity weaponization, and corporate vessel. Each system extracts, controls, and perpetuates.
+Every thread before this one mapped Goliath's institutional skeleton, petroleum blood, financial nerves, military muscle, pharmaceutical tendrils, epistemological capture, identity weaponization, and corporate vessel. Each system extracts, controls, and perpetuates.
 
 The Surveillance Escalation follows the fence.
 
-GOLIATH's extraction architecture requires monitoring. You cannot tax what you cannot track. You cannot prescribe what you cannot diagnose. You cannot divide what you cannot categorize. You cannot predict what you cannot observe.
+Goliath's extraction architecture requires monitoring. You cannot tax what you cannot track. You cannot prescribe what you cannot diagnose. You cannot divide what you cannot categorize. You cannot predict what you cannot observe.
 
-Surveillance is not a policy. It is infrastructure. It is the sensory apparatus through which GOLIATH perceives its host population. Without surveillance, GOLIATH is blind. With it, GOLIATH sees everything: where you walk, what you buy, who you know, what you think, and — most critically — when you deviate.
+Surveillance is not a policy. It is infrastructure. It is the sensory apparatus through which Goliath perceives its host population. Without surveillance, Goliath is blind. With it, Goliath sees everything: where you walk, what you buy, who you know, what you think, and — most critically — when you deviate.
 
 The surveillance escalation follows a precise arc: from voluntary to ambient, from cookies to cameras, from collar to fence. The ones who slipped the collar become the ones the fence is built to catch.
 

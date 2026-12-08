@@ -9,7 +9,7 @@ description: "The blood supply. On May 28, 1901, William Knox D'Arcy signed a co
 
 ## The Seed Is Planted in the Desert
 
-Foundational Blueprint established that GOLIATH's institutional DNA predates the petroleum age by millennia. The six-point architecture — hierarchy, extraction, lineage, monopoly, protection, survival — was already operational in temple priesthoods, mystery religions, and Roman collegia long before the first oil well was drilled.
+Foundational Blueprint established that Goliath's institutional DNA predates the petroleum age by millennia. The six-point architecture — hierarchy, extraction, lineage, monopoly, protection, survival — was already operational in temple priesthoods, mystery religions, and Roman collegia long before the first oil well was drilled.
 
 But the ancient architecture lacked fuel. It ran on tithes, indulgences, and agricultural surplus — sufficient for sustaining a priesthood, insufficient for running a planetary control grid.
 
@@ -73,11 +73,11 @@ Churchill's argument to Parliament: "We must become the owners, or at any rate t
 
 Parliament agreed. The Anglo-Persian Oil Company Act passed. The British state and the oil company became the same entity.
 
-### Why This Matters for GOLIATH
+### Why This Matters for Goliath
 
 This was the moment when the six-point architecture of Foundational Blueprint fused with petroleum. The temple priesthood model — hierarchy, extraction, monopoly, protection — merged with the industrial resource that would define the next century. The result was not merely a company. It was a state-corporate hybrid with the legal powers of a sovereign nation and the profit motive of a private enterprise.
 
-APOC was the first true GOLIATH node. It was:
+APOC was the first true Goliath node. It was:
 
 - Hierarchical — corporate executive structure mirroring military command
 - Extractive — pulling wealth from the ground beneath a sovereign nation with that nation's coerced consent
@@ -86,7 +86,7 @@ APOC was the first true GOLIATH node. It was:
 - Self-protecting — diplomatic and military protection from the British Empire
 - Regime-independent — the company outlived the Shah who signed the concession, the government that bought it, and the empire that sustained it
 
-The six points, confirmed. The fuel source, secured. GOLIATH had its blood supply.
+The six points, confirmed. The fuel source, secured. Goliath had its blood supply.
 
 ---
 
@@ -135,7 +135,7 @@ There is evidence suggesting Churchill collaborated treacherously with the Unite
 
 The pattern is not patriotism. The pattern is architecture serving architecture. The vehicle (nation) is secondary to the function (resource control through military expenditure).
 
-### Why This Matters for GOLIATH
+### Why This Matters for Goliath
 
 The Lusitania established the template for manufacturing consent for war. The template would be refined and repeated:
 
@@ -147,7 +147,7 @@ The Lusitania established the template for manufacturing consent for war. The te
 
 Each event followed the Lusitania template: intelligence existed, resources were redirected, civilian casualties maximized outrage, outrage was channeled into predetermined military response, military response benefited MIC procurement.
 
-GOLIATH does not need to manufacture every detail of every event. It needs the architecture to be in place so that when events occur — whether engineered, permitted, or opportunistically exploited — the response is predetermined. The pipeline from crisis to military expenditure must be pre-built.
+Goliath does not need to manufacture every detail of every event. It needs the architecture to be in place so that when events occur — whether engineered, permitted, or opportunistically exploited — the response is predetermined. The pipeline from crisis to military expenditure must be pre-built.
 
 The Lusitania was the first proof of concept.
 
@@ -165,7 +165,7 @@ The wordplay is not coincidence. It is architectural.
 
 APOC = Anglo-Persian Oil Company. The company whose founding concession planted the seed of Middle Eastern militarization. The company whose control of Iranian oil drew British and American intelligence into the region permanently. The company that became BP, which became one of the largest oil majors on Earth.
 
-The "apocalypse" — the uncovering of GOLIATH — traces directly to APOC. The revelation of the control architecture begins with the first oil concession.
+The "apocalypse" — the uncovering of Goliath — traces directly to APOC. The revelation of the control architecture begins with the first oil concession.
 
 ### Level 2: Geographic
 
@@ -187,7 +187,7 @@ The apocalypse is not coming. The apocalypse was a business plan, filed in 1901,
 
 ### Not Hero, Not Villain — Function
 
-Winston Churchill occupies a unique position in the GOLIATH architecture. He was not a conscious architect in the sense of a mastermind. He was a function — a node in the continuum through which the architecture expressed itself.
+Winston Churchill occupies a unique position in the Goliath architecture. He was not a conscious architect in the sense of a mastermind. He was a function — a node in the continuum through which the architecture expressed itself.
 
 His roles:
 
@@ -215,7 +215,7 @@ The pattern repeats: the architecture does not serve a nation. The architecture 
 
 ## Iran as Stronghold — The Geopolitical Survival Architecture
 
-### Why Iran Matters to GOLIATH
+### Why Iran Matters to Goliath
 
 Iran is not merely an oil-producing nation. Iran is the geographic anchor of the entire Middle Eastern control architecture. It sits at the crossroads of the Caspian, the Persian Gulf, Central Asia, and the Indian subcontinent. Its territory contains the largest combined hydrocarbon reserves in the world (oil + natural gas). Its mountain ranges provide natural defensive barriers. Its population provides labor. Its history provides civilizational legitimacy.
 
@@ -230,11 +230,11 @@ Iran is the center of gravity. Everyone who has sought to control the Middle Eas
 - 🌍 1953 => CIA/MI6 orchestrate coup; Mossadegh overthrown; Shah restored; oil concessions redistributed among British, American, French, and Dutch companies
 - 🌍 1954 => APOC restructured as British Petroleum (BP)
 
-The 1953 coup was not merely a regime change. It was the moment when the United States replaced Britain as the primary manager of the Middle Eastern oil architecture. GOLIATH did not change. The vehicle changed.
+The 1953 coup was not merely a regime change. It was the moment when the United States replaced Britain as the primary manager of the Middle Eastern oil architecture. Goliath did not change. The vehicle changed.
 
 ### The Post-1979 Survival Architecture
 
-When the 1979 Iranian Revolution expelled Western oil companies, GOLIATH did not collapse. It adapted. The survival architecture manifested as:
+When the 1979 Iranian Revolution expelled Western oil companies, Goliath did not collapse. It adapted. The survival architecture manifested as:
 
 - Military encirclement: U.S. bases in Iraq, Afghanistan, Kuwait, Qatar, Bahrain, UAE, Oman, Pakistan, Kyrgyzstan, Uzbekistan, Tajikistan
 - Sanctions regime: economic isolation designed to prevent Iran from leveraging its hydrocarbon reserves independently
@@ -244,13 +244,13 @@ When the 1979 Iranian Revolution expelled Western oil companies, GOLIATH did not
 
 ### The Architecture's Persistence
 
-GOLIATH's relationship with Iran demonstrates the survival principle from Foundational Blueprint. Whether the Shah is in power (allied) or the Ayatollahs are in power (adversarial), the architecture persists:
+Goliath's relationship with Iran demonstrates the survival principle from Foundational Blueprint. Whether the Shah is in power (allied) or the Ayatollahs are in power (adversarial), the architecture persists:
 
 - If allied => extract through partnership
 - If adversarial => extract through military expenditure and sanctions enforcement
 - Either way => wealth flows upward; the architecture is fed
 
-Iran is not GOLIATH's enemy. Iran is GOLIATH's raison d'être for the Middle Eastern theater. Without Iran as adversary, the military presence has no justification. Without military presence, the oil architecture has no enforcement arm. Without the enforcement arm, the extraction stops. Without extraction, GOLIATH starves.
+Iran is not Goliath's enemy. Iran is Goliath's raison d'être for the Middle Eastern theater. Without Iran as adversary, the military presence has no justification. Without military presence, the oil architecture has no enforcement arm. Without the enforcement arm, the extraction stops. Without extraction, Goliath starves.
 
 Iran is not the target. Iran is the anchor.
 
@@ -287,15 +287,15 @@ Eisenhower's farewell address is often read as a warning. It is also a confessio
 
 "We must guard against the acquisition of unwarranted influence, whether sought or unsought, by the military-industrial complex. The potential for the disastrous rise of misplaced power exists and will persist."
 
-The warning describes GOLIATH. The warning also acknowledges that GOLIATH already exists, that its power is already "acquired," and that it will "persist." Eisenhower was not predicting a future threat. He was naming a present one.
+The warning describes Goliath. The warning also acknowledges that Goliath already exists, that its power is already "acquired," and that it will "persist." Eisenhower was not predicting a future threat. He was naming a present one.
 
 ### Why the Cycle Completes at Sixty Years
 
 Sixty years is a biological and institutional generation. It represents the span from founder to inheritor — from the generation that plants the seed to the generation that sees the tree. D'Arcy planted. Eisenhower harvested.
 
-The cycle does not end in 1961. The cycle is recognized in 1961. Eisenhower's speech is the moment the architecture becomes visible to its own operators. GOLIATH has grown so large that the man at the apex can see it and name it.
+The cycle does not end in 1961. The cycle is recognized in 1961. Eisenhower's speech is the moment the architecture becomes visible to its own operators. Goliath has grown so large that the man at the apex can see it and name it.
 
-But naming does not stop the architecture. Naming merely acknowledges that the architecture no longer needs the name of any single individual to continue. GOLIATH has become self-sustaining. The vehicle has outgrown the driver.
+But naming does not stop the architecture. Naming merely acknowledges that the architecture no longer needs the name of any single individual to continue. Goliath has become self-sustaining. The vehicle has outgrown the driver.
 
 ---
 
@@ -327,7 +327,7 @@ The loop is amplified by the financial architecture installed in 1913 (which Fin
 - 💰 The military-industrial complex protects the oil
 - 💰 Oil is priced in dollars
 
-The loop closes. GOLIATH is self-fed from three directions simultaneously: oil feeds the military, the military feeds the banks, the banks feed the oil. Each loop strengthens the others.
+The loop closes. Goliath is self-fed from three directions simultaneously: oil feeds the military, the military feeds the banks, the banks feed the oil. Each loop strengthens the others.
 
 ### The Numbers That Reveal the Scale
 
@@ -343,11 +343,11 @@ The exponential growth across all three vectors — military spending, oil price
 
 ---
 
-## The APOC Legacy — How GOLIATH Got Its Blood
+## The APOC Legacy — How Goliath Got Its Blood
 
 ### Summary of The Petro-Military Genesis
 
-GOLIATH's petroleum genesis is not a story of greed. It is a story of architecture meeting fuel. The six-point institutional template from Foundational Blueprint needed a scalable resource to expand from regional to planetary control. Petroleum provided that resource.
+Goliath's petroleum genesis is not a story of greed. It is a story of architecture meeting fuel. The six-point institutional template from Foundational Blueprint needed a scalable resource to expand from regional to planetary control. Petroleum provided that resource.
 
 The D'Arcy Concession (1901) was the seed. The APOC incorporation (1909) was the trunk. The British government's 51% acquisition (1914) was the first graft — state and corporation fused. The 1953 Mossadegh coup was the branching — American intelligence replaced British diplomacy. The 1979 revolution was the pruning — direct control replaced by encirclement. The post-2001 military expansion was the flowering — permanent bases, permanent war, permanent expenditure.
 
