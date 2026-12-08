@@ -27,7 +27,7 @@ test('teaser lines sit in the shared bar and the old links stay', () => {
     'utf8'
   );
   const shared = [
-    ['bots-teaser-heading">Silicon Companions Collection', 'partial "village-bar-line.html" "droid-companions"', 'Companions Crafted for the Whole Tribe — Published Public Bots, Free to Adopt', 'href="/droid-companions/">Open Droid Companions'],
+    ['bots-teaser-heading">Silicon Companions Collection', 'partial "village-bar-line.html" "droid-companions"', 'Companions Crafted for the Whole Tribe — Published Public Bots, Free to Adopt', 'href="/droid-companions/">Open Silicon Companions'],
     ['tools-teaser-heading">Free Open-Source Software &amp; Apps', 'partial "village-bar-line.html" "tribe-tools"', 'Tek Forged Freely for the Tribe — MIT-Licensed, Open to All', 'href="/tribe-tools/">Open Tribe Tools'],
     ['sharing-teaser-heading">Sharing is Caring', 'partial "village-bar-line.html" "sharing-is-caring"', "Value Shared Is Value Multiplied — The TekTribe's Communal Resource Pools", 'href="/sharing-is-caring/">Open Sharing is Caring'],
   ];
