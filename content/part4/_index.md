@@ -24,7 +24,7 @@ It began not in government vaults but in browser cookies. Not through mandate bu
 
 Twelve layers of infrastructure. Thirty years of evolution. A complete architecture where every layer reinforces every other, where petro-powered data centers host recommendation engines that shape emotional states that generate behavioral data that trains AI systems that optimize algorithms that increase engagement that feeds the surveillance loop. The loop closed.
 
-And the GOLIATH hydra controls the levers.
+And the Goliath hydra controls the levers.
 
 ---
 

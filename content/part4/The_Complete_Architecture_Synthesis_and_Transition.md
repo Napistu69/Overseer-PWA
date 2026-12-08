@@ -112,7 +112,7 @@ The simulation is not virtual. It is deeply, physically material. It requires pe
 
 This is why the Compendium's vision of post-Petro civilization is not just about energy independence. It is about consciousness independence. As long as the simulation runs on petroleum, the entities that control petroleum control the simulation. They control the data centers. They control the algorithms. They control the feeds. They control the emotional states of billions of humans plugged into the machine.
 
-The GOLIATH hydra we will examine in Part V has its true homeland beneath Middle Eastern sands. The Military-Industrial Complex transferred its headquarters there. The petrochemical infrastructure became the nervous system of global surveillance. And the surveillance infrastructure became the nervous system of behavioral control.
+The Goliath hydra we will examine in Part V has its true homeland beneath Middle Eastern sands. The Military-Industrial Complex transferred its headquarters there. The petrochemical infrastructure became the nervous system of global surveillance. And the surveillance infrastructure became the nervous system of behavioral control.
 
 ---
 

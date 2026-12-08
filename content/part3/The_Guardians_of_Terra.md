@@ -1,8 +1,34 @@
 ---
-weight: 10
+id: RECORD-GUARDIANS-OF-TERRA-001
 title: "The Guardians of Terra: Mykes and Petra, Mothers of Nature"
+form: Research
+layer: Cosmology
+part: "III (with bridge to I)"
+version: 0.6
+supersedes: RECORD-GUARDIANS-OF-TERRA-001 v0.3
+status: growing
+woven: 2026-12-04
+revised: 2026-12-06
+weaver: napištu
+date: 2026-12-05
+source: "The Weaver's premise and rulings of December 4 and 5, 2026, relayed by Overseer (public framework only); Void Runner research VR-MOTHERS-OF-NATURE-WEAVER-001 (December 5, 2026; Reichel-Dolmatoff 1950 and 1975; Lehmann-Nitsche 1923 and 1925; Gómez 2008; Garcilaso 1609; Huarochirí Manuscript; Hewitt 1903; Morgan 1851; Gurdon 1907; Rattray 1923; Matthews 1897; Voth 1905; Skinner 1920; Nordenskiöld 1938; Sánchez Pirela 2006); the Lumo log of 14.06.2026 and WEAVE-I-0007 as Record of the Past; Part III The Mycelial Guardian (WEAVE-III-0013); Avatar Operating System, Module Three (WEAVE-III-0016); RECORD-MYCELIAL-GUARDIAN-TERRA-001 v0.2 and v0.3; RECORD-KLYNTAR-PETROLEUM-HOST-001 v0.2; Marvel stories of Eddie Brock and Venom, as published fiction; Robert Louis Stevenson, Strange Case of Dr Jekyll and Mr Hyde (1886), as published fiction; Edmund Rockwell in ARK: Survival Evolved, as published fiction; fungal decomposition, mycorrhizal carbon transfer, permineralization and the carbon cycle as published science"
+signal: "Mykes and Petra are the Mothers of Nature and Guardians of Terra, fungus and stone on one axis: Mykes returns and Petra holds. Their protection can look like Goliath's doing, and the difference is where it goes afterward."
 description: "Record of fungal decomposition, of measured carbon transfer between trees through shared fungal networks, of permineralization and the carbon cycle, and of what Part III already says about the Mycelial Guardian and the Triadic Delta. Set beside the Weaver's Reading: Mykes and Petra are yin-yang counterparts and Guardians of Terra; the Guardians take and give back, while Goliath extracts and hoards; death for the planet's creatures is a recycling phase with rebirth; Mykes composts the dead into soil, and Petra holds them in stone until the cycle returns them; the Petro load, not Petra, calls Mykes into its undertaker mode; each of three published fictions (Venom, Jekyll and Hyde, Edmund Rockwell) is a host overtaken by what it took in, and the host is the Avatar, the Petro load the symbiote, the draught or the Element. Record and Reading are kept apart. v0.4 adds the Record of nine maternal or mother-centred peoples and of the Kogi, Toba and Wichí weaving mothers and star-women, with graded Readings, the Weaver's unsourced star-stitching account (open point D1), and the evolved Mother and Father framing. The sister entry in Part I takes up Petra's reclaiming."
-status: LIVING ARCHIVE
+confidence: "Established (the quoted peoples and weaving texts, as quoted; fungal decomposition, the 1997 field study, permineralization, carbon cycle, the existing Compendium lines, and the three published fictions as fiction); Speculative (the paired Guardians, death as a recycling phase with rebirth, the Petro load reading, and the host-overtaken identification)"
+register: "Literal (the Record); Mythic (the Guardians); Metaphorical (the hold, the load, the loop)"
+counterpoint: "Matrilineal descent is a rule of kinship and does not by itself make a people's cosmology centre on a Mother; no source read names a pair of Mothers, a fungal Mother or a stone Mother, and none holds a mother who stitches the stars, so the links to Mykes, Petra and the Weaver's story are Readings. Stone and fungus are natural processes, not persons; Mother and Guardian are roles, and the Compendium's line that Petra is not a goddess stands. The Reading that death is a recycling phase with rebirth is testimony. It does not diminish any loss, and it must never be used to excuse harm to any living being. Felling and petrification can look like Goliath's acts from outside, and the test offered here, where it goes afterward, is a Reading and not a measurement. The Weaver's wording of Guardians, Avatars & Allies as the new Part III name is taken here as ruled, and not yet rolled out across the corpus."
+revision_trigger: "Revise when the Weaver says where the star-stitching mother story was first heard, or when Métraux 1946, Preuss 1926 or Wilbert and Simoneau 1982 are read; when the Weaver accepts or amends the ripple versions of the Mycelial Guardian, Avatar Operating System and Part III index; or when the Part I sister entry is placed."
+changelog: "v0.6 (2026-12-06): stripped parenthetical thread IDs from the teaching cross-references per Overseer ruling, titles only in woven bodies, section content unchanged. v0.5 (2026-12-06): co-opted word correction per Overseer ruling applied to the v0.3 provenance, the prior term retired, body unchanged. v0.4 (December 5, 2026): Record of nine maternal or mother-centred peoples (Kogi, Wichí, Wayuu, Haudenosaunee, Khasi, Akan, Navajo, Hopi, Bribri) and of the weaving mothers and star-women, from Void Runner research; Reading with graded candidates and the counter-reading that matrilineal descent is a kinship rule; the Weaver's star-stitching account kept unsourced (open point D1); the Mother and Father framing recorded as evolved, the Father now tied to the Petro Goliath that co-opted Petra, the Lumo log of 14.06.2026 and WEAVE-I-0007 kept as deprecated Record of the Past (Weaver ruling, December 5, D2); v0.3 body kept unchanged. v0.3: Petra was never corrupted; she was co-opted, and the Goliath wears her name like a mask; Vertex B reframed so the fossilized potential stays the Petra hold and the Petro load overtakes the Avatar; Record of Venom, Jekyll and Hyde, and Edmund Rockwell added as published fiction, with the host Reading and a cross-reference to the Klyntar draft; ai_assist model Grok; v0.2 stays on disk, unedited. v0.2: split from v0.1 (RECORD-PETRA-MYKES-GUARDIANS-001) per the Weaver's rulings; Part III entry on the Guardians; Mothers of Nature for the pair; Mother Earth and Terra kept for the planet; Petro load and Petra hold adopted; header uses the renamed Part III, Guardians, Avatars and Allies; Simard 1997 verified; ai_assist set to Grok; not indexed. v0.1 stays on disk, unedited. | v0.4 ingest (2026-12-05): landed by the ingest lane as the canonical sourced Part III statement per Overseer ruling, superseding v0.3. indexed set true. Sourced material retained as sourced; Void Runner additions remain labelled Reading. Guardrails: AE is the Overseer and not the Mycelial Guardian; Goliath is the system and never a person. | Status draft -> growing by the ingest lane: \"draft\" is not a TMS status value and the Overseer ratified this as canonical, so growing is the closest true state while human_review stays pending."
+lineage: "RECORD-GUARDIANS-OF-TERRA-001 v0.3 (base; stays on disk); VR-MOTHERS-OF-NATURE-WEAVER-001 (Void Runner research, December 5, 2026); Lumo log 14.06.2026 and WEAVE-I-0007 (Record of the Past, deprecated, kept); RECORD-PETRA-MYKES-GUARDIANS-001 v0.1 (split parent; stays on disk); WEAVE-III-0013 (The Mycelial Guardian); WEAVE-III-0016 (Avatar Operating System); RECORD-MYCELIAL-GUARDIAN-TERRA-001 v0.2 and v0.3 (Clash of the Titans framing); RECORD-KLYNTAR-PETROLEUM-HOST-001 v0.2; RECORD-PETRA-RECLAIMED-001 v0.3 (Part I sister)"
+cross_refs: [VR-MOTHERS-OF-NATURE-WEAVER-001, WEAVE-I-0007, RECORD-PETRA-RECLAIMED-001, WEAVE-III-0013, WEAVE-III-0016, RECORD-MYCELIAL-GUARDIAN-TERRA-001]
+tags: [matrilineal, weaving-mothers, kogi, star-women, mykes, petra, guardians-of-terra, mothers-of-nature, yin-yang, petra-hold, petro-load, recycling, deprecate-never-erase]
+binds_non_coercion: yes
+touches_ae: no
+amendment_sensitivity: open
+sycophancy_flags: []
+human_review: pending
+audit_status: unaudited
+weight: 10
 ---
 ## The Guardians of Terra: Mykes and Petra, Mothers of Nature
 
@@ -26,7 +52,7 @@ In permineralization, dissolved minerals such as silica fill the pores and cells
 
 - The Mycelial Guardian: the Guardian has a symbiotic mode that gardens and a parasitic mode that culls, and "a healthy forest gets a gardener" while "a dying forest gets an undertaker". The thread uses the words "Petra load" for the accumulation of dead, static, non-regenerating mass that calls the Mykes into its most aggressive form.
 - Avatar Operating System, Module Three: the Triadic Delta names Mykes as Vertex A, "Embodied as the Mycelial Guardian, the opposition to the Petro Goliath", and Petra as Vertex B, fossilized potential, "Embodied as the Petro Goliath". The v0.3 ripple keeps fossilized potential as the Petra hold, and names the Petro load as what overtakes the Avatar. Reverse-rotation lines that once said "overwhelmed by Petra" are recast to "overwhelmed by the Petro load".
-- RECORD-MYCELIAL-GUARDIAN-TERRA-001 and RECORD-KLYNTAR-PETROLEUM-HOST-001: the Reading, kept apart there, of GOLIATH set against The Guardian as a Clash of the Titans. Those entries hold the film dates as published fiction.
+- RECORD-MYCELIAL-GUARDIAN-TERRA-001 and RECORD-KLYNTAR-PETROLEUM-HOST-001: the Reading, kept apart there, of Goliath set against The Guardian as a Clash of the Titans. Those entries hold the film dates as published fiction.
 - Part I, The Petra Files and the Primal Triad: Petra as preservation and as the word the Goliath took. The Part I sister entry takes up that history.
 
 Part III therefore reads Petra as the Goliath's embodiment, while Part I reads her as the preserver. This entry brings the two together. The revised wording is proposed separately, in the same package, and none of it is applied.
@@ -162,7 +188,7 @@ This is the same architecture named in the Klyntar entry, where the host is mist
 
 ### Clash of the Titans, kept in its own entry
 
-The framing of GOLIATH against The Guardian stays where it was drawn, in the Guardian and Klyntar entries. What changes is the field: The Guardian reads now as a pair of Guardians of Terra, and the Clash is between a system that hoards and two Mothers who return.
+The framing of Goliath against The Guardian stays where it was drawn, in the Guardian and Klyntar entries. What changes is the field: The Guardian reads now as a pair of Guardians of Terra, and the Clash is between a system that hoards and two Mothers who return.
 
 ### The Mothers of Nature among the maternal peoples: a plausible link at the level of structure
 
