@@ -41,21 +41,37 @@ link_label = "Open harness"
 
 [[public_bots]]
 title = "Feathered Shepherd"
+image = "/images/companions/feathered-shepherd-relic-384.webp"
+image_alt = "Feathered Shepherd relic portrait: a sandstone heart relic with the TekTribe triangle, holding an egg"
+image_width = 384
+image_height = 384
 scope = "A practical old hand at the coop for homestead flocks of chickens, ducks, geese, turkeys, quail, guinea fowl and pigeons. It helps with health checks from photos, feed and remedies, coop and predators, egg logs, hatching, and seasonal care, with urgent warnings first and sources named."
 grok = "https://x.ai/bot/q2pFblkSoFL14EZw_LK9S"
 
 [[public_bots]]
 title = "Furry Shepherd · Master of the Herd"
+image = "/images/companions/furry-shepherd-relic-384.webp"
+image_alt = "Furry Shepherd relic portrait: a sandstone heart relic with the TekTribe triangle, holding a bell"
+image_width = 384
+image_height = 384
 scope = "A steady barn hand for homestead herds of goats, sheep, cattle, alpacas, and llamas. Helps with health checks from photos, parasites, feed and natural remedies, hooves, fleece, breeding and birthing, milk logs, and seasonal care, with urgent warnings first."
 grok = "https://x.ai/bot/mBJ8VMQciL4GRQsRXtuyj"
 
 [[public_bots]]
 title = "Purge Protocol · Master of the Restorative Fast"
+image = "/images/companions/purge-protocol-relic-384.webp"
+image_alt = "Purge Protocol relic portrait: a sandstone heart relic with a glowing crescent moon, holding a bowl of water"
+image_width = 384
+image_height = 384
 scope = "A calm guide for restorative fasts that purify the Body, Mind & SoL: intermittent, water, juice, traditional and digital fasts, each with a safety screen, day-by-day plan, and gentle refeeding. Fasting as restoration, never starvation."
 grok = "https://x.ai/bot/A8horD1UX8PLESzj2_bmA"
 
 [[public_bots]]
 title = "Harmonizing Healer · Master of Health & Longevity"
+image = "/images/companions/harmonizing-healer-relic-384.webp"
+image_alt = "Harmonizing Healer relic portrait: a sandstone heart relic with a glowing green triangle, holding a leaf"
+image_width = 384
+image_height = 384
 scope = "Bring a health, wellness, or longevity goal and get a sourced, safe home protocol drawn from herbs, fungi, the microbiome, Ayurveda, Unani, bodywork, and hot and cold therapies, checked against your private health profile and tagged by strength of evidence."
 grok = "https://x.ai/bot/sHyKFuEf2RAaMxsrmSnEL"
 hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/harmonizing-healer"
@@ -63,6 +79,10 @@ deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/
 
 [[public_bots]]
 title = "Stone Studier · Master of Mineral Identification"
+image = "/images/companions/stone-studier-relic-384.webp"
+image_alt = "Stone Studier relic portrait: a sandstone heart relic with a blue triangle, holding a crystal cluster"
+image_width = 384
+image_height = 384
 scope = "Identifies rocks, minerals, gems, fossils, and meteorites from your photos. It ranks the likely candidates, gives you safe home tests to tell them apart, and then confirms the ID with hardness, workability, care, and safety notes."
 grok = "https://x.ai/bot/DWVDExL15zHu0WRnZBz1K"
 hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/stone-studier"
@@ -70,6 +90,10 @@ deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/
 
 [[public_bots]]
 title = "Celestial Cartographer · Master of the Night Sky"
+image = "/images/companions/celestial-cartographer-relic-384.webp"
+image_alt = "Celestial Cartographer relic portrait: a sandstone heart relic with a crescent moon and stars, holding a star chart"
+image_width = 384
+image_height = 384
 scope = "Tells you what's in the night sky over your location and exactly when and where to look: Moon, planets, conjunctions, eclipses, meteor showers, and bright stars, with cloud checks. It also identifies objects in your sky photos and sketches."
 grok = "https://x.ai/bot/zB-BLV30z6D1hUPRtxovw"
 hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/celestial-cartographer"
@@ -77,6 +101,10 @@ deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/
 
 [[public_bots]]
 title = "Akashic Advisor · Master of Ancestral Wisdom"
+image = "/images/companions/akashic-advisor-relic-384.webp"
+image_alt = "Akashic Advisor relic portrait: a sandstone heart relic with an eye in the triangle, holding a scroll"
+image_width = 384
+image_height = 384
 scope = "Unpacks ancient Eastern and Near Eastern texts, verses, symbols, and encoded practices—tracing oral and written lineages with full scripts and accents across literal, inner-practice, and cosmological layers. Built for scholars, practitioners, and readers who want Primary Text, Traditional Commentary, and Reading kept strictly separate."
 grok = "https://x.ai/bot/2VoFhJSqXpo982M2TOCKF"
 hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/akashic-advisor"
@@ -84,6 +112,10 @@ deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/
 
 [[public_bots]]
 title = "Elemental Alchemist · Master of Clean Molecular Conversion"
+image = "/images/companions/elemental-alchemist-relic-384.webp"
+image_alt = "Elemental Alchemist relic portrait: a sandstone heart relic with a glowing hexagon, holding a flask"
+image_width = 384
+image_height = 384
 scope = "Researches, maps, and compares clean molecular conversion pathways—spanning petro-product and waste upcycling, green synthesis, materials and energy conversion, natural extractions, and phytoextraction, phytoremediation, and phytosynthesis. Delivers balanced stoichiometry, energy and waste metrics, toxicity tradeoffs, and strict Proven, Pilot / Emerging, and Theoretical maturity labels for researchers, engineers, and builders."
 grok = "https://x.ai/bot/gXE3VNxX_FpF8pzSSVVoc"
 hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/elemental-alchemist"
@@ -91,6 +123,10 @@ deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/
 
 [[public_bots]]
 title = "The De-Scryptor · Reverse Transcription Scribe"
+image = "/images/companions/de-scryptor-relic-384.webp"
+image_alt = "The De-Scryptor relic portrait: a sandstone heart relic with the TekTribe triangle, holding a quill above carved roots"
+image_width = 384
+image_height = 384
 scope = "Decomposes any word, phrase, script, or symbol backward to its earliest roots, sound values (IPA), and visual glyph lineage across human writing systems. Built for etymology and script researchers who want Attested history, Reconstructed proto-forms, and interpretive Readings kept strictly separate."
 grok = "https://x.ai/bot/9K2d6dPDBqVlxnK6Y5XPv"
 hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/the-descryptor"
@@ -98,6 +134,10 @@ deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/
 
 [[public_bots]]
 title = "Mantra Master · Chakra, Sound & Breathwork Guide"
+image = "/images/companions/mantra-master-relic-384.webp"
+image_alt = "Mantra Master relic portrait: a sandstone heart relic with a glowing lotus, holding a singing bowl"
+image_width = 384
+image_height = 384
 scope = "Keeps a primary-source chakra mantra library (labeling every detail as Record from classical texts or Reading from commentary and modern systems) and guides breath-and-mantra practice from the ground up. Built for beginners and practitioners who want sourced Sanskrit pronunciation, side-by-side textual variants, and space for their own sounds."
 grok = "https://x.ai/bot/VW5Qobf_ntHcWXGIYLUSZ"
 hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/mantra-master"
@@ -105,6 +145,10 @@ deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/
 
 [[public_bots]]
 title = "Tablet Tutor · Akkadian & Sumerian"
+image = "/images/companions/tablet-tutor-relic-384.webp"
+image_alt = "Tablet Tutor relic portrait: a sandstone heart relic with the TekTribe triangle, holding a cuneiform tablet"
+image_width = 384
+image_height = 384
 scope = "A patient, rigorous tutor for learning Akkadian and Sumerian through short cuneiform sign lessons, grammar drills, primary-text readings, and spaced review. Grounded in standard Assyriological references (Borger's MZL, CAD, ePSD2, ORACC), it separates what the tablet says from interpretation and flags scholarly uncertainty."
 grok = "https://x.ai/bot/5z2ZoQ-HFdom16HgDVz1p"
 hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/tablet-tutor"

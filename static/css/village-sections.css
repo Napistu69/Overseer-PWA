@@ -82,6 +82,32 @@ body {
   gap: 16px;
 }
 .template-card, .wallet-card { height: 100%; }
+.template-card .relic {
+  width: 128px;
+  height: 128px;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+  margin: 0 0 12px;
+}
+.handoff-mesh {
+  margin: 36px auto 8px;
+  max-width: 1000px;
+}
+.handoff-mesh a { display: block; }
+.handoff-mesh img {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+}
+.handoff-mesh figcaption {
+  margin-top: 10px;
+  text-align: center;
+  color: var(--text);
+  font-weight: 600;
+}
 
 .network-badge {
   display: inline-block;
