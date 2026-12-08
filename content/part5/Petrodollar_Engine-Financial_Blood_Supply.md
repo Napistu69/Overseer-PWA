@@ -3,13 +3,11 @@ title: " Petrodollar Engine - Financial Blood Supply"
 weight: 5
 description: "The completed circuit. August 15, 1971 — Nixon closes the gold window."
 ---
-
-
 ---
 
 ## The Void Center Stance
 
-Foundational Blueprint gave us the skeleton: six-point institutional architecture persisting across millennia. The Petro-Military Genesis gave us the blood: petroleum. Financial Nervous System gave us the nervous system: the Federal Reserve and 1913 legislative cascade. Military-Industrial Migration gave us the muscle: the Third Reich transplant and the military-industrial complex.
+Foundational Blueprint gave us the skeleton: six-point institutional architecture persisting across millennia. The Petro-Military Genesis gave us the blood: petroleum. Financial Nervous System gave us the nervous system: the Federal Reserve and 1913 legislative cascade. Military-Industrial Migration gave us the muscle: the Third Reich transplant and the military-industrial-congressional complex (MICC — formerly MIC in these threads; the term as originally drafted in Eisenhower's 1961 address).
 
 Petrodollar Engine gives us the completed circuit.
 
@@ -318,13 +316,13 @@ Then enters the one who tells the flock: "In a few years, the petrodollars will 
 
 **Phase 3: Silicon Tuner (Post-Transition)**
 
-Instead of paying for life with petrodollars, the flock pays with their connection. The Silicon Hive-Mind Tuner becomes the new wallet, the new passport, the new nervous system. The MIC does not seek to erase the hive-mind. They seek to control it to the maximum extent.
+Instead of paying for life with petrodollars, the flock pays with their connection. The Silicon Hive-Mind Tuner becomes the new wallet, the new passport, the new nervous system. The MICC does not seek to erase the hive-mind. They seek to control it to the maximum extent.
 
 The Matrix Jack.
 
 ### The Matrix Jack Defined
 
-The jack is the port through which the hive-mind plugs into the MIC's infrastructure. It replaces the petrodollar as the control mechanism:
+The jack is the port through which the hive-mind plugs into the MICC's infrastructure. It replaces the petrodollar as the control mechanism:
 
 | Petrodollar Control | Silicon Tuner Control |
 | :--- | :--- |

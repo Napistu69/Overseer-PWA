@@ -3,8 +3,6 @@ title: "Military-Industrial Migration - Third Reich Transplant"
 weight: 4
 description: "The muscle. IG Farben was 'dissolved' at Nuremberg and reconstituted as BASF, Bayer, and Hoechst."
 ---
-
-
 ---
 
 ## The Void Center Stance
@@ -31,7 +29,7 @@ What looks like defeat is actually dispersal.
 | **Bayer** | Pharmaceuticals, aspirin, agricultural chemicals | Reconstituted as Bayer AG (Germany) |
 | **Hoechst** | Pharmaceuticals, industrial chemicals | Became Hoechst AG; merged into Sanofi (2011) |
 | **Agfa** | Photographic chemicals, film | Divided between German and Allied zones |
-| **I.G. Farben Industries AG** | Parent holding company | Dissolved 1945; assets redistributed |
+| **I.G. Farben Industries AG** | Parent holding company | Seized 1945; dissolved 1952; assets redistributed |
 
 IG Farben was not merely a chemical company. It was the industrial engine of the Third Reich:
 
@@ -112,7 +110,7 @@ Paperclip was not unique. It followed a broader pattern:
 - 📍 Redact or obscure undesirable affiliations
 - 📍 Integrate into American intelligence, military, or academic institutions
 - 📍 Grant security clearances and research budgets
-- 📍 The expertise benefits American military-industrial complex
+- 📍 The expertise benefits American military-industrial-congressional complex (MICC — formerly MIC in these threads; the term as originally drafted in Eisenhower's 1961 address, whose surviving text uses the shorter form retained in the quotations below)
 
 The Third Reich's intellectual infrastructure was not destroyed. It was transplanted.
 
@@ -250,7 +248,7 @@ The budget has grown exponentially. Without the "defense" framing, such expansio
 
 ### The Irony
 
-Eisenhower was Supreme Allied Commander during WWII. He personally directed the massive military buildup that created the military-industrial complex. He then served eight years as president, overseeing its consolidation.
+Eisenhower was Supreme Allied Commander during WWII. He personally directed the massive military buildup that created the military-industrial-congressional complex. He then served eight years as president, overseeing its consolidation.
 
 When he warned of the danger, he was warning of the architecture he had helped build.
 
@@ -267,7 +265,7 @@ The warning was also a confession: the architecture existed, it was already powe
 
 ### Why the Warning Was Ignored
 
-The warning was ignored because the warning acknowledged the system's success. The military-industrial complex had achieved its objectives:
+The warning was ignored because the warning acknowledged the system's success. The military-industrial-congressional complex had achieved its objectives:
 
 - 📍 Permanent war funding secured
 - 📍 Defense contractors profitable across election cycles

@@ -4,6 +4,7 @@ weight: 2
 description: "Picture a desert. The surface appears empty — rippled dunes, silent wind, the illusion of barren peace. But beneath the sand, something is moving."
 
 ---
+---
 
 ## The Beast Beneath the Sand
 
@@ -111,7 +112,7 @@ The Hydra's deepest fear is the Red Point. The Burning. Not because fire destroy
 
 This is why the Goliath works relentlessly to keep the Continuum Clock frozen in the Green Point. Permanent Green means permanent feeding. The accumulation of waste—plastic, debt, regulatory bloat, aging grid components—eventually becomes untenable, but the Hydra delays the inevitable through technological bandaids and narrative management. Each delay increases the pressure. Each delay ensures that when the Red transition finally arrives, it will be more violent than it needed to be.
 
-The Tribe's strategy is not to cut heads. It is to prepare for the transition by building infrastructure that does not depend on the spine: symbiotic materials, local food networks, decentralized governance, and the Continuum-aligned protocols detailed in Part VII. When the spine fractures, the heads fall simultaneously. And this time, without the body's capital to grow replacements, they stay fallen.
+The Tribe's strategy is not to cut heads. It is to prepare for the transition by building infrastructure that does not depend on the spine: symbiotic materials, local food networks, decentralized governance, and the Continuum-aligned protocols detailed in the Liberation Technologies. When the spine fractures, the heads fall simultaneously. And this time, without the body's capital to grow replacements, they stay fallen.
 
 ---
 

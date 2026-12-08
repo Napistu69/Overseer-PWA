@@ -3,13 +3,11 @@ title: "Structural Continuity - The Corporate Collegia"
 weight: 10
 description: "The vessel. Roman collegia => medieval guilds => joint-stock companies => multinational corporations."
 ---
-
-
 ---
 
 ## The Void Center Stance
 
-Every thread before this one traced the anatomy of Goliath from institutional template to identity weaponization. Structural Continuity addresses the vessel that carries the blood.
+Every thread before this one traced the anatomy of Goliath from institutional template to identity weaponization to the manufactured adversary. Structural Continuity addresses the vessel that carries the blood.
 
 The corporation is not merely a legal entity. It is the modern incarnation of the Roman collegium, the medieval guild, the secret society network. It is a structure designed for continuity across regime change. It is a person without a body that can be imprisoned, a citizen without a country that can be taxed, a network without a shadow that cannot be hunted.
 

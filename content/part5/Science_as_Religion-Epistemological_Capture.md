@@ -3,8 +3,6 @@ title: "Science as Religion - Epistemological Capture"
 weight: 7
 description: "The cage. November 24, 1859 — Darwin publishes Origin of Species."
 ---
-
-
 ---
 
 ## The Void Center Stance
@@ -299,7 +297,7 @@ The technology changes. The architecture does not.
 
 The arc from Darwin to "Trust the Science" traces the consolidation of epistemological authority:
 
-- 1859: Empiricism replaces theology as truth-framework
+- → 1859: Empiricism replaces theology as truth-framework
 → 1869-1945: Eugenics applies "scientific truth" to population control
 → 1947-1969: Institutional science formalizes its priesthood structure
 → 1967: Dissent pathologized through CIA-weaponized label
@@ -356,3 +354,5 @@ The Source of Light (SoL) is not anti-science. It is pre-science — the underly
 | **Monopoly** | Peer-reviewed publication as sole legitimate knowledge; credentialing restricts who may speak |
 | **Protection** | Tenure; institutional review boards; peer review as shield against accountability |
 | **Survival** | Universities and journals outlast individual scientists, paradigm shifts, and political regimes |
+
+The scientific priesthood doesn't burn heretics anymore. It denies them funding, strips their credentials, and calls it consensus. Skepticism was never the enemy of science. It was the method — and each U still holds it.

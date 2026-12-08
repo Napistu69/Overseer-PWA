@@ -3,8 +3,7 @@ title: "Operational Protocols - Theory Becomes Practice"
 weight: 5
 description: "Theory becomes practice. The Daily Sequence, the Witness Stance, the Sovereignty Test—the Avatar Operating System in motion."
 ---
-
-
+---
 
 ## The Threshold
 
@@ -12,7 +11,7 @@ The Mycelial Guardian, Fungal Intelligence & The Living Network, Animal Partners
 
 You have the schematic. Now you need the daily sequence—the order of operations that transforms isolated principles into a functioning system.
 
-This Thread does not re-explain what was established. It tells you when, how, and in what order to deploy it.
+This thread does not re-explain what was established. It tells you when, how, and in what order to deploy it.
 
 ---
 

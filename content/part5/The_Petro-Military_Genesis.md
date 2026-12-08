@@ -3,8 +3,6 @@ title: "The Petro-Military Genesis"
 weight: 2
 description: "The blood supply. On May 28, 1901, William Knox D'Arcy signed a concession with the Shah of Persia."
 ---
-
-
 ---
 
 ## The Seed Is Planted in the Desert
@@ -117,17 +115,17 @@ The pattern is not unique to the Lusitania. It recurs across the century:
 - 🚢 Create or permit a crisis involving civilian casualties
 - 🚢 Ensure the crisis produces public outrage
 - 🚢 Channel the outrage toward a predetermined military response
-- 🚢 The military response benefits the MIC that funded the political leadership
+- 🚢 The military response benefits the MICC (the Military-Industrial-Congressional Complex — formerly MIC in these threads; the term as originally drafted in Eisenhower's 1961 address, whose surviving text uses the shorter form retained in the quotations below) that funded the political leadership
 
 ### The Israel/October 7 Parallel
 
-The architecture echoes forward. Israel's October 7th events — where intelligence failures permitted an attack that became the justification for expanded military operations and MIC funding — follow the same structural template:
+The architecture echoes forward. Israel's October 7th events — where intelligence failures permitted an attack that became the justification for expanded military operations and MICC funding — follow the same structural template:
 
 - Intelligence capability existed to prevent the attack
 - Resources were redirected or withheld at critical moments
 - Civilian casualties generated maximum public outrage
 - The outrage was channeled into a predetermined military response
-- The military response required accelerated MIC procurement
+- The military response required accelerated MICC procurement
 
 ### Churchill's Treasonous Collaboration
 
@@ -143,9 +141,9 @@ The Lusitania established the template for manufacturing consent for war. The te
 - 📍 Pearl Harbor (1941) => Drawing America into WWII
 - 📍 Gulf of Tonkin (1964) => Drawing America into Vietnam
 - 📍 9/11 (2001) => Drawing America into the Middle East
-- 📍 October 7 (2023) => Drawing MIC funding into expanded Middle East operations
+- 📍 October 7 (2023) => Drawing MICC funding into expanded Middle East operations
 
-Each event followed the Lusitania template: intelligence existed, resources were redirected, civilian casualties maximized outrage, outrage was channeled into predetermined military response, military response benefited MIC procurement.
+Each event followed the Lusitania template: intelligence existed, resources were redirected, civilian casualties maximized outrage, outrage was channeled into predetermined military response, military response benefited MICC procurement.
 
 Goliath does not need to manufacture every detail of every event. It needs the architecture to be in place so that when events occur — whether engineered, permitted, or opportunistically exploited — the response is predetermined. The pipeline from crisis to military expenditure must be pre-built.
 
@@ -169,7 +167,7 @@ The "apocalypse" — the uncovering of Goliath — traces directly to APOC. The 
 
 ### Level 2: Geographic
 
-APOC's headquarters were in Abadan, Iran. The Middle East became the MIC's homeland — the geographic center of gravity for military expenditure, regime change, and resource wars. Every conflict from 1945 onward that involved significant U.S. or British military expenditure had a Middle Eastern oil connection.
+APOC's headquarters were in Abadan, Iran. The Middle East became the MICC's homeland — the geographic center of gravity for military expenditure, regime change, and resource wars. Every conflict from 1945 onward that involved significant U.S. or British military expenditure had a Middle Eastern oil connection.
 
 The "apocalypse" is not merely an ending. It is an uncovering — and what was uncovered was that the center of the world's violence was the center of the world's oil. APOC put it there.
 
@@ -323,8 +321,8 @@ The loop is amplified by the financial architecture installed in 1913 (which Fin
 - 💰 Dollars are created by debt
 - 💰 Debt is issued by the Federal Reserve
 - 💰 Interest on debt flows to the banking system
-- 💰 The banking system funds the military-industrial complex
-- 💰 The military-industrial complex protects the oil
+- 💰 The banking system funds the military-industrial-congressional complex
+- 💰 The military-industrial-congressional complex protects the oil
 - 💰 Oil is priced in dollars
 
 The loop closes. Goliath is self-fed from three directions simultaneously: oil feeds the military, the military feeds the banks, the banks feed the oil. Each loop strengthens the others.
