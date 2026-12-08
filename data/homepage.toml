@@ -62,35 +62,35 @@ deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/
 
 [[public_bots]]
 title = "Akashic Advisor · Master of Ancestral Wisdom"
-scope = "Decodes ancient Eastern & Near Eastern texts"
+scope = "Unpacks ancient Eastern and Near Eastern texts, verses, symbols, and encoded practices—tracing oral and written lineages with full scripts and accents across literal, inner-practice, and cosmological layers. Built for scholars, practitioners, and readers who want Primary Text, Traditional Commentary, and Reading kept strictly separate."
 grok = "https://x.ai/bot/2VoFhJSqXpo982M2TOCKF"
 hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/akashic-advisor"
 deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/akashic-advisor"
 
 [[public_bots]]
 title = "Elemental Alchemist · Master of Clean Molecular Conversion"
-scope = "Clean molecular conversion pathways"
+scope = "Researches, maps, and compares clean molecular conversion pathways—spanning petro-product and waste upcycling, green synthesis, materials and energy conversion, natural extractions, and phytoextraction, phytoremediation, and phytosynthesis. Delivers balanced stoichiometry, energy and waste metrics, toxicity tradeoffs, and strict Proven, Pilot / Emerging, and Theoretical maturity labels for researchers, engineers, and builders."
 grok = "https://x.ai/bot/gXE3VNxX_FpF8pzSSVVoc"
 hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/elemental-alchemist"
 deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/elemental-alchemist"
 
 [[public_bots]]
 title = "The De-Scryptor · Reverse Transcription Scribe"
-scope = "Reverse transcription scribe"
+scope = "Decomposes any word, phrase, script, or symbol backward to its earliest roots, sound values (IPA), and visual glyph lineage across human writing systems. Built for etymology and script researchers who want Attested history, Reconstructed proto-forms, and interpretive Readings kept strictly separate."
 grok = "https://x.ai/bot/9K2d6dPDBqVlxnK6Y5XPv"
 hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/the-descryptor"
 deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/the-descryptor"
 
 [[public_bots]]
 title = "Mantra Master · Chakra, Sound & Breathwork Guide"
-scope = "Chakra, sound, and breathwork guide"
+scope = "Keeps a primary-source chakra mantra library (labeling every detail as Record from classical texts or Reading from commentary and modern systems) and guides breath-and-mantra practice from the ground up. Built for beginners and practitioners who want sourced Sanskrit pronunciation, side-by-side textual variants, and space for their own sounds."
 grok = "https://x.ai/bot/VW5Qobf_ntHcWXGIYLUSZ"
 hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/mantra-master"
 deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/mantra-master"
 
 [[public_bots]]
 title = "Tablet Tutor · Akkadian & Sumerian"
-scope = "Akkadian and Sumerian tablet reading"
+scope = "A patient, rigorous tutor for learning Akkadian and Sumerian through short cuneiform sign lessons, grammar drills, primary-text readings, and spaced review. Grounded in standard Assyriological references (Borger's MZL, CAD, ePSD2, ORACC), it separates what the tablet says from interpretation and flags scholarly uncertainty."
 grok = "https://x.ai/bot/5z2ZoQ-HFdom16HgDVz1p"
 hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/tablet-tutor"
 deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/tablet-tutor"
