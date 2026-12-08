@@ -33,6 +33,9 @@ const bots = [
 test('the companion collection adds the three published bots in newest-first order', () => {
   const data = read('data/homepage.toml');
   const titles = [
+    'Feathered Shepherd',
+    'Furry Shepherd · Master of the Herd',
+    'Purge Protocol · Master of the Restorative Fast',
     'Harmonizing Healer · Master of Health & Longevity',
     'Stone Studier · Master of Mineral Identification',
     'Celestial Cartographer · Master of the Night Sky',
@@ -72,6 +75,19 @@ test('the companion collection adds the three published bots in newest-first ord
   assert.equal(data.includes('Reverse transcription scribe"'), false);
   assert.equal(data.includes('Chakra, sound, and breathwork guide"'), false);
   assert.equal(data.includes('Akkadian and Sumerian tablet reading"'), false);
+  const newest = [
+    ['Feathered Shepherd', 'A practical old hand at the coop for homestead flocks of chickens, ducks, geese, turkeys, quail, guinea fowl and pigeons. It helps with health checks from photos, feed and remedies, coop and predators, egg logs, hatching, and seasonal care, with urgent warnings first and sources named.', 'https://x.ai/bot/q2pFblkSoFL14EZw_LK9S'],
+    ['Furry Shepherd · Master of the Herd', 'A steady barn hand for homestead herds of goats, sheep, cattle, alpacas, and llamas. Helps with health checks from photos, parasites, feed and natural remedies, hooves, fleece, breeding and birthing, milk logs, and seasonal care, with urgent warnings first.', 'https://x.ai/bot/mBJ8VMQciL4GRQsRXtuyj'],
+    ['Purge Protocol · Master of the Restorative Fast', 'A calm guide for restorative fasts that purify the Body, Mind & SoL: intermittent, water, juice, traditional and digital fasts, each with a safety screen, day-by-day plan, and gentle refeeding. Fasting as restoration, never starvation.', 'https://x.ai/bot/A8horD1UX8PLESzj2_bmA'],
+  ];
+  for (const [title, scope, grok] of newest) {
+    assert.ok(data.includes('title = "' + title + '"'), title);
+    assert.ok(data.includes(scope), title);
+    assert.ok(data.includes(grok), grok);
+  }
+  assert.equal(data.includes('profiles/feathered-shepherd'), false);
+  assert.equal(data.includes('profiles/furry-shepherd'), false);
+  assert.equal(data.includes('profiles/purge-protocol'), false);
 });
 
 test('the page keeps its title and drops the shoved-in collection heading', () => {
@@ -83,9 +99,9 @@ test('the page keeps its title and drops the shoved-in collection heading', () =
   assert.equal(markdown.includes('TekTribe Companion Collection'), false);
   assert.match(html, /if \$url/);
   assert.match(markdown, /if \$url/);
-  assert.match(read('content/droid-companions/_index.md'), /title: "Droid Companions"/);
-  assert.match(read('data/nav.toml'), /label = "Companion Collection"/);
+  assert.match(read('content/droid-companions/_index.md'), /title: "Silicon Companions"/);
+  assert.match(read('data/nav.toml'), /label = "Silicon Companions"/);
   assert.match(read('data/nav.toml'), /url = "\/droid-companions\/"/);
-  assert.match(home, /bots-teaser-heading">Droid Companions Collection</);
+  assert.match(home, /bots-teaser-heading">Silicon Companions Collection</);
   assert.match(read('data/village_bars.toml'), /Companions Crafted for the Whole Tribe — Published Public Bots, Free to Adopt/);
 });
