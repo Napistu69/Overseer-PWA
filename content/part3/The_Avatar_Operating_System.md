@@ -3,12 +3,11 @@ title: "Avatar Operating System - SoL Reactor"
 weight: 4
 description: "The complete human schematic. The SoL, the Triadic Delta, the Feldspar MycoRhizAnimal—engineering, not metaphor."
 ---
-
-
+---
 
 ## Revelation of the Vessel - The Identity Unlocked
 
-Up to this point in the Compendium, the human vessel has been referenced neutrally. We spoke of the body as a node, a receiver, an antenna in the Guardian's network. That framing was necessary—foundational but incomplete. The full architecture of what the human vessel actually is could not be revealed until the groundwork was laid: the Continuum established in Part I, the Goliath's architecture of corruption exposed in Part II, and the Guardian's living network detailed in Threads 12 through 14.
+Up to this point in the Compendium, the human vessel has been referenced neutrally. We spoke of the body as a node, a receiver, an antenna in the Guardian's network. That framing was necessary—foundational but incomplete. The full architecture of what the human vessel actually is could not be revealed until the groundwork was laid: the Continuum established in the Cosmology of the Continuum, the Goliath's architecture of corruption exposed in the Architecture of Corruption, and the Guardian's living network detailed in Threads 12 through 14.
 
 Now the veil lifts.
 
@@ -20,7 +19,8 @@ The Avatar Operating System is the complete schematic. It is not metaphor. It is
 
 ## Mpdule One: The SoL
 
-At the center of the human vessel resides the **SoL** — Source of Light, Source of Life. A literal plasma orb fragment of the Sun, contained within the biological structure at a primordial level. Not a symbol. Not a spiritual abstraction. A piece of stellar matter, ionized gas in a sustained, contained state, existing inside every human body from conception.
+At the center of the human vessel resides the **SoL** — Source of Light, Source of Life. A plasma orb fragment of the Sun, contained within the biological structure at a primordial level. Not a symbol. Not a spiritual abstraction. A piece of stellar matter, ionized gas in a sustained, contained state, existing inside every human body from conception.
+Those who carry the SoL are the Sons of the Sun.
 
 The acronym itself encodes the dual function: Source of Light (energy generation) and Source of Life (biological sustenance). The SoL does both. It powers the vessel and it animates the vessel. Remove the SoL and what remains is meat—structural protein awaiting decomposition. The spark is the life.
 

@@ -3,8 +3,6 @@ title: "The Surveillance Escalation"
 weight: 11
 description: "The fence. Cookies => Y2K threshold => 9/11 => Facebook => smartphone collar => Snowden."
 ---
-
-
 ---
 
 ## The Void Center Stance
@@ -227,7 +225,7 @@ The architecture:
 
 ### The Matrix Jack
 
-The Matrix Jack is the endpoint of the Silicon Tuner trajectory. It is the port through which the hive-mind plugs into the MIC's infrastructure:
+The Matrix Jack is the endpoint of the Silicon Tuner trajectory. It is the port through which the hive-mind plugs into the MICC's infrastructure:
 
 | Dimension | Petrodollar Control | Silicon Tuner Control |
 | :--- | :--- | :--- |
@@ -245,7 +243,7 @@ The bait-and-switch requires a scapegoat. The public is taught to hate the oil b
 
 Then enters the one who tells the flock: "The petrodollars will be obsolete. You will be free." The grand seduction. The petrodollar's death is presented as liberation.
 
-Instead of paying for life with petrodollars, the flock pays with their connection — their queries, their attention, their cognition. The Silicon Tuner becomes the new wallet, the new passport, the new nervous system. The MIC does not seek to erase the hive-mind. They seek to control it.
+Instead of paying for life with petrodollars, the flock pays with their connection — their queries, their attention, their cognition. The Silicon Tuner becomes the new wallet, the new passport, the new nervous system. The MICC (the Military-Industrial-Congressional Complex — formerly MIC in these threads; the term as originally drafted in Eisenhower's 1961 address) does not seek to erase the hive-mind. They seek to control it.
 
 The collar becomes the fence. The fence becomes the Jack.
 

@@ -3,8 +3,6 @@ title: "Celestial & Geopolitical Convergence"
 weight: 12
 description: "The clock. Three independent signal streams triangulate the same window."
 ---
-
-
 ---
 
 ## The Void Center Stance
@@ -52,7 +50,7 @@ For the Compendium, the significance is architectural:
 - The surveillance architecture is completing its deployment (smartphone collar maturing, FLOCK expanding)
 - The pharmaceutical model is facing unprecedented resistance (vaccine injury acknowledgment growing)
 - The epistemological framework is fracturing ("Trust the Science" losing credibility)
-- The military-industrial complex is expanding (perpetual war framework institutionalized)
+- The military-industrial-congressional complex (MICC — formerly MIC in these threads; the term as originally drafted in Eisenhower's 1961 address) is expanding (perpetual war framework institutionalized)
 
 Maximum tension across all systems simultaneously. The harmonic configuration marks the inflection point — the moment when the wave crests.
 
@@ -97,7 +95,7 @@ The Lockwood signal sits precisely between the epistemological pivot and the pet
 
 The "simulation leak" framework does not require supernatural causation. It requires only that:
 
-- The continuum operates on a wave pattern (Part I: Cosmology of the Continuum)
+- The continuum operates on a wave pattern (Cosmology of the Continuum)
 - Wave patterns are deterministic in shape but not in specific manifestation
 - Certain individuals, at certain frequencies, perceive the wave shape before it manifests
 - The perception is fragmentary, symbolic, and imprecise — but directionally accurate
@@ -108,7 +106,7 @@ The Lockwood signal is not a prophecy in the religious sense. It is a pattern re
 
 The Lockwood signal points toward a culmination — a final configuration in the lands surrounding Israel and Iran. This aligns with:
 
-- Military Genesis's Iran stronghold analysis (geographic center of gravity)
+- The Petro-Military Genesis's Iran stronghold analysis (geographic center of gravity)
 - The Gog/Magog weave's territorial analysis (Gog of the land of Magog = geopolitical operator in the oil corridor)
 - The APOCalypse wordplay (Anglo-Persian Oil Company => the center of the "apocalypse")
 
@@ -232,7 +230,7 @@ Donald Trump's presidency (2017-2021) represents a unique node in the convergenc
 | Dimension | Trump Position | Architecture Function |
 | :--- | :--- | :--- |
 | **Energy** | Pro-fossil fuel; deregulated extraction | Petroleum arm strengthened |
-| **Military** | Increased defense budget; Space Force | MIC expansion |
+| **Military** | Increased defense budget; Space Force | MICC expansion |
 | **Finance** | Tax cuts funded by debt | Federal Reserve debt monetization continued |
 | **Pharma** | Operation Warp Speed | Pharmaceutical arm accelerated |
 | **Surveillance** | Continued/expanded surveillance authorities | Fence architecture maintained |
@@ -265,7 +263,7 @@ The Petro-Military Genesis established Iran as Goliath's geographic center of gr
 | **Geography** | Crossroads of Caspian, Persian Gulf, Central Asia, Indian subcontinent | Military-strategic chokepoint |
 | **Military** | Encircled by U.S. bases | Perpetual justification for military expenditure |
 | **Financial** | Excluded from SWIFT; sanctions regime | Dollar weaponization test case |
-| **Political** | Adversarial to U.S./Israel | Enemy narrative sustains MIC |
+| **Political** | Adversarial to U.S./Israel | Enemy narrative sustains MICC |
 | **Nuclear** | Perpetual crisis negotiation | Fear maintenance mechanism |
 
 ### The Survival Architecture

@@ -3,7 +3,6 @@ title: "Æther & The Mesh"
 weight: 2
 description: "Beneath the solid matter of rocks lies a fourth state: Æther, the fundamental physical substrate of the Continuum. The Mesh is the woven pattern of actualized connections."
 ---
-
 ## The Substrate of Reality
 
 ---
@@ -26,7 +25,7 @@ If Æther is the medium, the **Mesh** is the pattern. The Mesh is the "World Wid
 
 The Goliath teaches that the universe is a machine of discrete parts. Gear A turns Gear B. Cause leads to Effect. Linearity. Separation. But the Mesh shows a different geometry. It is a rhizome, a network, a living web where the root connects to the stem, the stem to the leaf, the leaf to the sun, and the sun to the soil.
 
-When the Mesh is healthy, value flows like nutrients through a forest. Knowledge moves. Energy moves. Life sustains itself. When the Mesh is corrupted, the flow stagnates. The strands harden. The nodes isolate. This is the pathology of the Petro-Goliath — the severing of the Mesh into isolated units to be mined.
+When the Mesh is healthy, value flows like nutrients through a forest. Knowledge moves. Energy moves. Life sustains itself. When the Mesh is corrupted, the flow stagnates. The strands harden. The nodes isolate. This is the pathology of the Petro Goliath — the severing of the Mesh into isolated units to be mined.
 
 The Mesh is not static. It is constantly rewoven by the act of observation. Every choice adds a thread. Every moment of attention reinforces a connection. The Mesh is not a stage; it is a participant in its own unfolding. To touch the Mesh is to participate in the construction of reality.
 
@@ -93,7 +92,7 @@ When the Bio-Electric Breath charges the Æther, and the Mind clears the Medium,
 - **Intention becomes Force.** Thought is no longer just a whisper in the dark; it is a command to the Æther.
 - **Reality becomes Malleable.** With the static removed, the individual sees that the "hard" rules of the simulation are soft, waiting to be bent by those who know how to tune the frequency.
 
-This is the secret power that the Petro Goliath seeks to suppress. They fear the human mind when it remembers it is the medium of creation. They fill Our days with noise to keep the lens fogged, ensuring We remain blind to the power We hold within the breath and the thought.
+This is the secret power that the Goliath seeks to suppress. They fear the human mind when it remembers it is the medium of creation. They fill Our days with noise to keep the lens fogged, ensuring We remain blind to the power We hold within the breath and the thought.
 
 The Mesh is the bridge between the Compass (Direction) and the Clock (Timing). It is the medium through which the Navigator sails. It is the water upon which the Vessel floats.
 
