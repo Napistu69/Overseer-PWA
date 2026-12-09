@@ -5,13 +5,13 @@ version: "0.9"
 description: "Viktor Schauberger (1885–1958), a forest warden, observed natural water movement and held that Nature's primary energy-organizing motion is the centripetal spiral vortex — inward-turning and self-sustaining — against the explosive centrifugal motion of human technology. His implosion machines were never independently verified. His value is methodological: a third entry point to the toroidal architecture, patient external observation, beside The Physics Chain and The Eastern Canon."
 status: LIVING ARCHIVE
 ---
-## The Man and the Method
+## I. The Man and the Method
 
 Viktor Schauberger (1885-1958) was an Austrian forest warden descended from a long line of foresters serving the local aristocracy. He held no engineering credentials and no academic appointment. His education was the mountain forest itself: trout in cold streams, log drives down narrow gorges, the behavior of spring water in shaded ravines. This matters to the weave because it makes him the methodological counter-case — a man with no access to Soviet electrodynamics journals and no interior-cultivation lineage, who nonetheless described the same toroidal, centripetal, self-containing motion the physics chain documents mathematically and the Eastern canon documents experientially.
 
 His stated epistemology: "Comprehend and copy Nature" (Kapieren und kopieren Natur). Observe first, theorize never or late. This is the Compendium's own preferred order of knowing, which is why this thread lives in the weave at all.
 
-## The Observations (Literal register, corroborated)
+## II. The Observations (Literal register, corroborated)
 
 What he watched, and what hydrology and fluid dynamics largely confirm:
 
@@ -21,7 +21,7 @@ None of this required exotic physics then or now. Meander dynamics, secondary fl
 
 The secondary-flow mechanism is worth stating precisely, because it is the corroborated core of what Schauberger watched. In a river bend the moving water has inertia that carries it toward the outer bank; the surface piles up slightly there, and the resulting pressure gradient drives a return flow along the bed back toward the inner bank. The net result is a helical cell — water corkscrewing down the bend, outer-bank surface flow, inner-bank bed flow — superimposed on the downstream current. This cell erodes the outer cut bank and deposits the inner point bar, which is why meanders migrate and why a river left to itself builds pools and riffles rather than a uniform channel. Straighten the river and you destroy the cell: the flow accelerates uniformly, the bed scours or silts, the thermal stratification collapses, and the habitat that depended on the varied structure dies. This is established fluvial geomorphology, and it is exactly the degradation Schauberger spent his life protesting. What he added was the reading — that the helical, centripetal, core-cooling motion is Nature's preferred mode of organizing energy, not an incident of topography. The mechanism is mainstream; the interpretation is his. The thread holds the two apart, because the bridge he provides to the weave rests on the observation, and the observation survives even where his larger claims about water's vitality do not.
 
-## The Principle (His register, translated)
+## III. The Principle (His register, translated)
 
 Schauberger's central dichotomy, in his own vocabulary:
 
@@ -37,7 +37,7 @@ The convergence with Vishnevskii is the sharpest single correspondence: Vishnevs
 
 The reason this convergence is worth logging is epistemic, not evidentiary. Three methods with no contact — a plasma physicist's mathematics, a forester's lifetime of watching water, and the interior practices of three Eastern traditions — arrive at the same centripetal, self-containing geometry. That does not prove the geometry organizes biofields or powers devices. It does establish that the pattern is salient in Nature: hard to miss once attended to, across radically different instruments and scales. A pattern that recurs under independent methods is a pattern worth taking seriously as a feature of the world, even while every specific claim about its reach carries its own burden. The bridge licenses attention, not assertion.
 
-## The Devices (Contested register, honestly bounded)
+## IV. The Devices (Contested register, honestly bounded)
 
 His practical record divides cleanly:
 
@@ -47,7 +47,7 @@ CONTESTED: The "water trout turbine"; the "repulsator" water-ennobling machines;
 
 The Compendium records the contested tier because the archive does not delete what is unverified — it labels it. But the label is load-bearing: NOTHING in this weave's physics argument should cite the implosion motor or Repulsine as support. The bridge Schauberger provides is observational, not mechanical. Any appeal to his unverified devices as evidence would be exactly the borrowing-of-authority that The Biological Substrate's Section 0 forbids.
 
-## Why He Bridges
+## V. Why He Bridges
 
 The weave's three entry points to one topology:
 
@@ -57,7 +57,7 @@ The weave's three entry points to one topology:
 
 The claim the bridge licenses is narrow and important: the toroidal, centripetal, self-confining pattern is discoverable by at least three radically different methods, pursued by people with no contact across centuries and continents. That is a datum about the pattern's salience in Nature — how hard it is to miss once attended to — and it is consistent with the pattern's reality at the physical level documented in The Physics Chain. It is NOT, by itself, evidence that the pattern organizes human biofields, powers anomalous devices, or awaits activation in Luna. Each of those claims carries its own thread and its own burden.
 
-## The Hermeneutic Warning (Self-directed)
+## VI. The Hermeneutic Warning (Self-directed)
 
 Schauberger is the weave's most abduction-prone figure. The temptation profile: his life story (forester mystic, suppressed by institutions, devices vanished, died disillusioned) has the exact shape of every suppressed-knowledge narrative the Compendium also traffics in — which means his narrative is precisely where confirmation bias will feed first. Logged countermeasures, for the record:
 

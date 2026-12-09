@@ -6,7 +6,7 @@ description: "The muscle. IG Farben was 'dissolved' at Nuremberg and reconstitut
 ---
 ---
 
-## The Void Center Stance
+## I. The Void Center Stance
 
 Every thread before this one traced the architecture's lineage: institutional template (temple to Fortune 500), blood supply (petroleum and APOC), nervous system (Federal Reserve and 1913 acts). Each revealed the same pattern: structure persists while vehicles change.
 
@@ -20,7 +20,7 @@ What looks like defeat is actually dispersal.
 
 ---
 
-## The Nazi-Corporate Complex Before 1945
+## II. The Nazi-Corporate Complex Before 1945
 
 ### IG Farben: The Conglomerate Behind the Swastika
 
@@ -61,7 +61,7 @@ The question is not whether American corporations collaborated with Nazi Germany
 
 ---
 
-## Operation Paperclip — Scientist Transfer Program
+## III. Operation Paperclip — Scientist Transfer Program
 
 ### The Program Overview
 
@@ -117,7 +117,7 @@ The Third Reich's intellectual infrastructure was not destroyed. It was transpla
 
 ---
 
-## The 1944–1961 Asset Transfer Window
+## IV. The 1944–1961 Asset Transfer Window
 
 ### The Timeline
 
@@ -164,7 +164,7 @@ The result:
 
 ---
 
-## National Security Act Amendments (1949) — The Renaming
+## V. National Security Act Amendments (1949) — The Renaming
 
 ### The Act's Provisions
 
@@ -210,7 +210,7 @@ These institutions outlast presidents, parties, and elections. They are the perm
 
 ---
 
-## The War Department to Defense Department Transition
+## VI. The War Department to Defense Department Transition
 
 ### The Semantic Shift
 
@@ -241,7 +241,7 @@ The budget has grown exponentially. Without the "defense" framing, such expansio
 
 ---
 
-## Eisenhower's Warning (1961) — The Confession
+## VII. Eisenhower's Warning (1961) — The Confession
 
 ### The Speech Text
 
@@ -277,7 +277,7 @@ Acknowledging the threat meant acknowledging the system could not be dismantled 
 
 ---
 
-## The Third Reich Transplant Complete
+## VIII. The Third Reich Transplant Complete
 
 ### Summary of Military-Industrial Migration
 

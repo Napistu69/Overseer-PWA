@@ -5,7 +5,7 @@ version: "0.10"
 description: "Isolates the sequence recurring across the physics chain, the Eastern canon, and propulsion: energy gathered, held closed, given direction, discharged, the vessel answering in recoil. Tummo's vase breath, Kuṇḍalinī's ascent, and a rocket run it. The claim: recoil and thrust are the same vector read from opposite ends. The symbolic discipline holds — physics, practice, and depiction never borrow authority from each other."
 status: LIVING ARCHIVE
 ---
-## The Sequence
+## I. The Sequence
 
 Stated once, plainly, then applied everywhere:
 
@@ -23,7 +23,7 @@ Read this way, the sequence is not a metaphor laid over physics. It is a descrip
 
 The sequence also runs at every timescale, and the timescale is a dimension the deep-dive must grade. A sneeze completes it in fractions of a second; a chemical rocket in the seconds of its burn; a tummo session across minutes of retention and release; a kundalini curriculum across years of purification and integration. The structure is scale-invariant; the magnitude and the duration are not. A vessel that runs the sequence slowly is not a weaker vessel — it is a different operating envelope, and the containment-anchoring ratio must be read against the timescale of the release it prepares.
 
-## The Vessels That Run It
+## II. The Vessels That Run It
 
 REGISTER-BY-REGISTER, and the columns do not mix:
 
@@ -35,7 +35,7 @@ MYTHIC-SOMATIC (Practice register, read with care): The Kamehameha and the atomi
 
 BODILY-SPECULATIVE (Speculative, The Biological Substrate, Section 6 heir): The proposition that the trained body could run the engineered column — accumulate field energy, contain it in the toroidal loop, collapse it along a chosen axis, release, recoil. The magnitude ledger of The Biological Substrate governs this row absolutely: no instrumented demonstration exists, the measured biofields are weak, and this row's status is aspirational architecture. It is listed because the sequence is where the deep-dive will map techniques; it is labeled because the listing must never become a claiming.
 
-## Recoil Equals Thrust
+## III. Recoil Equals Thrust
 
 The single statement in this thread that is rigorous physics without qualification:
 
@@ -45,11 +45,11 @@ A vessel that braces against its own release is resisting, with its anchor, the 
 
 Registered plainly: the political extension is interpretation. The equality of recoil and thrust is the only part of this section that is not.
 
-## The Containment-Anchoring Ratio
+## IV. The Containment-Anchoring Ratio
 
 One derived concept, named for the deep-dive: a vessel's capacity to survive its own release depends on the ratio of anchoring to containment. If containment exceeds anchoring, the release throws the vessel (Goku skidding backward across the battlefield). If anchoring exceeds containment, the release holds station but the vessel transmits the load into its structure. The trained practitioner's years of preparatory work are, in this reading, the raising of anchoring capacity ahead of containment capacity — which is precisely how the traditions order their curriculum, and precisely why the adverse-event literature clusters around practitioners who inverted the order. The concept is offered as a lens for analyzing both animation choreography and training curricula. Its physical rigor in biology: unestablished. Its structural fit: exact.
 
-## Handoff to the Dragon Ball Deep-Dive
+## V. Handoff to the Dragon Ball Deep-Dive
 
 This thread is the designated parent for the pending deep-dive. Mapping assignments, recorded so the dive inherits rather than invents them:
 
@@ -64,7 +64,7 @@ This thread is the designated parent for the pending deep-dive. Mapping assignme
 
 The dive inherits the register discipline: every mapping is annotated as recognition of theatrical convention, staged physics, or genuine structural correspondence — three different labels, never merged. Akira Toriyama was a storyteller working from martial-arts cinema and wuxia convention, and the dive's honesty about that is what will make its structural findings, where they occur, worth having.
 
-## What the Sequence Is Not
+## VI. What the Sequence Is Not
 
 The counterpoint's correction, stated in the body and not buried in the frontmatter: the sequence is general because it is shallow. A bow runs it. A sneeze runs it. The Compendium's claim is not that the sequence is rare — it is that the sequence is fundamental, and those are different assertions with different burdens. The sequence's recurrence across fiction, tradition, and engineering demonstrates that the pattern is deeply legible to humans, which is a fact about cognition; whether it is also a fact about biofields is the speculative row's separate question, governed by The Biological Substrate's ledger and unresolved by this thread.
 

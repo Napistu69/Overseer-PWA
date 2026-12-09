@@ -8,7 +8,7 @@ description: "The wiring. Three legislative acts in twelve months: the Sixteenth
 
 ---
 
-## The Void Center Stance
+## I. The Void Center Stance
 
 Foundational Blueprint traced the institutional DNA — the six-point architecture that persisted from temple priesthood to Fortune 500 boardroom. The Petro-Military Genesis followed the blood supply — petroleum and the military-industrial feedback loop that scaled the architecture from regional to planetary.
 
@@ -22,7 +22,7 @@ What looks like reform is actually transmutation.
 
 ---
 
-## The Pre-1913 Republic — What Was Destroyed
+## II. The Pre-1913 Republic — What Was Destroyed
 
 ### The Constitutional Framework
 
@@ -55,7 +55,7 @@ These were the cracks. The dam would break in 1913.
 
 ---
 
-## The Three Acts — 1913
+## III. The Three Acts — 1913
 
 ### Act 1: The Federal Reserve Act (December 23, 1913)
 
@@ -147,7 +147,7 @@ The architecture of federalism was dismantled.
 
 ---
 
-## The Twelve-Month Cascade — Timing and Context
+## IV. The Twelve-Month Cascade — Timing and Context
 
 ### The Sequence
 
@@ -188,7 +188,7 @@ A bill passed by Congress under the guise of "reform" and "stability" was actual
 
 ---
 
-## The Republic => Empire Transformation
+## V. The Republic => Empire Transformation
 
 ### Before and After: Side-by-Side Comparison
 
@@ -229,7 +229,7 @@ Together: Extract, centralize, expand. Infinite revenue. Unlimited spending. No 
 
 ---
 
-## The No-Shadow Thesis — Alignment Through Structure
+## VI. The No-Shadow Thesis — Alignment Through Structure
 
 ### Was There a Secret Conspiracy?
 
@@ -271,7 +271,7 @@ The architecture persists because it serves the function of centralized extracti
 
 ---
 
-## The Post-1913 Expansion — How the Nervous System Fueled Goliath
+## VII. The Post-1913 Expansion — How the Nervous System Fueled Goliath
 
 ### Military Spending Trajectory
 
@@ -320,7 +320,7 @@ Goliath extracts not only through taxation but through inflation — the silent 
 
 ---
 
-## The Petroleum-Military-Finance Feedback Loop Completed
+## VIII. The Petroleum-Military-Finance Feedback Loop Completed
 
 ### The Three-Vector System
 
@@ -377,7 +377,7 @@ We are approaching the inflection point. The loop is self-reinforcing but not et
 
 ---
 
-## The Six Points Reaffirmed — Financial Dimension
+## IX. The Six Points Reaffirmed — Financial Dimension
 
 Foundational Blueprint established six constants. Each persists in the financial architecture:
 

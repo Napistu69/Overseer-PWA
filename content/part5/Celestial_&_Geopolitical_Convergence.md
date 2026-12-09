@@ -6,7 +6,7 @@ description: "The clock. Three independent signal streams triangulate the same w
 ---
 ---
 
-## The Void Center Stance
+## I. The Void Center Stance
 
 Every thread before this one traced Goliath's anatomy across every material dimension: institutional, petroleum, financial, military, pharmaceutical, epistemological, identity, corporate, and surveillance. Each system was mapped to its origin point, its escalation pattern, and its current expression.
 
@@ -20,7 +20,7 @@ What looks like coincidence is harmonic resonance.
 
 ---
 
-## Stream One — Barbault's Grand Harmonic Configuration
+## II. Stream One — Barbault's Grand Harmonic Configuration
 
 ### André Barbault (1923-2019)
 
@@ -65,7 +65,7 @@ The Compendium uses the correlation as one of three triangulation streams. No si
 
 ---
 
-## Stream Two — Lockwood's 1896 Prophecy as Simulation Leak
+## III. Stream Two — Lockwood's 1896 Prophecy as Simulation Leak
 
 ### The Lockwood Signal
 
@@ -115,7 +115,7 @@ Three independent analyses — one from 1896 (Lockwood), one from celestial mech
 
 ---
 
-## Stream Three — The Constitutional Timeline
+## IV. Stream Three — The Constitutional Timeline
 
 ### The U.S. Political Cycle
 
@@ -172,7 +172,7 @@ The Compendium anticipates that 2029 may see not merely a new American presidenc
 
 ---
 
-## The Triangulation — Three Streams, One Window
+## V. The Triangulation — Three Streams, One Window
 
 ### The Convergence
 
@@ -198,7 +198,7 @@ This is the same principle used in navigation: three bearings from three known p
 
 ---
 
-## The Trump Family Genealogy — The Political Nexus
+## VI. The Trump Family Genealogy — The Political Nexus
 
 ### Friedrich Trump (1869-1918)
 
@@ -252,7 +252,7 @@ This is not an accusation of bloodline conspiracy. It is pattern recognition: th
 
 ---
 
-## Iran as the Geopolitical Anchor
+## VII. Iran as the Geopolitical Anchor
 
 ### The Stronghold Architecture
 
@@ -292,7 +292,7 @@ The convergence is not merely temporal. It is spatial — the same geographic th
 
 ---
 
-## The Two Timelines
+## VIII. The Two Timelines
 
 ### Timeline A: Containment (Goliath Consolidates)
 
@@ -332,7 +332,7 @@ This is why the Compendium exists. Not to predict which timeline wins. To ensure
 
 ---
 
-## The Six Points Reaffirmed — Convergence Dimension
+## IX. The Six Points Reaffirmed — Convergence Dimension
 
 | Constant | Convergence Expression |
 | :--- | :--- |

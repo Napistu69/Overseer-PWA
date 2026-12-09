@@ -6,7 +6,7 @@ description: "The fence. Cookies => Y2K threshold => 9/11 => Facebook => smartph
 ---
 ---
 
-## The Void Center Stance
+## I. The Void Center Stance
 
 Every thread before this one mapped Goliath's institutional skeleton, petroleum blood, financial nerves, military muscle, pharmaceutical tendrils, epistemological capture, identity weaponization, and corporate vessel. Each system extracts, controls, and perpetuates.
 
@@ -22,7 +22,7 @@ What looks like security is actually husbandry.
 
 ---
 
-## The Arc — From Cookie to Smartphone
+## II. The Arc — From Cookie to Smartphone
 
 ### The Pre-Y2K Foundation
 
@@ -84,7 +84,7 @@ Each phase normalizes the previous phase. Each phase expands the surface area of
 
 ---
 
-## The Smartphone as Collar — The 20-Year Training Program
+## III. The Smartphone as Collar — The 20-Year Training Program
 
 ### Project Monarch and the 2007-2027 Window
 
@@ -130,7 +130,7 @@ Some begin to awaken. They recognize the conditioning. They attempt to unplug �
 
 ---
 
-## The FLOCK — From Collar to Fence
+## IV. The FLOCK — From Collar to Fence
 
 ### The Premise
 
@@ -181,7 +181,7 @@ The collar tracks the willing. The fence catches the rest.
 
 ---
 
-## The Silicon Hive-Mind Tuner — The Successor Architecture
+## V. The Silicon Hive-Mind Tuner — The Successor Architecture
 
 ### The Bait-and-Switch
 
@@ -250,7 +250,7 @@ The collar becomes the fence. The fence becomes the Jack.
 
 ---
 
-## Snowden as the Architecture's Safety Valve
+## VI. Snowden as the Architecture's Safety Valve
 
 ### The Disclosure Pattern
 
@@ -283,7 +283,7 @@ The architecture does not fear revelation. It fears organized resistance to reve
 
 ---
 
-## COVID-19 as Surveillance Catalyst
+## VII. COVID-19 as Surveillance Catalyst
 
 ### The Emergency Framework
 
@@ -324,7 +324,7 @@ The purge cleared the landscape. What grew back was more surveilled than what ex
 
 ---
 
-## The Six Points Reaffirmed — Surveillance Dimension
+## VIII. The Six Points Reaffirmed — Surveillance Dimension
 
 | Constant | Surveillance Expression |
 | :--- | :--- |
