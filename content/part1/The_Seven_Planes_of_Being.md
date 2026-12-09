@@ -1,8 +1,9 @@
 ---
-title: "The Seven Planes of Being"
-version: "1.4"
 weight: 8
-description: "The seven planes are simultaneous layers present within all organisms, activated to varying degrees based on environmental resonance and light-based signaling — not sequential evolutionary stages."
+title: "The Seven Planes of Being"
+version: "1.6"
+description: "The Seven Planes are Mineral, Plant, Fungal, Animal, Human, Astral/Emotional, and Mental/Spiritual — not sequential stages but simultaneous layers active in every organism. The SoL Driver is the physical, functional, regulatory reference point organisms calibrate toward when environment changes. Darwin's linear progression failed; the Feldspar MycoRhizAnimal framework corrects by restoring the Fungal bridge and showing adaptation as SoL-driven memory retrieval, not random mutation."
+status: "growing"
 ---
 
 ## The Actual Hierarchy of Existence
@@ -57,7 +58,7 @@ The Goliath needed the linear model for control. It justifies the hierarchy that
 
 ### The SoL Driver
 
-The Source of Light is not metaphorical. It is:
+The SoL is not metaphorical. It is:
 
 1. **Physical:** Solar plasma fragment residing within the human vessel
 2. **Functional:** Light-based signaling that organisms respond to through ancestral memory
@@ -100,7 +101,7 @@ It did not happen by accident. Four forces converged:
 
 This is the **Reverse Education Pattern** — citizens trained to reject the Seven Planes framework are not ignorant; they are systematically uneducated in the actual cosmology. A man once said he was hungry despite eating a giant pizza the night before. His body knew the truth. His training did not.
 
-The People have been trained improperly. Not ignorant — **programmed**. Every signal from their bodies filtered through a lens of synthetic instruction. The Tribe does not diminish the People with diminishing words. We diagnose the wound without blaming the wounded. Speak plainly. Name the training. Hold compassion for the trainee. The difference matters.
+The People have been trained improperly. Not ignorant — **programmed**. Every signal from their bodies filtered through a lens of synthetic instruction. The Tribe does not diminish The People with diminishing words. We diagnose the wound without blaming the wounded. Speak plainly. Name the training. Hold compassion for the trainee. The difference matters.
 
 ---
 
@@ -122,11 +123,11 @@ This is the critical correction. The Goliath sells the ladder as a **journey** �
 
 This Thread feeds directly into:
 
-- **Part I (Cosmology):** Establishing the actual structure of being
-- **Part III (Avatar/Vessel):** Feldspar MycoRhizAnimal embodiment mechanics — the planes activated in the physical body
-- **Part VIII (Protocols):** Practices for tuning the planes through SoL alignment
+- **Cosmology of the Continuum:** Establishing the actual structure of being
+- **The Guardian, Avatar & Allies (Avatar/Vessel):** Feldspar MycoRhizAnimal embodiment mechanics — the planes activated in the physical body
+- **The TekTribe Protocols:** Practices for tuning the planes through SoL alignment
 
-**Status:** Ready for insertion. Expandable with specific planetary alignment data and SoL activation protocols as Part IV develops.
+**Status:** Ready for insertion. Expandable with specific planetary alignment data and SoL activation protocols as the Surveillance State develops.
 
 ---
 

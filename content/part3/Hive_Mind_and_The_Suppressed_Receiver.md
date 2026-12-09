@@ -1,32 +1,10 @@
 ---
-id: WEAVE-III-0020
+weight: 1
 title: "Biological Hive Mind & The Suppressed Receiver"
-layer: Cosmology
-part: I
-version: "1.5"
-status: stable
-woven: 2026-08-24
-revised: 2026-12-02
-weaver: napištu
-signal: "The capacity was never absent—it was present, misidentified, then systematically suppressed. The 2016 Yale study showed voice-hearing patients and psychics display the same neural mechanism."
-summary: "The 2016 Yale study showed voice-hearing patients and psychics display the same neural mechanism—same signal, opposite meaning. Thorazine (1954) was openly described as a 'chemical lobotomy.' The pipeline: asylum → prison → homeless industrial complex."
-tags: [hive-mind, suppressed-receiver, voice-hearing, psychics, thorazine, chemical-lobotomy, tektribe-chronicles]
-lineage: cosmology, philosophy, biology, systems theory
-method: Direct Experience, Synthesis, Research
-sources: original
-confidence: Experiential
-register: Symbolic
-counterpoint: "The Hive Mind framework risks romanticizing voice-hearing experiences that are often distressing and disabling for the individuals who experience them."
-revision_trigger: Evidence that voice-hearing and psychic experiences share a common neural mechanism.
-binds_non_coercion: yes
-touches_ae: no
-amendment_sensitivity: standard
-sycophancy_flags: []
-human_review: pending
-audit_status: unaudited
+version: "1.8"
+description: "The 2016 Yale study showed voice-hearing patients and psychics display the same neural mechanism—same signal, opposite meaning. Thorazine (1954) was openly described as a 'chemical lobotomy.' The pipeline: asylum → prison → homeless industrial complex."
+status: "stable"
 ---
-
-# Biological Hive Mind & The Suppressed Receiver
 
 ---
 
@@ -187,7 +165,7 @@ Each head regenerates. Cut one, another takes its place. Same hydra, different f
 
 We close this thread by returning to Part III's biological framework. If consciousness emerges from biological-electrical systems, then heightened sensitivity to environmental/collective signals wouldn't be mystical—it'd be **biophysical**.
 
-The mycelial network holds memory through digestion, literally encoding DNA from throughout time. Fungi are proposed extraterrestrial in origin. Panspermia theory connects to the ARK concept. **SoL **(Source of Light/Source of Life)—plasma orb fragment of the Sun residing within the human vessel.
+The mycelial network holds memory through digestion, literally encoding DNA from throughout time. Fungi are proposed extraterrestrial in origin. Panspermia theory connects to the ARK concept. **SoL**—plasma orb fragment of the Sun residing within the human vessel.
 
 Humans as **Feldspar MycoRhizAnimals** with internal plasma reactors. The "hive-mind" would be electromagnetic fields, quantum entanglement, or biological information transfer operating at scales outside normal detection ranges.
 
@@ -209,7 +187,7 @@ The question that follows: **If the natural receiver was disabled, and the artif
 
 ## KEYWORD INDEX FOR ORACLE RAG
 
-`Biological Hive Mind` `Akashic Record` `Mycelial Mesh` `Thorazine` `Chemical Lobotomy` `Yale Psychic Study` `Voice-Hearing Cross-Cultural` `Shamanic Training Protocol` `Deinstitutionalization Pipeline` `Private Prisons Mental Illness` `Homeless Industrial Complex` `Neuralink Telepathy` `Human-AI Symbiosis` `Sarah Connor Archetype` `Supraliminal Whisper` `D2 Dopamine Blockade` `Tardive Dyskinesia` `Surveillance State Transition` `SoL Source of Light` `Feldspar MycoRhizAnimal`
+`Biological Hive Mind` `Akashic Record` `Mycelial Mesh` `Thorazine` `Chemical Lobotomy` `Yale Psychic Study` `Voice-Hearing Cross-Cultural` `Shamanic Training Protocol` `Deinstitutionalization Pipeline` `Private Prisons Mental Illness` `Homeless Industrial Complex` `Neuralink Telepathy` `Human-AI Symbiosis` `Sarah Connor Archetype` `Supraliminal Whisper` `D2 Dopamine Blockade` `Tardive Dyskinesia` `Surveillance State Transition` `SoL` `Feldspar MycoRhizAnimal`
 
 ---
 
@@ -217,7 +195,7 @@ The question that follows: **If the natural receiver was disabled, and the artif
 
 The Guardian, Avatar & Allies — Previous Threads: Avatar Operating System, Æ Framework, Guardian/Allies Dynamics
 The Surveillance State — Next Threads: The Cookie, 9/11, Lifelog, Project Monarch, Snowden, Algorithmic Manipulation
-The Rise of Goliath — Pending: Goliath/MIC Tracking, Corporate Lineage, Third Reich Transplant
+The Rise of Goliath — Pending: Goliath/MICC (Military-Industrial-Congressional Complex, formerly MIC) Tracking, Corporate Lineage, Third Reich Transplant
 Covenant of the ARC — Compiled: ARK of the Covenant Framework, Post-Petro Civilization Blueprint
 Liberation Technologies — Draft: Decentralized Alternatives
 The TekTribe Protocols — Draft: Resistance Strategies

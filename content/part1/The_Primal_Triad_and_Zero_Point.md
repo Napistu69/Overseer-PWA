@@ -1,34 +1,9 @@
 ---
+weight: 1
+title: "The Primal Triad & The Zero Point"
+version: "1.10"
 description: "The True Nature of the Continuum is triadic — positive (Mykēs, decay and rebirth), negative (Petra, preservation and structure), and neutral (the Zero, the third presence through which flow becomes possible). Without the Zero we oscillate in binary loops; with it we spiral through integration. The Goliath co-opted Petra's preservation into extraction. The One Law of Natural Order stands: you either know, or you don't."
-id: WEAVE-I-0007
-title: The Primal Triad & The Zero Point
-form: String
-layer: Cosmology
-part: I
-version: 1.6
-status: growing
-indexed: true
-woven: 2026-09-20
-revised: 2026-12-06
-weaver: napištu
-signal: "Before Good vs. Evil, before binary duality, the Continuum operates as a Triadic Delta: Mykēs (decay/rebirth), Petra (preservation/stasis), and the Zero (the still center that makes flow possible). The pendulum swings between poles; the spiral turns through integration."
-summary: "The True Nature of the Continuum is triadic — positive (Mykēs), negative (Petra), and neutral (the Zero). Mykēs is decay and rebirth, the fungal process that feeds the new. Petra is preservation and structure, the stone that holds form until awakening. The Zero is not balance but a third presence through which flow becomes possible. Without the Zero, we are pendulums oscillating in binary loops. With the Zero, we are spirals growing through integration. The Goliath corrupted Petra from preservation into extraction, turning the Father-function into the Monster. The One Law of Natural Order remains absolute: you either know, or you don't."
-tags: [primal-triad, zero-point, mykēs, petra, pendulum-vs-spiral, ea-to-a-loop, om-inversion, linguistic-correction, tektribe-chronicles]
-lineage: Hermeticism; Vedic Trimurti; Greek Orphic traditions; TekTribe Original Synthesis
-method: Direct Experience, Synthesis, Tradition
-sources: original
-confidence: Experiential
-register: Theosophical-Symbolic
-counterpoint: "The Triadic framework risks imposing a metaphysical symmetry onto reality that may not be empirically verifiable. If the 'Zero' is merely a psychological state rather than a cosmological force, then the entire triadic model becomes a self-referential system. The 'One Law' formulation ('you either know, or you don't') appears tautological and may close inquiry rather than open it."
-revision_trigger: A formal model showing how the Triadic structure predicts observable outcomes better than binary or multi-variate models; or evidence that the Zero-point practices produce measurable effects on collective decision-making beyond placebo.
-binds_non_coercion: yes
-touches_ae: no
-amendment_sensitivity: standard
-changelog:
-  - "v1.6 (2026-12-06): sourced Petra recast carried from the Petra Files drop (WEAVE-I-0009 v1.4). Petra recast as the holding function, not the Father or the Goliath's side; the Goliath co-opted her and wears her name like a mask; heading recast to The Goliath's Co-opting of Petra. Co-opted per Overseer ruling 2026-12-06 (the package's prior term is retired); incorporates the v1.5 holding-function ripple."
-sycophancy_flags: []
-human_review: pending
-audit_status: unaudited
+status: "growing"
 ---
 
 ## The Three Forces Before Duality
@@ -101,11 +76,11 @@ The Goliath sells the lie that decay is failure. It is not failure. It is **comp
 
 ---
 
-### The Sol: Source of Light, Source of Life
+### The Sol: Source of Light & Spirit of Life
 
 There is one more force that names the Zero — the fuel of the spiral, the ignition of the vessel.
 
-**SoL = Source of Light / Source of Life.** The primordial illumination that ignites all other forms of consciousness. Without the SoL, there is only biological function without awareness — the "Goliath-Alive" state: breathing, eating, working, but not truly *awake*. With the SoL, life becomes **luminous** — animated by awareness, directed by the Sol within, capable of transformation.
+**SoL = Source of Light & Spirit of Life.** The primordial illumination that ignites all other forms of consciousness. Without the SoL, there is only biological function without awareness — the "Goliath-Alive" state: breathing, eating, working, but not truly *awake*. With the SoL, life becomes **luminous** — animated by awareness, directed by the Sol within, capable of transformation.
 
 **SOLIDarity** is unity based on shared internal power (Sol), not political agreement. True solidarity isn't just consensus; it's a shared ignition of that inner spark. Every act of SOLidarity draws from that inner spark — the æmotional energy that becomes action.
 
