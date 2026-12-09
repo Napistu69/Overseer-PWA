@@ -4,14 +4,13 @@
   {{- with .subtitle }}
   <p class="page-header-subtitle"{{ with $.headingID }} id="{{ . }}"{{ end }}>{{ . | safeHTML }}</p>
   {{- end }}
-  {{- if .repo }}
-  <p class="page-header-lead">Setup instructions are in the <a href="{{ .repo }}" rel="noopener noreferrer">tektribe-public-bots</a> repository.</p>
-  {{- else }}
   {{- range .paragraphs }}
   {{- with . }}
   <p class="page-header-lead">{{ . }}</p>
   {{- end }}
   {{- end }}
+  {{- if .repo }}
+  <p class="page-header-lead">Setup instructions are in the <a href="{{ .repo }}" rel="noopener noreferrer">tektribe-public-bots</a> repository.</p>
   {{- end }}
   {{- with .version }}
   <p class="page-header-meta">Version {{ . }}</p>

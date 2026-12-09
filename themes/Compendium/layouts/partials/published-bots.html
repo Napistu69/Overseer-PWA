@@ -1,6 +1,7 @@
 <section id="templates" aria-labelledby="templates-heading">
   {{ partial "page-header-tile.html" (dict
     "title" .Title
+    "paragraphs" (slice "Each Silicon Companion is an adept of one craft. The title 'Master' is borrowed from the Eastern traditions, where a master is one who has walked a single path to its end — an adept in a specific field, never a ruler over others. Call on a companion for its craft, and it brings the whole of its path to the work.")
     "repo" site.Data.homepage.bot_showcase.repo
   ) }}
   {{- range site.Data.homepage.bot_platforms }}
