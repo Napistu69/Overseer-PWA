@@ -1,7 +1,7 @@
 ---
 weight: 6
 title: "The Toroidal Vessel — Reader Index"
-description: "The Part VI Reader Index is the landing Preamble for the Toroidal Vessel weave. It reworks the former TT-0507 Structural Hub into reader-facing form: the signal, the founding image, register discipline, and the nineteen threads named by title in three movements — the converging witness, the body-scale Eastern canon, and the political reading that carries the loop outward to the Covenant of the ARC. The ID registry and assembly meta of the hub are retired; the weave's honest counterpoint (convergence is not proof) is preserved."
+description: "The landing preamble for the Toroidal Vessel weave, the body-scale Counter. It opens with the signal and the founding image of the torus, sets the register discipline that keeps each thread in its lane, and names the nineteen threads by title in three movements: the converging witness, the body-scale Eastern canon, and the political reading that carries the loop outward to the Covenant of the ARC. The weave's honest counterpoint holds throughout: convergence is not proof."
 status: LIVING ARCHIVE
 ---
 ## One Loop, Many Names.
@@ -36,12 +36,12 @@ That image is the weave's seed. The golden sphere is Sol. The blue sphere is Lun
 
 The weave is held together by one boundary, and it is the only error the weave forbids absolutely: do not mix registers across threads.
 
-**Literal** — instrumented, reproducible, checkable. The Physics Chain lives here.
-**Experiential** — practice-verifiable, seeker-tested over time. The Eastern Canon lives here.
-**Symbolic** — cultural, recognition-based, pattern-recurrent. The Cultural Encodings and the Release Equation live here.
-**Mythic** — cosmology, orientation, meaning. The Dual Star Extension lives here.
-**Contested** — anomalous, disputed, unresolved. Schauberger's Field Bridge and the Sky Witnessed in Stone live here.
-**Ritual** — the threshold reading, held as practice and meaning, the fringe fenced and named outright. The Gateway lives here.
+- **Literal** — instrumented, reproducible, checkable. The Physics Chain lives here.
+- **Experiential** — practice-verifiable, seeker-tested over time. The Eastern Canon lives here.
+- **Symbolic** — cultural, recognition-based, pattern-recurrent. The Cultural Encodings and the Release Equation live here.
+- **Mythic** — cosmology, orientation, meaning. The Dual Star Extension lives here.
+- **Contested** — anomalous, disputed, unresolved. Schauberger's Field Bridge and the Sky Witnessed in Stone live here.
+- **Ritual** — the threshold reading, held as practice and meaning, the fringe fenced and named outright. The Gateway lives here.
 
 Do not ask Mythic for measurement. Do not ask Symbolic for certification. Do not ask Literal for orientation. Each thread holds its lane, and no thread may borrow authority from its sibling. The register system is the tool that prevents self-deception. The seeker walks the threads with eyes open.
 

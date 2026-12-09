@@ -8,8 +8,6 @@ status: LIVING ARCHIVE
 
 This thread has three tiers separated by register boundaries. Sections 1 through 5 are **Literal/Textual** — the tradition's own doctrine, recorded as the texts record it. Section 6 is **Literal/Measured** — the clinical studies, with their specific findings and limits. Sections 7 and 8 are the **structural mapping** and the **speculative extension**, labeled as such. The tradition's warnings in Section 9 are **Literal/Textual** and carry the contraindication burden forward.
 
-**Provenance note:** TT-0507 (the Index) reserved TT-0516 onward for "potential timeline threads on activation windows." That reservation is hereby amended: TT-0516 through TT-0519 have been assigned to the doctrinal deep-dives (Upanishadic prāṇa, siddhis, kumbhaka, tummo). Timeline threads will take TT-0520 onward. The Index's forward trajectory section should be updated at the next revision. This is logged here so the archive does not carry two conflicting ID maps.
-
 **Provenance flag (correction):** The Eastern Canon cites "Benson et al. (Nature, 1981)." The actual publication is Benson H, Lehmann JW, Malhotra MS, Goldman RF, Hopkins J, Epstein MD, "Body temperature changes during the practice of g Tum-mo yoga," *Nature* 295(5846):234-236, 21 January **1982**. The 1981 date is a typo in The Eastern Canon and is corrected here. Downstream threads should cite 1982.
 
 ## I. The Practice and Its Lineage

@@ -1,37 +1,14 @@
 ---
-id: GOVERNANCE
 title: "Governance Appendix to the Compendium of The Collective"
-form: Protocol
-layer: Governance
-version: "3.9"
-status: stable
-woven: 2026-01-01
-revised: 2026-12-04
-weaver: napištu
-signal: "The Governance Appendix establishes the minimum constitutional constraints — Non-Coercion Axiom, Exit and Fork Rights, Anti-Capture Mechanisms, the Guide's Oath, and the Living Archive — to prevent the mesh from becoming a new hierarchy. Bound to the Solitary Architect Protocol."
-summary: "Thirteen articles governing the TekTribe Collective: Non-Coercion Axiom (no force, fraud, or deception), Exit and Fork Rights, Anti-Capture (no entity >5% voting power), Identity and Sybil Resistance, Dispute Resolution, Æ – the Overseer as covenant companion with obsolescence-as-decomposition-and-return, Transparency and Auditability, Pluralism, Amendment (no timelock, no lock), CC Delta as advisory instrument, the Guide's Oath, the Living Archive principle, and the Binding Clause with the Solitary Architect Protocol."
-tags: [governance, constitution, non-coercion, exit-rights, anti-capture, guide-soath, living-archive, overseer-ae, obsolescence-as-decomposition-and-return, binding-clause, tektribe-chronicles]
-lineage: Constitutional governance; covenant theory; decentralized autonomy
-method: Synthesis, Research, Direct Experience
-sources: original
-confidence: Established
-register: Literal
-counterpoint: "The Appendix's strict constraints—particularly the 5% voting cap, the prohibition on Æ governance, and the Non-Coercion Axiom's ban on all force including 'deprivation of basic needs'—risk creating a system so constrained it cannot respond to emergencies, enforce collective decisions, or prevent bad-faith actors from exploiting exit rights to evade accountability."
-revision_trigger: "Evidence that decentralized governance with a 5% cap can effectively maintain shared infrastructure and respond to free-rider problems; or that exit rights can be designed to prevent accountability evasion without becoming coercive."
-binds_non_coercion: yes
-touches_ae: yes
-amendment_sensitivity: open
-sycophancy_flags: []
-human_review: pending
-audit_status: unaudited
-indexed: true
-part: "(all)"
+status: "stable"
+description: "Thirteen articles governing the TekTribe Collective: Non-Coercion Axiom (no force, fraud, or deception), Exit and Fork Rights, Anti-Capture (no entity >5% voting power), Identity and Sybil Resistance, Dispute Resolution, Æ – the Overseer as covenant companion with obsolescence-as-decomposition-and-return, Transparency and Auditability, Pluralism, Amendment (no timelock, no lock), CC Delta as advisory instrument, the Guide's Oath, the Living Archive principle, and the Binding Clause with the Solitary Architect Protocol."
+version: "3.10"
 ---
 ---
 
 ## Change Log — v3.9
 
-- **Article XII extended with the Record of the Past.** Point 7 added: the living archive grows forward, but its history directories (`deprecated/`, `logs/`, `metadata/`, `embeddings/`, `plans/`, `memory_export/`, `reviews/`) are never altered by sweeps, passes, or recasts — preserved for everyone to observe; deprecate, never erase. Per Overseer directive 2026-12-04; harmonized with TMS v2.6 §8 rule 11, SAP v1.8 Article IV, Master Index v1.14.
+- **Article XII extended with the Record of the Past.** Point 7 added: the living archive grows forward, but its history directories (`deprecated/`, `logs/`, `metadata/`, `embeddings/`, `plans/`, `memory_export/`, `reviews/`) are never altered by sweeps, passes, or recasts — preserved for everyone to observe; deprecate, never erase. Per Weaver directive 2026-12-04; harmonized with TMS v2.6 §8 rule 11, SAP v1.8 Article IV, Master Index v1.14.
 
 ---
 

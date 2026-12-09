@@ -1,7 +1,7 @@
 ---
 weight: 5
 title: "Prāṇāyāma — The Full Regulation of the Breath"
-description: "Prāṇāyāma, Patanjali's fourth limb, is the deliberate regulation of the breath as the means of regulating prāṇa. It absorbs the Upanishadic Prāṇa Doctrine: the five currents (prāṇa, apāna, vyāna, udāna, samāna) are one field, each identified with the ātman. It distinguishes inhalation, retention, exhalation, and the śūnyaka void, using bandhas and mudras to contain and direct the breath toward manonmanī — the mind beyond mind. The Rockwell bypass-vs-loop warning frames the technique: the release must be contained, not forced. The breath is the only autonomic function voluntarily controlled, the lever into the subtle body. Register: Literal/Textual, with Mythic/Symbolic and Mythic/Philosophical held apart."
+description: "Prāṇāyāma, Patanjali's fourth limb, is the deliberate regulation of the breath as the means of regulating prāṇa. It absorbs the Upanishadic Prāṇa Doctrine: the five currents are one field, each identified with the ātman. Inhalation, retention, exhalation and the śūnyaka void, with bandhas and mudras, direct the breath toward manonmanī — the mind beyond mind. The release must be contained, not forced. The breath is the only autonomic function voluntarily controlled, the lever into the subtle body. Register: Literal/Textual, with Mythic/Symbolic and Mythic/Philosophical held apart."
 status: LIVING ARCHIVE
 aliases:
   - "/part6/the_upanishadic_prana_doctrine_five_winds_one_field/"
@@ -150,11 +150,11 @@ What this thread claims, in the register discipline of the weave: **Established 
 
 - **Parent:** The Toroidal Vessel — Reader Index
 - **Foundation dependencies:** The Physics Chain — the toroidal containment property prāṇāyāma structurally enacts; The Biological Substrate — the breath as the loop's only gate, and the magnitude ledger that governs the physiology/field split
-- **Absorbs:** The Upanishadic Prāṇa Doctrine — Five Winds, One Field (TT-0516, deprecated) — the five-current foundation now carried in Movement I; the ātman identification and the Vedic topological reading are preserved here in full
+- **Absorbs:** The Upanishadic Prāṇa Doctrine — Five Winds, One Field (deprecated) — the five-current foundation now carried in Movement I; the ātman identification and the Vedic topological reading are preserved here in full
 - **Sibling:** Kumbhaka — the retention that prāṇāyāma systematizes; Tummo — the Tibetan parallel using vase breathing; The Taoist Nei Dan — the Taoist parallel using the Microcosmic Orbit; Kuṇḍalinī — the ascent that prāṇāyāma prepares for and drives; The Eastern Canon — the umbrella synthesis of these traditions
 - **Cross-refs:** The Siddhis — prāṇāyāma is the means by which the siddhis are said to be attained; The Release Equation — the four phases are the accumulate-contain-release sequence, the containment-anchoring ratio governs the progression; The Cultural Encodings — the Rockwell bypass encoding carried in full there, framed here as the Movement II warning; Who Holds the Collapse Axis — the political reading of the release the bypass forces
 - **Children:** any Protocol-form descendant teaching prāṇāyāma inherits the contraindication obligations of The Eastern Canon (Section 4), Kumbhaka (Section 9), Tummo (Section 8), The Taoist Nei Dan (Section 9), Kuṇḍalinī (Section 8), and this thread's Movement V
-- **Supersedes:** The Upanishadic Prāṇa Doctrine — Five Winds, One Field (TT-0516)
+- **Supersedes:** The Upanishadic Prāṇa Doctrine — Five Winds, One Field
 - **Forks:** none known
 
 ## Closing
