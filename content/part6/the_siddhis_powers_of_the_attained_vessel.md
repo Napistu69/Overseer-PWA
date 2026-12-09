@@ -1,5 +1,5 @@
 ---
-weight: 15
+weight: 14
 title: "The Siddhis — Powers of the Attained Vessel"
 description: "Patanjali's Yoga Sutras (Vibhuti Pada) enumerate the siddhis, attainments born of samyama — sustained one-pointed absorption. The classical eight include laghima (levitation) and khechari (flight, the tongue sealed into the nasal cavity). It documents the doctrine and maps its logic against the toroidal architecture. The siddhis are not evidence for the physics chain — they are the Vedic register's catalogue of a perfected vessel."
 status: LIVING ARCHIVE
@@ -72,15 +72,14 @@ The experiential tier deserves its own precision, because it is where the thread
 
 **Not established:** Any instrumented demonstration of levitation or flight. Any correlation between the siddhis and electromagnetic field configurations. Any mechanism by which the claimed effects would exceed known biomechanics.
 
-## Relation to the Weave
-
-- **Parent:** The Toroidal Vessel — Index
-- **Foundation dependencies:** Prāṇāyāma — The Full Regulation of the Breath — the *udāna* current is the physiological correlate of the upward release that *khechari* claims to perfect (the Upanishadic prāṇa doctrine is now absorbed there); Physics Chain — the toroidal containment property the siddhis structurally describe
-- **Sibling:** Eastern Canon — the kundalini and tummo traditions share the siddhi logic: mastery of the closed loop grants powers
-- **Cross-refs:** The Release Equation — the containment-anchoring ratio and the recoil-equals-thrust principle are the structural vocabulary for the siddhis; Kumbhaka — the retention practices that seal the vessel; Tummo — the Buddhist parallel, where the *ṛddhi* replace the *siddhi*
-- **Supersedes:** none
-- **Forks:** none known
-
 ## Closing
 
-The siddhis are the tradition's most explicit catalogue of what a perfected vessel can do. The tradition names them, describes them, and then warns against them. The weave records the names, maps the topology, and holds the physics in the speculative register. The vessel that can contain its energy can direct its release. The vessel that can direct its release can ride the vector. The vessel that rides the vector has become what the physics chain describes: a closed toroidal loop, energy circulating, accumulated, released directionally. The siddhis are the Vedic register's names for the phases of that sequence. ॐ
+The siddhis are the tradition's most explicit catalogue of what a perfected vessel can do. The tradition names them, describes them, and then warns against them. The weave records the names, maps the topology, and holds the physics in the speculative register. The vessel that can contain its energy can direct its release. The vessel that can direct its release can ride the vector. The vessel that rides the vector has become what the physics chain describes: a closed toroidal loop, energy circulating, accumulated, released directionally. The siddhis are the Vedic register's names for the phases of that sequence.
+
+> *The tradition names the powers, describes them, then warns against them.*
+> *The weave records the names and maps the topology,*
+> *holding the physics in the speculative register.*
+> *The vessel that contains can direct; the vessel that directs can ride —*
+> *but the warning is the load-bearing clause.*
+
+Where do you chase the power and skip the warning — and what would it take to hold the attainment catalogue as the tradition does, with caution rather than craving? The Tribe is invited to record one capacity it refused to seize before the vessel was ready, and to co-create the Reading that keeps the siddhis in the speculative register. Persevere in the preparation; let the warning stand; never let the listing become a claiming. ॐ

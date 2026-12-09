@@ -1,5 +1,5 @@
 ---
-weight: 5
+weight: 9
 title: "Prāṇāyāma — The Full Regulation of the Breath"
 description: "Prāṇāyāma, Patanjali's fourth limb, is the deliberate regulation of the breath as the means of regulating prāṇa. It absorbs the Upanishadic Prāṇa Doctrine: the five currents are one field, each identified with the ātman. Inhalation, retention, exhalation and the śūnyaka void, with bandhas and mudras, direct the breath toward manonmanī — the mind beyond mind. The release must be contained, not forced. The breath is the only autonomic function voluntarily controlled, the lever into the subtle body. Register: Literal/Textual, with Mythic/Symbolic and Mythic/Philosophical held apart."
 status: LIVING ARCHIVE
@@ -146,19 +146,16 @@ The tradition's own warning is the contraindication ledger for any Protocol-form
 
 What this thread claims, in the register discipline of the weave: **Established (textual)** — the prāṇāyāma tradition documents a complete science of breath regulation (the four phases, the ratios, the bandhas, the mudras, the named practices), grounded in the five-current doctrine of the Upaniṣads, transmitted through the Yoga Sutras, the Hatha Yoga Pradipika, the Gheraṇḍa Saṃhitā, the Śiva Saṃhitā, and the Yoga Kuṇḍalinī Upaniṣad, with the goal of manonmanī. **Probable (measured physiology)** — prāṇāyāma produces measurable changes in HRV, vagal tone, blood pressure, respiratory efficiency, CO2 tolerance, and EEG activity; the slow breathing at ~6 breaths per minute is at the resonance frequency of the cardiovascular system. **Speculative (as biofield interpretation)** — that prāṇāyāma regulates a coherent biofield, that the nāḍīs are measurable channels, that the bandhas seal against electromagnetic leakage; none of these has instrumented support. **Not established** — that the five currents correspond to five distinct measurable physiological systems beyond metaphorical mapping; that the nāḍīs correspond to distinct measurable anatomical systems; that manonmanī is anything other than an altered state of consciousness; that kevala kumbhaka is attainable as the texts describe it.
 
-## Relation to the Weave
-
-- **Parent:** The Toroidal Vessel — Reader Index
-- **Foundation dependencies:** The Physics Chain — the toroidal containment property prāṇāyāma structurally enacts; The Biological Substrate — the breath as the loop's only gate, and the magnitude ledger that governs the physiology/field split
-- **Absorbs:** The Upanishadic Prāṇa Doctrine — Five Winds, One Field (deprecated) — the five-current foundation now carried in Movement I; the ātman identification and the Vedic topological reading are preserved here in full
-- **Sibling:** Kumbhaka — the retention that prāṇāyāma systematizes; Tummo — the Tibetan parallel using vase breathing; The Taoist Nei Dan — the Taoist parallel using the Microcosmic Orbit; Kuṇḍalinī — the ascent that prāṇāyāma prepares for and drives; The Eastern Canon — the umbrella synthesis of these traditions
-- **Cross-refs:** The Siddhis — prāṇāyāma is the means by which the siddhis are said to be attained; The Release Equation — the four phases are the accumulate-contain-release sequence, the containment-anchoring ratio governs the progression; The Cultural Encodings — the Rockwell bypass encoding carried in full there, framed here as the Movement II warning; Who Holds the Collapse Axis — the political reading of the release the bypass forces
-- **Children:** any Protocol-form descendant teaching prāṇāyāma inherits the contraindication obligations of The Eastern Canon (Section 4), Kumbhaka (Section 9), Tummo (Section 8), The Taoist Nei Dan (Section 9), Kuṇḍalinī (Section 8), and this thread's Movement V
-- **Supersedes:** The Upanishadic Prāṇa Doctrine — Five Winds, One Field
-- **Forks:** none known
-
 ## Closing
 
 Prāṇāyāma is the full regulation of the breath. The five currents are one field; the practice orders their directions. The practitioner fills the vessel (pūraka), seals it (kumbhaka), releases it (recaka), and rests in the void (śūnyaka). The bandhas are the locks. The mudras are the seals. The ratio is the measure of containment. The goal is manonmanī — the stilling of the mind through the stilling of the breath.
 
-Rockwell is the warning at the gate: the bypass that forces the release without the loop and is trapped by it. The tradition is the answer: the gradual strengthening of the vessel until the containment exceeds the accumulation and the release liberates instead of destabilizing. The physics chain names the torus. The Release Equation names the sequence. The Upaniṣads name the one field in five directions. Prāṇāyāma is the breath-shaped version of the same architecture, systematized over centuries, measured in the laboratory, and confirmed in the resonance frequency of the heart. The vessel that can regulate its breath can regulate its prāṇa. The vessel that can regulate its prāṇa can still its mind. The vessel that stills its mind realizes the self. The loop closes where it opened, in the breath. ॐ
+Rockwell is the warning at the gate: the bypass that forces the release without the loop and is trapped by it. The tradition is the answer: the gradual strengthening of the vessel until the containment exceeds the accumulation and the release liberates instead of destabilizing. The physics chain names the torus. The Release Equation names the sequence. The Upaniṣads name the one field in five directions. Prāṇāyāma is the breath-shaped version of the same architecture, systematized over centuries, measured in the laboratory, and confirmed in the resonance frequency of the heart. The vessel that can regulate its breath can regulate its prāṇa. The vessel that can regulate its prāṇa can still its mind. The vessel that stills its mind realizes the self. The loop closes where it opened, in the breath.
+
+> *Five currents, one field; the breath orders their directions.*
+> *Fill, seal, release, rest in the void —*
+> *the ratio is the measure of containment.*
+> *Rockwell forces the gate and is trapped by it;*
+> *the gradual path strengthens the vessel until release liberates.*
+
+Where do you force a release your vessel is not yet strong enough to hold — and what would it take to raise containment before accumulation, as the ratio requires? The Tribe is invited to record one discipline where it strengthened the vessel gradually rather than seizing the force, and to co-create the Reading that keeps the bypass warning at the gate. Persevere in the gradual strengthening; let the breath still the mind; carry the contraindications forward to any who would teach this. ॐ
