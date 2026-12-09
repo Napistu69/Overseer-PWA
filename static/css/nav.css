@@ -154,14 +154,27 @@
 }
 
 #main-nav .nav-container {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 2px;
   padding: 0;
   width: 100%;
   max-width: 1200px;
   margin: 0 auto;
   justify-items: center;
+}
+/* Five per row, and any partial row (4 site links, a lone Beast Below) centres itself
+   instead of sitting flush left. A fixed nth-child offset would break the moment the
+   nav gains or loses an item; a wrapping centred flex row cannot. */
+#main-nav .nav-container > a {
+  flex: 0 0 calc(20% - 2px);
+  max-width: calc(20% - 2px);
+}
+#main-nav .nav-container > .nav-divider,
+#main-nav .nav-container > .nav-compendium-title {
+  flex: 0 0 100%;
+  max-width: 100%;
 }
 
 .nav-empty {
@@ -336,15 +349,16 @@ li img:first-child, li .bullet:first-child {
   }
   
   #main-nav .nav-container {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 2px;
-    background: var(--bg-alt);
-    border-bottom: 1px solid var(--border);
-    box-shadow: var(--shadow);
-    width: 100%;
-    max-width: 100%;
-    margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2px;
+      background: var(--bg-alt);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      width: 100%;
+      max-width: 100%;
+      margin: 0 auto;
     justify-items: center;
     box-sizing: border-box;
   }
