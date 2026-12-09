@@ -1,5 +1,6 @@
 ---
 title: "Avatar Operating System - SoL Reactor"
+version: "1.9"
 weight: 4
 description: "The complete human schematic. The SoL, the Triadic Delta, the Feldspar MycoRhizAnimal—engineering, not metaphor."
 ---
