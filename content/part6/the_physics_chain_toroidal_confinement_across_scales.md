@@ -1,7 +1,7 @@
 ---
 weight: 13
 title: "The Physics Chain — Toroidal Confinement Across Scales"
-description: "The Literal-register foundation of the Toroidal Vessel, rebuilt on a five-link structure: I laboratory plasma (the documented 1955-2014 confinement results; lossy, unstable, no net gain except NIF's strictest 2022 ignition); II stellar/solar (dynamo toroidal field, coronal loops, flux ropes; models unsettled); III planetary (magnetospheric ring current; scale and driver differ from a lab torus); IV biological (DNA supercoiling, the helical ventricular band, measured biomagnetic fields; measurements solid, unified-field interpretation not — HeartMath toroidal field flagged contested); V the open question (analogy across scales, not identity). Link IV states the components; The Biological Substrate asks the assembly question."
+description: "The Literal-register foundation of the Toroidal Vessel, built as a five-link chain: laboratory plasma, stellar/solar fields, planetary magnetospheres, the biological substrate, and the open question of analogy across scales. Each link is instrumented and checkable, with its confidence stated — measurements solid where they are solid, interpretation contested where it is contested. The chain is analogy across scales, not identity."
 status: LIVING ARCHIVE
 ---
 ## I. The Method — A Chain of Inference

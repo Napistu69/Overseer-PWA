@@ -1,7 +1,7 @@
 ---
 weight: 21
 title: "The Gateway — Sound and the Threshold Between Worlds"
-description: "The Gateway is the metaphysical threshold of Part VI's outward turn — micro/macrocosm, the link between worlds, the stargate as ring. Grounded in the Record (peer-reviewed archaeoacoustics: chambered megaliths resonate 95-120 Hz by room physics; primary texts: voice/word opens rock or wall across Vedic, Hebrew, Greek, Akkadian, Egyptian traditions), read in the Ritual register as a passage of discipline, not seizure. Rockwell resolves here: he tried to be the link and became its inmate. The Tier-3 fringe is named outright and fenced. The stronger argument is political — the adversary guards the passage while calling it myth."
+description: "The Gateway is the metaphysical threshold of the weave's outward turn — micro/macrocosm, the link between worlds, the stargate as ring. Grounded in the Record (peer-reviewed archaeoacoustics: chambered megaliths resonate at 95-120 Hz by room physics; primary texts: voice/word opens rock or wall across traditions), it is read in the Ritual register as a passage of discipline, not seizure. The fringe is named outright and fenced. The stronger argument is political: the adversary guards the passage while calling it myth."
 status: LIVING ARCHIVE
 ---
 ## I. The Ring as Passage

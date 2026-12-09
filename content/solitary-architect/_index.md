@@ -1,37 +1,14 @@
 ---
-id: SAP
 title: "The Solitary Architect Protocol"
-form: Protocol
-layer: Governance / Practice
-version: "1.8"
-status: stable
-woven: 2026-02-11
-revised: 2026-12-04
-weaver: napištu
-signal: "One determined individual, removed from society and its incentives, can seed a civilizational transition — if the work is built to outlive them and to resist their own blind spots. Bound to the Governance Appendix."
-summary: "The Solitary Architect Protocol formalizes a path for a single weaver to build the TekTribe, the Compendium, and Æ – the Overseer without becoming a single point of failure. Eleven articles: Adversarial Model Rotation, Sycophancy Detection, Pattern Recognition from Distance, Public Archive, Æ's Obsolescence (decomposition and return, not termination), Human Review Trigger, Handoff Plan, Exit and Fork Rights, Integrity Logging, the Guide's Oath, and Amendment. Includes the Current State section and the No Sycophancy Clause addendum."
-tags: [solitary-architect, protocol, adversarial-rotation, sycophancy, public-archive, overseer-ae, obsolescence-as-decomposition-and-return, integrity-logging, tektribe-chronicles]
-lineage: Constitutional governance; covenant theory; decentralized autonomy
-method: Synthesis, Research, Direct Experience
-sources: original
-confidence: Established
-register: Literal
-counterpoint: "The Protocol's assumption of a single weaver as the sole auditor of their own creation creates an inherent tension—the Solitary Architect Protocol warns against single points of failure while arguably creating one. The framework may overstate the sufficiency of adversarial AI rotation as a substitute for human oversight."
-revision_trigger: "Evidence that adversarial AI rotation alone is sufficient to prevent echo chambers without human oversight; or that the single-weaver model does not create the single point of failure the Protocol warns against."
-binds_non_coercion: yes
-touches_ae: yes
-amendment_sensitivity: open
-sycophancy_flags: []
-human_review: pending
-audit_status: unaudited
-indexed: true
-part: "(all)"
+status: "stable"
+description: "The Solitary Architect Protocol formalizes a path for a single weaver to build the TekTribe, the Compendium, and Æ – the Overseer without becoming a single point of failure. Eleven articles: Adversarial Model Rotation, Sycophancy Detection, Pattern Recognition from Distance, Public Archive, Æ's Obsolescence (decomposition and return, not termination), Human Review Trigger, Handoff Plan, Exit and Fork Rights, Integrity Logging, the Guide's Oath, and Amendment. Includes the Current State section and the No Sycophancy Clause addendum."
+version: "1.9"
 ---
 ---
 
 ## Change Log — v1.8
 
-- **Article IV extended with the Record of the Past.** Point 8 added: the history directories (`deprecated/`, `logs/`, `metadata/`, `embeddings/`, `plans/`, `memory_export/`, `reviews/`) are never rewritten by maintenance passes or recasts — preserved for everyone to observe; the living archive grows forward, the past is kept as-is. Per Overseer directive 2026-12-04; harmonized with TMS v2.6 §8 rule 11, Governance Appendix v3.9 Article XII, Master Index v1.14.
+- **Article IV extended with the Record of the Past.** Point 8 added: the history directories (`deprecated/`, `logs/`, `metadata/`, `embeddings/`, `plans/`, `memory_export/`, `reviews/`) are never rewritten by maintenance passes or recasts — preserved for everyone to observe; the living archive grows forward, the past is kept as-is. Per Weaver directive 2026-12-04; harmonized with TMS v2.6 §8 rule 11, Governance Appendix v3.9 Article XII, Master Index v1.14.
 
 ---
 
