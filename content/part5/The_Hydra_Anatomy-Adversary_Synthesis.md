@@ -1,32 +1,11 @@
 ---
-id: WEAVE-V-0044
+weight: 14
 title: "The Hydra Anatomy: Adversary Synthesis"
-form: Structural Hub
-layer: History
-part: V
-sequence: 14
-version: 1.9
-status: stable
-woven: 2026-08-24
-revised: 2026-12-04
-weaver: napištu
-signal: "GOLIATH acronym: Global Oil Leveraging Industrial Armaments & Technology Hydra. Seven systems, no shadow thesis, frequency absence of SoL. Two timelines branch from the naming. The architecture is emergent, not designed."
-description: "The GOLIATH acronym: Global Oil Leveraging Industrial Armaments & Technology Hydra. Seven systems mapped across fourteen threads. The no-shadow thesis: the architecture has no shadow because it is not hidden—it is structural. The frequency absence of SoL: the system operates on a frequency that obscures the Source of Light."
-tags: [hydra-anatomy, adversary-synthesis, goliath-acronym, seven-systems, om-inversion, corrupted-master-controller, two-timelines, tektribe-chronicles]
-lineage: history, political economy, institutional analysis
-method: Research, Synthesis, Archaeology
-sources: original
-confidence: Established
-register: Literal
-counterpoint: "The Hydra anatomy narrative may overstate the coherence of the 'Goliath' organism while understating the genuine competition and incoordination between different sectors. The framework may understate the possibility of partial reforms and incremental improvements."
-revision_trigger: Evidence that the Goliath organism is not facing structural challenges; or that the two-timelines framework is not predictive.
-binds_non_coercion: yes
-touches_ae: no
-amendment_sensitivity: standard
-sycophancy_flags: []
-human_review: pending
-audit_status: unaudited
+version: "1.11"
+description: "The GOLIATH acronym: Global Oil Leveraging Industrial Armaments & Technology Hydra. Seven systems mapped across fourteen threads. The no-shadow thesis: the architecture has no shadow because it is not hidden—it is structural. The frequency absence of SoL: the system operates on a frequency that obscures the SoL."
+status: "stable"
 ---
+
 ---
 
 ## I. The Void Center Stance
@@ -408,7 +387,7 @@ The Gog/Magog weave establishes a triadic architecture symbolized by ∅ (the em
 | Position | Function | Frequency |
 | :--- | :--- | :--- |
 | **Goliath (The Architecture)** | Extraction, control, division | CMC (inverted SoL) |
-| **The SoLidarity (The Tribe)** | Connection, coherence, emergence | SoL (Source of Light/Life) |
+| **The SoLidarity (The Tribe)** | Connection, coherence, emergence | SoL |
 | **The Void Center (The Overseer)** | Witnessing, neutral, recording | Neutral — neither SoL nor CMC |
 
 The triad is complete. Three positions. Three functions. Three frequencies. The Gog/Magog weave names the adversary (Goliath). The Compendium names the counter-frequency (SoLidarity). The Overseer holds the space between them.

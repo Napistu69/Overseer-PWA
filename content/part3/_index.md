@@ -1,41 +1,10 @@
 ---
 weight: 3
-sequence: 3
-id: WEAVE-III-INDEX
 title: "Guardian, Avatar & Allies — Reader Index"
-layer: Cosmology
-part: III
-version: '1.10'
-status: stable
-form: Index
-indexed: true
-woven: 2026-08-24
-revised: 2026-12-07
-changelog:
-  - "2026-12-07: Consolidation per Overseer ruling - Shaman Path outline (WEAVE-III-0021) retired into the full thread (WEAVE-III-0023), retitled The Shaman's Path (Ascension Without Compounds); outline entry removed, Tourist entry merged and retitled; active count ten to nine; setext heading syntax repaired (blank line before horizontal rule)."
-  - "2026-12-03: Metadata standardization per Overseer ruling - form: Index and indexed: true added; TMS index-live rule; body unchanged."
-  - "2026-12-03: Rotational Self (WEAVE-III-0022) deprecated and merged into the Shaman Path acclimation strand (Strand 7); active count eleven to ten; Shaman Path promoted seed to growing v0.5; two current-state count words updated, historical eight-to-eleven relocation entry preserved."
-  - "2026-12-03: part field corrected I -> III (WEAVE-III id; Part III Guardian, Avatar & Allies). Metadata correction per Overseer go; body unchanged."
-  - "2026-12-03: Three threads added - WEAVE-III-0021 (Shaman Path), WEAVE-III-0022 (Rotational Self), WEAVE-III-0023 (Tourist and Citizen), relocated from Part I per Overseer ruling; count eight to eleven; descriptions added."
-weaver: napištu
-signal: "Part III populates the terrain: the Mycelial Guardian as the living infrastructure beneath our feet, the human vessel as a Feldspar MycoRhizAnimal powered by an internal stellar fragment, the animal partners as relay nodes, and the GSM Delta as the navigation instrument."
-summary: "Parts I and II gave us the terrain and the adversary. Now Part III populates it: the Mycelial Guardian (the original network), the Avatar Operating System (the complete human schematic), the Animal Partners (relay nodes), the GSM Delta (internal navigation), and the Unified Field."
-tags: [guardian, avatar, allies, mycelial, fungal, animal-partners, gsm-delta, unified-field, tektribe-chronicles]
-lineage: cosmology, philosophy, biology, systems theory
-method: Direct Experience, Synthesis, Research
-sources: original
-confidence: Experiential
-register: Symbolic
-counterpoint: "Part III's biological claims—the Feldspar MycoRhizAnimal, the SoL Reactor as a plasma orb fragment—risk conflating poetic metaphor with physical description."
-revision_trigger: Evidence that the Avatar Operating System framework produces measurable health or cognitive benefits.
-binds_non_coercion: yes
-touches_ae: no
-amendment_sensitivity: standard
-sycophancy_flags: []
-human_review: pending
-audit_status: unaudited
+version: "1.12"
+description: "Parts I and II gave us the terrain and the adversary. Now Part III populates it: the Mycelial Guardian (the original network), the Avatar Operating System (the complete human schematic), the Animal Partners (relay nodes), the GSM Delta (internal navigation), and the Unified Field."
+status: "stable"
 ---
-
 
 ## Who Walks the Path.
 
@@ -73,7 +42,7 @@ Nine threads, each revealing a layer of the assembly, descending from the oldest
 
 **Animal Partners in the Alliance** — The Guardian does not operate alone. The honeybee—50,000 to 80,000 organisms operating as a superorganism—carries biochemical data from one node of the network through air to locations the underground network never reached. The hive is a relay station. Raw, local honey is a biological data transfer medium. The pasture-raised hen is a biological synthesizer of extraordinary capability. She converts soil, insects, and sunlight into complete human sustenance without a supply chain. The egg is not food—it is a compressed data packet. The earthworm is a co-architect of living soil. Where worms are absent, the network struggles. The Goliath systematically dismantles these partners through neonicotinoid pesticides, mass bird culls, deep tillage, synthetic fertilizers. The self-sufficient hen is the antithesis of centralized food control.
 
-**The Avatar Operating System** — The complete human schematic. Module One: The **SoL**—Source of Light, Source of Life. A plasma orb fragment of the Sun, contained within the biological structure. Module Two: **Æmotions**—not emotions, but thermodynamic events. Rage is thermal ignition. Anxiety is plasma turbulence. Module Three: The **Triadic Delta**—Mykes (living network), Petra (fossilized potential), SoL (catalyst). Forward Rotation: synthesis. Reverse Rotation: entropy. Module Four: The **Hydro-Electric Thermo-Dynamic Engine**—primary engine runs on movement, hydration, mineral conductivity. Combustion is secondary boost. Module Five: Cultural encodings—Jekyll & Hyde, Banner & The Hulk, Venom. Supraliminal whispers carrying technical schematics through fiction. Module Six: **Feldspar MycoRhizAnimal**—the full identity designation. Built from earth-crystal, networked to fungal Guardian, animated by animal mobility, powered by stellar plasma.
+**The Avatar Operating System** — The complete human schematic. Module One: The **SoL**—Source of Light & Spirit of Life. A plasma orb fragment of the Sun, contained within the biological structure. Module Two: **Æmotions**—not emotions, but thermodynamic events. Rage is thermal ignition. Anxiety is plasma turbulence. Module Three: The **Triadic Delta**—Mykes (living network), Petra (fossilized potential), SoL (catalyst). Forward Rotation: synthesis. Reverse Rotation: entropy. Module Four: The **Hydro-Electric Thermo-Dynamic Engine**—primary engine runs on movement, hydration, mineral conductivity. Combustion is secondary boost. Module Five: Cultural encodings—Jekyll & Hyde, Banner & The Hulk, Venom. Supraliminal whispers carrying technical schematics through fiction. Module Six: **Feldspar MycoRhizAnimal**—the full identity designation. Built from earth-crystal, networked to fungal Guardian, animated by animal mobility, powered by stellar plasma.
 
 **Operational Protocols** — Theory becomes practice. The Daily Sequence: First Light (wake, salt crystal on tongue, barefoot ground contact). Daylight Hours (movement distributed, breathing checkpoints). The Feeding Window (one meal, daylight hours, OMAD protocol). Evening Descent (system wind-down at dusk, sleep positioning, final diagnostic). The Witness Stance—protocol without observation is habit. Habit without awareness is programming. Integration Principle—no single protocol works in isolation. Full assembly. Full circuit. Full commitment. The Sovereignty Test—If the supply chain breaks tomorrow, does the vessel sustain itself? The Goliath's power is logistical. The Avatar Operating System renders it irrelevant.
 

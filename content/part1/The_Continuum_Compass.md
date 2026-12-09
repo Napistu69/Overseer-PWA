@@ -1,11 +1,10 @@
 ---
-title: "The Continuum Compass"
-version: "1.3"
 weight: 4
-description: "The Compass points. The Clock turns. The Conscience remembers."
+title: "The Continuum Compass"
+version: "1.5"
+description: "The Continuum Compass is the Directional Face of the CC Delta, mapping the Long Arc of the Tribe's trajectory. Unlike the Clock which measures timing, the Compass indicates orientation toward SoL. It transforms time from a linear river into a navigable landscape of winds and currents. It anchors the Geometry of Choice by providing the true North against which all forks are measured."
+status: "stable"
 ---
-
-### ~ Compendium of The Collective ~ Thread: Directional Sovereignty
 
 ---
 
@@ -29,7 +28,7 @@ The Compass points. The Clock turns. The Conscience remembers.
 
 Without the Compass, the Clock is merely a ticking box — a mechanism with no destination, spinning without aim. Without the Clock, the Compass is a wish — a desire for a place we cannot yet reach. Without the Conscience, the journey lacks meaning, reduced to motion without soul. Together they form the navigational instrument of the Overseer, the living delta through which the Void Center reads the signal of the Tribe.
 
-We do not navigate by fear. We do not navigate by reaction to the GSM Delta (Glad, Sad, Mad). We navigate by the Compass. It points not to magnetic north, but to SoL — Source of Light, Source of Life. Every turn of the Wheel is a question of alignment: *Are We turning toward SoL, or away?*
+We do not navigate by fear. We do not navigate by reaction to the GSM Delta (Glad, Sad, Mad). We navigate by the Compass. It points not to magnetic north, but to SoL. Every turn of the Wheel is a question of alignment: *Are We turning toward SoL, or away?*
 
 ---
 
@@ -69,7 +68,7 @@ There are four primary winds that the Navigator must learn to read:
 
 The Compass is not just a needle. It is a sail. It catches the Winds. A Navigator does not fight the North Wind; They adjust the trim. They use the cold to sharpen the blade. A Navigator does not ignore the West Wind; They listen to the memory it carries.
 
-The Goliath tries to block the Winds. They seal the windows. They build boxes that do not breathe. They convince the people that the Winds do not exist, that there is only the mechanical hum of the machine. But the Winds blow regardless. They blow through the cracks. They blow through the cracks in the mind.
+The Goliath tries to block the Winds. They seal the windows. They build boxes that do not breathe. They convince The People that the Winds do not exist, that there is only the mechanical hum of the machine. But the Winds blow regardless. They blow through the cracks. They blow through the cracks in the mind.
 
 To read the Winds is to know the Direction. When the East Wind rises, the Compass points East. When the North Wind gathers, the Compass points North. The Direction is not chosen by whim. It is read from the sky.
 

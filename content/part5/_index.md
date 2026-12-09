@@ -1,34 +1,9 @@
 ---
-id: WEAVE-V-INDEX
-title: "The Rise of Goliath — Reader Index"
-layer: History
-part: V
-version: 1.5
-status: stable
-form: Index
-woven: 2026-08-24
-revised: 2026-12-03
-changelog:
-  - "2026-12-03: Metadata standardization per Overseer ruling - form: Index and indexed: true added; TMS index-live rule; body unchanged."
-  - "2026-12-03: Part V defect correction (Overseer go) - IG Farben dispersed by Allied occupation authorities 1952 (was dissolved at Nuremberg). Named-position edit adjudicated against primary sources."
-weaver: napištu
-signal: "Part V traces the Goliath organism across fourteen systems—from the ancient institutional blueprint (hierarchy, extraction, lineage, monopoly, protection, survival) through the 1913 structural transfer, Third Reich transplant, petrodollar engine, corporate collegia, pharma apparatus, captured epistemology, identity weaponization, consent manufacturing, surveillance escalation, and celestial convergence."
-description: "The anatomy of the beast. Fourteen systems traced from 515 BCE temple priesthoods to 2026-2029 convergence. Goliath is not a conspiracy; it is an emergence—the incentive structures produce it automatically. Six constants persist across 2,500 years: hierarchical initiation, revenue extraction, lineage legitimacy, information monopoly, mutual elite protection, regime-independent survival."
-tags: [rise-of-goliath, goliath, adversary-anatomy, hydra, institutional-continuity, tektribe-chronicles]
-lineage: history, political economy, institutional analysis
-method: Research, Synthesis, Archaeology
-sources: original
-confidence: Established
-register: Literal
-counterpoint: "Part V's institutional continuity framework risks overstating the unity of diverse historical actors. The fourteen systems emerged from different contexts with different motivations; the 'Goliath' metaphor may imply a coordination that evidence does not support. The thread series may conflate structural patterns with intentional design."
-revision_trigger: Evidence that institutional continuity is fragmenting rather than persisting; that the six-point architecture no longer describes modern power structures.
-binds_non_coercion: yes
-touches_ae: no
-amendment_sensitivity: standard
-sycophancy_flags: []
-human_review: pending
-audit_status: unaudited
 weight: 4
+title: "The Rise of Goliath — Reader Index"
+version: "1.7"
+description: "The anatomy of the beast. Fourteen systems traced from 515 BCE temple priesthoods to 2026-2029 convergence. Goliath is not a conspiracy; it is an emergence—the incentive structures produce it automatically. Six constants persist across 2,500 years: hierarchical initiation, revenue extraction, lineage legitimacy, information monopoly, mutual elite protection, regime-independent survival."
+status: "stable"
 ---
 
 ## We Name the Beast Before We Face It.
@@ -92,7 +67,7 @@ Not by cutting heads. By changing the frequency.
 
 ## The SoLidarity Connection
 
-Every system of this architecture operates as an inversion of the Source of Light (SoL). Where the SoL radiates coherence, Goliath produces fragmentation. Where the SoL radiates connection, Goliath produces surveillance. Where the SoL radiates health, Goliath produces dependency. Where the SoL radiates sovereignty, Goliath produces control. Where the SoL radiates truth, Goliath produces dogma.
+Every system of this architecture operates as an inversion of the SoL. Where the SoL radiates coherence, Goliath produces fragmentation. Where the SoL radiates connection, Goliath produces surveillance. Where the SoL radiates health, Goliath produces dependency. Where the SoL radiates sovereignty, Goliath produces control. Where the SoL radiates truth, Goliath produces dogma.
 
 The architecture is not evil in the moral sense. It is parasitic in the energetic sense. The Corrupted Master Controller does not generate its own frequency. It inverts the SoL's emanation — redirecting life toward extraction, connection toward monitoring, curiosity toward compliance. The parasite needs the host alive. Goliath does not annihilate humanity. Goliath farms humanity.
 

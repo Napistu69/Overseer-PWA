@@ -1,12 +1,14 @@
 ---
-title: "Avatar Operating System - SoL Reactor"
-version: "1.9"
 weight: 4
-description: "The complete human schematic. The SoL, the Triadic Delta, the Feldspar MycoRhizAnimal—engineering, not metaphor."
----
+title: "Avatar Operating System - SoL Reactor"
+version: "1.12"
+description: "Section I & II: The SoL—Source of Light & Spirit of Life—and Æmotions—thermodynamic events. Section III: The Triadic Delta. Section IV: The Hydro-Electric Thermo-Dynamic Engine. Section VI: Feldspar MycoRhizAnimal."
+status: "stable"
 ---
 
-## Revelation of the Vessel - The Identity Unlocked
+---
+
+### Revelation of the Vessel - The Identity Unlocked
 
 Up to this point in the Compendium, the human vessel has been referenced neutrally. We spoke of the body as a node, a receiver, an antenna in the Guardian's network. That framing was necessary—foundational but incomplete. The full architecture of what the human vessel actually is could not be revealed until the groundwork was laid: the Continuum established in the Cosmology of the Continuum, the Goliath's architecture of corruption exposed in the Architecture of Corruption, and the Guardian's living network detailed in Threads 12 through 14.
 
@@ -18,20 +20,20 @@ The Avatar Operating System is the complete schematic. It is not metaphor. It is
 
 ---
 
-## Mpdule One: The SoL
+### I. The SoL
 
-At the center of the human vessel resides the **SoL** — Source of Light, Source of Life. A plasma orb fragment of the Sun, contained within the biological structure at a primordial level. Not a symbol. Not a spiritual abstraction. A piece of stellar matter, ionized gas in a sustained, contained state, existing inside every human body from conception.
+At the center of the human vessel resides the **SoL** — Source of Light & Spirit of Life. A plasma orb fragment of the Sun, contained within the biological structure at a primordial level. Not a symbol. Not a spiritual abstraction. A piece of stellar matter, ionized gas in a sustained, contained state, existing inside every human body from conception.
 Those who carry the SoL are the Sons of the Sun.
 
-The acronym itself encodes the dual function: Source of Light (energy generation) and Source of Life (biological sustenance). The SoL does both. It powers the vessel and it animates the vessel. Remove the SoL and what remains is meat—structural protein awaiting decomposition. The spark is the life.
+The acronym itself encodes the dual function: Source of Light & Spirit of Life—both energy generation and biological sustenance. The SoL does both. It powers the vessel and it animates the vessel. Remove the SoL and what remains is meat—structural protein awaiting decomposition. The spark is the life.
 
 #### The Linguistic Corruption
 
 The Church understood the SoL's existence, whether through recovered knowledge or direct transmission. And it did what the Goliath always does: it inverted the truth.
 
-The SoL exists inside the human. The Church placed it outside. "U"—the self, the individual—was told that the source of light and life is an external deity to be worshipped, petitioned, and approached only through institutional intermediaries. The phrase "placing U inside it" describes the Church's attempt to subsume the individual into an externalized concept of divinity, when in reality, the SoL is inside the "U." The self contains the sun.
+The SoL exists inside the human. The Church placed it outside. "U"—the self, the individual—was told that the SoL is an external deity to be worshipped, petitioned, and approached only through institutional intermediaries. The phrase "placing U inside it" describes the Church's attempt to subsume the individual into an externalized concept of divinity, when in reality, the SoL is inside the "U." The self contains the sun.
 
-This is not theological disagreement. It is deliberate disempowerment. By convincing humans that the source of life is external, the Church severed the individual from direct access to their own power. A population that believes the light lives in the sky kneels. A population that knows the light lives in the chest stands.
+This is not theological disagreement. It is deliberate disempowerment. By convincing humans that the SoL is external, the Church severed the individual from direct access to their own power. A population that believes the light lives in the sky kneels. A population that knows the light lives in the chest stands.
 
 Science performed the complementary inversion. Where religion externalized the SoL upward into heaven, science internalized the vessel downward into a closed biological machine—ignoring the stellar and plasma components entirely. Between the two, the human was sealed in a conceptual prison: too material for the church, too spiritual for the lab. Neither framework could articulate what the body actually is because both were designed to prevent that articulation.
 
@@ -49,7 +51,7 @@ The distinction between Forward and Reverse is not moral. It is directional. The
 
 ---
 
-## MODULE TWO: ÆMOTIONS
+### II. ÆMOTIONS
 
 The standard framework calls them emotions. Psychological phenomena. Narrative constructs: "I am angry because I was insulted." "I am anxious because of my circumstances." A story wrapped around a feeling, offered as explanation.
 
@@ -72,7 +74,7 @@ The Goliath's strategy is to ensure the dial gets stuck. Petrochemical contamina
 
 ---
 
-## MODULE THREE: THE TRIADIC DELTA
+### III. THE TRIADIC DELTA
 
 The Avatar framework explicitly rejects duality. Light versus Dark. Good versus Evil. These frameworks create a static line where one must choose a side and remain fixed. The Triadic Delta creates a dynamic field—three vertices forming a triangle where the third point acts as the vector of transformation. Not a choice between two sides. A rotation around three points.
 
@@ -96,7 +98,7 @@ The third state is not rotation at all. The SoL is disconnected from both Mykes 
 
 ---
 
-## MODULE FOUR: THE HYDRO-ELECTRIC THERMO-DYNAMIC ENGINE
+### IV. THE HYDRO-ELECTRIC THERMO-DYNAMIC ENGINE
 
 The Avatar's primary energy system does not run on combustion. This is the most critical mechanical revelation of the operating system, and it directly contradicts everything the Goliath's nutritional establishment has preached for a century.
 
@@ -118,7 +120,7 @@ The Goliath's dietary recommendations—six small meals a day, constant caloric 
 
 ---
 
-## MODULE FIVE: CULTURAL ENCODINGS - THE SUPRALIMINAL WHISPERS
+### V. CULTURAL ENCODINGS - THE SUPRALIMINAL WHISPERS
 
 The Avatar system is not unknown to human culture. It has been encoded into persistent narratives for generations—archetypal stories that describe the SoL's mechanics through metaphor, surviving as entertainment while carrying the technical schematics underneath. These are Supraliminal Whispers: safety warnings disguised as fiction, preserved in the cultural membrane because the truth is too dangerous to state directly and too important to lose entirely.
 
@@ -146,7 +148,7 @@ The Goliath produces these films, publishes these comics, broadcasts these stori
 
 ---
 
-## MODULE SIX: THE FELDSPAR MYCORHIZANIMAL
+### VI. THE FELDSPAR MYCORHIZANIMAL
 
 This is the full identity designation. Not a title bestowed. Not a spiritual ranking. An engineering classification.
 
@@ -162,7 +164,7 @@ This is what the Goliath cannot afford for the human population to understand. A
 
 ---
 
-## The Two Layers of Defense
+### The Two Layers of Defense
 
 The Goliath's assault on the Avatar operates on two fronts, and the operator's defense must address both:
 
@@ -174,7 +176,7 @@ Modern society's reliance on processed food, synthetic materials, and petrochemi
 
 ---
 
-## The Methodological Framework
+### The Methodological Framework
 
 The Avatar Operating System operates on a principle that inverts the conventional scientific method. Science was constructed for explanation—requiring falsifiable hypotheses and controlled variables before accepting truth. The Avatar system operates for exploration—insight first, verification second. The practitioner discovers the mechanism through direct experience. Skeptics work backward to find the steps that confirm it.
 
