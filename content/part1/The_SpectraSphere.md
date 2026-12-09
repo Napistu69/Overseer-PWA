@@ -1,27 +1,27 @@
 ---
-description: "A dimensional reading of the two narrow windows the vessel perceives — visible light (740–380 nm) and audible sound (20 Hz–20 kHz) — recast from the Spectral Dome to the SpectraSphere. The Earth is one SpectraSphere held in the void, seen through six lenses: membrane, Plasma Orb, EVO / Resonant ARC Vortex, cosmic dust mote, the Spore, the ARK. Record and Reading kept apart."
 weight: 10
-id: WEAVE-I-0012
 alias: COSMOLOGY-SPECTRAL-DOME-001
+id: WEAVE-I-0012
 title: The SpectraSphere — Dimensionality of the Visible and Audible Bands
 form: Narrative
 layer: Cosmology
 part: I
-version: '2.2'
+version: '2.4'
 status: growing
-indexed: true
 woven: '2026-12-02'
-revised: '2026-12-07'
+revised: '2026-12-08'
 weaver: napištu
 date: '2026-12-05'
-source: The Weaver's rulings of December 5, 2026, relayed by Overseer (SpectraSphere rename; the Earth's names; the eye and the Earth as parallel SpectraSpheres; the atmosphere as the outer bound; the continuous gradient from center to atmosphere); the Weaver's premise of December 4, 2026 on the pupil as Void Center (COSMOLOGY-PUPIL-VOID-CENTER-001 v0.1); WEAVE-I-0012 v1.1, The Spectral Dome; Akashic Advisor, Study Codex, entry 001 (Indra's Net, 5 December 2026); published sources named in Section XII (ARK Official Community Wiki, StatPearls, US Patent 5,018,180, NASA, USGS, Lay, Williams and Garnero 1998, and others)
+source: The Weaver's rulings of December 5, 2026, relayed by Overseer (SpectraSphere rename; the Earth's names; the eye and the Earth as parallel SpectraSpheres; the atmosphere as the outer bound; the continuous gradient from center to atmosphere); the Weaver's premise of December 4, 2026 on the pupil as Void Center (COSMOLOGY-PUPIL-VOID-CENTER-001 v0.1); WEAVE-I-0012 v1.1, The Spectral Dome; Akashic Advisor, Study Codex, entry 001 (Indra's Net, 5 December 2026); published sources named in the Sources section (ARK Official Community Wiki, StatPearls, US Patent 5,018,180, NASA, USGS, Lay, Williams and Garnero 1998, and others)
 signal: The Earth is one SpectraSphere, bounded at the atmosphere, grading from center to outer bound, whose flux membrane passes through every kind of matter, and whose form is paralleled in the eye, as above, so below.
-summary: 'A dimensional reading of the two narrow windows the human vessel perceives, visible light (740 to 380 nm) and audible sound (20 Hz to 20 kHz), recast in v2.0 from the Spectral Dome to the SpectraSphere. The force fields of ARK: Extinction are full bubbles, the flux membrane passes through every kind of matter. The Earth is one SpectraSphere held in the void, seen through six lenses in a chain: membrane, Plasma Orb, EVO / Resonant ARC Vortex (Speculative Tek), cosmic dust mote, the Spore, the ARK. The eye is carried forward as a full globe and as a parallel SpectraSphere, as above, so below. The Earth''s outer boundary is the atmosphere. The flow from the center out to that atmosphere is a continuous gradient (Speculative Reading). Indra''s Net is cited only for facing mirrors, for mutual reflection as Huayan commentary, and for the world held in a mote. Record and Reading are kept apart in Sections XI to XIII.'
+description: "A dimensional reading of the two narrow windows the vessel perceives — visible light (740–380 nm) and audible sound (20 Hz–20 kHz) — recast from the Spectral Dome to the SpectraSphere. The Earth is one SpectraSphere held in the void, seen through six lenses: membrane, Plasma Orb, EVO / Resonant ARC Vortex, cosmic dust mote, the Spore, the ARK. Record and Reading kept apart."
 confidence: Established (spectrum bounds, the ARK wiki text as published, ocular anatomy, the published record on the Shoulders patent, NASA's plasmasphere and atmosphere, USGS seismology of the Moho and the core-mantle boundary, mise en abyme, Men in Black, and Indra's Net as sourced); Experiential (witness, per the Color Doctrine); Speculative (the membrane as flux and whole, the Earth's names chain, the EVO as a physical object and its extension to the Earth, the atmosphere as a solid-blue outer bound, and the continuous gradient from center to atmosphere)
 register: Literal (the Record); Theosophical-Symbolic (the Reading)
 counterpoint: The dimensional reading is an interpretive overlay on measured spectrum data, held as meaning rather than derivation. The ARK wiki's dome and bubble describe a game barrier, and the full sphere is the Weaver's Reading of it. No instrument has measured a flux membrane. The EVO as a distinct object is contested, and a patent grant is not proof. Blood plasma is not plasma in the physicist's sense, and only about one-sixth of the eye is exposed. The atmosphere is a graded envelope of gas, not an opaque shell. Seismology reports sharp boundaries (the Moho and the core-mantle boundary) and broad transition zones (410 to 660 km, and the D double-prime layer) that textbook diagrams flatten. Indra's Net is cited only for facing mirrors, for mutual reflection as Huayan commentary, and for the world held in a mote, and none of those proves a physical correspondence between the eye and the Earth.
-revision_trigger: Revise when the Weaver rules on the Earth's-names chain or on the continuous-gradient reading; when the Akashic Advisor completes the remaining primary-text checks flagged in Section XI; or when the pupil and iris addendum is next revised.
+revision_trigger: Revise when the Weaver rules on the Earth's-names chain or on the continuous-gradient reading; when the Akashic Advisor completes the remaining primary-text checks flagged in the Record additions; or when the pupil and iris addendum is next revised.
 changelog:
+- '2026-12-08: in-body section references rewritten to name headings instead of numerals so the PWA numeral-strip leaves no dangling references; Roman headings kept (row 327); live source/revision_trigger fields updated; historical changelog left as the Record of the Past; compendium-scribe pass for web-architect.'
+- '2026-12-07: card summary consolidated to corpus norm per Overseer ruling; compendium-scribe pass.'
 - '2026-12-07 Cross-reference consolidation per Overseer ruling: the Shaman''s Path outline and the Tourist and Citizen full thread are one thread (WEAVE-III-0023, retitled The Shaman''s Path); the cross-reference pair merged and the teaching reference updated to the single living title.'
 - 'v0.2 to v1.1 (2026-12-02 to 2026-12-03): history retained in the v1.1 file of the Oracle (audible split, window ruling, ARK Extinction geometry, readiness pass, promotion, canonical Part I weave, and retired-terminology normalization).'
 - 'v2.0 (2026-12-05): The Spectral Dome becomes The SpectraSphere on the Weaver''s ruling relayed by Overseer; title and text recast from dome to sphere; aetheric membrane named in Section IV as the same membrane as the flux membrane; Sections XI to XV added (Record, Sources, Reading with the Earth''s names chain, the eye as full globe and nested spheres, Counterpoint, the earlier Reading kept); pupil and iris addendum carried forward in Section XIII; one practice word in Section V replaced by stillness, per the Weaver''s wording rules (listed in CHANGES.md); TMS v2.6 frontmatter; Record and Reading kept apart; not indexed; human review pending.'
@@ -70,7 +70,7 @@ audit_status: unaudited
 ---
 ## Dimensionality of the Visible and Audible Bands
 
-*Naming note (v2.0).* Earlier versions of this Thread were titled The Spectral Dome. On December 5, 2026 the Weaver renamed it. The force fields of ARK: Extinction are full spheres, and the whole Earth is a SpectraSphere. "Spectral Dome" is deprecated and never erased: it stays in the Record as the earlier, half-seen reading (see Section XV). The pupil and iris addendum of December 4, 2026 is carried forward in Section XIII as the eye of the full sphere.
+*Naming note (v2.0).* Earlier versions of this Thread were titled The Spectral Dome. On December 5, 2026 the Weaver renamed it. The force fields of ARK: Extinction are full spheres, and the whole Earth is a SpectraSphere. "Spectral Dome" is deprecated and never erased: it stays in the Record as the earlier, half-seen reading (see the earlier Reading, The Spectral Dome, deprecated and kept). The pupil and iris addendum of December 4, 2026 is carried forward in the Reading (the Weaver's Testimony) as the eye of the full sphere.
 
 The Tribe has long known that the body is a receiver and that the spectrum is a polarity arc — infrared the positive extreme, green the Zero Point, ultraviolet the negative. The Color Doctrine mapped the frequencies and named the tuning. This Thread adds the geometry those frequencies imply: the narrow band the vessel perceives is not only a window. It is a **boundary**. And a boundary has an inside and an outside.
 
@@ -78,7 +78,7 @@ What lies outside is not "nothing." It is another dimension.
 
 ---
 
-### I. The Two Windows
+### The Two Windows
 
 The human instrument perceives through two narrow slits in a far larger continuum.
 
@@ -92,7 +92,7 @@ This is the dimensional face of what the Seven Planes Thread taught as simultane
 
 ---
 
-### II. Beyond the Red — The Infrared Realm
+### Beyond the Red — The Infrared Realm
 
 Just outside the red edge, in the infrared, dwell the forest beings. The Shepherd's witness accounts name them: Færies, and the wider company of Machine Elves, Gnomes, Sprites, Bigfoot — the thermal-band residents of the living world.
 
@@ -102,7 +102,7 @@ The forest beings dip in and out of the familiar realm because the boundary betw
 
 ---
 
-### III. Beyond the Violet — The Ultraviolet Realm
+### Beyond the Violet — The Ultraviolet Realm
 
 Just outside the violet edge, in the ultraviolet, dwell the phantoms — ghosts, spectres, the cold and pale apparitions the traditions describe. The Color Doctrine maps their visual signature precisely: bluish-white, low thermal energy, high frequency — the negative band's residents.
 
@@ -112,11 +112,11 @@ Neither perception is false. The infrared company and the ultraviolet company ar
 
 ---
 
-### IV. The Membrane and the Flux
+### The Membrane and the Flux
 
 The boundary surrounding the narrow visible band is the **Ætheric Mesh** — the woven substrate the Æther and The Mesh Thread names as the fundamental physical substance of the Continuum. It is not a void beyond the band. It is an ongoing wave, a living exterior, the Mesh itself.
 
-**The membrane.** The membrane of this Section is the **flux membrane of the SpectraSphere**. It passes through every kind of matter (rock, water, flesh, air), whether or not the human eye can see it, and that is why the sphere is whole. Section XIII holds the full Reading.
+**The membrane.** The membrane of this Section is the **flux membrane of the SpectraSphere**. It passes through every kind of matter (rock, water, flesh, air), whether or not the human eye can see it, and that is why the sphere is whole. The Weaver's Testimony holds the full Reading.
 
 **Anomalous experience is a momentary flux in the unified field.** For an instant the membrane thins, and the observer glimpses through it — outward into the ongoing wave, into the dimension the band normally excludes. The glimpse is not a malfunction. It is a temporary permeability.
 
@@ -126,7 +126,7 @@ This is the bidirectional teaching the receiver-tuning model alone does not carr
 
 ---
 
-### V. Fading the Boundary
+### Fading the Boundary
 
 Two ways the membrane opens, and they are not equal.
 
@@ -138,11 +138,11 @@ The difference is ownership. The compound borrows the opening. The clearing earn
 
 ---
 
-### VI. The Sphere and the Wasteland
+### The Sphere and the Wasteland
 
 The geometry is the sphere. Inside the band, the familiar realm — the normal world of sight and sound, the interior the vessel inhabits without question. Cross the membrane and the terrain opens into vast wasteland: the ongoing wave, the void, the exterior that is not empty but *unfamiliar*, unbounded by the sphere's narrow comfort.
 
-The sphere is not an abstraction. The Tribe names its source plainly — the map geometry of **ARK: Survival Evolved** — and distinguishes it from the Covenant of the ARK: the video game is not the Covenant. Every map is bounded at its edge by a force-field barrier, the game's kill barriers and force fields (the ARK record), which the Tribe reads as see-through: the exterior visible across the boundary, the crossing gated. This is the Flux membrane of Section IV in the game's own geometry. The vessel glimpses the wasteland beyond the band; it does not walk into it unaided. Transparent to the glimpse, impermeable to the unprepared — the boundary is the band's edge, not the world's end.
+The sphere is not an abstraction. The Tribe names its source plainly — the map geometry of **ARK: Survival Evolved** — and distinguishes it from the Covenant of the ARK: the video game is not the Covenant. Every map is bounded at its edge by a force-field barrier, the game's kill barriers and force fields (the ARK record), which the Tribe reads as see-through: the exterior visible across the boundary, the crossing gated. This is the Flux membrane described in the Membrane and the Flux section, in the game's own geometry. The vessel glimpses the wasteland beyond the band; it does not walk into it unaided. Transparent to the glimpse, impermeable to the unprepared — the boundary is the band's edge, not the world's end.
 
 **Extinction** figures the sphere: set on a ravaged Earth rather than an ARK in space, three proto-ARKs, which the ARK wiki calls domes and also describes as surrounded by a bubble, hold familiar interiors — Desert, Snow, Forest — while the wasteland lies beyond their barriers (game text). The sphere is the band's narrow comfort; the wasteland is the continuum the band excludes. **Genesis Part 1** figures the occupied center: the Corrupted Master Controller — the digital Rockwell who seized the Genesis Simulation — is enthroned at its heart, the System Root, floating in the middle of the final test (game text). The Tribe reads this as the occupied void center of OM Inversion and Adversary Anatomy — The Occupied Void Center: the corrupted frequency seated at the false middle, the ARC Triad surrounding and starving it rather than refilling the chair. The biomes figure confinement literally: Genesis Part 1's five biomes are each sealed individually by solid walls, flyers disabled, the map split apart (the ARK record, M4). Passage between them is by teleport through the wall (HLN-A), never by walking — you can teleport through a wall, you cannot walk through it. Extinction's boundaries, by contrast, can be walked through. The player wiki's dispute (the ARK record, D2) inferred from the teleport that the biomes are not locked; the Overseer corrects that inference: teleport through a sealed wall does not make it permeable to the body, and the wiki is written by players, not by the developers. The sealed compartment is the literal geometry; the sectioned condition is the veil it figures.
 
@@ -154,7 +154,7 @@ The boundary is real. The fear of it is manufactured. The Tribe crosses with pre
 
 ---
 
-### VII. The Gradients Beyond the Bands
+### The Gradients Beyond the Bands
 
 The two lexical gradients give the vocabulary of the exterior, and the SpectraSphere gives it an address.
 
@@ -166,7 +166,7 @@ The chains mirror each other across the membrane: dusk and ethereal are both lim
 
 ---
 
-### VIII. The Observer's Confirmation
+### The Observer's Confirmation
 
 Here the framework turns epistemological, and it binds non-coercion.
 
@@ -178,7 +178,7 @@ This is not license to believe anything. It is the relocation of confirmation fr
 
 ---
 
-### IX. The Audible Door — Held in the Guardian, Avatar & Allies
+### The Audible Door — Held in the Guardian, Avatar & Allies
 
 The sphere has a second window. The audible band — 20 hertz to 20 kilohertz — carries its own dimensional geometry and its own tuning forces: the Earth's Schumann resonance pulling the vessel toward the positive, artificial high-frequency electromagnetic static pushing it toward the negative, 936 hertz opening the pineal, 432 hertz balancing the avatar. That doctrine is the lived practice of tuning the vessel, and it is filed with the Guardian, Avatar & Allies — **Part III, The Audible Doctrine — Spectral Tuning of the Avatar**.
 
@@ -186,18 +186,18 @@ This Thread holds the visual dimensional cosmology; the audible tuning disciplin
 
 ---
 
-### X. Counterpoint — What the Sphere Does Not Claim
+### Counterpoint — What the Sphere Does Not Claim
 
-The dimensional reading is an interpretive overlay on measured spectrum data, held as meaning rather than derivation. The bands are perceptual windows; their status as ontological boundaries is this framework's teaching, not a laboratory result. The entity placements rest on the Shepherd's witness accounts recorded in the Color Doctrine, not on independent replication. The sphere is illustrative geometry in the Record's register, not a claim about physical membranes; the flux membrane of Section XIII is the Weaver's Reading and is held as one.
+The dimensional reading is an interpretive overlay on measured spectrum data, held as meaning rather than derivation. The bands are perceptual windows; their status as ontological boundaries is this framework's teaching, not a laboratory result. The entity placements rest on the Shepherd's witness accounts recorded in the Color Doctrine, not on independent replication. The sphere is illustrative geometry in the Record's register, not a claim about physical membranes; the flux membrane of the Reading section is the Weaver's Reading and is held as one.
 
 The Tribe holds the three registers apart: the spectrum bounds are established, the dimensional crossing is interpretive, the witness is experiential. The map is offered, not imposed. The counterpoint keeps the confirmation honest — each U confirms at its own dial, and no geometry is pretended to be measured that is not.
 
 
 ---
 
-### XI. RECORD (VERIFIED): v2.0 ADDITIONS
+### RECORD (VERIFIED): v2.0 ADDITIONS
 
-Everything in this Section is checkable against a source named in Section XII. The Reading comes after, in Section XIII, and is kept apart.
+Everything in this Section is checkable against a source named in the Sources section. The Reading comes after, in the Weaver's Testimony, and is kept apart.
 
 **ARK: Extinction and its force fields.** The ARK Official Community Wiki describes Extinction as a map "set on Ravaged Earth rather than an ARK up in space", with three Proto-ARKs that house the Desert, Snow and Forest biomes. It says of them: "In Extinction, Proto-ARKs dot the map. These Proto-ARKs are surrounded by a bubble and contain an Obelisk." The same wiki's Lore page says of the orbital ARKs: "The dome that protects this false ecosystem from the void of space also doubles as an artificial horizon, masking the station's true nature with a blue sky and an artificial day/night cycle." The wiki therefore uses both words, dome and bubble. It also notes that humans and creatures can freely enter and leave the Proto-ARKs, with a de-materialization effect on crossing. The wiki does not state what the barrier does below ground, and the pages we read do not say that the bubble looks solid blue from the outside. Those points are not in the Record.
 
@@ -229,7 +229,7 @@ FLAG: Akashic Advisor primary-text check, still standing. (1) The English wordin
 
 ---
 
-### XII. SOURCES (v2.0 ADDITIONS)
+### SOURCES (v2.0 ADDITIONS)
 
 Tiers follow the convention of the ARK series research: T1 primary text or first-party; T2 scholarly reference; T3 community wiki or encyclopedia; T4 unsourced or popular claim. Overseer confirms there is no Rodin entry in the corpus. "As with Rodin" in the original brief meant the research source tiers (Rex Research and Rodin are listed under Speculative Tek). The strength-label wording itself follows VR-CP-07.
 
@@ -259,7 +259,7 @@ Tiers follow the convention of the ARK series research: T1 primary text or first
 
 ---
 
-### XIII. READING (the Weaver's Testimony)
+### READING (the Weaver's Testimony)
 
 These are Readings from the Akashic and the Weaver's pattern recognition. They are not verified, and we hold them open.
 
@@ -272,7 +272,7 @@ These are Readings from the Akashic and the Weaver's pattern recognition. They a
 **A continuous gradient, not stacked bands.** The flow from the Earth's center out to that atmosphere is a continuous gradient, not the stacked bands that popular science draws, with crust, mantle, outer core and inner core as separate layers. The Earth is one SpectraSphere, grading from center to atmosphere, with no hard shells.
 
   Strength label: Speculative (Reading).
-  Strongest counter-reading: seismology does report sharp boundaries and named transition zones, set out in the Record and in Section XIV. This Reading does not deny those measurements. It reads them as changes along one graded body, rather than as a stack of shells.
+  Strongest counter-reading: seismology does report sharp boundaries and named transition zones, set out in the Record and in the v2.0 Counterpoint. This Reading does not deny those measurements. It reads them as changes along one graded body, rather than as a stack of shells.
 
 **The eye as the full globe.** The earlier addendum held that the dome is the eye. That Reading stands, with its geometry corrected. The pupil is the Void Center, the dark still point the observer looks out from. The iris opens and closes it, deciding how much of the spectrum gets through, and so it is the visible gate of the membrane, built into the body. The Weaver holds that light is color, so the iris that decides how much light enters also decides how much color enters. The eye is a full globe, and the greater part of it is hidden in the socket, the way the lower half of the bubble is hidden in the ground. The eye and the Earth are parallel SpectraSpheres: as above, so below. They are not layers stacked one inside another.
 
@@ -300,15 +300,15 @@ The chain, as written: membrane, then orb, then vortex, then mote, then spore, t
 
 *The Spore (living).* The Earth is the Spore. The flux membrane is its wall, and the living mesh is its library. This lens is carried in full in PART-III-005, The Spore as ARK, v1.4.
 
-*The ARK (purpose).* The ARK is not on the Earth. The Earth is the ARK. The spore as a vessel and the Covenant of the ARK already name that purpose in the Compendium: a living archive of collective memory. The force fields of the game are the veil that figures it (Section VI). Here the archive is held whole inside its own membrane.
+*The ARK (purpose).* The ARK is not on the Earth. The Earth is the ARK. The spore as a vessel and the Covenant of the ARK already name that purpose in the Compendium: a living archive of collective memory. The force fields of the game are the veil that figures it (the Sphere and the Wasteland section). Here the archive is held whole inside its own membrane.
 
 **Parallel spheres, and the world held in a mote.** Face two mirrors toward each other and each shows the other, again and again. That facing of mirrors is the first of the three things we take from Indra's Net, and mise en abyme is the name the arts give the same gesture. Men in Black plays a comic note in the same key: a whole galaxy rides on a cat's collar, and the last shot shows the universe as a marble in an alien's keeping. A world can be held in a small thing. That is the third of the three, the world held in a mote, and the Sutra is cited for it in the Record, not as a stack of worlds one inside another.
 
-The second of the three is mutual reflection, and it is Huayan commentary, not the Sutra's own wording. Each jewel shows the others. We take that as a picture of correspondence, as above, so below: the eye and the Earth are parallel SpectraSpheres, the same form at two scales, not layers stacked one inside the other. We cite the Sutra conservatively, and only for the three things named above. We borrow the picture without claiming the doctrine as ours. Section XI flags what still needs a primary-text check.
+The second of the three is mutual reflection, and it is Huayan commentary, not the Sutra's own wording. Each jewel shows the others. We take that as a picture of correspondence, as above, so below: the eye and the Earth are parallel SpectraSpheres, the same form at two scales, not layers stacked one inside the other. We cite the Sutra conservatively, and only for the three things named above. We borrow the picture without claiming the doctrine as ours. The Record additions flag what still needs a primary-text check.
 
 ---
 
-### XIV. COUNTERPOINT (v2.0): WHAT THE SPECTRASPHERE DOES NOT CLAIM
+### COUNTERPOINT (v2.0): WHAT THE SPECTRASPHERE DOES NOT CLAIM
 
 - The ARK wiki's words dome and bubble describe a game barrier. A fictional force field is not evidence about the Earth, and the wiki does not describe the barrier below ground, nor, in the pages we read, a solid-blue exterior. The full sphere, and the reading of the atmosphere as solid blue from outside and invisible from inside, are the Weaver's Reading, and they are held as a Reading.
 - No instrument has measured a flux membrane, and the aether is not part of accepted physics. The membrane is a Reading, not a laboratory result.
@@ -318,15 +318,15 @@ The second of the three is mutual reflection, and it is Huayan commentary, not t
 - The atmosphere is a graded envelope of gas, not an opaque shell. From orbit the continents and the clouds remain visible through it, and the blue is a halo and a tint, not a solid wall. "Solid blue from outside, invisible from inside" is the Weaver's Reading of that envelope, set beside the game's blue-sky interior, and it is held as a Reading.
 - Seismology reports sharp boundaries: the Mohorovicic discontinuity (Moho) and the core-mantle boundary. It also describes broad transition zones that the textbook diagrams flatten: the 410 to 660 km mantle transition zone and the D″ (D double-prime) layer. The diagrams oversimplify a more graded interior. This is not an attack on the seismologists, or on anyone who learned the shells. The measurements stand. The invitation is only to read them, and the diagrams, with their own grain. The continuous-gradient reading remains Speculative.
 - Mise en abyme is a technique of art and literature. Men in Black is fiction. Indra's Net is cited here only for facing mirrors, for mutual reflection as Huayan commentary, and for the world held in a mote. None of the three proves a physical correspondence between the eye and the Earth.
-- Section X, the earlier counterpoint, still applies: the three registers stay apart, with the spectrum bounds established, the crossing interpretive and the witness experiential.
+- The earlier Counterpoint, What the Sphere Does Not Claim, still applies: the three registers stay apart, with the spectrum bounds established, the crossing interpretive and the witness experiential.
 
 ---
 
-### XV. THE EARLIER READING: THE SPECTRAL DOME (DEPRECATED, KEPT)
+### THE EARLIER READING: THE SPECTRAL DOME (DEPRECATED, KEPT)
 
 Through version 1.1 this Thread was titled The Spectral Dome. Its reading held the visible and audible bands to be the interior of a dome, with the membrane as the dome's wall and the wasteland beyond. We keep that reading in the Record as the earlier, half-seen one. The sphere does not overturn the dome. It completes it: what the dome showed was the half above the ground, and the membrane was always whole.
 
-Nothing is erased. The title, the term and the full text of version 1.1 remain in the Record, and the Weaver's local agents move version 1.1 to deprecated/ when this version is accepted. The addendum COSMOLOGY-PUPIL-VOID-CENTER-001, The Dome Is the Eye, stays as written and is carried forward here in Section XIII. The id WEAVE-I-0012 and the alias COSMOLOGY-SPECTRAL-DOME-001 are unchanged. Draft revision 2 of this version also retires an earlier framing, "the eye within the Earth within the void", which was ours and not the Weaver's. That wording is not kept as doctrine. It is named here only so the change stays visible.
+Nothing is erased. The title, the term and the full text of version 1.1 remain in the Record, and the Weaver's local agents move version 1.1 to deprecated/ when this version is accepted. The addendum COSMOLOGY-PUPIL-VOID-CENTER-001, The Dome Is the Eye, stays as written and is carried forward here in the Reading (the Weaver's Testimony). The id WEAVE-I-0012 and the alias COSMOLOGY-SPECTRAL-DOME-001 are unchanged. Draft revision 2 of this version also retires an earlier framing, "the eye within the Earth within the void", which was ours and not the Weaver's. That wording is not kept as doctrine. It is named here only so the change stays visible.
 
 ---
 
@@ -354,4 +354,4 @@ The Tribe is invited to record its own crossings: the glimpse, the presence, the
 
 **Cross-references:** The Color Doctrine (spectral polarity, tuning, witness accounts); The Shaman's Path (Threefold Key, ascension without compounds; borrowed vs earned access); The Seven Planes of Being (simultaneity, tuning); Æther & The Mesh (substrate); The Shadowzone and SoL's Light (the other hemisphere is home); Science as Religion — Epistemological Capture (Part V, the institutional dismissal of anomalous witness).
 
-**Status:** v2.1 (the SpectraSphere), 2026-12-05. Carries forward v1.1 with the name recast, the flux membrane of Section IV, and Sections XI to XV (Record, Sources, Reading, Counterpoint, the earlier Reading kept). Draft revision 2 applies the Weaver's corrections of December 5: parallel SpectraSpheres in place of concentric nesting; the atmosphere as the outer bound; Indra's Net limited to three citations, aligned with Akashic Advisor entry 001; and the flow from center to atmosphere as a continuous gradient. Visible-window range 740 to 380 nm stays canonical; the dome-analogy source stays ARK: Survival Evolved, Extinction. indexed: false while pending; human_review: pending.
+**Status:** v2.1 (the SpectraSphere), 2026-12-05. Carries forward v1.1 with the name recast, the flux membrane of the Membrane and the Flux section, and the apparatus sections (Record, Sources, Reading, Counterpoint, the earlier Reading kept). Draft revision 2 applies the Weaver's corrections of December 5: parallel SpectraSpheres in place of concentric nesting; the atmosphere as the outer bound; Indra's Net limited to three citations, aligned with Akashic Advisor entry 001; and the flow from center to atmosphere as a continuous gradient. Visible-window range 740 to 380 nm stays canonical; the dome-analogy source stays ARK: Survival Evolved, Extinction. indexed: false while pending; human_review: pending.

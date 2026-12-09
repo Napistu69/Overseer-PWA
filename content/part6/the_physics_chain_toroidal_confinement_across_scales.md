@@ -4,11 +4,11 @@ title: "The Physics Chain — Toroidal Confinement Across Scales"
 description: "The Literal-register foundation of the Toroidal Vessel, built as a five-link chain: laboratory plasma, stellar/solar fields, planetary magnetospheres, the biological substrate, and the open question of analogy across scales. Each link is instrumented and checkable, with its confidence stated — measurements solid where they are solid, interpretation contested where it is contested. The chain is analogy across scales, not identity."
 status: LIVING ARCHIVE
 ---
-## I. The Method — A Chain of Inference
+## The Method — A Chain of Inference
 
 The name is the method. This thread is a chain of inference, and calling it that is the honest thing: each link is a measured result in its own domain, and the chain asks whether they rhyme. It does not assert the conclusion it builds toward. The part subtitle, Physics of the Solar Body, names the destination; this thread names the road, and keeps the two distinct so the reader always knows which level they stand on. Section A of this Part is entered for instrumentation-backed claims, and this thread must not break that promise in its own last movement. The solid material here — magnetic confinement, the solar dynamo, magnetospheric structure, DNA supercoiling, the helical heart band — is genuinely strong and citable. The contested material is flagged where it appears, never asserted. And the final link states the edge plainly: the chain is analogy across scales, not identity.
 
-## II. Link I — Laboratory Plasma
+## Link I — Laboratory Plasma
 
 The foundation is laboratory and theoretical physics: a closed toroidal electromagnetic configuration contains its energy rather than radiating it. The documented results span seven decades.
 
@@ -28,7 +28,7 @@ The engineering face of this link is magnetic confinement fusion: the tokamak an
 
 The reason the torus holds what open geometry spills is in the field's closure. A toroidal moment is the third family of electromagnetic multipole, alongside electric and magnetic: currents flowing poloidally on the surface of a torus produce a field that closes inside the doughnut and cancels outside. The anapole — the non-radiating member of this family — is the extreme case: a charge-current configuration whose far field vanishes, so it neither radiates nor scatters in the usual way. This is not perpetual motion; the configuration still loses energy to resistance and turbulence. It is geometry: a field that loops back on itself has no open end from which to leak. The stellarator and the tokamak exploit the same closure differently — the tokamak drives a current through the plasma itself to twist the field, while the stellarator builds the twist into external coils and needs no plasma current, trading engineering complexity for stability.
 
-## III. Link II — Stellar and Solar
+## Link II — Stellar and Solar
 
 The Sun runs a dynamo. Differential rotation stretches poloidal magnetic field into toroidal field — the Ω-effect — and helical convective motions twist it back, regenerating the poloidal component — the α-effect. The toroidal field is not a metaphor here; it is the named geometry of the solar dynamo, wound around the rotation axis in the tachocline and the convection zone. Charbonneau's reviews of solar-cycle dynamo models (Living Reviews in Solar Physics, 2010 and 2020) document the architecture and its open debates. The observable face is the corona: coronal loops are magnetic flux tubes filled with hot plasma, tracing closed field lines from the surface back to the surface; flux ropes are twisted bundles of field that store energy and erupt as coronal mass ejections. The toroidal topology confines and channels stellar plasma at a scale the laboratory cannot approach.
 
@@ -36,7 +36,7 @@ The counterpoint: solar dynamo models remain unsettled in their details. The rel
 
 The observable signature is the butterfly diagram: sunspots emerge at mid-latitudes at cycle start and migrate toward the equator as the cycle proceeds, tracing the toroidal field bands winding down through the convection zone over roughly eleven years. The flux ropes that erupt as coronal mass ejections are the toroidal field's stored energy released — twisted bundles that lose equilibrium and break outward, the stellar scale's version of the accumulation-and-release sequence this Part reads at every level. The geometry confines; the instability releases; the cycle rebuilds.
 
-## IV. Link III — Planetary
+## Link III — Planetary
 
 A planet with a global field carries a magnetosphere — a plasma system shaped by the solar wind pressing against the planetary dipole. The structure is real and measured: the bow shock, the magnetopause, the magnetotail, and the ring current, a toroidal band of charged particles drifting around the planet in the equatorial plane. The ring current is literally toroidal, and it intensifies during geomagnetic storms. Dungey's reconnection model (1961) describes how the interplanetary field merges with the planetary field at the dayside, drapes over the poles, and reconnects in the tail — the cycle that drives magnetospheric convection. The topology confines and circulates plasma around the planet.
 
@@ -44,7 +44,7 @@ The counterpoint matters: scale and driver differ fundamentally from a lab torus
 
 The ring current's strength is tracked by the Dst index, which drops during geomagnetic storms as the toroidal band intensifies and depresses the surface field — a measurable signature of the confined plasma's energy. The Van Allen radiation belts are the same topology's stable face: toroidal shells of trapped energetic particles spiraling along field lines and bouncing between mirror points near the poles. The magnetosphere confines, circulates, and occasionally releases in substorms — the planetary scale's accumulation and release.
 
-## V. Link IV — Biological
+## Link IV — Biological
 
 The measured biological components are solid, and they are stated here as measurements, not as a unified field. DNA supercoiling is toroidal topology: a closed circular or rotationally constrained DNA domain has a linking number Lk, a topological invariant counting how the two strands interwind; supercoiling coils the coil, and the cell regulates it with topoisomerases that cut, pass, and reseal the strands. Supercoils take interwound (plectonemic) and toroidal (solenoidal) forms — the toroidal wrap is real, documented in nucleosome and protein-bound DNA. The heart's structure is helical: Torrent-Guasp and Buckberg's dissections describe the ventricular myocardium as a single helical band, a continuous muscle fiber wound from the pulmonary artery to the aorta, and Buckberg's later work relates that helical ventricular band to the heart's pumping function. The heart also generates a measurable magnetic field — magnetocardiography records it with SQUID sensors, the biomagnetic counterpart of the ECG, on the order of picotesla at the chest.
 
@@ -54,7 +54,7 @@ The counterpoint is the whole discipline of this link: the measurements are soli
 
 This link states the components. The assembly question — whether they form one architecture — belongs to The Biological Substrate — The Body as Lattice, which begins where this chain ends. The two threads do not duplicate.
 
-## VI. Link V — The Open Question
+## Link V — The Open Question
 
 Here is the honest edge. Whether these five links assemble into one architecture is open. The chain is analogy across scales, not identity. Laboratory plasma, the solar dynamo, the magnetosphere, DNA supercoiling, and the helical heart share a toroidal or helical geometry, and that recurrence is the datum. But a shared shape is not a shared mechanism. The lab torus is engineered confinement; the solar torus is dynamo-generated; the magnetospheric ring is drift-driven; the DNA torus is topological; the heart's helix is muscular. Each is legitimate in its own domain, and mainstream physics does not recognize a single "toroidal principle" spanning them — it treats each as separate physics with separate explanatory frameworks.
 
@@ -62,7 +62,7 @@ The chain gains rhetorical force from selection: dozens of non-toroidal results 
 
 What would turn analogy into identity? A demonstrated shared mechanism — a single dynamical principle that derives the lab torus, the solar dynamo, the ring current, the DNA supercoil, and the heart's helix from one equation, with predictive power across the scales. No such derivation exists. The recurrence of the shape is consistent with a deeper unity, and it is equally consistent with the torus being a generic solution to confinement problems that unrelated systems independently find. The chain holds the question open because the evidence does not yet decide it.
 
-## VII. Citation Notes and Provenance Flags
+## Citation Notes and Provenance Flags
 
 Espinoza/Chubykalo: a typo in the radial functions existed, inconsistent between the paper's two printings. It was resolved by forcing Faraday's law numerically before any implementation work relied on it. Logged here so no downstream thread inherits the uncorrected functions.
 
@@ -70,7 +70,7 @@ Vishnevskii and Nevessky originate in Russian-language sources; English translat
 
 The new links carry their own tiers. Charbonneau's dynamo reviews are flagship open-access reviews; the geometry is established, the mechanism debated. Torrent-Guasp/Buckberg's helical heart is peer-reviewed anatomy, contested in some cardiology circles but citable. DNA topology and topoisomerase regulation are textbook molecular biology. Magnetocardiography is an established measurement technique. The HeartMath toroidal-field interpretation is fringe and is flagged as such, never cited as support. The 2024 Milky Way halo surveys confirm toroidal magnetic structure at cosmic scale — a transmission of the topology to the largest measured scale, carried as context rather than as a laboratory link.
 
-## VIII. Relations
+## Relations
 
 - Parent: The Toroidal Vessel — Reader Index. Section A foundation; every sibling thread hangs off this chain.
 - Children: The Eastern Canon; The Biological Substrate — The Body as Lattice (the assembly question, where this chain ends); Schauberger's Field Bridge; The Cultural Encodings; The Dual Star Extension; The Release Equation.

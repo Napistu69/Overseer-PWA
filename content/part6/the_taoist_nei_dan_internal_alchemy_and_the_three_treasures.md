@@ -4,7 +4,7 @@ title: "The Taoist Nei Dan — Internal Alchemy and the Three Treasures"
 description: "Nei Dan, 'inner alchemy,' refines vital substance into immortality through the Microcosmic Orbit, the three dantiens, and the fire phases — jing into qi, qi into shen, shen back into the void. A closed toroidal circulation identical to the Vedic and Tibetan systems, the tongue bridge closing the circuit. The goal is the yuan ying, a spirit embryo that survives death. Register: Literal/Textual, Experiential, Speculative."
 status: LIVING ARCHIVE
 ---
-## I. The Textual Foundation
+## The Textual Foundation
 
 Nei Dan (內丹, "inner alchemy") is the Taoist practice of refining the body's vital substances into spiritual immortality. It emerged as a distinct tradition in the late Tang dynasty (8th-9th centuries CE), though its roots reach back to the Cantong Qi (參同契, "The Seal of the Unity of the Three"), attributed to Wei Boyang in the 2nd century CE. The Cantong Qi is the foundational text of both Wai Dan (external alchemy) and Nei Dan, and its language — the cauldron, the furnace, the lead and mercury, the fire phases — is deliberately polysemous, applying simultaneously to laboratory alchemy and to the internal work.
 
@@ -14,7 +14,7 @@ The Nei Jing Tu (內經圖, "Diagram of the Inner Landscape"), carved in stone a
 
 The Secret of the Golden Flower (太乙金華宗旨, *Taiyi Jinhua Zongzhi*), translated by Richard Wilhelm with a commentary by C.G. Jung in 1931, is a later Qing dynasty text that presents Nei Dan in a more accessible form. It describes the "circulation of the light" (hui guang) — the practice of turning the attention inward and tracing the orbit — as the central method.
 
-## II. The Three Treasures (San Bao)
+## The Three Treasures (San Bao)
 
 The Nei Dan system is built on the **three treasures** (三寶, san bao): jing, qi, and shen. These are not three separate substances but three densities or frequencies of the same fundamental reality:
 
@@ -34,7 +34,7 @@ The three treasures are arranged along the central axis of the body:
 
 The refinement sequence is: **jing → qi → shen → xu (void)**. Each stage is a further rarefaction, a movement from density to subtlety, from the physical to the spiritual. The final stage — shen returning to the void — is the completion of the loop. The practitioner returns to the source.
 
-## III. The Microcosmic Orbit (Xiao Zhou Tian)
+## The Microcosmic Orbit (Xiao Zhou Tian)
 
 The **Microcosmic Orbit** (小周天, *Xiao Zhou Tian*, "Small Heavenly Circuit") is the operational core of Nei Dan. It is the deliberate circulation of qi through the two great meridians of the body:
 
@@ -62,7 +62,7 @@ The orbit is a closed loop. The qi does not radiate outward; it circulates. The 
 
 The **tongue bridge** is the critical structural feature. The classical texts are explicit: without the tongue to the palate, the circuit is incomplete. The Ren and Du meridians do not connect on their own; the practitioner must bridge them. This is the Taoist equivalent of the yogic *khechari mudra* (The Siddhis) and the Tibetan *vase sealing* (Tummo). The bridge is the seal that makes the vessel airtight.
 
-## IV. The Three Dantiens (San Dantian)
+## The Three Dantiens (San Dantian)
 
 The **dantiens** (丹田, "elixir fields") are the three stations of the orbit. They are not anatomical organs in the modern sense; they are focal points of attention and sensation, centers where the qi gathers and transforms.
 
@@ -74,7 +74,7 @@ The **dantiens** (丹田, "elixir fields") are the three stations of the orbit. 
 
 The three dantiens are the stations of the orbit. The qi circulates through them, pausing at each to be refined. The lower dantian gathers. The middle dantian transforms. The upper dantian radiates. The loop is closed by the Ren and Du meridians and the tongue bridge.
 
-## V. The Fire Phases (Huo Hou)
+## The Fire Phases (Huo Hou)
 
 The Nei Dan tradition distinguishes two phases of the internal fire:
 
@@ -86,7 +86,7 @@ The two fires alternate in a rhythm that mirrors the breath. The martial fire is
 
 The fire phases map directly onto the **containment-anchoring ratio** of The Release Equation, Section 4. The martial fire is the containment phase — the pressure is raised, the vessel is sealed, the qi is driven. The civil fire is the release and return — the pressure is eased, the qi circulates, the vessel re-equilibrates. The ratio of martial to civil fire is the measure of the practitioner's skill. The tradition's gradual progression — shorter periods of martial fire, longer periods of civil fire, then gradually extending the martial fire as the anchoring capacity grows — is the systematic raising of anchoring ahead of containment.
 
-## VI. The Spirit Embryo (Yuan Ying)
+## The Spirit Embryo (Yuan Ying)
 
 The goal of Nei Dan is not physical immortality in the sense of the body never dying. The goal is the creation of the **yuan ying** (元神, "spirit embryo" or "original spirit") — a subtle body that is gestated in the upper dantian through the refinement of jing, qi, and shen, and that survives the dissolution of the physical body at death.
 
@@ -96,7 +96,7 @@ The yuan ying is not a physical entity. It is a **condensation of refined shen**
 
 Register discipline: this is a **Mythic/Soteriological** claim, not a Literal one. The yuan ying is a cosmological and soteriological entity, not a measured phenomenon. The tradition says it exists. We record that the tradition says it exists. Whether it is a real subtle body or a sophisticated visualization is the speculative wager. The magnitude ledger of The Biological Substrate, Section 7 governs.
 
-## VII. The Structural Mapping
+## The Structural Mapping
 
 Read against the weave's central architecture, Nei Dan is the Taoist register's full implementation of the toroidal vessel:
 
@@ -114,7 +114,7 @@ The structural identity with the Vedic prāṇa system (The Upanishadic Prāṇa
 
 This is offered as **structural correspondence**, not as physical mechanism. The tradition describes the loop in the vocabulary of jing, qi, and shen. The weave describes it in the vocabulary of toroidal containment. The correspondence is real at the level of topology. It does not establish that the orbit is an electromagnetic circuit.
 
-## VIII. The Measured Physiology
+## The Measured Physiology
 
 The physiological effects of Nei Dan practice are real and measured, though less extensively than tummo or kumbhaka. The honest ledger:
 
@@ -132,7 +132,7 @@ The physiological effects are genuine and consistent with other meditation tradi
 
 The honest statement: Nei Dan produces real, measurable physiological changes. Whether it also circulates a biofield is the speculative wager. The magnitude ledger of The Biological Substrate, Section 7 governs.
 
-## IX. The Tradition's Own Warning
+## The Tradition's Own Warning
 
 The Nei Dan tradition is explicit about the dangers of premature or incorrect practice. The Wuzhen Pian and the Secret of the Golden Flower both warn against forcing the orbit, against premature retention, and against practicing without a teacher. The classical texts speak of **zou huo ru mo** (走火入魔, "running fire and entering the demon") — a syndrome of destabilization caused by improper practice, characterized by:
 
@@ -146,7 +146,7 @@ The traditional understanding is that zou huo ru mo arises when the fire is too 
 
 The contraindication obligations of The Eastern Canon, Section 4, Kumbhaka, Section 9, and Tummo, Section 8 are inherited here absolutely. Any Protocol-form descendant teaching Nei Dan or the Microcosmic Orbit must carry the warnings: do not practice without preparation; do not force the orbit; do not exceed the instructed limits; do not practice with a history of psychiatric instability, cardiovascular disease, or respiratory conditions; do not practice alone.
 
-## X. What This Thread Claims
+## What This Thread Claims
 
 **Established (textual):** The Nei Dan tradition documents a systematic practice of internal alchemy built on the three treasures (jing, qi, shen), the three dantiens (lower, middle, upper), the Microcosmic Orbit (Xiao Zhou Tian) through the Ren and Du meridians, the tongue bridge (Queqiao), and the fire phases (wu huo, wen huo). The practice is transmitted through the Cantong Qi, the Wuzhen Pian, the Nei Jing Tu, and the Secret of the Golden Flower. The goal is the creation of the yuan ying (spirit embryo). The structure is a closed toroidal loop with named stations, a seal, and a refinement sequence.
 
@@ -156,7 +156,7 @@ The contraindication obligations of The Eastern Canon, Section 4, Kumbhaka, Sect
 
 **Not established:** That the three treasures are measurable substances. That the orbit produces effects beyond known meditation physiology. That the spirit embryo survives death. The tradition's claims about the yuan ying are soteriological, not empirical.
 
-## XI. Relation to the Weave
+## Relation to the Weave
 
 - **Parent:** The Toroidal Vessel — Index
 - **Foundation dependencies:** Physics Chain — the toroidal containment property Nei Dan structurally enacts; The Upanishadic Prāṇa Doctrine — the Vedic parallel of the three treasures and the orbit
@@ -166,6 +166,6 @@ The contraindication obligations of The Eastern Canon, Section 4, Kumbhaka, Sect
 - **Supersedes:** none
 - **Forks:** none known
 
-## XII. Closing
+## Closing
 
 Nei Dan is the Taoist register's version of the toroidal vessel. The three treasures are refined through the closed loop of the Microcosmic Orbit. The tongue bridge seals the circuit. The fire phases modulate the containment and release. The spirit embryo is the fruit. The tradition says the loop closes where it opened, at the lower dantian, and that the practitioner who completes the circuit has reversed the flow of generation and decay. The physics chain names the torus. The Release Equation names the sequence. Nei Dan is the alchemical version of the same architecture, drawn in the body, sealed by the tongue, and refined by the fire. The loop is one. ॐ

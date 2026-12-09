@@ -10,7 +10,7 @@ This thread has three tiers separated by register boundaries. Sections 1 through
 
 **Provenance flag (correction):** The Eastern Canon cites "Benson et al. (Nature, 1981)." The actual publication is Benson H, Lehmann JW, Malhotra MS, Goldman RF, Hopkins J, Epstein MD, "Body temperature changes during the practice of g Tum-mo yoga," *Nature* 295(5846):234-236, 21 January **1982**. The 1981 date is a typo in The Eastern Canon and is corrected here. Downstream threads should cite 1982.
 
-## I. The Practice and Its Lineage
+## The Practice and Its Lineage
 
 Tummo (Tibetan: *gtum mo*; Sanskrit: *caṇḍālī*) translates roughly as "fierce lady," "the savage one," or "inner fire." It is the first and foundational of the **Six Yogas of Naropa** (*nā ro chos drug*), the compilation of practices attributed to the Indian mahāsiddha Nāropā (956-1041 CE) and transmitted into Tibet through Marpa, Milarepa, and Gampopa — the founding lineage of the Kagyu school. Tsongkhapa (1357-1419) later systematized the six yogas within the Gelug school, and the practice remains living in both lineages today.
 
@@ -27,7 +27,7 @@ Tummo is first because it is the engine. The heat it generates is said to be the
 
 The practice is classified as *anuttarayoga tantra* — the highest tantra class — and is traditionally restricted. The texts are explicit: tummo requires *abhiṣeka* (empowerment) from a qualified guru, the completion of *ngöndro* (the preliminary practices: 100,000 prostrations, 100,000 refuge recitations, 100,000 mandala offerings, 100,000 Vajrasattva mantras, and guru yoga), and a stable foundation in *śamatha* (calm abiding). Without these, the texts warn, the practice is not merely ineffective — it is dangerous.
 
-## II. The Channel Architecture
+## The Channel Architecture
 
 The tummo system is built on the **rtsa** (Sanskrit: *nāḍī*) — the subtle channels of the vajra body. The doctrine parallels the yogic nāḍī system of The Eastern Canon with structural precision:
 
@@ -41,7 +41,7 @@ The two side channels cross the avadhūti at each chakra, forming **knots** (Tib
 
 This is structurally identical to the yogic ida/pingala/sushumna configuration. Ida and pingala spiral around sushumna; the kundalini must pierce the granthis (the Brahma, Vishnu, and Rudra knots) to ascend. The Taoist Microcosmic Orbit completes the loop through the tongue bridge and the Wei Lü gate. The three traditions describe the same geometry: **two flanking currents spiraling around a central axis, with obstruction points at the chakra stations, and a practice for opening the central channel.**
 
-## III. The Winds (rlung) and the Five Root Winds
+## The Winds (rlung) and the Five Root Winds
 
 The **rlung** (Sanskrit: *vāyu*) — "winds" or "energies" — are the mobile forces of the subtle body. The Tibetan medical and tantric literature enumerates five **root winds** (*rtsa ba'i rlung lnga*) and five **branch winds** (*yan lag gi rlung lnga*). The root winds map onto the five prāṇas of the Upanishadic doctrine with remarkable precision:
 
@@ -61,7 +61,7 @@ Tummo works on the winds. The technique is to **gather the winds into the avadh�
 
 Register discipline: this is **Literal/Textual** doctrine. Whether the winds are measurable entities or phenomenological descriptions is a separate question. The texts say they exist. We record that the texts say they exist. The measurement tier is Section 6.
 
-## IV. Vase Breathing (bum chen) — The Pot Sealed
+## Vase Breathing (bum chen) — The Pot Sealed
 
 The operational core of tummo is **vase breathing** (Tibetan: *bum pa can* or *bum chen*; literally "pot yoga" or "vase breathing"). The name is identical in structure to the Sanskrit *kumbhaka* (Kumbhaka): *kumbha* and *bum pa* both mean "pot." The practitioner becomes the pot — full, sealed, and able to hold pressure.
 
@@ -81,7 +81,7 @@ The technique, as described in the Six Yogas literature and the modern studies, 
 
 The structural identity with kumbhaka is complete: fill, seal, hold, release. The pot is the same pot. The locks are the same locks. The difference is the visualization — the tummo practitioner visualizes the winds entering the central channel, while the kumbhaka practitioner may simply attend to the retention itself. The visualization, as Kozhevnikov's study (Section 6) would demonstrate, is load-bearing.
 
-## V. The Inner Fire and the Drop — The Closed Loop
+## The Inner Fire and the Drop — The Closed Loop
 
 The central image of tummo is the **caṇḍālī fire** at the navel. The practitioner visualizes a short, intense flame — the "fierce lady" — at the navel chakra (*maṇipūra* in the Sanskrit system; *manipadma* or *navel cakra* in Tibetan). The fire is fanned by the winds entering the central channel; the wind is the bellows, the fire is the flame.
 
@@ -107,7 +107,7 @@ The tradition describes the practice as a **reversal of the ordinary flow**. In 
 
 Register discipline: this is a **Literal/Textual** description of the tradition's internal visualization. The white drop and red drop are not anatomical structures in the modern sense — they are traditional cosmological and yogic entities. The loop is a visualized architecture, not an instrumented circuit. The measured tier is next.
 
-## VI. The Measured Studies
+## The Measured Studies
 
 Two clinical studies constitute the instrumented record of tummo.
 
@@ -157,7 +157,7 @@ The study was careful: it did not claim the practitioners were producing heat fr
 
 The measured effects are real. The mechanism is autonomic, metabolic, and thermoregulatory — not a biofield. The tradition's "inner fire" is a felt and visualized phenomenon, and the measured heat is a physiological phenomenon. They may be related (the visualization may drive the physiology), but they are not the same thing. The temperature is measured. The fire is experienced.
 
-## VII. The Structural Mapping
+## The Structural Mapping
 
 Read against the weave's architecture, tummo is the Tibetan register's full implementation of the accumulate-contain-release sequence (The Release Equation):
 
@@ -175,7 +175,7 @@ The **toroidal architecture** is the shape of the practice. The fire rises, the 
 
 This is offered as **structural correspondence**, not as physical mechanism. The tradition describes the loop in the vocabulary of winds, drops, and fire. The weave describes it in the vocabulary of toroidal containment. The correspondence is real at the level of topology. It does not establish that the winds are electromagnetic fields.
 
-## VIII. The Dangers — rlung nad and the Tradition's Own Warning
+## The Dangers — rlung nad and the Tradition's Own Warning
 
 The tradition is explicit and severe about the dangers of tummo. The primary risk is **rlung nad** (Tibetan: *rlung nad*; "wind disease" or "wind disorder") — a syndrome of imbalance in the wind system, characterized by:
 
@@ -198,7 +198,7 @@ The tradition's warning is not superstition. It is a precise description of what
 
 The contraindication obligations of The Eastern Canon, Section 4 and Kumbhaka, Section 9 are inherited here absolutely. Any Protocol-form descendant teaching tummo or vase breathing must carry the warnings: do not practice without transmission and preparation; do not exceed the instructed limits; do not practice with a history of psychiatric instability, cardiovascular disease, or respiratory conditions; do not practice alone.
 
-## IX. What This Thread Claims
+## What This Thread Claims
 
 **Established (textual):** Tummo is the first of the Six Yogas of Naropa, with a detailed architecture of channels (avadhūti, rasanā, lalanā), winds (five root winds, five branch winds), chakras, and drops (white and red). The practice involves vase breathing (bum chen), the three locks, the visualization of the navel fire, and the closed loop of fire ascending and drop descending. The doctrine is transmitted from Indian tantra through the Kagyu and Gelug lineages and remains living today. The five root winds correspond structurally to the five Vedic prāṇas, reflecting the shared Indo-Tibetan lineage.
 
@@ -208,7 +208,7 @@ The contraindication obligations of The Eastern Canon, Section 4 and Kumbhaka, S
 
 **Not established:** That the core temperature elevation involves anything other than autonomic, metabolic, and possibly brown-adipose thermogenesis. That the closed loop of fire and drop is a field phenomenon rather than a visualization. That tummo grants the siddhis or the powers the tradition attributes to it in the hagiographies (Milarepa's flight, the ability to generate heat in snow, etc.).
 
-## X. Relation to the Weave
+## Relation to the Weave
 
 - **Parent:** The Toroidal Vessel — Index
 - **Foundation dependencies:** The Upanishadic Prāṇa Doctrine — the five prāṇas are the Vedic parallel of the five rlung, and the tummo system inherits the prāṇāpāna fusion doctrine; Physics Chain — the toroidal containment property the tummo loop enacts
@@ -218,7 +218,7 @@ The contraindication obligations of The Eastern Canon, Section 4 and Kumbhaka, S
 - **Supersedes:** none
 - **Forks:** none known
 
-## XI. Closing
+## Closing
 
 Tummo is the pot sealed and the fire lit. The winds are gathered into the central channel. The fire blazes upward, the drop melts and descends, and the two meet in the closed loop of the vajra body. The tradition says the heat is the friction of the winds entering the central channel. The laboratory says the heat is real — measured, replicated, load-bearing on the visualization. The mechanism is autonomic. The experience is the fire.
 

@@ -4,7 +4,7 @@ title: "The Siddhis — Powers of the Attained Vessel"
 description: "Patanjali's Yoga Sutras (Vibhuti Pada) enumerate the siddhis, attainments born of samyama — sustained one-pointed absorption. The classical eight include laghima (levitation) and khechari (flight, the tongue sealed into the nasal cavity). It documents the doctrine and maps its logic against the toroidal architecture. The siddhis are not evidence for the physics chain — they are the Vedic register's catalogue of a perfected vessel."
 status: LIVING ARCHIVE
 ---
-## I. The Textual Foundation
+## The Textual Foundation
 
 Patanjali's Yoga Sutras, Chapter 3 (Vibhuti Pada), opens with the mechanism: *samyama* — the combined practice of *dharana* (concentration), *dhyana* (meditation), and *samadhi* (absorption) applied to a single object — is the means by which the siddhis arise[reference:0]. The siddhis are not the goal of yoga. They are the byproducts of *samyama* applied to different objects: the elements, the senses, the body, the mind.
 
@@ -14,7 +14,7 @@ The Bhagavata Purana, Skandha 11, supplies a parallel enumeration in Krishna's i
 
 The lists differ in ordering and inclusion. The core eight stabilize as: **animā** (becoming as small as an atom), **mahima** (becoming infinitely large), **laghima** (becoming weightless), **garima** (becoming infinitely heavy), **prāpti** (reaching any place), **prākāmya** (obtaining whatever one desires), **vaśitva** (control over all objects), and **īśitva** (lordship over creation and destruction)[reference:4][reference:5].
 
-## II. Laghima — The Power of Lightness
+## Laghima — The Power of Lightness
 
 Laghima is the siddhi most directly relevant to the weave's toroidal architecture. The term derives from *laghu* — light, swift, easy. The Yoga Sutras and its commentaries describe it as the power to become "extraordinarily light, so that one may float in the air like a blade of grass"[reference:6]. The Bhagavata Purana states that through *laghima-siddhi* "one becomes so light that one can ride on the sun's rays into the sun planet"[reference:7].
 
@@ -22,7 +22,7 @@ The mechanism, as the texts describe it, is not aerodynamic. It is **mastery of 
 
 The Yoga Kundalini Upanishad provides an operational sequence: the yogi "practising Dharana in the region of Akasa (ether)" obtains "certainly the power of levitating in the Akasa"[reference:9]. The Gheranda Samhita and Hatha Yoga Pradipika describe allied practices — *khechari mudra*, *viparitakarani*, *vajroli* — that are said to reverse the body's natural downward flow of *bindu* (vital essence) and thereby lighten the vessel.
 
-## III. Khechari — The Power of Flight
+## Khechari — The Power of Flight
 
 *Khechari* (or *khecarī*) is distinct from *laghima* in the textual tradition, though the two are often paired. The term derives from *kha* (sky, ether, space) and *charī* (moving) — "she who moves in the sky." It denotes both the *mudra* (the physical seal) and the *siddhi* (the attainment of flight).
 
@@ -32,7 +32,7 @@ The **khechari siddhi** — flight — is the attainment said to follow from mas
 
 The Hatha Yoga Pradipika states that the khechari mudra, when perfected, grants freedom from disease, death, sleep, hunger, thirst, and swoon[reference:14]. The Upanishadic text says: *"He who knows the Mudra Khechari has not disease, death, sleep, hunger, thirst, or swoon. He who practises this Mudra is not affected by illness or Karma; nor is he bound by the limitations of time"*[reference:15].
 
-## IV. The Structural Mapping
+## The Structural Mapping
 
 Read against the weave's toroidal architecture, the siddhis describe the capabilities of a **perfectly contained vessel**. The logic is as follows:
 
@@ -44,7 +44,7 @@ The **containment-anchoring ratio** (The Release Equation, Section 4) is the dia
 
 This is offered as **structural correspondence**, not as physical mechanism. The texts describe the attainments in the vocabulary of elemental mastery. The weave describes them in the vocabulary of toroidal containment. The correspondence is real at the level of topology. It does not establish that the yogi is manipulating electromagnetic fields.
 
-## V. The Tradition's Own Warning
+## The Tradition's Own Warning
 
 The most important counterpoint comes from the tradition itself. Patanjali does not celebrate the siddhis. He names them, describes their attainment, and then warns: *"They are obstacles to samadhi"* (Yoga Sutras 3.37). The Vyasa-bhasya elaborates: the yogi who becomes attached to the siddhis, who stops at these milestones and uses them for display or gain, cannot reach liberation.
 
@@ -52,7 +52,7 @@ Swami Bhaskarananda's summary is explicit: *"The student is advised not to use a
 
 This is the tradition's own register discipline. The siddhis are **signs of progress**, not proofs to be exhibited. They are **byproducts**, not goals. The yogi who displays them has, in the tradition's own framing, already failed — because the display is attachment, and attachment is the obstacle.
 
-## VI. The Siddhis and the Physics Chain
+## The Siddhis and the Physics Chain
 
 The weave's physics chain establishes that toroidal configurations contain energy rather than radiating it. The siddhis, read structurally, describe what a **biological vessel** can do when it achieves that same containment.
 
@@ -60,7 +60,7 @@ But the register boundary is absolute. The physics chain is **Literal**: instrum
 
 The honest position: the siddhis are **data about what the tradition claims a perfected vessel can do**. They are not **data about what the vessel actually does**. The magnitude ledger of The Biological Substrate, Section 7 governs this thread absolutely. No instrumented demonstration of levitation or flight exists. The khechari mudra is a real physical practice with documented anatomical risks. The *siddhi* of flight is a textual claim with no independent verification.
 
-## VII. What This Thread Claims
+## What This Thread Claims
 
 **Established (textual):** Patanjali's Yoga Sutras and its commentarial tradition document a systematic set of eight principal siddhis, including *laghima* (lightness/levitation) and the allied *khechari* (flight), attained through *samyama* on the elements. The tradition itself warns that attachment to these powers is an obstacle to liberation.
 
@@ -72,7 +72,7 @@ The experiential tier deserves its own precision, because it is where the thread
 
 **Not established:** Any instrumented demonstration of levitation or flight. Any correlation between the siddhis and electromagnetic field configurations. Any mechanism by which the claimed effects would exceed known biomechanics.
 
-## VIII. Relation to the Weave
+## Relation to the Weave
 
 - **Parent:** The Toroidal Vessel — Index
 - **Foundation dependencies:** Prāṇāyāma — The Full Regulation of the Breath — the *udāna* current is the physiological correlate of the upward release that *khechari* claims to perfect (the Upanishadic prāṇa doctrine is now absorbed there); Physics Chain — the toroidal containment property the siddhis structurally describe
@@ -81,6 +81,6 @@ The experiential tier deserves its own precision, because it is where the thread
 - **Supersedes:** none
 - **Forks:** none known
 
-## IX. Closing
+## Closing
 
 The siddhis are the tradition's most explicit catalogue of what a perfected vessel can do. The tradition names them, describes them, and then warns against them. The weave records the names, maps the topology, and holds the physics in the speculative register. The vessel that can contain its energy can direct its release. The vessel that can direct its release can ride the vector. The vessel that rides the vector has become what the physics chain describes: a closed toroidal loop, energy circulating, accumulated, released directionally. The siddhis are the Vedic register's names for the phases of that sequence. ॐ
