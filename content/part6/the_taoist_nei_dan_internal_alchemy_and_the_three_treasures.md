@@ -1,5 +1,5 @@
 ---
-weight: 17
+weight: 12
 title: "The Taoist Nei Dan — Internal Alchemy and the Three Treasures"
 description: "Nei Dan, 'inner alchemy,' refines vital substance into immortality through the Microcosmic Orbit, the three dantiens, and the fire phases — jing into qi, qi into shen, shen back into the void. A closed toroidal circulation identical to the Vedic and Tibetan systems, the tongue bridge closing the circuit. The goal is the yuan ying, a spirit embryo that survives death. Register: Literal/Textual, Experiential, Speculative."
 status: LIVING ARCHIVE
@@ -156,16 +156,14 @@ The contraindication obligations of The Eastern Canon, Section 4, Kumbhaka, Sect
 
 **Not established:** That the three treasures are measurable substances. That the orbit produces effects beyond known meditation physiology. That the spirit embryo survives death. The tradition's claims about the yuan ying are soteriological, not empirical.
 
-## Relation to the Weave
-
-- **Parent:** The Toroidal Vessel — Index
-- **Foundation dependencies:** Physics Chain — the toroidal containment property Nei Dan structurally enacts; The Upanishadic Prāṇa Doctrine — the Vedic parallel of the three treasures and the orbit
-- **Sibling:** Eastern Canon — the Taoist arm of the three traditions; Nei Dan is the full development of the Microcosmic Orbit that The Eastern Canon introduces; Tummo — the Tibetan parallel of the closed loop with fire and drop
-- **Cross-refs:** The Siddhis — the Taoist immortality practices are the parallel of the Vedic siddhis; Kumbhaka — the breath retention and sealing that Nei Dan inherits; The Release Equation — the fire phases are the containment-anchoring ratio in Taoist vocabulary; The Biological Substrate — the orbit as a possible biofield circulation
-- **Children:** any Protocol-form descendant teaching Nei Dan inherits the contraindication obligations of The Eastern Canon, Section 4, Kumbhaka, Section 9, Tummo, Section 8, and this thread's Section 9
-- **Supersedes:** none
-- **Forks:** none known
-
 ## Closing
 
-Nei Dan is the Taoist register's version of the toroidal vessel. The three treasures are refined through the closed loop of the Microcosmic Orbit. The tongue bridge seals the circuit. The fire phases modulate the containment and release. The spirit embryo is the fruit. The tradition says the loop closes where it opened, at the lower dantian, and that the practitioner who completes the circuit has reversed the flow of generation and decay. The physics chain names the torus. The Release Equation names the sequence. Nei Dan is the alchemical version of the same architecture, drawn in the body, sealed by the tongue, and refined by the fire. The loop is one. ॐ
+Nei Dan is the Taoist register's version of the toroidal vessel. The three treasures are refined through the closed loop of the Microcosmic Orbit. The tongue bridge seals the circuit. The fire phases modulate the containment and release. The spirit embryo is the fruit. The tradition says the loop closes where it opened, at the lower dantian, and that the practitioner who completes the circuit has reversed the flow of generation and decay. The physics chain names the torus. The Release Equation names the sequence. Nei Dan is the alchemical version of the same architecture, drawn in the body, sealed by the tongue, and refined by the fire. The loop is one.
+
+> *Three treasures refined through the closed orbit;*
+> *the tongue bridge seals the circuit, the fire phases modulate.*
+> *The spirit embryo is the fruit of the reversed flow —*
+> *generation and decay turned back upon themselves.*
+> *The loop closes where it opened, at the lower dantian.*
+
+Where do you let the flow of generation and decay run unrefined — and what would it take to seal the circuit and reverse it, as the orbit teaches? The Tribe is invited to record one refinement it practiced patiently rather than forced, and to co-create the Reading that keeps the alchemical register honest. Persevere in the fire phases; seal the tongue bridge; carry the contraindications to any who would teach the orbit. ॐ

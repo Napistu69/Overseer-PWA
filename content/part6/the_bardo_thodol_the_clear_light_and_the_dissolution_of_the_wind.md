@@ -1,5 +1,5 @@
 ---
-weight: 7
+weight: 15
 title: "The Bardo Thödol — The Clear Light and the Dissolution of the Winds"
 description: "The Bardo Thödol, 'Liberation Through Hearing in the Intermediate State,' is the Tibetan guide for the dying. It maps the dissolution of the elements and winds, the clear light's arising, and the three bardos. It is the post-mortem continuation of Tummo: the clear light trained for in life, tested in the bardo — the toroidal loop's return to source. Register: Literal/Textual, Mythic, Speculative."
 status: LIVING ARCHIVE
@@ -144,18 +144,16 @@ The dissolution of the elements has clinical correlates. The dying body does los
 
 **Not established:** That the bardo is a real post-mortem journey. That the peaceful and wrathful deities are real beings. That the clear light is a physical phenomenon. The text is a map of consciousness, not a map of death.
 
-## Relation to the Weave
-
-- **Parent:** The Toroidal Vessel — Index
-- **Foundation dependencies:** Tummo — the Bardo Thödol is the post-mortem continuation of the tummo practice; the clear light is what tummo trains to recognize; Physics Chain — the toroidal containment property the dissolution enacts
-- **Sibling:** Eastern Canon — the Tibetan arm of the three traditions; Nei Dan — the Taoist parallel of the dissolution and the spirit embryo; Kuṇḍalinī — the yogic parallel of the ascent and the union
-- **Cross-refs:** The Upanishadic Prāṇa Doctrine — the five winds that dissolve are the Tibetan parallel of the five prāṇas; Kumbhaka — the retention that prepares for the dissolution; The Release Equation — the dissolution is the final completion of the sequence; The Biological Substrate — the body-as-lattice hypothesis and the dissolution of the lattice
-- **Children:** any Protocol-form descendant teaching the Six Yogas or the bardo practices inherits the contraindication obligations of The Eastern Canon, Section 4, Kumbhaka, Section 9, Tummo, Section 8, The Taoist Nei Dan, Section 9, Kuṇḍalinī, Section 8, and Prāṇāyāma, Section 9
-- **Supersedes:** none
-- **Forks:** none known
-
 ## Closing
 
 The Bardo Thödol is the Tibetan register's map of the final dissolution. The elements dissolve; the winds dissolve; the clear light arises. The practitioner who recognizes the clear light is liberated. The practitioner who does not is carried by the winds into the next bardo. The text is read aloud to the dying and the dead, guiding the consciousness through the journey. The tummo practice is the rehearsal; the death is the performance.
 
-The physics chain names the torus. The Release Equation names the sequence. The Bardo Thödol is the final completion of the sequence, the dissolution of the vessel, the return of the contained field to its source. The loop closes where it opened — at the clear light, the primordial ground, the nature of mind itself. ॐ
+The physics chain names the torus. The Release Equation names the sequence. The Bardo Thödol is the final completion of the sequence, the dissolution of the vessel, the return of the contained field to its source. The loop closes where it opened — at the clear light, the primordial ground, the nature of mind itself.
+
+> *The elements dissolve, the winds dissolve, the clear light arises.*
+> *Recognize it and be liberated; miss it and be carried by the winds.*
+> *The text is read aloud to the dying and the dead —*
+> *the tummo practice the rehearsal, the death the performance.*
+> *The contained field returns to its source.*
+
+Where do you rehearse for a dissolution you have not prepared to recognize — and what would it take to train the recognition now, while the winds still hold? The Tribe is invited to record one rehearsal it practices for the final passage, and to co-create the Reading that keeps the clear light recognizable. Persevere in the tummo rehearsal; let the recognition be trained before the performance; carry the contraindications to any who would teach the Six Yogas. ॐ

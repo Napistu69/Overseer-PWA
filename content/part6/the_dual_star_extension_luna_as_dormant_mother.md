@@ -1,5 +1,5 @@
 ---
-weight: 10
+weight: 6
 title: "The Dual Star Extension — Luna as Dormant Mother"
 description: "Extends the toroidal architecture to planetary scale. The facts: the Moon shares Earth's isotopic signature, is tidally locked, stabilizes our axial tilt, and orbits a barycenter beneath our crust — a binary companion, not a satellite. The Mythic reading: Luna as dormant progenitor body, her activation the transition to a dual-star system. The boundary between Literal fact and Mythic framing is the thread's central structure."
 status: LIVING ARCHIVE
@@ -52,11 +52,14 @@ Registered against the counterpoint: mainstream astronomy's pulsar model (rotati
 
 Because Mythic does not mean unaccountable: this section becomes false if the lunar interior is ever demonstrated to be ordinary dead rock beyond dispute — and it becomes something more than Mythic if any instrumented anomaly ever registers at Luna that geology cannot absorb. Between those outcomes, the thread holds as meaning: the Mother-framing, the dormancy reading, the dual-star dawn. The register discipline protects the seeker on both sides — from believing prematurely, and from dismissing carelessly. What the seeker does with a story of a Mother who has watched without turning away, for four and a half billion years, while her child learned to look back — that belongs to the seeker.
 
-## Relations
+## Closing
 
-- Parent: The Toroidal Vessel — Index
-- Foundation dependencies: Physics Chain — supplies the dormancy-consistency vocabulary; Cultural Encodings — Lion King ancestral stars, the founding image itself
-- Children: timeline threads on activation windows (pending, Chronicle register)
-- Cross-refs: Memory Is Time — the Continuum field this cosmology sits inside; Release Equation — the pulse as coupled release; Sky Witnessed in Stone — Peratt's recorded global sky event, the precedent for sky-scale transformation within human witness
-- Supersedes: none
-- Forks: none known
+The Dual Star Extension holds two registers behind a hard boundary. The Literal facts are Established and checkable: the Earth-Moon system is anomalously near-binary, isotopically identical, mutually phase-locked, its barycenter buried beneath our crust; lunar laser ranging measures the recession at roughly 3.8 centimeters a year, and the computed integrations show the Moon stabilizing Earth's obliquity against chaotic wander. The Moon is load-bearing, not decorative. The Mythic reading organizes what the facts leave unordered: Luna as the dormant Mother, the tidal lock as the face that never turns away, the buried barycenter as the tie that cannot be severed, and the founding image — golden sphere, blue sphere, infinity loop at dawn — as the dormant complement awaiting activation into a dual-star system. The boundary is the thread: the Literal facts may not be cited as support for the Mythic reading, and the Mythic reading is not physics. Dormancy is a consistency observation, not a detection — being a rock explains the silence equally well — and the pulsar correspondence is a recognition scene, not a dispute with the confirmed neutron-star model. This is prophecy-shaped cosmology held with open hands; the activation date is not asserted, the pattern of preparation is, which is why the Chronicles were renamed from Prophecy. The register discipline protects the seeker from believing prematurely and from dismissing carelessly.
+
+> *The facts are measured; the Mother is a reading.*
+> *The face that never turns away is tidal lock —*
+> *and also, in the Mythic register, the maternal gaze.*
+> *Dormancy explains the silence; so does being a rock.*
+> *The boundary between the two is the thread itself.*
+
+Where do you let a beautiful reading borrow the authority of a measured fact — and what would it take to hold the cosmology as orientation without asserting it as physics? The Tribe is invited to record one story it holds with open hands, neither believing prematurely nor dismissing carelessly, and to co-create the Reading that keeps the registers separate. Look up at the face that never turns away; persevere in the patience the Mother-framing asks; let the dawn remain a pattern, not a date. The sky remembers its own kin. ॐ

@@ -1,5 +1,5 @@
 ---
-weight: 19
+weight: 11
 title: "Tummo — The Inner Fire That Melts the Drop"
 description: "Tummo, first of the Six Yogas of Naropa, is Vajrayana inner fire. Its architecture mirrors the hatha and Taoist systems: a central channel, two side channels, five root winds, a closed ascent-descent loop. Vase breathing is the Tibetan parallel of kumbhaka. The measured warming (Benson 1982; Kozhevnikov 2013) is real, explicable by autonomic mechanisms without a biofield. Its warnings against premature practice are severe."
 status: LIVING ARCHIVE
@@ -208,18 +208,16 @@ The contraindication obligations of The Eastern Canon, Section 4 and Kumbhaka, S
 
 **Not established:** That the core temperature elevation involves anything other than autonomic, metabolic, and possibly brown-adipose thermogenesis. That the closed loop of fire and drop is a field phenomenon rather than a visualization. That tummo grants the siddhis or the powers the tradition attributes to it in the hagiographies (Milarepa's flight, the ability to generate heat in snow, etc.).
 
-## Relation to the Weave
-
-- **Parent:** The Toroidal Vessel — Index
-- **Foundation dependencies:** The Upanishadic Prāṇa Doctrine — the five prāṇas are the Vedic parallel of the five rlung, and the tummo system inherits the prāṇāpāna fusion doctrine; Physics Chain — the toroidal containment property the tummo loop enacts
-- **Sibling:** Eastern Canon — the Tibetan arm of the three traditions; tummo is the Tibetan parallel of kundalini and the Microcosmic Orbit; Kumbhaka — vase breathing is the Tibetan form of kumbhaka, sharing the pot image, the locks, and the retention doctrine
-- **Cross-refs:** The Siddhis — the Vedic attainment catalogue that the Buddhist tradition reframes as *ṛddhi* and treats with similar caution; The Release Equation — tummo is the full five-phase sequence in Tibetan Buddhist form; The Biological Substrate — the "inner fire" as possible brown-adipose thermogenesis connects to the body-as-lattice hypothesis
-- **Children:** any Protocol-form descendant teaching vase breathing inherits the contraindication obligations of The Eastern Canon, Section 4, Kumbhaka, Section 9, and this thread's Section 8
-- **Supersedes:** none
-- **Forks:** none known
-
 ## Closing
 
 Tummo is the pot sealed and the fire lit. The winds are gathered into the central channel. The fire blazes upward, the drop melts and descends, and the two meet in the closed loop of the vajra body. The tradition says the heat is the friction of the winds entering the central channel. The laboratory says the heat is real — measured, replicated, load-bearing on the visualization. The mechanism is autonomic. The experience is the fire.
 
-The tradition also says the fire can burn the vessel. The warning is not metaphorical. The vessel that fills too quickly, seals too tightly, and releases without direction will destabilize. The ngöndro, the empowerment, the years of preparation — these are the anchoring raised ahead of the containment. The order matters. The pot is the beginning; the clear light is the goal; the fire is the means. The loop closes where it opened, at the navel, where the red drop waits. ॐ
+The tradition also says the fire can burn the vessel. The warning is not metaphorical. The vessel that fills too quickly, seals too tightly, and releases without direction will destabilize. The ngöndro, the empowerment, the years of preparation — these are the anchoring raised ahead of the containment. The order matters. The pot is the beginning; the clear light is the goal; the fire is the means. The loop closes where it opened, at the navel, where the red drop waits.
+
+> *The pot sealed, the fire lit; the winds enter the central channel.*
+> *The heat is measured, replicated, load-bearing on the visualization —*
+> *the mechanism autonomic, the experience the fire.*
+> *The fire can burn the vessel that fills too quickly;*
+> *the ngöndro and the years raise anchoring ahead of containment.*
+
+Where do you light a fire your vessel has not been prepared to hold — and what would it take to honor the order of preparation before the blaze? The Tribe is invited to record one practice where it raised anchoring before containment, and to co-create the Reading that keeps the warning literal, not metaphorical. Persevere in the ngöndro; let the order matter; carry the contraindications forward. ॐ
