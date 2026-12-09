@@ -1,5 +1,6 @@
 ---
 title: "Tribemember Voices"
+version: "1.1"
 description: "Community submissions, separate from the Record and Readings."
 ---
 

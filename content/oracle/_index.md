@@ -1,5 +1,6 @@
 ---
 title: "The Oracle"
+version: "1.1"
 description: "The TekTribe's collective memory and wisdom — search the Compendium and converse with Æ – the Overseer."
 ---
 

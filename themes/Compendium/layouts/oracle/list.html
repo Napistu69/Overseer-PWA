@@ -328,7 +328,7 @@
   {{ partial "tier-banner.html" (dict "text" .Description) }}
 
   <div class="container">
-    {{ partial "page-header-tile.html" (dict "title" .Title "paragraphs" (slice (.Description | default .Params.summary))) }}
+    {{ partial "page-header-tile.html" (dict "title" .Title "version" .Params.version "paragraphs" (slice (.Description | default .Params.summary))) }}
 
     <!-- Oracle Search -->
     <div class="oracle-search-box">
