@@ -1,5 +1,6 @@
 ---
 title: "Pharma Cartel Origins - The Profit-from-Poison Paradigm"
+version: "1.3"
 weight: 5
 description: "The modern medical-industrial complex sells itself as a healing institution. Hospitals heal, doctors cure, insurance protects. This is the narrative. The reality is inversion."
 

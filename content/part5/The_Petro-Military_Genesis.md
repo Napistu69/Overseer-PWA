@@ -1,5 +1,6 @@
 ---
 title: "The Petro-Military Genesis"
+version: "1.4"
 weight: 2
 description: "The blood supply. On May 28, 1901, William Knox D'Arcy signed a concession with the Shah of Persia."
 ---

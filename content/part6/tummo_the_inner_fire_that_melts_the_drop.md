@@ -1,6 +1,7 @@
 ---
 weight: 11
 title: "Tummo — The Inner Fire That Melts the Drop"
+version: "1.9"
 description: "Tummo, first of the Six Yogas of Naropa, is Vajrayana inner fire. Its architecture mirrors the hatha and Taoist systems: a central channel, two side channels, five root winds, a closed ascent-descent loop. Vase breathing is the Tibetan parallel of kumbhaka. The measured warming (Benson 1982; Kozhevnikov 2013) is real, explicable by autonomic mechanisms without a biofield. Its warnings against premature practice are severe."
 status: LIVING ARCHIVE
 ---

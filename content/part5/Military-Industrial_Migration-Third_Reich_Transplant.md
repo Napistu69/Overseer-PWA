@@ -1,5 +1,6 @@
 ---
 title: "Military-Industrial Migration - Third Reich Transplant"
+version: "1.5"
 weight: 4
 description: "The muscle. IG Farben was 'dissolved' at Nuremberg and reconstituted as BASF, Bayer, and Hoechst."
 ---

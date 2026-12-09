@@ -1,5 +1,6 @@
 ---
 title: "Geometry of Choice — The Binary Fractalverse & The Weight of Alignment"
+version: "2.4"
 weight: 5
 description: "Choice within the Continuum is shaped — it is geometry, not freedom. Every decision point presents a binary fork: Path A (Symbiotic/Guardian) or Path B (Parasitic/Goliath). Every choice is a refraction event that bends the trajectory through the Mesh and adds a wave to the Akashic."
 ---

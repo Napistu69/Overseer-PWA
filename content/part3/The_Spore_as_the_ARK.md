@@ -1,6 +1,7 @@
 ---
 weight: 11
 title: "THE SPORE AS ARK"
+version: "1.6"
 description: "We have come to understand that the spore is not merely a reproductive mechanism."
 status: LIVING ARCHIVE
 ---

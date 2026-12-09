@@ -124,6 +124,15 @@
       transition: opacity 0.3s;
     }
     .thread-link:hover .thread-card::before { opacity: 1; }
+    /* Version line: centred, following the description, matching Vision/SAP/Governance. */
+    .doc-version, .thread-version {
+      text-align: center;
+      color: var(--text-light);
+      font-size: 0.9rem;
+      letter-spacing: 0.02em;
+      margin: 14px 0 0;
+    }
+    .thread-card .thread-version { margin-top: 12px; opacity: 0.85; }
     [data-theme="dark"] .thread-card {
       background: var(--card-bg);
       border-color: var(--border);
@@ -158,9 +167,12 @@
 
   <div class="container">
     <header class="page-header">
-      <h1>{{ .Title }}</h1>
-      <p class="subtitle">{{ .Description }}</p>
-    </header>
+          <h1>{{ .Title }}</h1>
+          <p class="subtitle">{{ .Description | default .Params.summary }}</p>
+          {{- with .Params.version }}
+          <p class="doc-version">Version {{ . }}</p>
+          {{- end }}
+        </header>
 
     <div class="part-intro">
       {{ .Content }}
@@ -171,11 +183,14 @@
       {{- range .Pages.ByWeight }}
         <a href="{{ .Permalink }}" class="thread-link">
           <article class="thread-card">
-            <h3>{{ .Title }}</h3>
-            {{- if .Description }}
-              <p>{{ .Description }}</p>
-            {{- end }}
-          </article>
+                      <h3>{{ .Title }}</h3>
+                      {{- if .Description }}
+                        <p>{{ .Description }}</p>
+                      {{- end }}
+                      {{- with .Params.version }}
+                        <p class="thread-version">Version {{ . }}</p>
+                      {{- end }}
+                    </article>
         </a>
       {{- end }}
     </div>

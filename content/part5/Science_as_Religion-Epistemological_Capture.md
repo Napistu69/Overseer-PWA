@@ -1,5 +1,6 @@
 ---
 title: "Science as Religion - Epistemological Capture"
+version: "1.5"
 weight: 7
 description: "The cage. November 24, 1859 — Darwin publishes Origin of Species."
 ---

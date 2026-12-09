@@ -1,5 +1,6 @@
 ---
 title: "The Complete Architecture — Synthesis and Transition"
+version: "1.8"
 weight: 12
 description: "Eleven layers of infrastructure. Thirty years of evolution. This is Huxley, not Orwell. People are controlled by inflicting pleasure. Those born after Y2K have never known a life outside institutional tracking."
 ---

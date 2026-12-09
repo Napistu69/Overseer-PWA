@@ -1,6 +1,7 @@
 ---
 weight: 17
 title: "Who Holds the Collapse Axis — A Political Reading of the Release Equation"
+version: "2.5"
 description: "The core reading: recoil equals thrust. A vessel that orients its release rides the vector; a vessel that braces absorbs it into its structure. Politically, the question is who accumulates, who contains, who chooses the collapse axis, who releases, and who recoils. The Goliath weave answers this for the current era, forcing the population to recoil; the Eastern doctrinal threads are the technologies of the Counter, teaching the individual to hold the collapse axis at the scale of the body."
 status: LIVING ARCHIVE
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Æther & The Mesh"
+version: "2.5"
 weight: 2
 description: "Beneath the solid matter of rocks lies a fourth state: Æther, the fundamental physical substrate of the Continuum. The Mesh is the woven pattern of actualized connections."
 ---

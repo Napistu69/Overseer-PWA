@@ -383,7 +383,16 @@ li img:first-child, li .bullet:first-child {
   }
   
   /* Tables responsive on mobile */
-  table {
+      /* A long unbreakable code block otherwise widens the whole layout viewport,
+         which stretches the fixed nav past the screen ("nav tiles trail off-screen"). */
+      pre {
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+      }
+      pre > code { display: block; min-width: 0; }
+      code { overflow-wrap: anywhere; }
+      table {
     display: block;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;

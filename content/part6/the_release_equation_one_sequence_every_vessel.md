@@ -1,6 +1,7 @@
 ---
 weight: 7
 title: "The Release Equation — One Sequence, Every Vessel"
+version: "0.10"
 description: "Isolates the sequence recurring across the physics chain, the Eastern canon, and propulsion: energy gathered, held closed, given direction, discharged, the vessel answering in recoil. Tummo's vase breath, Kuṇḍalinī's ascent, and a rocket run it. The claim: recoil and thrust are the same vector read from opposite ends. The symbolic discipline holds — physics, practice, and depiction never borrow authority from each other."
 status: LIVING ARCHIVE
 ---

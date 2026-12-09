@@ -1,6 +1,7 @@
 ---
 weight: 8
 title: "The Sky Witnessed in Stone — Petroglyphs, Plasma, and Vitrified Forts"
+version: "1.8"
 description: "Two classes of archaeological record, connected by extreme-scale energy preserved in stone. Peratt's research shows some 84 petroglyph morphologies match high-current Z-pinch plasma shapes from laboratory experiments — published, checkable data. Vitrified hill forts bear walls fused to glass by heat reconstructions struggle to replicate. The Los Alamos / DOE provenance is logged under both readings: contamination and disclosure-timing. Witness is established; wielder remains open."
 status: LIVING ARCHIVE
 ---

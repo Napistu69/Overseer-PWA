@@ -1,6 +1,7 @@
 ---
 weight: 1
 title: "The Physics Chain — Toroidal Confinement Across Scales"
+version: "1.8"
 description: "The Literal-register foundation of the Toroidal Vessel, built as a five-link chain: laboratory plasma, stellar/solar fields, planetary magnetospheres, the biological substrate, and the open question of analogy across scales. Each link is instrumented and checkable, with its confidence stated — measurements solid where they are solid, interpretation contested where it is contested. The chain is analogy across scales, not identity."
 status: LIVING ARCHIVE
 ---

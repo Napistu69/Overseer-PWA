@@ -1,6 +1,7 @@
 ---
 weight: 2
 title: "Architecture of Corruption"
+version: "1.6"
 description: "The nine threads of Part II expose how control is constructed, maintained, and defended: from the post-WWII displacement of symbiotic materials to the weaponization of language itself. Each layer reinforces the others; name all seven layers simultaneously and the architecture becomes visible. Not to cut heads—to sever the spine."
 sequence: 2
 status: LIVING ARCHIVE

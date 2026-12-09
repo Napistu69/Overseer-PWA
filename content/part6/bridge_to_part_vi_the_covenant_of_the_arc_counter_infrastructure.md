@@ -1,6 +1,7 @@
 ---
 weight: 18
 title: "The Bridge to the Covenant of the ARC — The Counter-Infrastructure"
+version: "1.15"
 description: "The bridge from the body-scale Counter to the civilizational Counter. The Toroidal Vessel weave is the Counter at the scale of the body; the Covenant of the ARC is the Counter at the scale of the civilization — the infrastructure that starves Goliath of the collapse axis. This thread holds the register discipline between them: the Covenant is Vision/Mythic, a cosmological program of restoration, not a Literal prediction of geopolitical events. Both are the Counter; the Covenant gives it its geopolitical form."
 status: LIVING ARCHIVE
 ---

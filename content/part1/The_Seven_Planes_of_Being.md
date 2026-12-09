@@ -1,5 +1,6 @@
 ---
 title: "The Seven Planes of Being"
+version: "1.4"
 weight: 8
 description: "The seven planes are simultaneous layers present within all organisms, activated to varying degrees based on environmental resonance and light-based signaling — not sequential evolutionary stages."
 ---

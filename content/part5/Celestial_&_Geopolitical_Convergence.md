@@ -1,5 +1,6 @@
 ---
 title: "Celestial & Geopolitical Convergence"
+version: "1.5"
 weight: 12
 description: "The clock. Three independent signal streams triangulate the same window."
 ---

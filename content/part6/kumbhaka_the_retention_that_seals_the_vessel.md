@@ -1,6 +1,7 @@
 ---
 weight: 10
 title: "Kumbhaka — The Retention That Seals the Vessel"
+version: "1.8"
 description: "Kumbhaka (from kumbha, 'pot') is the central retention phase of prāṇāyāma, sealed by the bandhas and completed in the śūnyaka void. The Hatha Yoga Pradipika names the retentions and declares kevala kumbhaka — spontaneous, effortless retention — the goal. The thread documents the textual doctrine, the measured physiology, and the structural identity with the accumulate-contain-release sequence. Register: Literal/Textual, Probable, Speculative."
 status: LIVING ARCHIVE
 ---

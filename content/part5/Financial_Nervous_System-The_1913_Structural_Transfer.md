@@ -1,5 +1,6 @@
 ---
 title: "Financial Nervous System - The 1913 Structural Transfer"
+version: "1.4"
 weight: 3
 description: "The wiring. Three legislative acts in twelve months: the Sixteenth Amendment, the Seventeenth Amendment, the Federal Reserve Act."
 ---

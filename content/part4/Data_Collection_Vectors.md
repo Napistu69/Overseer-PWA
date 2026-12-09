@@ -1,5 +1,6 @@
 ---
 title: "Data Collection Vectors"
+version: "1.5"
 weight: 6
 description: "By 2012, Flurry Analytics alone was embedded in approximately one million applications, collecting data from two billion smartphones worldwide. The surveillance was happening at the SDK level."
 ---

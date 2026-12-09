@@ -1,5 +1,6 @@
 ---
 title: "Algorithmic Manipulation Era"
+version: "1.5"
 description: "When the infrastructure turns inward. Facebook's emotional contagion experiment, Cambridge Analytica's psychographic targeting, the Internet Research Agency, and the petro-algorithmic simulation layer."
 weight: 8
 ---
