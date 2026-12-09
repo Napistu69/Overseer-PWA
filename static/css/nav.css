@@ -407,15 +407,28 @@ li img:first-child, li .bullet:first-child {
       pre > code { display: block; min-width: 0; }
       code { overflow-wrap: anywhere; }
       table {
-    display: block;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    width: 100%;
-    font-size: 0.9rem;
-    table-layout: auto;
-    border-collapse: collapse;
-    white-space: normal;
-  }
+            display: block;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            width: 100%;
+            font-size: 0.9rem;
+            table-layout: auto;
+            border-collapse: collapse;
+            white-space: normal;
+            /* Scroll affordance. A wide table scrolls sideways inside its own box with nothing
+               signalling it, so the last column reads as missing rather than off to the right.
+               The two shadow layers are pinned to the scrollport and the two cover layers travel
+               with the content: an edge shows a shadow until you scroll to it, and when the table
+               fits entirely the local and scroll layers coincide, which hides the shadows. */
+            background:
+              linear-gradient(to right, var(--bg, #F5F1E6) 40%, rgba(0, 0, 0, 0)) left center,
+              linear-gradient(to left, var(--bg, #F5F1E6) 40%, rgba(0, 0, 0, 0)) right center,
+              radial-gradient(farthest-side at 0 50%, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0)) left center,
+              radial-gradient(farthest-side at 100% 50%, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0)) right center;
+            background-repeat: no-repeat;
+            background-size: 40px 100%, 40px 100%, 14px 100%, 14px 100%;
+            background-attachment: local, local, scroll, scroll;
+          }
   
   thead, tbody, tr {
     display: table;
