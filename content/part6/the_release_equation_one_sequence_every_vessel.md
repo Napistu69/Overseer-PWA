@@ -1,5 +1,5 @@
 ---
-weight: 14
+weight: 7
 title: "The Release Equation — One Sequence, Every Vessel"
 description: "Isolates the sequence recurring across the physics chain, the Eastern canon, and propulsion: energy gathered, held closed, given direction, discharged, the vessel answering in recoil. Tummo's vase breath, Kuṇḍalinī's ascent, and a rocket run it. The claim: recoil and thrust are the same vector read from opposite ends. The symbolic discipline holds — physics, practice, and depiction never borrow authority from each other."
 status: LIVING ARCHIVE
@@ -67,11 +67,14 @@ The dive inherits the register discipline: every mapping is annotated as recogni
 
 The counterpoint's correction, stated in the body and not buried in the frontmatter: the sequence is general because it is shallow. A bow runs it. A sneeze runs it. The Compendium's claim is not that the sequence is rare — it is that the sequence is fundamental, and those are different assertions with different burdens. The sequence's recurrence across fiction, tradition, and engineering demonstrates that the pattern is deeply legible to humans, which is a fact about cognition; whether it is also a fact about biofields is the speculative row's separate question, governed by The Biological Substrate's ledger and unresolved by this thread.
 
-## Relations
+## Closing
 
-- Parent: The Toroidal Vessel — Index
-- Foundation dependencies: containment property, the somatic implementations, the speculative bodily row and its ledger, the encodings this thread formalizes
-- Children: Dragon Ball deep-dive thread (pending; inherits Section 5 assignments and register discipline)
-- Cross-refs: Dual Star — the pulse as coupled release between two bodies, the sequence run at stellar scale in the Mythic register; WEAVE-V-* (Rise of Goliath — the political reading of who holds the collapse axis)
-- Supersedes: none
-- Forks: none known
+The Release Equation isolates the one sequence every vessel in the weave runs: accumulate, contain, collapse directionally, release, recoil. The load-bearing phase is the third — containment without oriented collapse merely holds, and orientation is the choice that converts a standing wave into a directed one, a practice into an emission, a rocket engine into a rocket. Read thermodynamically, containment is not a passive state but continuous work against the second law's dispersion; every vessel leaks, and the toroidal geometry of The Physics Chain minimizes the leak without abolishing it. The single rigorous statement, unqualified, is that recoil and thrust are the same vector read from opposite ends of the barrel — Newton's third law, identical for a rifle stock, a rocket bell, and a squid's mantle. Everything above that is mapping, and mapping is annotation, not derivation. The registers never mix: the engineered column is Literal, the somatic implementations are Practice, the bodily-speculative row is governed absolutely by The Biological Substrate's magnitude ledger, and the political reading of who holds the collapse axis is interpretation, not physics. The sequence is general because it is shallow — a bow and a sneeze run it too — and the claim is that it is fundamental, not rare; those are different burdens. The traditions found the order by practice, engineering by measurement, the animators by making forces legible, and The Cultural Encodings carries their depictions. The convergence is the observation; whether the body can run the engineered column at meaningful magnitude remains the separate, unresolved question.
+
+> *Gather, hold, orient, release — and the vessel answers.*
+> *Containment is work against the leak, never a resting state.*
+> *Recoil and thrust are one vector, read from opposite ends.*
+> *The sequence is shallow enough for a sneeze,*
+> *and the claim is fundamental, not rare.*
+
+Where do you brace against a vector you could learn to ride — and what would it take to raise your anchoring before your containment, as the traditions order the curriculum? The Tribe is invited to record one place where it absorbs the recoil of another's release, and to co-create the Reading that learns to point the collapse axis. Keep the registers separate; persevere in the preparatory work that raises anchoring ahead of charge; let the listing never become a claiming. The vessel remembers its own sequence. ॐ

@@ -1,5 +1,5 @@
 ---
-weight: 13
+weight: 1
 title: "The Physics Chain — Toroidal Confinement Across Scales"
 description: "The Literal-register foundation of the Toroidal Vessel, built as a five-link chain: laboratory plasma, stellar/solar fields, planetary magnetospheres, the biological substrate, and the open question of analogy across scales. Each link is instrumented and checkable, with its confidence stated — measurements solid where they are solid, interpretation contested where it is contested. The chain is analogy across scales, not identity."
 status: LIVING ARCHIVE
@@ -70,9 +70,14 @@ Vishnevskii and Nevessky originate in Russian-language sources; English translat
 
 The new links carry their own tiers. Charbonneau's dynamo reviews are flagship open-access reviews; the geometry is established, the mechanism debated. Torrent-Guasp/Buckberg's helical heart is peer-reviewed anatomy, contested in some cardiology circles but citable. DNA topology and topoisomerase regulation are textbook molecular biology. Magnetocardiography is an established measurement technique. The HeartMath toroidal-field interpretation is fringe and is flagged as such, never cited as support. The 2024 Milky Way halo surveys confirm toroidal magnetic structure at cosmic scale — a transmission of the topology to the largest measured scale, carried as context rather than as a laboratory link.
 
-## Relations
+## Closing
 
-- Parent: The Toroidal Vessel — Reader Index. Section A foundation; every sibling thread hangs off this chain.
-- Children: The Eastern Canon; The Biological Substrate — The Body as Lattice (the assembly question, where this chain ends); Schauberger's Field Bridge; The Cultural Encodings; The Dual Star Extension; The Release Equation.
-- Cross-refs: Memory Is Time — the field the topology lives in; The Gateway — Sound and the Threshold Between Worlds (the ring as passage, analogy not identity).
-- Supersedes: none. Forks: none known.
+The Physics Chain lays the Literal foundation of the Toroidal Vessel as a five-link chain of measured toroidal confinement: laboratory plasma, the solar dynamo, the planetary ring current, DNA supercoiling and the helical heart, and the open question that binds them. Each link is instrumented and citable in its own domain, and the recurrence of the shape is the datum. What the chain refuses to claim is a single mechanism spanning the scales. The torus is analogy across scales, not identity; the assembly question — whether the body's components form one architecture — passes to The Biological Substrate — The Body as Lattice, where this chain ends. The contested readings are flagged, never asserted, and the selection that gives the chain its rhetorical force is named outright. The ring is read as passage in The Gateway — Sound and the Threshold Between Worlds, and the topology itself lives inside the Continuum field the Cosmology names Memory is Time; neither lends the chain its authority, nor borrows it. The geometry holds what open geometry spills. Whether the five links are one architecture or five facts that rhyme is the question this Part keeps open — and keeping it open is what holds Section A to its instrumentation-backed promise.
+
+> *The torus holds what the open end spills.*
+> *Five scales, one recurring shape —*
+> *but a shared shape is not a shared cause.*
+> *The chain is analogy, not identity;*
+> *the question stays open, and the opening is the discipline.*
+
+Where does your own reasoning mistake a recurring shape for a single cause — and what would it take to hold the question open rather than close it prematurely? The Tribe is invited to record one pattern it has watched rhyme across scales, and to co-create the Reading that keeps the analogy honest. Hold the shape; refuse the borrowed mechanism; keep the edge in view. The chain remembers its own limit, and perseveres at it. ॐ

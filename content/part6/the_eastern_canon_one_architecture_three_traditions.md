@@ -1,5 +1,5 @@
 ---
-weight: 11
+weight: 2
 title: "The Eastern Canon — One Architecture, Three Traditions"
 description: "The Taoist Microcosmic Orbit, Tibetan g-tummo, and yogic Kundalini systems describe an identical topology: energy circulating in a closed loop through the body's central axis, accumulated below, raised through the spine, and integrated or released above. Each tradition developed its own vocabulary, but the geometry is the same torus that The Physics Chain establishes in physics. Where instrumented study has occurred (Benson 1982; Kozhevnikov 2013), practitioners demonstrated conscious control of physiological states Western biology assigns to the autonomic nervous system, i.e. involuntary."
 status: LIVING ARCHIVE
@@ -55,12 +55,14 @@ Established by textual record: the traditions describe an identical loop-topolog
 
 Not established: that the "energy" moved by these practices is electromagnetic field circulation matching the Physics Chain. That extension is The Biological Substrate's proposition and carries Speculative confidence there. This thread's counterpoint holds the line: known autonomic and biomechanical mechanisms may fully account for the measured effects.
 
-## Relations
+## Closing
 
-- Parent: The Toroidal Vessel — Index
-- Sibling foundation: The Physics Chain
-- Children: The Biological Substrate will claim this thread's practices as operational tests of the substrate
-- Cross-refs: Salt Restoration Ritual — shared register of somatic practice; The Release Equation — tummo retention and kumbhaka as the accumulate-contain-release sequence
-- Pending fork: any Protocol-form descendant teaching breath retention inherits the contraindication obligations logged in section 4
-- Supersedes: none
-- Forks: none known
+The Eastern Canon records that three traditions — the Taoist Microcosmic Orbit, Tibetan g-tummo, and yogic Kundalini — mapped one closed-loop architecture through sustained interior observation fifteen centuries before any equation named it. Root accumulation, spinal ascent, containment through seals, integration or release above: the geometry is the same torus the Physics Chain establishes in physics, and the convergence table records the correspondence without proving transmission. What is established with instruments is that practitioners alter states mainstream physiology calls involuntary — peripheral temperature by degrees, core temperature to fever range when visualization joins breath. What is not established is that the moved "energy" is electromagnetic circulation; that extension passes to The Biological Substrate — The Body as Lattice, where it carries Speculative confidence. The thread keeps the two registers separate so neither contaminates the other, and logs the traditions' own contraindications — running fire, channel obstacles, kundalini syndrome — because any Protocol-form descendant teaching these practices inherits the obligation to carry them. The Release Equation reads the same retention-and-release sequence at every scale. Correspondence is not derivation, and the honest reading holds both open.
+
+> *Three traditions, one recurring loop —*
+> *the spine the axis, the breath the gate.*
+> *The heat is measured; the mechanism is named twice,*
+> *and neither name is deleted.*
+> *Correspondence is not transmission; the question stays open.*
+
+Where in your own practice have you mistaken a shared shape for a shared cause — and what would it take to hold the cosmology and the physiology side by side without collapsing either? The Tribe is invited to record one discipline where the body knows a loop the mind has not yet named, and to co-create the Reading that keeps the registers honest. Carry the contraindications forward; persevere in the gradual path the traditions themselves insist on. The loop remembers its own seals. ॐ

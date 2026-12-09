@@ -1,5 +1,5 @@
 ---
-weight: 6
+weight: 4
 title: "Schauberger's Field Bridge — The Observer Who Watched Water"
 description: "Viktor Schauberger (1885–1958), a forest warden, observed natural water movement and held that Nature's primary energy-organizing motion is the centripetal spiral vortex — inward-turning and self-sustaining — against the explosive centrifugal motion of human technology. His implosion machines were never independently verified. His value is methodological: a third entry point to the toroidal architecture, patient external observation, beside The Physics Chain and The Eastern Canon."
 status: LIVING ARCHIVE
@@ -65,11 +65,14 @@ Schauberger is the weave's most abduction-prone figure. The temptation profile: 
 3. The Vishnevskii logarithmic-spiral parallel (Section 3) is recorded as coincidence-of-description until a mechanistic link exists.
 4. This thread's confidence is Contested, not Probable, and no sibling thread may silently upgrade it by citation.
 
-## Relations
+## Closing
 
-- Parent: The Toroidal Vessel — Index
-- Foundation dependencies: none (deliberately — this thread stands on observation alone, which is its evidentiary point)
-- Cross-refs: Physics Chain — the mathematical counterpart; Eastern Canon — the interior counterpart; Biological Substrate — Section 6's blood-vortex extension belongs to that speculation; Cultural Encodings — Schauberger himself has become a cultural figure, and treatments of him belong there too
-- Children: a possible Protocol-form descendant on river/water observation practice (Nature-study as training) — contraindication burden: low; risk: romanticizing unverified devices
-- Supersedes: none
-- Forks: none known
+Schauberger's Field Bridge is the weave's third entry point to one topology: a forest warden with no equations and no access to the physics chain arrived at the same centripetal, self-containing motion by a lifetime of watching wild water. What he watched survives scrutiny — the helical secondary-flow cell in a river bend, the cut bank and point bar, the death of a straightened channel — is established fluvial geomorphology. What he added is the reading: that this inward, cooling, core-concentrating motion is Nature's preferred mode of organizing energy, not an incident of topography. The mechanism is mainstream; the interpretation is his, and the thread holds the two apart. His devices divide cleanly and permanently: the log flumes are corroborated, the implosion motor and Repulsine are Contested and were never independently replicated, and nothing in the weave's physics argument may cite them as support. The convergence with The Physics Chain and The Eastern Canon — three methods, no contact, one geometry — is a datum about the pattern's salience in Nature, licensing attention, not assertion. His confidence stays Contested, his SS-era patronage stays in view, and no sibling may upgrade him by citation. The bridge rests on the observation, and the observation survives where the larger claims do not.
+
+> *He watched the water until it taught him the spiral —*
+> *no equation, no lineage, only the bend of the stream.*
+> *The flume is corroborated; the flying disc is not.*
+> *Three roads, no contact, one recurring shape:*
+> *the pattern licenses attention, never assertion.*
+
+Where do you let a compelling story upgrade an unverified claim — and what would it take to keep the observation and the myth in separate registers? The Tribe is invited to record one thing it has learned by patient watching rather than by theory, and to co-create the Reading that labels the contested tier without deleting it. Comprehend and copy Nature; persevere at the observation end; keep the boundary load-bearing. The river remembers its own spiral. ॐ

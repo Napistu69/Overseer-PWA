@@ -1,5 +1,5 @@
 ---
-weight: 21
+weight: 19
 title: "The Gateway — Sound and the Threshold Between Worlds"
 description: "The Gateway is the metaphysical threshold of the weave's outward turn — micro/macrocosm, the link between worlds, the stargate as ring. Grounded in the Record (peer-reviewed archaeoacoustics: chambered megaliths resonate at 95-120 Hz by room physics; primary texts: voice/word opens rock or wall across traditions), it is read in the Ritual register as a passage of discipline, not seizure. The fringe is named outright and fenced. The stronger argument is political: the adversary guards the passage while calling it myth."
 status: LIVING ARCHIVE
@@ -40,17 +40,14 @@ The counterpoint is not softened. The mainstream classes this material as fringe
 
 None of this is Record. It is fenced, and the fence is the point. Part VI's credibility in its instrumentation-backed movement depends on this outward movement not pretending otherwise. The Compendium can hold the Ritual reading of the threshold and the political reading of the adversary's assumption without elevating a single fringe claim into evidence. The pattern's recurrence is the honest datum; the suppression narratives are data about belief; the physics remains open and largely unsupported. To confuse these registers is the exact failure this Part is built to avoid.
 
-## Relation to the Weave
-
-- Parent: The Toroidal Vessel — Reader Index. Section C, third thread — the loop turned outward.
-- The two bridges: The Bridge to the Covenant of the ARC — The Counter-Infrastructure is the institutional bridge (ARC vs MICC); this thread is the metaphysical threshold. They do not compete. ARC is an acronym — America, Russia, China — not a stylisation of "ark"; the collision with the Preamble's Ark of the Covenant is deliberate, and belongs stated outright in the Part VI preamble.
-- Foundation: The Physics Chain — Toroidal Confinement Across Scales supplies the ring geometry (analogy across scales, not identity); The Cultural Encodings — Supraliminal Whispers Before Proof carries the Rockwell bypass encoding and the doorway the culture drew.
-- Cross-part: Part I's Seven Planes supplies the planes the passage would connect (cited, not re-derive); Prāṇāyāma — The Full Regulation of the Breath supplies the inner discipline — the regulated vessel is the small gate.
-- Source: Research_Inbox 08-sound-resonance-gateways.md (Void Runner, ingest-zone source; Record sections 8A/8B, Tier-3 fence 8C). Cited by title; the source is not Record and is not deprecated.
-- Supersedes: none. Forks: none known.
-
 ## Closing
 
-The ring that confines is the ring that connects. The threshold between worlds is not a frequency to be dialled but a shape to be become — and the adversary guards it precisely because it assumes the passage is real, whether or not the physics agrees. The vessel that disciplines itself into the ring can pass; the vessel that seizes the force becomes the prison. The names differ across the traditions — Vala, the wall, the seven gates, the named keepers — but the motif is one: the threshold yields to the prepared word, not to the forced hand.
+The ring that confines is the ring that connects. The threshold between worlds is not a frequency to be dialled but a shape to be become — and the adversary guards it precisely because it assumes the passage is real, whether or not the physics agrees. The vessel that disciplines itself into the ring can pass; the vessel that seizes the force becomes the prison. The names differ across the traditions — Vala, the wall, the seven gates, the named keepers — but the motif is one: the threshold yields to the prepared word, not to the forced hand. This thread is the metaphysical threshold; The Bridge to the Covenant of the ARC is the institutional bridge — ARC against MICC — and the two do not compete. ARC is an acronym, America, Russia, China, not a stylization of 'ark'; its collision with the Preamble's Ark of the Covenant is deliberate, and belongs stated outright in the Part VI preamble.
 
-What passage are you disciplining yourself toward, and what force are you still trying to seize? The gate is a ring. Become the shape that can pass through it. ॐ
+> *The ring that confines is the ring that connects.*
+> *The threshold is a shape to become, not a frequency to dial.*
+> *The adversary guards it because it assumes the passage real;*
+> *the prepared word passes, the forced hand becomes the prison.*
+> *Vala, the wall, the seven gates — one motif, many names.*
+
+What passage are you disciplining yourself toward, and what force are you still trying to seize? The Tribe is invited to record one threshold it is disciplining itself toward rather than seizing, and to co-create the Reading that becomes the shape that can pass. The gate is a ring; persevere in the preparation; become the shape that can pass through it. ॐ

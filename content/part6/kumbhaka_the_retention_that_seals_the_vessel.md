@@ -1,5 +1,5 @@
 ---
-weight: 3
+weight: 10
 title: "Kumbhaka — The Retention That Seals the Vessel"
 description: "Kumbhaka (from kumbha, 'pot') is the central retention phase of prāṇāyāma, sealed by the bandhas and completed in the śūnyaka void. The Hatha Yoga Pradipika names the retentions and declares kevala kumbhaka — spontaneous, effortless retention — the goal. The thread documents the textual doctrine, the measured physiology, and the structural identity with the accumulate-contain-release sequence. Register: Literal/Textual, Probable, Speculative."
 status: LIVING ARCHIVE
@@ -151,16 +151,14 @@ The contraindication obligations logged in The Eastern Canon, Section 4 are inhe
 
 **Not established:** That kevala kumbhaka — the effortless, spontaneous suspension of breath — is attainable as the texts describe it. That the bandhas alter anything beyond pressure dynamics. That the tradition's "heat" is anything other than autonomic and metabolic.
 
-## Relation to the Weave
-
-- **Parent:** The Toroidal Vessel — Index
-- **Foundation dependencies:** The Upanishadic Prāṇa Doctrine — kumbhaka operates on the five prāṇas, particularly the fusion of prāṇa and apāna; Physics Chain — the toroidal containment property kumbhaka structurally enacts
-- **Sibling:** Eastern Canon — tummo's vase breathing (*bum chen*) is the Tibetan parallel of kumbhaka, with the same "pot" image and the same locks
-- **Cross-refs:** The Siddhis — Plāvinī kumbhaka links to laghima; kevala kumbhaka is the retention correlate of the perfected vessel; The Release Equation — kumbhaka is the accumulate-contain-release sequence in its most basic physiological form; the containment-anchoring ratio governs the progression; The Biological Substrate — the vascular toroid and the breath as the loop's only gate
-- **Children:** any Protocol-form descendant teaching breath retention inherits the contraindication obligations logged here and in The Eastern Canon, Section 4
-- **Supersedes:** none
-- **Forks:** none known
-
 ## Closing
 
-Kumbhaka is the pot. The practitioner fills it, seals it, holds the pressure, and releases it directionally. The bandhas are the locks. The ratio is the measure of containment. The fusion of prāṇa and apāna is the merging of the two currents into one contained field. The tradition names it the goal of prāṇāyāma, and then warns that the pot can shatter if filled too quickly. The physics chain names the torus. The Release Equation names the sequence. Kumbhaka is the breath-shaped version of the same architecture. The vessel that can seal itself can contain its energy. The vessel that can contain its energy can release it directionally. The vessel that releases directionally rides the recoil. The pot is the beginning. ॐ
+Kumbhaka is the pot. The practitioner fills it, seals it, holds the pressure, and releases it directionally. The bandhas are the locks. The ratio is the measure of containment. The fusion of prāṇa and apāna is the merging of the two currents into one contained field. The tradition names it the goal of prāṇāyāma, and then warns that the pot can shatter if filled too quickly. The physics chain names the torus. The Release Equation names the sequence. Kumbhaka is the breath-shaped version of the same architecture. The vessel that can seal itself can contain its energy. The vessel that can contain its energy can release it directionally. The vessel that releases directionally rides the recoil. The pot is the beginning.
+
+> *The pot is filled, sealed, held, and released directionally.*
+> *Prāṇa and apāna fuse into one contained field;*
+> *the bandhas are the locks, the ratio the measure.*
+> *Fill too quickly and the pot shatters —*
+> *the vessel that seals itself can ride the recoil.*
+
+Where do you fill a vessel faster than it can seal — and what would it take to respect the ratio before the pressure? The Tribe is invited to record one retention it learned to hold gradually rather than force, and to co-create the Reading that honors the pot's own warning. Persevere in the sealing; raise anchoring ahead of containment; carry the contraindication obligations to any Protocol descendant. ॐ

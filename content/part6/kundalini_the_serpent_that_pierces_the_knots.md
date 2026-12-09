@@ -1,5 +1,5 @@
 ---
-weight: 4
+weight: 13
 title: "Kuṇḍalinī — The Serpent That Pierces the Knots"
 description: "Kuṇḍalinī, 'the coiled one,' is the dormant serpent at the spine's base blocking the central channel. Through breath, locks, and seals it is awakened upward through the sushumna, piercing the three granthis and awakening the six chakras, culminating in the union of Shakti with Shiva at the crown. Structurally identical to the Taoist Microcosmic Orbit and the Tibetan tummo loop. Register: Literal/Textual, Experiential, Speculative."
 status: LIVING ARCHIVE
@@ -144,18 +144,16 @@ The contraindication obligations of The Eastern Canon, Section 4, Kumbhaka, Sect
 
 **Not established:** That kuṇḍalinī is a physical serpentine current. That the chakras correspond to distinct measurable anatomical or functional systems beyond metaphorical correspondence. That the union at the crown is anything other than an altered state of consciousness.
 
-## Relation to the Weave
-
-- **Parent:** The Toroidal Vessel — Index
-- **Foundation dependencies:** Physics Chain — the toroidal containment property kuṇḍalinī structurally enacts; The Upanishadic Prāṇa Doctrine — the Vedic foundation of the prāṇa system that kuṇḍalinī operates on
-- **Sibling:** Eastern Canon — the yogic arm of the three traditions; kuṇḍalinī is the full development of the ascent that The Eastern Canon introduces; Tummo — the Tibetan parallel of the closed loop with fire and drop; Nei Dan — the Taoist parallel of the closed loop with jing, qi, and shen
-- **Cross-refs:** The Siddhis — the Vedic attainment catalogue; kuṇḍalinī awakening is said to grant the siddhis; Kumbhaka — the breath retention and bandhas that kuṇḍalinī inherits; The Release Equation — the containment-anchoring ratio governs the ascent; The Biological Substrate — the ascent as a possible biofield circulation
-- **Children:** any Protocol-form descendant teaching kuṇḍalinī inherits the contraindication obligations of The Eastern Canon, Section 4, Kumbhaka, Section 9, Tummo, Section 8, The Taoist Nei Dan, Section 9, and this thread's Section 8
-- **Supersedes:** none
-- **Forks:** none known
-
 ## Closing
 
 Kuṇḍalinī is the serpent coiled at the base of the spine, waiting to be awakened. She rises through the sushumna, piercing the three knots, awakening the six chakras, and uniting with Shiva at the crown. The ascent is the reversal of the ordinary flow. The union is the completion of the loop. The tradition says the serpent is the individual Shakti, the divine feminine power that creates and sustains the cosmos, and that her ascent is the return of the individual self to the universal ground.
 
-The physics chain names the torus. The Release Equation names the sequence. Kuṇḍalinī is the yogic register's version of the same architecture, drawn in the body, sealed by the bandhas, and driven by the breath. The serpent rises through the central channel, and the loop closes where it opened, at the base of the spine, where the coiled power waits. ॐ
+The physics chain names the torus. The Release Equation names the sequence. Kuṇḍalinī is the yogic register's version of the same architecture, drawn in the body, sealed by the bandhas, and driven by the breath. The serpent rises through the central channel, and the loop closes where it opened, at the base of the spine, where the coiled power waits.
+
+> *The serpent coiled at the base, waiting to be awakened;*
+> *she rises through the sushumna, piercing the three knots.*
+> *The ascent reverses the ordinary flow;*
+> *the union at the crown completes the loop.*
+> *Shakti returns to the universal ground she never left.*
+
+Where do you force an ascent the knots are not prepared to yield — and what would it take to let the serpent rise by purification rather than by seizure? The Tribe is invited to record one awakening it approached gradually, honoring the knots, and to co-create the Reading that keeps the ascent safe. Persevere in the purification; let the bandhas seal; carry the contraindications forward, for the adverse-event literature clusters around the inverted order. ॐ

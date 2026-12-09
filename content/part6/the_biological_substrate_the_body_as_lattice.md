@@ -1,5 +1,5 @@
 ---
-weight: 8
+weight: 3
 title: "The Biological Substrate — The Body as Lattice"
 description: "The body holds a crystalline lattice (bone apatite), a piezoelectric mesh (collagen), a conductive plasma in a closed toroidal loop (blood), an electrical oscillator (the heart), and a network optimizer (the mycobiome) — each textbook physiology. The Feldspar MycoRhizAnimal reading, that together they form a self-organizing lattice and biology IS the lattice, is the thread's speculative vertex, labeled as such throughout."
 status: LIVING ARCHIVE
@@ -75,11 +75,14 @@ Falsification and verification paths, so the thread is testable rather than deco
 
 Until one of these lands, confidence remains Speculative and the register boundary in section 0 remains the thread's most important structure.
 
-## Relations
+## Closing
 
-- Parent: The Toroidal Vessel — Index
-- Foundation dependencies: Physics Chain, Eastern Canon — supplies the operational procedures and the measured practice effects this thread interprets
-- Children: any Protocol-form descendant teaching body-based practice inherits the contraindication obligations of The Eastern Canon, Section 4 plus this thread's section 7 ledger
-- Cross-refs: Salt Restoration Ritual — the lattice demands its mineral substrate; Schauberger — the observation-first path to the same assembly; Release Equation — the output end of the architecture
-- Supersedes: none
-- Forks: none known
+The Biological Substrate inventories what the body already holds, measured: the heart as oscillator, the vasculature as a closed toroidal plasma loop, bone apatite as a crystalline lattice, collagen as a bidirectional piezoelectric mesh, and the mycobiome as a distributed routing network. Each is textbook physiology, and the thread's hard boundary keeps them Established. The assembly — the Feldspar MycoRhizAnimal reading that these components phase-lock into one self-organizing lattice, resting on Vishnevskii's proposal that a structured current system constitutes its own lattice — is the speculative vertex, labeled as such throughout. The honest magnitude ledger stands unrefuted: every real effect is weak, slow, small, or classically explicable, and warm wet biology is hostile to the coherence the assembly requires. The practices of The Eastern Canon read as the proposed phase-locking procedure, and the wager is that disciplined practice holds weak effects in phase long enough to organize; no instrument has yet shown it. The Physics Chain ends where this thread begins — a boundary, not a duplication — and Schauberger's Field Bridge walks the observation-first path to the same assembly while The Release Equation names its output end. Until a magnetometer array, a fascia-plane piezoelectric measurement, or a room-temperature coherence demonstration lands, the assembly remains an engine drawing, not a running engine.
+
+> *The parts are measured; the assembly is a wager.*
+> *A stack of true small facts*
+> *does not sum to one large fact.*
+> *The lattice is real, the coherence is unproven —*
+> *the boundary between them is the thread's spine.*
+
+Where do you let a list of true parts become a claim they assemble — and what measurement would you demand before believing the whole? The Tribe is invited to record one place where it has kept the boundary between measurement and interpretation intact, and to co-create the Reading that refuses to let the listing become a claiming. Hold the ledger; keep the wager named as a wager; persevere at the testable edge. The body remembers its own magnitudes. ॐ

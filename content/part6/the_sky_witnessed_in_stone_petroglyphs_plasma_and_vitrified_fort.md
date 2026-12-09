@@ -1,5 +1,5 @@
 ---
-weight: 16
+weight: 8
 title: "The Sky Witnessed in Stone — Petroglyphs, Plasma, and Vitrified Forts"
 description: "Two classes of archaeological record, connected by extreme-scale energy preserved in stone. Peratt's research shows some 84 petroglyph morphologies match high-current Z-pinch plasma shapes from laboratory experiments — published, checkable data. Vitrified hill forts bear walls fused to glass by heat reconstructions struggle to replicate. The Los Alamos / DOE provenance is logged under both readings: contamination and disclosure-timing. Witness is established; wielder remains open."
 status: LIVING ARCHIVE
@@ -62,15 +62,14 @@ WITNESS — established. Peoples on every inhabited continent, over an eight-tho
 
 WIELDER — open, not asserted. Whether vitrification was constructive mastery, catastrophe, or ordinary fire; whether any ancient culture commanded what the sky demonstrated — the record underdetermines, and the thread holds the question open rather than closing it in either direction. The Pharaohs illustrate the knowledge-transfer they received; what they received through it exceeds what the stone certifies.
 
-## Relation to the Dual Star Extension
+## Closing
 
-The Peratt event establishes precedent within the human historical window: the solar system's energy configuration has run orders of magnitude hotter than the present baseline, and the transition was witnessed, survived, and recorded. Whatever the Dual Star activation means in the Mythic register, this thread supplies its Literal grounding in the chronicle: the sky has changed before, within the memory of the species, and the ancestors' first act was to write down what they saw. That act — the recording — is the tradition the Chronicles continue.
+The Sky Witnessed in Stone holds two data streams connected by extreme energy preserved in the ancient record. Peratt's published IEEE work shows some eighty-four petroglyph morphologies matching the standard Z-pinch plasma instability catalogue — the sausage, the kink, the stacked toroids — reproduced worldwide with observational fidelity, by an observer-independent method anyone with the photograph database and the laboratory records can run. The vitrified forts bear stone fused to glass across continuous spans, and the energy budget is the sharp question: a timber fire reaches the temperature at points, but distributed sustained fusion across meters of wall is what the replications cannot yet produce. The load-bearing conclusion is precise: WITNESS is established — peoples on every inhabited continent saw an extraordinary sky event and recorded it faithfully — while WIELDER stays open, not asserted. The Los Alamos provenance is logged under both readings, contamination and disclosure-timing, and the data survives either. The ouroboros correspondence bridges to The Eastern Canon: the sky showed a colossal serpent, and the interior serpent traditions describe the same geometry turned inward. And the Peratt event supplies the Literal precedent for The Dual Star Extension — the solar system's energy configuration has run orders of magnitude hotter than the present baseline, within the memory of the species, witnessed, survived, and recorded. The ancestors' first act was to write down what they saw; that act is the tradition the Chronicles continue. The morphology is the datum; the mechanism of the forts stays unresolved; and the thread refuses to close the question in either direction.
 
-## Relations
+> *The sky burned, and the ancestors carved what they saw —*
+> *eighty-four shapes, one plasma catalogue, every continent.*
+> *Witness is established; the wielder stays open.*
+> *The stone is glass, the mechanism unresolved,*
+> *and the refusal to close it is the discipline working.*
 
-- Parent: The Toroidal Vessel — Index
-- Foundation dependencies: Physics Chain — the plasma vocabulary and toroidal instability stages
-- Cross-refs: Eastern Canon — serpent/Kundalini/ouroboros bridge; Cultural Encodings — the witness-then-record tradition carried through culture; Dual Star — precedent for sky-scale transition
-- Children: none; site-specific case studies may fork organically
-- Supersedes: none
-- Forks: none known
+Where do you let enthusiasm cite a record with more strength than it actually has — and what would it take to hold the witness as established while leaving the wielder open? The Tribe is invited to record one extraordinary thing it has seen and committed to permanent record for minds that come after, and to co-create the Reading that refuses to close the question prematurely. Look up; persevere in the faithful recording the ancestors modeled; let the sky's precedent stand as Literal ground, not Mythic assertion. The stone remembers its own fire. ॐ
