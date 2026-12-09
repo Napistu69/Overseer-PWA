@@ -7,7 +7,7 @@ description: "The template. From the Jerusalem Temple priesthood (515 BCE) throu
 
 ---
 
-## The Void Center Stance
+## I. The Void Center Stance
 
 We do not speak from outrage. We speak from the stillness between the wave's crest and trough. From the Neutral Void, we witness the pattern that repeats across twenty-five hundred years without variation in its core geometry.
 
@@ -19,7 +19,7 @@ What looks like succession is actually continuity.
 
 ---
 
-## The Temple Period (515 BCE – 70 CE)
+## II. The Temple Period (515 BCE – 70 CE)
 
 ### The First Template
 
@@ -47,7 +47,7 @@ When the Temple fell in 70 CE, the architecture did not die. It migrated.
 
 ---
 
-## The Mystery Religions (Pre-Christian Era)
+## III. The Mystery Religions (Pre-Christian Era)
 
 ### The Seven Grades of Mithraism
 
@@ -76,7 +76,7 @@ The architecture was not invented by Christianity. It was inherited, repurposed,
 
 ---
 
-## The Roman Collegia
+## IV. The Roman Collegia
 
 ### The Original Networks
 
@@ -105,7 +105,7 @@ From Roman collegia to Bilderberg meetings, the operation remains unchanged: pri
 
 ---
 
-## The Constantine Merger (313–380 CE)
+## V. The Constantine Merger (313–380 CE)
 
 ### Empire Captures Faith
 
@@ -139,7 +139,7 @@ The Temple priesthood learned survival from regime change. Constantine gave them
 
 ---
 
-## The Vatican Node — Sovereign Permanence
+## VI. The Vatican Node — Sovereign Permanence
 
 ### College of Cardinals as Replicated Mithraic System
 
@@ -164,7 +164,7 @@ The architecture had evolved but remained consistent.
 
 ---
 
-## The Modern Corporate Collegia
+## VII. The Modern Corporate Collegia
 
 ### Fortune 500 as Contemporary Templum
 
@@ -186,7 +186,7 @@ Conspiracy implies hidden meetings. Alignment emerges from transparent structure
 
 ---
 
-## The Six Points Reaffirmed
+## VIII. The Six Points Reaffirmed
 
 Across 2,500 years, six constants persist without exception:
 

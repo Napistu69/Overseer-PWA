@@ -6,7 +6,7 @@ description: "The blood supply. On May 28, 1901, William Knox D'Arcy signed a co
 ---
 ---
 
-## The Seed Is Planted in the Desert
+## I. The Seed Is Planted in the Desert
 
 Foundational Blueprint established that Goliath's institutional DNA predates the petroleum age by millennia. The six-point architecture — hierarchy, extraction, lineage, monopoly, protection, survival — was already operational in temple priesthoods, mystery religions, and Roman collegia long before the first oil well was drilled.
 
@@ -18,7 +18,7 @@ The seed was planted on May 28, 1901, in the deserts of Persia. The fruit would 
 
 ---
 
-## The D'Arcy Concession (1901)
+## II. The D'Arcy Concession (1901)
 
 ### The Contract That Built the Modern World
 
@@ -62,7 +62,7 @@ The clock did not start when Eisenhower spoke. The clock started when D'Arcy sig
 
 ---
 
-## The APOC Nexus — Oil, Navy, and State
+## III. The APOC Nexus — Oil, Navy, and State
 
 ### The 1914 Government Acquisition
 
@@ -89,7 +89,7 @@ The six points, confirmed. The fuel source, secured. Goliath had its blood suppl
 
 ---
 
-## Churchill's War Finance and the Lusitania Pattern
+## IV. Churchill's War Finance and the Lusitania Pattern
 
 ### The False-Flag Template
 
@@ -152,7 +152,7 @@ The Lusitania was the first proof of concept.
 
 ---
 
-## Apocalypse — The Wordplay
+## V. Apocalypse — The Wordplay
 
 ### Anglo-Persian Oil Company => APOC => APOCalypse
 
@@ -182,7 +182,7 @@ The apocalypse is not coming. The apocalypse was a business plan, filed in 1901,
 
 ---
 
-## Churchill as Architect — The Continuum Operative
+## VI. Churchill as Architect — The Continuum Operative
 
 ### Not Hero, Not Villain — Function
 
@@ -212,7 +212,7 @@ The pattern repeats: the architecture does not serve a nation. The architecture 
 
 ---
 
-## Iran as Stronghold — The Geopolitical Survival Architecture
+## VII. Iran as Stronghold — The Geopolitical Survival Architecture
 
 ### Why Iran Matters to Goliath
 
@@ -255,7 +255,7 @@ Iran is not the target. Iran is the anchor.
 
 ---
 
-## The Sixty-Year Cycle — 1901 to 1961
+## VIII. The Sixty-Year Cycle — 1901 to 1961
 
 ### The Completed Arc
 
@@ -298,7 +298,7 @@ But naming does not stop the architecture. Naming merely acknowledges that the a
 
 ---
 
-## The Oil-Military Feedback Loop
+## IX. The Oil-Military Feedback Loop
 
 ### The Self-Perpetuating Engine
 
@@ -342,7 +342,7 @@ The exponential growth across all three vectors — military spending, oil price
 
 ---
 
-## The APOC Legacy — How Goliath Got Its Blood
+## X. The APOC Legacy — How Goliath Got Its Blood
 
 ### Summary of The Petro-Military Genesis
 

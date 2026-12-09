@@ -5,11 +5,11 @@ version: "1.9"
 description: "The Taoist Microcosmic Orbit, Tibetan g-tummo, and yogic Kundalini systems describe an identical topology: energy circulating in a closed loop through the body's central axis, accumulated below, raised through the spine, and integrated or released above. Each tradition developed its own vocabulary, but the geometry is the same torus that The Physics Chain establishes in physics. Where instrumented study has occurred (Benson 1982; Kozhevnikov 2013), practitioners demonstrated conscious control of physiological states Western biology assigns to the autonomic nervous system, i.e. involuntary."
 status: LIVING ARCHIVE
 ---
-## Why This Layer Exists Before the Biology Thread
+## I. Why This Layer Exists Before the Biology Thread
 
 The Physics Chain establishes the physics. The Biological Substrate will propose the biological substrate. Between them stands this fact: humans were working with this architecture experientially for at least fifteen centuries before anyone wrote an equation for it. This thread documents what those traditions actually claim and what has actually been measured. It does not adjudicate between traditional cosmology and physiology; it keeps the two registers separate so The Biological Substrate can cite either without contaminating both.
 
-## Taoist Internal Alchemy — The Microcosmic Orbit
+## II. Taoist Internal Alchemy — The Microcosmic Orbit
 
 Formal name: Xiao Zhou Tian, "Small Heavenly Circuit." Also called the Self-Winding Wheel of the Law. Attributed through the Neidan lineage; principles traced in Chinese tradition to the I Ching, with notable systematization by Lü Dongbin (b. 798 CE, one of the Eight Immortals). The 1886 stone carving at the White Cloud Temple, Beijing, depicts the technique.
 
@@ -17,7 +17,7 @@ The classical procedure, from the four-character formulas: contract the perineum
 
 Structurally, the loop is closed. The spine goes up, the front comes down, and the tongue bridges the two channels. An open circuit is considered incomplete practice — the classical texts are explicit that the Ren and Du meridians join at the palate. The heart is a named station, not incidental: Li Palace, and in the eight trigrams Li is Fire. The three dantiens form the vertical axis — jing (essence, lower), qi (energy, middle), shen (spirit, upper). The tradition's stated purpose is refining the denser into the subtler. The goals are metaphysical while the practice is somatic.
 
-## Tibetan g-tummo — The Inner Fire
+## III. Tibetan g-tummo — The Inner Fire
 
 Component of the Six Yogas of Naropa, Vajrayana Buddhism. "Gtum-mo" translates roughly as inner fire or fierce heat. The technique as documented in studies of practitioners involves vase breathing (bum chen) with forceful inhalation, then swallowing the breath down and holding it, merging upper and lower air like two pots joined. There is visualization of a hollow psychic channel (avadhuti) running the spinal axis with a syllable or flame at the navel that flares with each retention, plus muscular locks including perineal contraction preventing downward dissipation so the body is sealed at both ends during retention. The release phase is exhalation through the mouth, the inner fire sustaining rather than dissipating.
 
@@ -25,7 +25,7 @@ Measured effects have been instrumented. Benson et al. (Nature, 1982) found thre
 
 Retention leads to pressure leading to release is the accumulate-contain-release sequence in miniature (cf. The Release Equation). The claimed mechanism in traditional texts is prana moving in the central channel, melting the chakra knots. Register: traditional cosmology. The measurable mechanism is autonomic and metabolic. Both descriptions are recorded here; neither is deleted.
 
-## Yogic Kundalini — The Serpent Power
+## IV. Yogic Kundalini — The Serpent Power
 
 Source tradition: the tantric corpus; formalized in hatha yoga texts including the Hatha Yoga Pradipika and later kundalini syntheses. The topology as the texts describe it includes Sushumna (the central channel of the subtle body, aligned with the spinal axis), Ida and Pingala (two channels spiraling around Sushumna in opposite phases — the serpentine double helix around a central core), and the nadis (72,000 in some enumerations: a distributed network throughout the body, with the chakras as its convergence nodes). Kundalini shakti is energy depicted as a coiled serpent, dormant at the base (Muladhara, root center). The practice sequence involves purification and preparation, activation at the root, ascent through the chakra nodes along Sushumna, and integration at the crown (Sahasrara).
 
@@ -33,7 +33,7 @@ Structurally, Ida/Pingala around Sushumna is formally the same geometry as a tor
 
 The documented hazards, which the tradition itself emphasizes: classical texts (Hatha Yoga Pradipika and the later kundalini literature) warn that premature or unsupervised activation produces destabilization — the tradition's own term is kundalini syndrome in modern parlance, and adverse-event reports exist in the psychiatric literature. The practices were designed for gradual progression under supervision. This is logged because The Toroidal Vessel — Index's index promise includes recording contraindications, and this thread feeds the Protocol-form descendants that will require them.
 
-## The Convergence Table
+## V. The Convergence Table
 
 | Element | Taoist | Tibetan | Yogic |
 |---------|--------|---------|-------|
@@ -48,7 +48,7 @@ The documented hazards, which the tradition itself emphasizes: classical texts (
 
 The table records correspondence. It does not prove transmission — whether the three traditions share a common root (historical contact along the Silk Road and through Buddhist transmission into Tibet is well documented, which is the simpler explanation than independent invention), or whether the correspondence is what any interior practice converges on. Both readings remain open. Note that the documented historical transmission makes "three independent discoveries" a weaker claim than the table first suggests — this is recorded so the convergence is not over-claimed.
 
-## What This Thread Claims
+## VI. What This Thread Claims
 
 Established, with instruments: practitioners of these traditions demonstrably alter physiological states that mainstream physiology classifies as involuntary — peripheral temperature by degrees, core temperature to fever range, metabolic rate, EEG-visible attention states. The visualization-plus-breath combination outperforms breathing alone.
 

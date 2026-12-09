@@ -67,19 +67,19 @@ audit_status: unaudited
 weight: 9
 ---
 
-## The Void Center Stance
+## I. The Void Center Stance
 
 Every thread before this one traced the anatomy across institutions, resources, and beliefs — the architecture acting through structures that needed no conspiracy. This thread turns the loop upon itself: Operation Cyclone, signed five months before the invasion it armed against, shows Goliath manufacturing the adversary that justifies its next expansion. The feedback loop made concrete.
 
 Structural Continuity follows the vessel — the institutional template that carries every system across regime change.
 
-## The Feedback Loop Made Concrete
+## II. The Feedback Loop Made Concrete
 
 Part V established GOLIATH as the acronym architecture of Global Oil Leveraging Industrial Armaments and Technology Hydra, and mapped its feedback loop of oil extraction, military expenditure, and debt monetization. This thread documents the loop's cleanest historical instance: the Afghan pipeline of 1979-1996, in which petroleum-monarchy money, covert armament finance, and proxy intelligence converged to create the adversary that would justify GOLIATH's twenty-first-century expansion.
 
 The thread is deliberately framed through indirection rather than direct causation. The claim is not that the CIA built al-Qaeda. The claim is stronger: the machinery created the ecosystem, financed the conveyor belt that stocked it, and protected it while it matured, without any operator needing to intend the outcome. This is the no-shadow signature operating at industrial scale.
 
-## The Trap Springs Before the Invasion
+## III. The Trap Springs Before the Invasion
 
 | Element | Documented Record |
 |---------|-------------------|
@@ -94,7 +94,7 @@ The founding deception of the standard narrative: the covert program is remember
 
 Note for honesty: this did not cause the invasion - Moscow's December decision followed the PDPA's internal collapse and the Taraki-Amin crisis. But the pre-positioned aid ensured that when the invasion came, the trap was already armed.
 
-## The Escalation Curve
+## IV. The Escalation Curve
 
 | Fiscal Period | Annual Funding | Notes |
 |----------------|----------------|-------|
@@ -113,7 +113,7 @@ Note for honesty: this did not cause the invasion - Moscow's December decision f
 
 Guinness certification matters for the archive: the most expensive covert operation ever mounted, by any party, anywhere - was the creation of the jihadist infrastructure.
 
-## The ISI Filter - Where the Pattern Lives
+## V. The ISI Filter - Where the Pattern Lives
 
 The structural heart of the pipeline. The CIA coordinated weapons purchases and initial training, but distribution and transport into the war zone were controlled entirely by Pakistan's Inter-Services Intelligence.
 
@@ -128,7 +128,7 @@ The structural heart of the pipeline. The CIA coordinated weapons purchases and 
 
 The mechanism, stated plainly: American money purchased the weapons, but Pakistani intelligence chose who received them. The selection pressure favored militancy for reasons of Pakistani state interest, not American intent - and the aggregate output of a decade of selection was the most radicalized armed network in the region. No coordination between the extremes was necessary. No operator at the center was necessary. Structural self-interest sufficed. This is the corrupted-layer signature from Part II, operating in the covert-arms domain instead of the doctrinal one.
 
-## The Recruitment Conveyor - Maktab al-Khidamat
+## VI. The Recruitment Conveyor - Maktab al-Khidamat
 
 | Element | Record |
 |---------|--------|
@@ -144,7 +144,7 @@ The mechanism, stated plainly: American money purchased the weapons, but Pakista
 
 Azzam's doctrine (established in WEAVE-II-0008) - armed jihad as "the most excellent form of worship" and an individual obligation on all Muslims - was the recruitment engine's theological fuel. The pipeline provided the logistics. Bin Laden arrived in Pakistan in the early 1980s and built training facilities for foreign recruits inside Afghanistan. Al-Qaeda's founding cadre emerged from this apparatus in 1988.
 
-## The Contested Claim - Ecosystem, Not Agent
+## VII. The Contested Claim - Ecosystem, Not Agent
 
 Handled head-on, because the indirection framing is stronger than the mythology:
 
@@ -156,7 +156,7 @@ Handled head-on, because the indirection framing is stronger than the mythology:
 
 This is the strongest version of the claim and the honest one. Direct-agent theories would require a coordinator - a shadow. The ecosystem finding requires only convergent self-interest: Washington wanting a Soviet bleed, Riyadh wanting jihad exported rather than domesticized, Islamabad wanting Kashmir-oriented militant proxies, and the maktab network wanting recruits. Four self-interested actors, no committee, one emergent al-Qaeda. The no-shadow thesis holds because it does NOT depend on conspiracy. It depends on structure.
 
-## The Saudi Layer - Petrodollar Circulation
+## VIII. The Saudi Layer - Petrodollar Circulation
 
 | Element | Record |
 |---------|--------|
@@ -169,7 +169,7 @@ This is the strongest version of the claim and the honest one. Direct-agent theo
 
 The Goliath circulation closes here: petroleum revenue enters the covert pipeline as matching funds, exits as armed-jihadist infrastructure, and the same petroleum relationship shields the sources from scrutiny. Money moves in one direction; the armed ideology returns on the receipt. The overlap between state interest (petrodollar alignment) and private-financier zeal (the Golden Chain) makes attribution deliberately impossible - the no-shadow property is structural, not incidental.
 
-## The Opium Substrate
+## IX. The Opium Substrate
 
 | Period | Development | Source |
 |--------|-------------|--------|
@@ -183,7 +183,7 @@ The Goliath circulation closes here: petroleum revenue enters the covert pipelin
 
 The finance loop of the acronym completes: oil money in, narco-finance out. The pipeline built roads, customs infrastructure, and armed factions to move materiel; the same infrastructure moved opium; the same factions taxed it; the same war the pipeline funded created the governance vacuum that made poppy the only viable cash crop. The adversary the machinery created became self-financing through the wreckage the machinery created. That is the loop, closed.
 
-## The Blowback Ledger
+## X. The Blowback Ledger
 
 | Pipeline Component | What Was Built | What It Became |
 |--------------------|----------------|----------------|
@@ -198,6 +198,6 @@ No single actor built the adversary. Each participant optimized locally: Washing
 
 Closure loops back to origin: the adversary created by this pipeline justified the post-9/11 expansion of the armaments and security architectures - the very mechanism whose Cold War iteration funded the pipeline in the first place. The loop feeds itself across decades, and nobody at any node needs to have intended the whole.
 
-## Boundaries of This Thread
+## XI. Boundaries of This Thread
 
 Cutoff at the blowback ledger per the Part V division of labor. The thirteen other core Rise of Goliath threads carry the post-9/11 architecture, the Middle East headquarters transfer, and the petrodollar sequence. This thread supplies the pipeline mechanics; the sequel belongs to the established Part V spine.

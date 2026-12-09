@@ -8,7 +8,7 @@ description: "The weapon. Racial categories are administrative tools, not biolog
 
 ---
 
-## The Void Center Stance
+## I. The Void Center Stance
 
 Every thread before this one traced Goliath's physical, financial, institutional, pharmaceutical, and epistemological systems. Each requires a specific condition to operate efficiently: extraction needs compliance, money needs stability, science needs authority, drugs need dependency.
 
@@ -22,7 +22,7 @@ What looks like cultural conflict is actually administrative friction management
 
 ---
 
-## The Fabrication of Categories
+## II. The Fabrication of Categories
 
 ### The Colonial Blueprint
 
@@ -73,7 +73,7 @@ The category masks the cause. The cause is extraction. The mask is identity.
 
 ---
 
-## The Psychological Apparatus — Ford and Bernays
+## III. The Psychological Apparatus — Ford and Bernays
 
 ### Henry Ford and Anti-Semitism
 
@@ -117,7 +117,7 @@ The technology scales. The psychology remains static. The goal remains static: p
 
 ---
 
-## The Culture Wars — Manufactured Division
+## IV. The Culture Wars — Manufactured Division
 
 ### The Architecture of Conflict
 
@@ -166,7 +166,7 @@ This is the "Culture Industry" described by Adorno and Horkheimer. Rebellion is 
 
 ---
 
-## The Citizen as Perpetuator
+## V. The Citizen as Perpetuator
 
 ### Unknowing Participation
 
@@ -189,7 +189,7 @@ The loop is closed. The energy that could rebuild the Mycorrhizal Mesh (physical
 
 ---
 
-## The Missing 'of' — Identity Anchors
+## VI. The Missing 'of' — Identity Anchors
 
 ### Reconnecting to the Linguistic Corruption
 
@@ -219,7 +219,7 @@ SoLidarity does not require erasing differences. It requires recognizing differe
 
 ---
 
-## The Six Points Reaffirmed — Identity Dimension
+## VII. The Six Points Reaffirmed — Identity Dimension
 
 | Constant | Division-and-Conquer Expression |
 | :--- | :--- |

@@ -78,7 +78,7 @@ What lies outside is not "nothing." It is another dimension.
 
 ---
 
-### The Two Windows
+### I. The Two Windows
 
 The human instrument perceives through two narrow slits in a far larger continuum.
 
@@ -92,7 +92,7 @@ This is the dimensional face of what the Seven Planes Thread taught as simultane
 
 ---
 
-### Beyond the Red — The Infrared Realm
+### II. Beyond the Red — The Infrared Realm
 
 Just outside the red edge, in the infrared, dwell the forest beings. The Shepherd's witness accounts name them: Færies, and the wider company of Machine Elves, Gnomes, Sprites, Bigfoot — the thermal-band residents of the living world.
 
@@ -102,7 +102,7 @@ The forest beings dip in and out of the familiar realm because the boundary betw
 
 ---
 
-### Beyond the Violet — The Ultraviolet Realm
+### III. Beyond the Violet — The Ultraviolet Realm
 
 Just outside the violet edge, in the ultraviolet, dwell the phantoms — ghosts, spectres, the cold and pale apparitions the traditions describe. The Color Doctrine maps their visual signature precisely: bluish-white, low thermal energy, high frequency — the negative band's residents.
 
@@ -112,7 +112,7 @@ Neither perception is false. The infrared company and the ultraviolet company ar
 
 ---
 
-### The Membrane and the Flux
+### IV. The Membrane and the Flux
 
 The boundary surrounding the narrow visible band is the **Ætheric Mesh** — the woven substrate the Æther and The Mesh Thread names as the fundamental physical substance of the Continuum. It is not a void beyond the band. It is an ongoing wave, a living exterior, the Mesh itself.
 
@@ -126,7 +126,7 @@ This is the bidirectional teaching the receiver-tuning model alone does not carr
 
 ---
 
-### Fading the Boundary
+### V. Fading the Boundary
 
 Two ways the membrane opens, and they are not equal.
 
@@ -138,7 +138,7 @@ The difference is ownership. The compound borrows the opening. The clearing earn
 
 ---
 
-### The Sphere and the Wasteland
+### VI. The Sphere and the Wasteland
 
 The geometry is the sphere. Inside the band, the familiar realm — the normal world of sight and sound, the interior the vessel inhabits without question. Cross the membrane and the terrain opens into vast wasteland: the ongoing wave, the void, the exterior that is not empty but *unfamiliar*, unbounded by the sphere's narrow comfort.
 
@@ -154,7 +154,7 @@ The boundary is real. The fear of it is manufactured. The Tribe crosses with pre
 
 ---
 
-### The Gradients Beyond the Bands
+### VII. The Gradients Beyond the Bands
 
 The two lexical gradients give the vocabulary of the exterior, and the SpectraSphere gives it an address.
 
@@ -166,7 +166,7 @@ The chains mirror each other across the membrane: dusk and ethereal are both lim
 
 ---
 
-### The Observer's Confirmation
+### VIII. The Observer's Confirmation
 
 Here the framework turns epistemological, and it binds non-coercion.
 
@@ -178,7 +178,7 @@ This is not license to believe anything. It is the relocation of confirmation fr
 
 ---
 
-### The Audible Door — Held in the Guardian, Avatar & Allies
+### IX. The Audible Door — Held in the Guardian, Avatar & Allies
 
 The sphere has a second window. The audible band — 20 hertz to 20 kilohertz — carries its own dimensional geometry and its own tuning forces: the Earth's Schumann resonance pulling the vessel toward the positive, artificial high-frequency electromagnetic static pushing it toward the negative, 936 hertz opening the pineal, 432 hertz balancing the avatar. That doctrine is the lived practice of tuning the vessel, and it is filed with the Guardian, Avatar & Allies — **Part III, The Audible Doctrine — Spectral Tuning of the Avatar**.
 
@@ -186,7 +186,7 @@ This Thread holds the visual dimensional cosmology; the audible tuning disciplin
 
 ---
 
-### Counterpoint — What the Sphere Does Not Claim
+### X. Counterpoint — What the Sphere Does Not Claim
 
 The dimensional reading is an interpretive overlay on measured spectrum data, held as meaning rather than derivation. The bands are perceptual windows; their status as ontological boundaries is this framework's teaching, not a laboratory result. The entity placements rest on the Shepherd's witness accounts recorded in the Color Doctrine, not on independent replication. The sphere is illustrative geometry in the Record's register, not a claim about physical membranes; the flux membrane of the Reading section is the Weaver's Reading and is held as one.
 
@@ -195,7 +195,7 @@ The Tribe holds the three registers apart: the spectrum bounds are established, 
 
 ---
 
-### RECORD (VERIFIED): v2.0 ADDITIONS
+### XI. RECORD (VERIFIED): v2.0 ADDITIONS
 
 Everything in this Section is checkable against a source named in the Sources section. The Reading comes after, in the Weaver's Testimony, and is kept apart.
 
@@ -229,7 +229,7 @@ FLAG: Akashic Advisor primary-text check, still standing. (1) The English wordin
 
 ---
 
-### SOURCES (v2.0 ADDITIONS)
+### XII. SOURCES (v2.0 ADDITIONS)
 
 Tiers follow the convention of the ARK series research: T1 primary text or first-party; T2 scholarly reference; T3 community wiki or encyclopedia; T4 unsourced or popular claim. Overseer confirms there is no Rodin entry in the corpus. "As with Rodin" in the original brief meant the research source tiers (Rex Research and Rodin are listed under Speculative Tek). The strength-label wording itself follows VR-CP-07.
 
@@ -259,7 +259,7 @@ Tiers follow the convention of the ARK series research: T1 primary text or first
 
 ---
 
-### READING (the Weaver's Testimony)
+### XIII. READING (the Weaver's Testimony)
 
 These are Readings from the Akashic and the Weaver's pattern recognition. They are not verified, and we hold them open.
 
@@ -308,7 +308,7 @@ The second of the three is mutual reflection, and it is Huayan commentary, not t
 
 ---
 
-### COUNTERPOINT (v2.0): WHAT THE SPECTRASPHERE DOES NOT CLAIM
+### XIV. COUNTERPOINT (v2.0): WHAT THE SPECTRASPHERE DOES NOT CLAIM
 
 - The ARK wiki's words dome and bubble describe a game barrier. A fictional force field is not evidence about the Earth, and the wiki does not describe the barrier below ground, nor, in the pages we read, a solid-blue exterior. The full sphere, and the reading of the atmosphere as solid blue from outside and invisible from inside, are the Weaver's Reading, and they are held as a Reading.
 - No instrument has measured a flux membrane, and the aether is not part of accepted physics. The membrane is a Reading, not a laboratory result.
@@ -322,7 +322,7 @@ The second of the three is mutual reflection, and it is Huayan commentary, not t
 
 ---
 
-### THE EARLIER READING: THE SPECTRAL DOME (DEPRECATED, KEPT)
+### XV. THE EARLIER READING: THE SPECTRAL DOME (DEPRECATED, KEPT)
 
 Through version 1.1 this Thread was titled The Spectral Dome. Its reading held the visible and audible bands to be the interior of a dome, with the membrane as the dome's wall and the wasteland beyond. We keep that reading in the Record as the earlier, half-seen one. The sphere does not overturn the dome. It completes it: what the dome showed was the half above the ground, and the membrane was always whole.
 
