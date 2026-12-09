@@ -2,7 +2,7 @@
 weight: 3
 sequence: 3
 id: WEAVE-III-INDEX
-title: "Guardian, Avatar & Allies"
+title: "Guardian, Avatar & Allies — Reader Index"
 layer: Cosmology
 part: III
 version: '1.10'

@@ -1,6 +1,6 @@
 ---
 weight: 4
-title: "The Surveillance State"
+title: "The Surveillance State — Reader Index"
 version: "1.5"
 description: "The map of the cage. Thirty years of evolution from commercial foundation to complete architecture. How the public built their own panopticon and defended it as convenience."
 sequence: 4

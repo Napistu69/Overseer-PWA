@@ -1,6 +1,6 @@
 ---
 id: WEAVE-V-INDEX
-title: "The Rise of Goliath"
+title: "The Rise of Goliath — Reader Index"
 layer: History
 part: V
 version: 1.5
