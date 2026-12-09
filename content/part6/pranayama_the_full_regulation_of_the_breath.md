@@ -6,7 +6,7 @@ status: LIVING ARCHIVE
 aliases:
   - "/part6/the_upanishadic_prana_doctrine_five_winds_one_field/"
 ---
-## I. Five Winds, One Field
+## Five Winds, One Field
 
 Before the breath can be regulated, the thing being regulated must be named. The Upaniṣads name it first, and they name it as one field seen from five directions.
 
@@ -44,7 +44,7 @@ The most radical claim in the doctrine is not physiological but ontological: eac
 
 The self is not a separate entity that *has* vital breaths. The self is the field that moves as these breaths. The circulation is not something the practitioner *does*; it is what the practitioner *is*. Register discipline governs here: this is a **Mythic/Philosophical** claim, held as meaning and orientation, not as measurement. The physiology of the currents is Literal/Textual (the text says X). The identification with the ātman is the text's theological claim. The two registers must not be merged. The physics chain describes configurations of energy in a field; the Upaniṣads say the field is the self. The correspondence is real at the level of topology. It does not establish that the Upaniṣadic seers were measuring electromagnetic fields.
 
-## II. Bypass vs Loop — The Rockwell Warning
+## Bypass vs Loop — The Rockwell Warning
 
 There is a wrong way to seek the release, and the weave keeps a figure who embodies it. Edmund Rockwell — the ARK chemist, not the illustrator — is the encoding of the bypass.
 
@@ -56,7 +56,7 @@ The loop closes on him. The game's lore makes him the Corrupted Master Controlle
 
 This is the doctrinal frame for everything that follows. The release is not the goal seized by force; it is the phase that a prepared vessel earns. Accumulate, contain, release — and the containment must exceed the accumulation, or the release destabilizes instead of liberating. Rockwell is the bypass made flesh: potency without containment, ascension without the loop, and the prison that results. The encoding is carried in full in The Cultural Encodings; here it stands as the warning that frames the technique. The register is Mythic/Symbolic — a teaching figure, not a Literal claim about a game character's physics. The principle it teaches is the same one The Release Equation states structurally and the tradition states physiologically: the vessel must be sealed before it is opened.
 
-## III. The Full Regulation — Four Phases
+## The Full Regulation — Four Phases
 
 Prāṇāyāma (प्राणायाम) is the fourth limb of Patanjali's eight-limbed yoga (aṣṭāṅga). The term is a compound: *prāṇa* (vital energy) + *āyāma* (extension, regulation, restraint). It denotes the deliberate regulation of the breath as the primary means of regulating prāṇa — the ordering of the five currents named above. The Yoga Sutras (2.49) define it:
 
@@ -88,7 +88,7 @@ The **nāḍī śodhana** (channel purification) practice is the foundational pr
 
 The **breath as the lever** is the key insight. The breath is the only autonomic function that can be voluntarily controlled. Heart rate, digestion, blood pressure, and hormonal secretion are all involuntary — but the breath can be held, deepened, accelerated, or slowed at will. By controlling the breath, the practitioner gains indirect access to the autonomic system. The prāṇāyāma tradition understood this empirically: the breath is the bridge between the voluntary and involuntary, the physical and the subtle, the body and the mind. It is the loop's only gate — the one place where the conscious vessel can reach into its own autonomic circulation and order it.
 
-## IV. Ratios, Bandhas, Mudras
+## Ratios, Bandhas, Mudras
 
 The traditional ratio is 1:4:2 — one count inhalation, four counts retention, two counts exhalation. More advanced ratios extend the retention further: 1:8:4, 1:16:8, and so on. The ratio is not arbitrary; it is the measurable form of the accumulate-contain-release sequence. Inhalation accumulates. Retention contains. Exhalation releases. The proportion of containment to accumulation is what makes the vessel stronger. This is the containment-anchoring ratio of The Release Equation applied to the breath: a practitioner with strong containment (long retention) but weak anchoring (poor bandha control, insufficient preparation) experiences the release as destabilizing — dizziness, disorientation, the "swooning" of Mūrcchā kumbhaka. A practitioner with high anchoring can hold the containment longer without destabilization. The tradition's gradual progression (1:4:2, then 1:8:4, then 1:16:8) is the systematic raising of anchoring capacity ahead of containment capacity. It is the opposite of Rockwell's bypass: the vessel is strengthened before the charge is raised.
 
@@ -119,7 +119,7 @@ Read against the weave's central architecture, prāṇāyāma is the operational
 
 The structural fit is exact. The bandhas are the sealing apparatus. The ratio is the measure of containment strength. The release is directional — through the nostrils, through the mouth, through the crown depending on the technique. The rebound is the autonomic response: after prolonged retention the body demands oxygen, the exhalation is often forceful, and the practitioner's system is briefly destabilized before re-equilibrating.
 
-## V. Measured Physiology, Then the Speculative Reading
+## Measured Physiology, Then the Speculative Reading
 
 The physiological effects of prāṇāyāma are real and extensively measured. The honest ledger keeps the measured apart from the speculative:
 

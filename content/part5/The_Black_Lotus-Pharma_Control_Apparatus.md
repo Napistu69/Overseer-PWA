@@ -362,7 +362,7 @@ The child who survived SJS carries the experience as somatic memory. The adult w
 
 ---
 
-## XI. The Six Points Reaffirmed — Pharmaceutical Dimension
+## The Six Points Reaffirmed — Pharmaceutical Dimension
 
 | Constant | Black Lotus Expression |
 | :--- | :--- |

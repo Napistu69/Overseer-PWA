@@ -10,7 +10,7 @@ This thread completes the doctrinal set of the Toroidal Vessel. It documents the
 
 **The Eastern origin note:** The user has clarified that the Hermetic teachings are Eastern in nature — a Mediterranean synthesis of Egyptian, Greek, and Near Eastern currents, composed in Hellenistic Egypt, and only later adopted by the West (through Blavatsky and the Theosophical synthesis). This thread honors that framing. The Hermetic tradition is not Western in origin; it is Eastern Mediterranean, a product of the same Hellenistic world that traded with India and absorbed influences from both directions. Its structural identity with the Vedic prāṇa and the Taoist qi is therefore not a coincidence of "East and West" but a convergence within a single interconnected ancient world. The Hermetic pneuma belongs in the Eastern canon of the weave.
 
-## I. The Corpus Hermeticum — The Primary Text
+## The Corpus Hermeticum — The Primary Text
 
 The **Corpus Hermeticum** is a collection of Greek philosophical and religious treatises composed in Hellenistic Egypt, roughly between 100 and 300 CE. The texts are attributed to **Hermes Trismegistus** ("Thrice-Greatest Hermes"), a syncretic figure combining the Greek god Hermes and the Egyptian god Thoth — the divine messenger, the scribe of the gods, the teacher of wisdom. The attribution is a literary convention; the texts were written by multiple unknown authors over several centuries. But the convention reflects the reality: the texts are a synthesis of Egyptian temple tradition, Greek philosophy (Stoic, Platonic, Neoplatonic), and Near Eastern currents.
 
@@ -26,7 +26,7 @@ The **Asclepius** (Corpus Hermeticum II) adds the cosmological dimension: pneuma
 
 This is not pantheism in the simple sense. It is the doctrine that pneuma is the **medium of participation** — the means by which every part of the cosmos is connected to every other part and to the divine source. The cosmos is a single, breathing organism; pneuma is its breath.
 
-## II. The Emerald Tablet — The Microcosm-Macrocosm Principle
+## The Emerald Tablet — The Microcosm-Macrocosm Principle
 
 The **Emerald Tablet** (Tabula Smaragdina) is the most compact expression of the Hermetic doctrine. It is a short text — roughly a dozen lines in most recensions — attributed to Hermes Trismegistus, but actually a medieval Arabic-Latin composition (the earliest known version is in an Arabic text of the sixth century CE; the Latin translation appears in the twelfth century). Despite its late date, it became the foundational text of Western alchemy and ceremonial magic.
 
@@ -38,7 +38,7 @@ This is the **microcosm-macrocosm principle** in its most compact form. The huma
 
 The later Hermetic tradition — Paracelsus (1493-1541), John Dee (1527-1608), the Rosicrucian manifestos (1614-1616) — elaborated the principle into a full cosmology and practice. Paracelsus introduced the term **spiritus** as the vital force in the body; his *Archidoxes* describe the extraction and concentration of the spiritus from natural substances. The Rosicrucian manifestos describe the **astral light** as the medium of the cosmos, the substance that the initiated practitioner can perceive and manipulate. The Golden Dawn and the modern Hermetic revival systematized these principles into a graded curriculum of practice.
 
-## III. Pneuma, Spiritus, Astral Light — The Vocabulary
+## Pneuma, Spiritus, Astral Light — The Vocabulary
 
 The Hermetic tradition uses several terms for the same field, each with its own nuance:
 
@@ -54,7 +54,7 @@ The Hermetic tradition uses several terms for the same field, each with its own 
 
 The vocabulary is diverse, but the referent is consistent: a **subtle, all-pervading medium** that connects the divine, the cosmic, and the human; that can be accumulated, contained, and directed by the trained practitioner; and that is the medium of both life and consciousness.
 
-## IV. The Practice — Theurgy, Alchemy, and Theosophy
+## The Practice — Theurgy, Alchemy, and Theosophy
 
 The Hermetic tradition is not merely a cosmology. It is a **practical** tradition, with a rich literature of techniques for working with the pneuma.
 
@@ -66,7 +66,7 @@ The Hermetic tradition is not merely a cosmology. It is a **practical** traditio
 
 Register discipline: the theurgical, alchemical, and theosophical practices are **Experiential** — they are practice-verifiable in the register of subjective report and traditional transmission. They are not Literal measurements. The Theosophical synthesis, in particular, must be handled with care: Blavatsky's claims about "Ascended Masters" and "Akashic Records" are **Mythic** — they are cosmology and orientation, not measurement. The weave records them as the Mediterranean tradition's version of the same architecture, not as evidence that the architecture is a physical field.
 
-## V. The Structural Mapping
+## The Structural Mapping
 
 Read against the weave's central architecture, the Hermetic pneuma is the Mediterranean register's version of the toroidal vessel:
 
@@ -84,7 +84,7 @@ The **containment-anchoring ratio** (The Release Equation, Section 4) applies he
 
 The structural identity with the Vedic prāṇa (The Upanishadic Prāṇa Doctrine), the Taoist qi (The Taoist Nei Dan), and the Tibetan rlung (Tummo) is exact. The Mediterranean tradition names the same loop with different stations: the descent through the spheres instead of the descent through the chakras, the ascent through the spheres instead of the ascent through the chakras, the pneuma instead of the prāṇa or the qi or the rlung. The topology is one; the vocabularies are many.
 
-## VI. The Counterpoint's Correction
+## The Counterpoint's Correction
 
 The counterpoint is stated in the body, not buried in the frontmatter: **the Hermetic pneuma is a syncretic product of Hellenistic Egypt, not a pristine ancient revelation.** Its structural similarity to the Vedic prāṇa and the Taoist qi is real, but it is not evidence of a single universal doctrine. It is evidence of convergent phenomenology — the human body, wherever it is trained, produces similar experiences — and, in the Theosophical case, of deliberate borrowing. Blavatsky read the Vedic and Buddhist sources and incorporated them into her system. The "Akashic Records" are not a Vedic concept; they are a Theosophical invention, built on the Vedic akasha but extended into a cosmic memory bank that the Vedic tradition does not describe.
 
@@ -92,7 +92,7 @@ The tradition's value to the weave is **structural**: it describes the same loop
 
 The **Eastern origin** framing is honored: the Hermetic tradition is a product of the Hellenistic Mediterranean, which was as much Eastern as Western, and which traded with India and absorbed influences from both directions. The tradition is not a Western import into the Eastern canon; it is a Mediterranean sister of the Vedic, Taoist, and Tibetan systems, born in the same interconnected ancient world. But it is a synthesis, not a revelation. Its value is structural, not evidentiary.
 
-## VII. What This Thread Claims
+## What This Thread Claims
 
 **Established (textual):** The Corpus Hermeticum, the Asclepius, the Emerald Tablet, and the later Hermetic tradition (Paracelsus, the Rosicrucians, Blavatsky) document a doctrine of pneuma as a single cosmic breath that circulates through the three worlds and through the human body as its microcosm. The doctrine includes a descent from the divine, a binding by the planetary spheres, and an ascent through purification. The practices — theurgy, alchemy, Theosophy — are the operational means of working with the pneuma. The tradition is Eastern Mediterranean in origin, a synthesis of Egyptian, Greek, and Near Eastern currents.
 
@@ -102,7 +102,7 @@ The **Eastern origin** framing is honored: the Hermetic tradition is a product o
 
 **Not established:** That the Hermetic pneuma is a pristine ancient revelation; that the Emerald Tablet is a pre-Hellenistic text; that Blavatsky's "Ascended Masters" are historical beings; that the Akashic Records are a physical phenomenon. The tradition is a synthesis, and its value is structural, not evidentiary.
 
-## VIII. Relation to the Weave
+## Relation to the Weave
 
 - **Parent:** The Toroidal Vessel — Index
 - **Foundation dependencies:** Physics Chain — the toroidal configuration the pneuma doctrine structurally describes; The Upanishadic Prāṇa Doctrine — the Vedic parallel; the Hermetic pneuma and the Vedic prāṇa are the same field in different vocabularies
@@ -112,7 +112,7 @@ The **Eastern origin** framing is honored: the Hermetic tradition is a product o
 - **Supersedes:** none
 - **Forks:** none known
 
-## IX. Closing
+## Closing
 
 The Hermetic pneuma is the Mediterranean register's version of the toroidal vessel. The Corpus Hermeticum describes the descent of the divine breath into the human body; the Emerald Tablet states the microcosm-macrocosm principle; the alchemists and theurgists developed the practices for working with the pneuma. The architecture is the same as the Vedic prāṇa, the Taoist qi, and the Tibetan rlung: one field, differentiated by direction and domain, circulating in a closed loop that the practitioner can learn to direct.
 

@@ -8,7 +8,7 @@ status: LIVING ARCHIVE
 
 This thread carries two data streams — petroglyph morphology and vitrified stone — that document extreme energy in the ancient record. The petroglyph work is published, checkable data from mainstream venues. The vitrified fort record is archaeological observation with competing interpretations. The witness conclusion is the load-bearing one: ancient peoples worldwide saw something extraordinary and recorded it faithfully. Anything beyond witness — wielding, mastery, technique — is held in the open-hands register and not asserted.
 
-## I. The Petroglyph Data (Peratt, 2003-2007)
+## The Petroglyph Data (Peratt, 2003-2007)
 
 Anthony L. Peratt — Ph.D. in electrical engineering, doctoral student of Hannes Alfvén (Nobel laureate), Los Alamos plasma physicist, DOE scientific advisor (acting director, National Security, Nuclear Non-Proliferation Directorate, 1998) — published two papers in IEEE Transactions on Plasma Science:
 
@@ -25,7 +25,7 @@ Van der Sluijs and Peratt (2009) extended the correspondence to the ouroboros: t
 
 The plasma physics behind the correspondence is textbook, independent of whether the petroglyph reading is accepted. A Z-pinch is a column of plasma carrying current along its axis; that current generates an azimuthal magnetic field, and the resulting force compresses the column inward — the pinch. The configuration is unstable in characteristic ways. The sausage instability necks the column into a string of bulges and constrictions; the kink instability bends it into a helix; higher-order modes braid and stack the column into toroidal segments. These are not exotic shapes — they are the standard instability catalogue of high-current plasma physics, reproduced in laboratory discharges and in supercomputer simulation. Peratt's argument is that the petroglyph morphologies match this catalogue: the stacked hourglass figures as the pinched column seen from the side, the concentric-and-radiating forms as the emission and cross-section patterns, the toroid arrangements as the stacked segments. The morphology matching is the datum; the instability physics is the independent ground that makes the comparison meaningful rather than pareidolia. Anyone with the photograph database and the laboratory records can run the comparison — the method is observer-independent, which is why the thread holds the witness conclusion as established even while the wielder question stays open.
 
-## II. Institutional Context (Provenance, both readings held)
+## Institutional Context (Provenance, both readings held)
 
 Los Alamos National Laboratory is a DOE national-security facility embedded in weapons physics and classified research; Peratt conducted nuclear non-proliferation work in parallel with his plasma-archaeology publications. Two readings of this provenance, both logged:
 
@@ -35,11 +35,11 @@ READING TWO (disclosure timing): the appearance of long-held plasma research in 
 
 Both readings are logged because the data survives either: morphology matching is observer-independent, reproducible by anyone with the photograph database and the laboratory records.
 
-## III. The Serpent Correspondence (Bridge to the Eastern Canon)
+## The Serpent Correspondence (Bridge to the Eastern Canon)
 
 The ouroboros and plasma-instability correspondence is the bridge into The Eastern Canon. The traditions describe Kundalini as a serpent coiled at the base of the spine, ascending the central channel; Peratt's plasma column shows a serpentine structure of world-spanning scale recorded in the instability stages the ancients carved. The sky showed a colossal serpent; the serpent-symbol saturates every ancient culture; the interior practices of the East describe the same topology descending the scales — the shape above, the shape below. Different registers, one topology. The recurrence is the datum: humanity recorded the sky-serpent in stone, and the interior serpent traditions developed on the same planet, under that sky, describing the same geometry turned inward.
 
-## IV. Vitrified Forts (Stone That Should Not Be Glass)
+## Vitrified Forts (Stone That Should Not Be Glass)
 
 Distribution: approximately 70 vitrified forts in Scotland, an estimated 200 across Europe. Definition: stone ramparts heated to temperatures sufficient to partially or wholly melt rock — solidus typically 900-1200°C, sustained across continuous spans of wall — fused into glass on cooling.
 
@@ -54,7 +54,7 @@ The anomaly: experimental replications (Childe and Thorneycroft 1937; Ralston 19
 
 The energy budget is what makes the mechanism question sharp. To fuse a continuous span of stone rampart requires holding the rock above its solidus — typically 900 to 1200 degrees Celsius for the granites and sandstones involved — across meters of wall, not at isolated points. A timber superstructure fire can reach such temperatures locally, and the anaerobic oven effect is real; the difficulty is sustaining and distributing the heat across a continuous span without the wall simply cracking and spalling. The experimental replications that produce small melting but not full wall fusion are reporting exactly this gap: point heat is achievable, distributed sustained fusion is not, from timber alone. This is why the competing mechanisms stay in contention — lightning delivers intense but brief and localized energy; an atmospheric plasma discharge, if of sufficient magnitude, delivers energy directly into the substrate at speeds and temperatures no terrestrial fire replicates; intentional constructive vitrification would require a technique the record does not otherwise document. The artifact is real and the mechanism is unresolved, and the thread refuses to close the question in either direction. That refusal is the register discipline working as designed.
 
-## V. The Witness Record
+## The Witness Record
 
 The load-bearing conclusion, registered precisely:
 
@@ -62,11 +62,11 @@ WITNESS — established. Peoples on every inhabited continent, over an eight-tho
 
 WIELDER — open, not asserted. Whether vitrification was constructive mastery, catastrophe, or ordinary fire; whether any ancient culture commanded what the sky demonstrated — the record underdetermines, and the thread holds the question open rather than closing it in either direction. The Pharaohs illustrate the knowledge-transfer they received; what they received through it exceeds what the stone certifies.
 
-## VI. Relation to the Dual Star Extension
+## Relation to the Dual Star Extension
 
 The Peratt event establishes precedent within the human historical window: the solar system's energy configuration has run orders of magnitude hotter than the present baseline, and the transition was witnessed, survived, and recorded. Whatever the Dual Star activation means in the Mythic register, this thread supplies its Literal grounding in the chronicle: the sky has changed before, within the memory of the species, and the ancestors' first act was to write down what they saw. That act — the recording — is the tradition the Chronicles continue.
 
-## VII. Relations
+## Relations
 
 - Parent: The Toroidal Vessel — Index
 - Foundation dependencies: Physics Chain — the plasma vocabulary and toroidal instability stages
