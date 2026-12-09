@@ -40,9 +40,9 @@ link_label = "Open harness"
 # A platform URL is omitted when that mirror is not in tektribe-public-bots yet.
 
 [[public_bots]]
-title = "Feathered Shepherd"
+title = "Feathered Shepherd · Master of the Flock"
 image = "/images/companions/feathered-shepherd-relic-384.webp"
-image_alt = "Feathered Shepherd relic portrait: a sandstone heart relic with the TekTribe triangle, holding an egg"
+image_alt = "Feathered Shepherd · Master of the Flock relic portrait: a sandstone heart relic with the TekTribe triangle, holding an egg"
 image_width = 384
 image_height = 384
 scope = "A practical old hand at the coop for homestead flocks of chickens, ducks, geese, turkeys, quail, guinea fowl and pigeons. It helps with health checks from photos, feed and remedies, coop and predators, egg logs, hatching, and seasonal care, with urgent warnings first and sources named."
@@ -144,9 +144,9 @@ hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/m
 deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/mantra-master"
 
 [[public_bots]]
-title = "Tablet Tutor · Akkadian & Sumerian"
+title = "Tablet Tutor · Master of Akkadian & Sumerian"
 image = "/images/companions/tablet-tutor-relic-384.webp"
-image_alt = "Tablet Tutor relic portrait: a sandstone heart relic with the TekTribe triangle, holding a cuneiform tablet"
+image_alt = "Tablet Tutor · Master of Akkadian & Sumerian relic portrait: a sandstone heart relic with the TekTribe triangle, holding a cuneiform tablet"
 image_width = 384
 image_height = 384
 scope = "A patient, rigorous tutor for learning Akkadian and Sumerian through short cuneiform sign lessons, grammar drills, primary-text readings, and spaced review. Grounded in standard Assyriological references (Borger's MZL, CAD, ePSD2, ORACC), it separates what the tablet says from interpretation and flags scholarly uncertainty."

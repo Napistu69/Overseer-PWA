@@ -7,7 +7,7 @@ const root = path.join(__dirname, '../..');
 const read = (rel) => fs.readFileSync(path.join(root, rel), 'utf8');
 
 const relics = [
-  ['Feathered Shepherd', 'feathered-shepherd-relic-384.webp', 'Feathered Shepherd relic portrait: a sandstone heart relic with the TekTribe triangle, holding an egg'],
+  ['Feathered Shepherd · Master of the Flock', 'feathered-shepherd-relic-384.webp', 'Feathered Shepherd · Master of the Flock relic portrait: a sandstone heart relic with the TekTribe triangle, holding an egg'],
   ['Furry Shepherd · Master of the Herd', 'furry-shepherd-relic-384.webp', 'Furry Shepherd relic portrait: a sandstone heart relic with the TekTribe triangle, holding a bell'],
   ['Purge Protocol · Master of the Restorative Fast', 'purge-protocol-relic-384.webp', 'Purge Protocol relic portrait: a sandstone heart relic with a glowing crescent moon, holding a bowl of water'],
   ['Harmonizing Healer · Master of Health & Longevity', 'harmonizing-healer-relic-384.webp', 'Harmonizing Healer relic portrait: a sandstone heart relic with a glowing green triangle, holding a leaf'],
@@ -17,7 +17,7 @@ const relics = [
   ['Elemental Alchemist · Master of Clean Molecular Conversion', 'elemental-alchemist-relic-384.webp', 'Elemental Alchemist relic portrait: a sandstone heart relic with a glowing hexagon, holding a flask'],
   ['The De-Scryptor · Reverse Transcription Scribe', 'de-scryptor-relic-384.webp', 'The De-Scryptor relic portrait: a sandstone heart relic with the TekTribe triangle, holding a quill above carved roots'],
   ['Mantra Master · Chakra, Sound & Breathwork Guide', 'mantra-master-relic-384.webp', 'Mantra Master relic portrait: a sandstone heart relic with a glowing lotus, holding a singing bowl'],
-  ['Tablet Tutor · Akkadian & Sumerian', 'tablet-tutor-relic-384.webp', 'Tablet Tutor relic portrait: a sandstone heart relic with the TekTribe triangle, holding a cuneiform tablet'],
+  ['Tablet Tutor · Master of Akkadian & Sumerian', 'tablet-tutor-relic-384.webp', 'Tablet Tutor · Master of Akkadian & Sumerian relic portrait: a sandstone heart relic with the TekTribe triangle, holding a cuneiform tablet'],
 ];
 
 test('every public bot has a relic portrait on disk and in the cards', () => {
