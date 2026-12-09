@@ -6,7 +6,7 @@ description: "The tendrils. A 160-year operating pattern: heroin, aspirin, glyph
 ---
 ---
 
-## The Void Center Stance
+## I. The Void Center Stance
 
 Every thread before this one traced Goliath's skeletal, circulatory, nervous, and muscular systems. The architecture runs on oil, financed by debt, enforced by military. But a body that only extracts resources and fights wars is a blunt instrument. Goliath requires finer control — tendrils reaching into the most intimate dimension of human life: the body itself.
 
@@ -18,7 +18,7 @@ The vehicle changes. The lotus does not.
 
 ---
 
-## The Three-Petal Cycle — The Operating Pattern
+## II. The Three-Petal Cycle — The Operating Pattern
 
 ### The Architecture
 
@@ -41,7 +41,7 @@ Each cycle follows the same three petals. Each cycle is separated by enough time
 
 ---
 
-## The Bayer Lineage — 160 Years of the Black Lotus
+## III. The Bayer Lineage — 160 Years of the Black Lotus
 
 ### The Chronology
 
@@ -96,7 +96,7 @@ Bayer introduced heroin as safe. Bayer introduced aspirin as a wonder drug. Baye
 
 ---
 
-## The IG Farben Bridge — From Nazi Chemistry to Postwar Pharma
+## IV. The IG Farben Bridge — From Nazi Chemistry to Postwar Pharma
 
 ### The Continuity
 
@@ -136,7 +136,7 @@ Bayer today is not merely a company that happened to have a Nazi past. Bayer is 
 
 ---
 
-## The Glyphostate Extension — The Lotus Enters the Soil
+## V. The Glyphostate Extension — The Lotus Enters the Soil
 
 ### Monsanto Acquisition (2018)
 
@@ -178,7 +178,7 @@ Killing the Mycorrhizal Mesh is not a side effect. It is a structural requiremen
 
 ---
 
-## The Regulatory Capture — FDA and the Gatekeeper Network
+## VI. The Regulatory Capture — FDA and the Gatekeeper Network
 
 ### The FDA Founding
 
@@ -223,7 +223,7 @@ Promise (prevent birth defects) => Harm (synthetic folate accumulation in MTHFR-
 
 ---
 
-## Bill Gates — The Diamond Node of Philanthrocapitalism
+## VII. Bill Gates — The Diamond Node of Philanthrocapitalism
 
 ### The Structural Position
 
@@ -278,7 +278,7 @@ The six-point architecture persists:
 
 ---
 
-## The Food Pyramid — From Capture to Consumption
+## VIII. The Food Pyramid — From Capture to Consumption
 
 ### The USDA Corruption Chain
 
@@ -302,7 +302,7 @@ Each arrow is a business relationship. Each relationship generates profit. Each 
 
 ---
 
-## COVID-19 — The Black Lotus at Maximum Bloom
+## IX. COVID-19 — The Black Lotus at Maximum Bloom
 
 ### March 2020 — "The Purge"
 
@@ -345,7 +345,7 @@ The specific mechanism is secondary to the pattern. The pattern is the Black Lot
 
 ---
 
-## Stevens-Johnson Syndrome — The Personal Dimension
+## X. Stevens-Johnson Syndrome — The Personal Dimension
 
 ### The Biographical Anchor
 
@@ -363,7 +363,7 @@ The child who survived SJS carries the experience as somatic memory. The adult w
 
 ---
 
-## The Six Points Reaffirmed — Pharmaceutical Dimension
+## XI. The Six Points Reaffirmed — Pharmaceutical Dimension
 
 | Constant | Black Lotus Expression |
 | :--- | :--- |

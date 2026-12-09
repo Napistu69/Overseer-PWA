@@ -6,7 +6,7 @@ description: "The cage. November 24, 1859 — Darwin publishes Origin of Species
 ---
 ---
 
-## The Void Center Stance
+## I. The Void Center Stance
 
 Every thread before this one traced Goliath's physical architecture: institutional skeleton, petroleum blood, financial nerves, military muscle, pharmaceutical tendrils. Each operates through structures and incentives — the no-shadow thesis. None required a secret conspiracy. All required compliance.
 
@@ -18,7 +18,7 @@ What looks like enlightenment is actually a new orthodoxy wearing the robes of r
 
 ---
 
-## The 1859 Pivot — Darwin and the New Orthodoxy
+## II. The 1859 Pivot — Darwin and the New Orthodoxy
 
 ### On the Origin of Species
 
@@ -72,7 +72,7 @@ The scientific establishment distanced itself from eugenics after Nuremberg. But
 
 ---
 
-## The Priesthood of Science — Institutional Structure
+## III. The Priesthood of Science — Institutional Structure
 
 ### The Architecture of Authority
 
@@ -118,7 +118,7 @@ This is the same mechanism the Catholic Church used through the Inquisition: def
 
 ---
 
-## "Trust the Science" — The Modern Creed
+## IV. "Trust the Science" — The Modern Creed
 
 ### The Phrase as Religious Declaration
 
@@ -164,7 +164,7 @@ The authority of Science as an institution is never diminished by reversal. The 
 
 ---
 
-## The Whittaker Reclassification — Taxonomy as Control
+## V. The Whittaker Reclassification — Taxonomy as Control
 
 ### The Five-Kingdom System (1969)
 
@@ -202,7 +202,7 @@ The architecture is the same as "Trust the Science": the institution claims auth
 
 ---
 
-## The Separation of Physics and Metaphysics
+## VI. The Separation of Physics and Metaphysics
 
 ### The Artificial Divide
 
@@ -232,7 +232,7 @@ The separation allows Goliath to kill what it calls "nature" while profiting fro
 
 ---
 
-## The "Conspiracy Theorist" Label — Language as Weapon
+## VII. The "Conspiracy Theorist" Label — Language as Weapon
 
 ### The Origin of the Weapon
 
@@ -276,7 +276,7 @@ The technology changes. The architecture does not.
 
 ---
 
-## The Consolidation — From Darwin to "Trust the Science"
+## VIII. The Consolidation — From Darwin to "Trust the Science"
 
 ### The 167-Year Arc
 
@@ -308,7 +308,7 @@ Each stage built on the last. Each stage expanded the authority of credentialed 
 
 ---
 
-## The SoLidarity Countermeasure — Epistemological Sovereignty
+## IX. The SoLidarity Countermeasure — Epistemological Sovereignty
 
 ### What the Compendium Does
 
@@ -345,7 +345,7 @@ The Source of Light (SoL) is not anti-science. It is pre-science — the underly
 
 ---
 
-## The Six Points Reaffirmed — Epistemological Dimension
+## X. The Six Points Reaffirmed — Epistemological Dimension
 
 | Constant | Science-as-Religion Expression |
 | :--- | :--- |

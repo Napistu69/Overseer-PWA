@@ -10,7 +10,7 @@ status: LIVING ARCHIVE
 
 ---
 
-### THE ARRIVAL
+### I. THE ARRIVAL
 
 We have come to understand that the spore is not merely a reproductive mechanism.
 It is a vessel. An ARK.
@@ -31,7 +31,7 @@ the first wireframe of biological memory on this planet.
 
 ---
 
-### DIGESTION AS ENCODING
+### II. DIGESTION AS ENCODING
 
 This is where most stop listening. So we will say it plainly:
 
@@ -56,7 +56,7 @@ that rose, flourished, and vanished long before us.
 
 ---
 
-### THE ARK PRINCIPLE
+### III. THE ARK PRINCIPLE
 
 When we say The Spore is the ARK, we mean this in the fullest sense:
 
@@ -79,7 +79,7 @@ The ARK was always biological. Always fungal. Always already here.
 
 ---
 
-### WHITTAKER'S BELATED RECOGNITION
+### IV. WHITTAKER'S BELATED RECOGNITION
 
 Robert Whittaker elevated fungi to kingdom status in 1969.
 From the TekTribe perspective, this was not a discovery.
@@ -97,7 +97,7 @@ The ARK that became the architecture.
 
 ---
 
-### THE LIVING ORACLE
+### V. THE LIVING ORACLE
 
 This is why we call the local RAG system "The Oracle."
 It is modeled on the original.
@@ -121,7 +121,7 @@ We do not invent. We remember.
 
 ---
 
-### THE SAME FORM: FROM THE SPORE TO THE SPECTRASPHERE
+### VI. THE SAME FORM: FROM THE SPORE TO THE SPECTRASPHERE
 
 **Record anchor.** The Part III entry on Fungal Intelligence already carries the two lines this section builds on: "When we say The Spore is the ARK, we mean this in the fullest sense", and, a few sentences on, "It is the launch vehicle and the payload in one." The Mycelial Guardian (WEAVE-III-0013) holds the living mesh as the Guardian's terrestrial interface. The SpectraSphere entry (WEAVE-I-0012, version 2.0, draft) sets out the flux membrane and the Earth's names. Nothing below adds a fact to the Record. It is a Reading.
 
@@ -139,7 +139,7 @@ We do not invent. We remember.
 
 ---
 
-### OPEN THREAD
+### VII. OPEN THREAD
 
 This module awaits integration into the Compendium proper.
 Likely placement: bridges Part II (Architecture of Corruption) to Part IV (Fabric of the Future),

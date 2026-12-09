@@ -6,7 +6,7 @@ description: "The completed circuit. August 15, 1971 — Nixon closes the gold w
 ---
 ---
 
-## The Void Center Stance
+## I. The Void Center Stance
 
 Foundational Blueprint gave us the skeleton: six-point institutional architecture persisting across millennia. The Petro-Military Genesis gave us the blood: petroleum. Financial Nervous System gave us the nervous system: the Federal Reserve and 1913 legislative cascade. Military-Industrial Migration gave us the muscle: the Third Reich transplant and the military-industrial-congressional complex (MICC — formerly MIC in these threads; the term as originally drafted in Eisenhower's 1961 address).
 
@@ -18,7 +18,7 @@ What looks like monetary policy is actually planetary infrastructure.
 
 ---
 
-## The 1971 Decision — Nixon Shock
+## II. The 1971 Decision — Nixon Shock
 
 ### The Breton Woods Inheritance (1944)
 
@@ -77,7 +77,7 @@ The solution arrived in 1974.
 
 ---
 
-## The 1974 Saudi Deal — The Petrodollar Birth
+## III. The 1974 Saudi Deal — The Petrodollar Birth
 
 ### The Negotiation
 
@@ -138,7 +138,7 @@ Saudi Arabia's decision cascaded through OPEC:
 
 ---
 
-## The Enforcement Arm — War as Debt-Creation Cycle
+## IV. The Enforcement Arm — War as Debt-Creation Cycle
 
 ### War as Infrastructure Reset
 
@@ -187,7 +187,7 @@ No smoky room required. The incentives are aligned. When oil pricing shifts away
 
 ---
 
-## The Global Game — Corporation as Winner, Nation as Battleground
+## V. The Global Game — Corporation as Winner, Nation as Battleground
 
 ### Who Actually Wins Wars?
 
@@ -240,7 +240,7 @@ No one in this chain needs to conspire with anyone else. Each actor follows rati
 
 ---
 
-## The Unsustainable Arithmetic
+## VI. The Unsustainable Arithmetic
 
 ### The Numbers
 
@@ -288,7 +288,7 @@ This is the architecture eating itself. The enforcement arm (sanctions, seizures
 
 ---
 
-## The Silicon Hive-Mind Tuner — The Successor Architecture
+## VII. The Silicon Hive-Mind Tuner — The Successor Architecture
 
 ### The Bait-and-Switch
 
@@ -346,7 +346,7 @@ The Chronicles are not merely documenting the old system's death. They are mappi
 
 ---
 
-## The Six Points Reaffirmed — Petrodollar Dimension
+## VIII. The Six Points Reaffirmed — Petrodollar Dimension
 
 | Constant | Petrodollar Expression |
 | :--- | :--- |
