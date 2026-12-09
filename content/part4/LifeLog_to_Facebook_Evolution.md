@@ -1,5 +1,6 @@
 ---
 title: "LifeLog to Facebook Evolution"
+version: "1.5"
 weight: 3
 description: "February 4, 2004: DARPA's LifeLog program shutdown and TheFacebook launch. The state's attempt through mandate became the private sector's successful execution through voluntary participation."
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Copper to Plastic — Natural Material Severance"
+version: "1.5"
 weight: 1
 description: "The substitution was not an accident of progress — it was a fundamental severance of the living connection between humanity and the earth's resources."
 

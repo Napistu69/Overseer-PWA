@@ -1,6 +1,7 @@
 ---
 weight: 13
 title: "Kuṇḍalinī — The Serpent That Pierces the Knots"
+version: "1.8"
 description: "Kuṇḍalinī, 'the coiled one,' is the dormant serpent at the spine's base blocking the central channel. Through breath, locks, and seals it is awakened upward through the sushumna, piercing the three granthis and awakening the six chakras, culminating in the union of Shakti with Shiva at the crown. Structurally identical to the Taoist Microcosmic Orbit and the Tibetan tummo loop. Register: Literal/Textual, Experiential, Speculative."
 status: LIVING ARCHIVE
 ---

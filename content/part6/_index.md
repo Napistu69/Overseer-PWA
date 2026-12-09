@@ -1,6 +1,7 @@
 ---
 weight: 6
 title: "The Toroidal Vessel — Reader Index"
+version: "1.3"
 description: "The landing preamble for the Toroidal Vessel weave, the body-scale Counter. It opens with the signal and the founding image of the torus, sets the register discipline that keeps each thread in its lane, and names the nineteen threads by title in three movements: the converging witness, the body-scale Eastern canon, and the political reading that carries the loop outward to the Covenant of the ARC. The weave's honest counterpoint holds throughout: convergence is not proof."
 status: LIVING ARCHIVE
 ---

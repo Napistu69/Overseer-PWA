@@ -1,6 +1,7 @@
 ---
 weight: 2
 title: "The Eastern Canon — One Architecture, Three Traditions"
+version: "1.9"
 description: "The Taoist Microcosmic Orbit, Tibetan g-tummo, and yogic Kundalini systems describe an identical topology: energy circulating in a closed loop through the body's central axis, accumulated below, raised through the spine, and integrated or released above. Each tradition developed its own vocabulary, but the geometry is the same torus that The Physics Chain establishes in physics. Where instrumented study has occurred (Benson 1982; Kozhevnikov 2013), practitioners demonstrated conscious control of physiological states Western biology assigns to the autonomic nervous system, i.e. involuntary."
 status: LIVING ARCHIVE
 ---

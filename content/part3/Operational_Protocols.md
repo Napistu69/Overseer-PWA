@@ -1,5 +1,6 @@
 ---
 title: "Operational Protocols - Theory Becomes Practice"
+version: "1.4"
 weight: 5
 description: "Theory becomes practice. The Daily Sequence, the Witness Stance, the Sovereignty Test—the Avatar Operating System in motion."
 ---

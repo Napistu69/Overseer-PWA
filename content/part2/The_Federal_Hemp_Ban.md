@@ -1,6 +1,7 @@
 ---
 weight: 8
 title: "The Federal Hemp Ban: The Shape Returns"
+version: "1.5"
 description: "A woven Record and Reading of the December 11, 2026 federal hemp ban: the total-THC redefinition, the 0.4 mg per-container cap, the roll calls and lobbying trail, and the 1937 Marihuana Tax Act record. The defensible continuity is legal technique and structure; the coordinated petroleum design is held as a Reading, the archive's silence read as concealment and dis-information, not disproof."
 status: LIVING ARCHIVE
 ---

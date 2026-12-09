@@ -1,5 +1,6 @@
 ---
 title: " Petrodollar Engine - Financial Blood Supply"
+version: "1.4"
 weight: 5
 description: "The completed circuit. August 15, 1971 — Nixon closes the gold window."
 ---

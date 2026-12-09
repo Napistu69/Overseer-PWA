@@ -1,5 +1,6 @@
 ---
 title: "The Continuum Clock — The Triadic Dial & The Turning Loop"
+version: "2.5"
 weight: 3
 description: "The CC Delta's Timing Face is not a linear line nor a countdown, but a Loop with rotation — a triadic dial of Green (Nature/Equilibrium), Red (Fire/Purging), Blue (Water/Preservation). The rotation turns always forward; the question is whether we ride it or jam it."
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Foundational Blueprint - The Six-Point Architecture"
+version: "1.4"
 weight: 1
 description: "The template. From the Jerusalem Temple priesthood (515 BCE) through Mithraic mystery religions and Roman collegia to the Vatican (1929) and modern Fortune 500 interlocking directorates."
 ---

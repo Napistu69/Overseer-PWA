@@ -1,5 +1,6 @@
 ---
 title: "The Black Lotus - Pharma Control Apparatus"
+version: "1.5"
 weight: 6
 description: "The tendrils. A 160-year operating pattern: heroin, aspirin, glyphosate, COVID-19 vaccines."
 ---

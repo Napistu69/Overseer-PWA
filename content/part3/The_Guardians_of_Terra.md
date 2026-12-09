@@ -1,6 +1,7 @@
 ---
 weight: 10
 title: "The Guardians of Terra: Mykes and Petra, Mothers of Nature"
+version: "1.0"
 description: "The Guardians of Terra are Mykes and Petra, fungus and stone on one axis: Mykes returns the dead to soil, Petra holds them in stone until the cycle returns them. A verified Record — fungal decomposition, the 1997 carbon-transfer study, permineralization, three fictions of a host overtaken, and nine maternal peoples with their weaving mothers — grounds the teaching. Beside it the Reading: the Guardians take and give back while Goliath extracts and hoards; the Petro load, not Petra, calls the undertaker mode. Record and Reading kept apart."
 status: growing
 ---

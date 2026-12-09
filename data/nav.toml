@@ -42,6 +42,11 @@ url = "/tribe-tools/"
 group = "core"
 
 [[items]]
+label = "TekTribe Music"
+url = "/music/"
+group = "core"
+
+[[items]]
 label = "Sharing is Caring"
 url = "/sharing-is-caring/"
 group = "core"

@@ -1,6 +1,7 @@
 ---
 weight: 14
 title: "The Siddhis — Powers of the Attained Vessel"
+version: "1.9"
 description: "Patanjali's Yoga Sutras (Vibhuti Pada) enumerate the siddhis, attainments born of samyama — sustained one-pointed absorption. The classical eight include laghima (levitation) and khechari (flight, the tongue sealed into the nasal cavity). It documents the doctrine and maps its logic against the toroidal architecture. The siddhis are not evidence for the physics chain — they are the Vedic register's catalogue of a perfected vessel."
 status: LIVING ARCHIVE
 ---

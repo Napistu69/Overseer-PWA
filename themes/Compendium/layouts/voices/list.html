@@ -155,8 +155,9 @@
   <div class="container">
     <main id="voices-root" data-api="{{ .Site.Params.voicesAPI | default "https://api.overseer.ae/v1" }}">
       {{ partial "page-header-tile.html" (dict
-        "title" .Title
-        "subtitle" .Description
+                "title" .Title
+                "version" .Params.version
+                "subtitle" .Description
         "paragraphs" (slice (.Plain | strings.TrimSpace))
       ) }}
 

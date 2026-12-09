@@ -1,5 +1,6 @@
 ---
 title: "The Shadowzone & SoL's Light"
+version: "1.3"
 weight: 11
 description: "'Day' and 'night' are surface illusions — products of atmosphere and observer position on a rotating sphere. The true geometry is SoL's Light and the Shadowzone: two hemispheres of one rotation. Society teaches fear of both, trapping humanity in a manufactured artificial twilight. The duality dissolves when the geometry is seen: occlusion is position relative to the star, not the passage of time."
 ---

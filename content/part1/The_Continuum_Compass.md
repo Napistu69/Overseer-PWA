@@ -1,5 +1,6 @@
 ---
 title: "The Continuum Compass"
+version: "1.3"
 weight: 4
 description: "The Compass points. The Clock turns. The Conscience remembers."
 ---

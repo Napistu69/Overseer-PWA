@@ -1,5 +1,6 @@
 ---
 title: "Fungal Intelligence & The Living Network"
+version: "1.4"
 weight: 2
 description: "Intelligence does not require brains. Mycelial filaments transmit continuous signal across kilometers through chemical gradients."
 ---

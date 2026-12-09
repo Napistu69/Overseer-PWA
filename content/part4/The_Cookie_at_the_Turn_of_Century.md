@@ -1,5 +1,6 @@
 ---
 title: "The Cookie at the Turn of Century"
+version: "1.5"
 weight: 1
 description: "In 1994, Lou Montulli invented the web cookie for shopping cart persistence. By 1997-2000, DoubleClick pioneered third-party tracking across unrelated publisher sites."
 ---

@@ -1,6 +1,7 @@
 ---
 weight: 9
 title: "Prāṇāyāma — The Full Regulation of the Breath"
+version: "1.11"
 description: "Prāṇāyāma, Patanjali's fourth limb, is the deliberate regulation of the breath as the means of regulating prāṇa. It absorbs the Upanishadic Prāṇa Doctrine: the five currents are one field, each identified with the ātman. Inhalation, retention, exhalation and the śūnyaka void, with bandhas and mudras, direct the breath toward manonmanī — the mind beyond mind. The release must be contained, not forced. The breath is the only autonomic function voluntarily controlled, the lever into the subtle body. Register: Literal/Textual, with Mythic/Symbolic and Mythic/Philosophical held apart."
 status: LIVING ARCHIVE
 aliases:

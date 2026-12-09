@@ -1,6 +1,8 @@
 ---
-title: "Recommendation Engine Apotheosis"
+title: "Recommendation Engine Era"
+version: "1.5"
 weight: 9
+aliases: ["/part4/recommendation_engine_apotheosis/"]
 description: "Where collection becomes shaping. YouTube optimized for watch-time. TikTok compressed the dopamine cycle to seconds. What you see, hear, buy, believe—all determined by algorithms."
 ---
 

@@ -1,6 +1,7 @@
 ---
 weight: 4
 title: "Schauberger's Field Bridge — The Observer Who Watched Water"
+version: "0.9"
 description: "Viktor Schauberger (1885–1958), a forest warden, observed natural water movement and held that Nature's primary energy-organizing motion is the centripetal spiral vortex — inward-turning and self-sustaining — against the explosive centrifugal motion of human technology. His implosion machines were never independently verified. His value is methodological: a third entry point to the toroidal architecture, patient external observation, beside The Physics Chain and The Eastern Canon."
 status: LIVING ARCHIVE
 ---

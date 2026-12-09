@@ -1,7 +1,8 @@
 <section id="tribe-tools" aria-labelledby="tribe-tools-heading">
   {{ partial "page-header-tile.html" (dict
     "title" .Title
-    "paragraphs" (slice "Small programs from the TekTribe, published under open licenses. The source is public. A download is listed when a release exists.")
+      "version" .Params.version
+      "paragraphs" (slice "Small programs from the TekTribe, published under open licenses. The source is public. A download is listed when a release exists.")
   ) }}
   <div class="tools-grid">
     {{- range site.Data.tools.tools }}

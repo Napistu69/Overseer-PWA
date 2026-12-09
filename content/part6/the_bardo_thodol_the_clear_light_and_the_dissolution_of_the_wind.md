@@ -1,6 +1,7 @@
 ---
 weight: 15
 title: "The Bardo Thödol — The Clear Light and the Dissolution of the Winds"
+version: "1.8"
 description: "The Bardo Thödol, 'Liberation Through Hearing in the Intermediate State,' is the Tibetan guide for the dying. It maps the dissolution of the elements and winds, the clear light's arising, and the three bardos. It is the post-mortem continuation of Tummo: the clear light trained for in life, tested in the bardo — the toroidal loop's return to source. Register: Literal/Textual, Mythic, Speculative."
 status: LIVING ARCHIVE
 ---

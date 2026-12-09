@@ -1,6 +1,7 @@
 ---
 weight: 9
 title: "The Jihad Misconception: Inversion Case Study"
+version: "1.5"
 description: "Jihad derives from jahada, 'to strive'; the Quran prescribes no worldly punishment for apostasy. The death penalty rests on a solitary hadith chain, codified by jurists and weaponized by rulers against dissent. Modern jihadism descends from Qutb's takfir-vanguard fusion, not classical Islam; 'Death to America' is a 1979 political slogan, not doctrine. The case demonstrates the corrupted-versus-original inversion mechanism, each corrupted layer feeding the other."
 status: LIVING ARCHIVE
 ---

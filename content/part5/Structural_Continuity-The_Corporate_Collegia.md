@@ -1,5 +1,6 @@
 ---
 title: "Structural Continuity - The Corporate Collegia"
+version: "1.5"
 weight: 10
 description: "The vessel. Roman collegia => medieval guilds => joint-stock companies => multinational corporations."
 ---

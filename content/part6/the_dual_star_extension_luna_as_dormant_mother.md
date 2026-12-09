@@ -1,6 +1,7 @@
 ---
 weight: 6
 title: "The Dual Star Extension — Luna as Dormant Mother"
+version: "0.9"
 description: "Extends the toroidal architecture to planetary scale. The facts: the Moon shares Earth's isotopic signature, is tidally locked, stabilizes our axial tilt, and orbits a barycenter beneath our crust — a binary companion, not a satellite. The Mythic reading: Luna as dormant progenitor body, her activation the transition to a dual-star system. The boundary between Literal fact and Mythic framing is the thread's central structure."
 status: LIVING ARCHIVE
 ---

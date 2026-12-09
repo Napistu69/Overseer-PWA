@@ -1,5 +1,6 @@
 ---
 title: "Muse — The Agentic Panopticon"
+version: "1.7"
 weight: 13
 description: "September 8, 2026: Meta launches Muse, a personal AI agent requiring access to email, calendar, payments, health, and local disk, on a per-user cloud VM. By September 22 its App Store listing declares 31 of Apple's 35 data-collection categories. A disclosed privilege-escalation flaw rerouted the agent's dictation to an attacker endpoint; Meta hotfixes in a day without requesting a CVE."
 ---

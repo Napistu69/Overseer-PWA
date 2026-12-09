@@ -1,6 +1,7 @@
 ---
 weight: 5
 title: "The Cultural Encodings — Supraliminal Whispers Before Proof"
+version: "0.10"
 description: "Godzilla, Dragon Ball's Kamehameha, the X-Men, The Lion King, and ARK's Edmund Rockwell each encode elements of the toroidal architecture — dorsal-fin cascade, cupped containment, recoil, ancestral stars, and the Rockwell bypass. These are not evidence for the physics chain but data points about pattern salience. The hypothesis is 'supraliminal whispering': patterns that prime recognition decades before the referent arrives. The counterpoint holds: pattern recurrence carries zero causal weight for the physics."
 status: LIVING ARCHIVE
 ---

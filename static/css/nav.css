@@ -154,14 +154,27 @@
 }
 
 #main-nav .nav-container {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 2px;
   padding: 0;
   width: 100%;
   max-width: 1200px;
   margin: 0 auto;
   justify-items: center;
+}
+/* Five per row, and any partial row (4 site links, a lone Beast Below) centres itself
+   instead of sitting flush left. A fixed nth-child offset would break the moment the
+   nav gains or loses an item; a wrapping centred flex row cannot. */
+#main-nav .nav-container > a {
+  flex: 0 0 calc(20% - 2px);
+  max-width: calc(20% - 2px);
+}
+#main-nav .nav-container > .nav-divider,
+#main-nav .nav-container > .nav-compendium-title {
+  flex: 0 0 100%;
+  max-width: 100%;
 }
 
 .nav-empty {
@@ -336,15 +349,16 @@ li img:first-child, li .bullet:first-child {
   }
   
   #main-nav .nav-container {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 2px;
-    background: var(--bg-alt);
-    border-bottom: 1px solid var(--border);
-    box-shadow: var(--shadow);
-    width: 100%;
-    max-width: 100%;
-    margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2px;
+      background: var(--bg-alt);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      width: 100%;
+      max-width: 100%;
+      margin: 0 auto;
     justify-items: center;
     box-sizing: border-box;
   }
@@ -383,16 +397,38 @@ li img:first-child, li .bullet:first-child {
   }
   
   /* Tables responsive on mobile */
-  table {
-    display: block;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    width: 100%;
-    font-size: 0.9rem;
-    table-layout: auto;
-    border-collapse: collapse;
-    white-space: normal;
-  }
+      /* A long unbreakable code block otherwise widens the whole layout viewport,
+         which stretches the fixed nav past the screen ("nav tiles trail off-screen"). */
+      pre {
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+      }
+      pre > code { display: block; min-width: 0; }
+      code { overflow-wrap: anywhere; }
+      table {
+            display: block;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            width: 100%;
+            font-size: 0.9rem;
+            table-layout: auto;
+            border-collapse: collapse;
+            white-space: normal;
+            /* Scroll affordance. A wide table scrolls sideways inside its own box with nothing
+               signalling it, so the last column reads as missing rather than off to the right.
+               The two shadow layers are pinned to the scrollport and the two cover layers travel
+               with the content: an edge shows a shadow until you scroll to it, and when the table
+               fits entirely the local and scroll layers coincide, which hides the shadows. */
+            background:
+              linear-gradient(to right, var(--bg, #F5F1E6) 40%, rgba(0, 0, 0, 0)) left center,
+              linear-gradient(to left, var(--bg, #F5F1E6) 40%, rgba(0, 0, 0, 0)) right center,
+              radial-gradient(farthest-side at 0 50%, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0)) left center,
+              radial-gradient(farthest-side at 100% 50%, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0)) right center;
+            background-repeat: no-repeat;
+            background-size: 40px 100%, 40px 100%, 14px 100%, 14px 100%;
+            background-attachment: local, local, scroll, scroll;
+          }
   
   thead, tbody, tr {
     display: table;

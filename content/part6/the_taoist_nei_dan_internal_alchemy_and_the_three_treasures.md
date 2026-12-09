@@ -1,6 +1,7 @@
 ---
 weight: 12
 title: "The Taoist Nei Dan — Internal Alchemy and the Three Treasures"
+version: "1.8"
 description: "Nei Dan, 'inner alchemy,' refines vital substance into immortality through the Microcosmic Orbit, the three dantiens, and the fire phases — jing into qi, qi into shen, shen back into the void. A closed toroidal circulation identical to the Vedic and Tibetan systems, the tongue bridge closing the circuit. The goal is the yuan ying, a spirit embryo that survives death. Register: Literal/Textual, Experiential, Speculative."
 status: LIVING ARCHIVE
 ---

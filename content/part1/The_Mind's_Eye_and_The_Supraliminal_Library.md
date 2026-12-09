@@ -1,5 +1,6 @@
 ---
 title: "The Mind's Eye, The Supraliminal Library & The Collective Conscience"
+version: "2.4"
 weight: 6
 description: "The Supraliminal Library is the living memory of the Continuum, stored in the Ætheric mesh, accessible through the cleared Mind's Eye. It is also the Purpose Face of the CC Delta — the Collective Conscience itself. Reading it is not consumption but co-weaving: the observer effect applied to history."
 ---

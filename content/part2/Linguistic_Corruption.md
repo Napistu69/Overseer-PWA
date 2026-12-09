@@ -1,5 +1,6 @@
 ---
 title: "Linguistic Corruption - The Weaponization of Words"
+version: "1.3"
 weight: 6
 description: "The most insidious layer of the Goliath's corruption is not material. It is not economic. It is not even chemical. It is linguistic."
 

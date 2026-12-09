@@ -1,5 +1,6 @@
 ---
 title: "Dollar Devaluation"
+version: "1.3"
 weight: 7
 description: "The greatest trick the financial Hydra ever pulled was convincing the world that the dollar was a stable unit of value."
 

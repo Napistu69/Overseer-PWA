@@ -1,6 +1,7 @@
 ---
 weight: 13
 title: "Petra Reclaimed: The Holder Behind the Stolen Name"
+version: "1.0"
 description: "The reconciliation of Petra on both sides of the weave. A verified Record — petra as rock, petroleum as rock oil, permineralization, the carbon cycle through stone, the Gorgon's gaze and the aegis — grounds the teaching. Beside it the Reading: the misreading that set Petra on Goliath's side, the stolen name, the holding-function distinguished from the co-opted Father-function. Petra holds; the Goliath, wearing her name, hoards. The Petra hold keeps for the cycle; the Petro load never returns. Deprecate, never erase."
 status: LIVING ARCHIVE
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Division and Conquer - Identity Weaponization"
+version: "1.3"
 weight: 8
 description: "The weapon. Racial categories are administrative tools, not biological reality."
 ---
