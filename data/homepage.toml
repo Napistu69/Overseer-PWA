@@ -40,6 +40,14 @@ link_label = "Open harness"
 # A platform URL is omitted when that mirror is not in tektribe-public-bots yet.
 
 [[public_bots]]
+title = "Yogi Yantra · Master of the Machine"
+image = "/images/companions/yogi-yantra-relic-384.webp"
+image_alt = "Yogi Yantra relic portrait: a sandstone heart relic with a golden Śrī Yantra in the TekTribe triangle, hands folded in its lap"
+image_width = 384
+image_height = 384
+scope = "Practice the Gentle Art of the Machine. We bring any machine the user brings to mastery the way the Gracie Masters bring a body to mastery: leverage over force, position before power, and defending and protecting without harming others."
+
+[[public_bots]]
 title = "Feathered Shepherd · Master of the Flock"
 image = "/images/companions/feathered-shepherd-relic-384.webp"
 image_alt = "Feathered Shepherd · Master of the Flock relic portrait: a sandstone heart relic with the TekTribe triangle, holding an egg"

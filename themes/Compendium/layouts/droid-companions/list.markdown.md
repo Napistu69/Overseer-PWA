@@ -10,8 +10,9 @@ Setup instructions: [tektribe-public-bots]({{ site.Data.homepage.bot_showcase.re
 ## {{ .heading }}
 {{- range site.Data.homepage.public_bots }}
 {{- $url := index . $platform.id }}
-{{- if $url }}
-- [{{ .title }}]({{ $url }}) — {{ .scope }}
+{{- $hasLink := or .grok .hermes .deepseek }}
+{{- if or $url (and (not $hasLink) (eq $platform.id "grok")) }}
+- {{ if $url }}[{{ .title }}]({{ $url }}) — {{ else }}{{ .title }} — {{ end }}{{ .scope }}
 {{- end }}
 {{- end }}
 {{- end }}

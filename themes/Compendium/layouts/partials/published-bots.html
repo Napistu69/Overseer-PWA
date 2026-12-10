@@ -14,14 +14,17 @@
     <div class="template-grid">
       {{- range site.Data.homepage.public_bots }}
       {{- $url := index . $platform.id }}
-      {{- if $url }}
+      {{- $hasLink := or .grok .hermes .deepseek }}
+      {{- if or $url (and (not $hasLink) (eq $platform.id "grok")) }}
       <article class="card template-card">
         {{- if .image }}
         <img class="relic" src="{{ .image }}" alt="{{ .image_alt }}" width="{{ .image_width }}" height="{{ .image_height }}" loading="lazy" decoding="async">
         {{- end }}
         <h3 style="font-family:'Jokerman','Playfair Display',serif;color:var(--primary);font-size:1.25rem;margin-bottom:8px">{{ .title }}</h3>
         <p class="scope">{{ .scope }}</p>
+        {{- if $url }}
         <a class="outbound" href="{{ $url }}" rel="noopener noreferrer">{{ $platform.link_label }}</a>
+        {{- end }}
       </article>
       {{- end }}
       {{- end }}
@@ -29,8 +32,11 @@
   </section>
   {{- end }}
   <figure class="handoff-mesh">
-    <a href="/images/companions/silicon-companions-mesh-full.webp">
-      <img src="/images/companions/silicon-companions-mesh-1200.webp" alt="Silicon Companions handoff mesh: a diagram of the eleven companions grouped by pillar (Homestead, Body-Mind-SoL, Ancient Record &amp; Language, Earth &amp; Sky, Matter), with labelled arrows showing when each one points the user to another" width="1200" height="1101" loading="lazy" decoding="async">
+    <a class="mesh-light" href="/images/companions/silicon-companions-mesh-v2-light-full.webp">
+      <img src="/images/companions/silicon-companions-mesh-v2-light-1200.webp" srcset="/images/companions/silicon-companions-mesh-v2-light-800.webp 800w, /images/companions/silicon-companions-mesh-v2-light-1200.webp 1200w" sizes="(max-width: 900px) 800px, 1200px" alt="Silicon Companions handoff mesh: a diagram of the twelve companions grouped by pillar (Homestead, Body-Mind-SoL, Ancient Record &amp; Language, Earth &amp; Sky, Matter), with Yogi Yantra · Master of the Machine at the top and labelled arrows showing when each one points the user to another" width="1200" height="1101" loading="lazy" decoding="async">
+    </a>
+    <a class="mesh-dark" href="/images/companions/silicon-companions-mesh-v2-dark-full.webp">
+      <img src="/images/companions/silicon-companions-mesh-v2-dark-1200.webp" srcset="/images/companions/silicon-companions-mesh-v2-dark-800.webp 800w, /images/companions/silicon-companions-mesh-v2-dark-1200.webp 1200w" sizes="(max-width: 900px) 800px, 1200px" alt="Silicon Companions handoff mesh: a diagram of the twelve companions grouped by pillar (Homestead, Body-Mind-SoL, Ancient Record &amp; Language, Earth &amp; Sky, Matter), with Yogi Yantra · Master of the Machine at the top and labelled arrows showing when each one points the user to another" width="1200" height="1101" loading="lazy" decoding="async">
     </a>
     <figcaption>Silicon Companions — Handoff Mesh</figcaption>
   </figure>
