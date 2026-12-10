@@ -1,20 +1,10 @@
-{{- if .href }}
 <a class="showcase-link" href="{{ .href }}" rel="noopener noreferrer">
-{{- else }}
-<div class="showcase-link">
-{{- end }}
   <article class="showcase-card">
     {{- if .image }}
     <img class="relic" src="{{ .image }}" alt="{{ .image_alt }}" width="{{ .image_width }}" height="{{ .image_height }}" loading="lazy" decoding="async">
     {{- end }}
     <h3>{{ .title }}</h3>
     <p>{{ .text }}</p>
-    {{- if .href }}
     <span>{{ .label }}</span>
-    {{- end }}
   </article>
-{{- if .href }}
 </a>
-{{- else }}
-</div>
-{{- end }}

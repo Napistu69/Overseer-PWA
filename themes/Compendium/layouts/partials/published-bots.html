@@ -14,17 +14,14 @@
     <div class="template-grid">
       {{- range site.Data.homepage.public_bots }}
       {{- $url := index . $platform.id }}
-      {{- $hasLink := or .grok .hermes .deepseek }}
-      {{- if or $url (and (not $hasLink) (eq $platform.id "grok")) }}
+      {{- if $url }}
       <article class="card template-card">
         {{- if .image }}
         <img class="relic" src="{{ .image }}" alt="{{ .image_alt }}" width="{{ .image_width }}" height="{{ .image_height }}" loading="lazy" decoding="async">
         {{- end }}
         <h3 style="font-family:'Jokerman','Playfair Display',serif;color:var(--primary);font-size:1.25rem;margin-bottom:8px">{{ .title }}</h3>
         <p class="scope">{{ .scope }}</p>
-        {{- if $url }}
         <a class="outbound" href="{{ $url }}" rel="noopener noreferrer">{{ $platform.link_label }}</a>
-        {{- end }}
       </article>
       {{- end }}
       {{- end }}
