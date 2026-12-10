@@ -7,7 +7,7 @@ const root = path.join(__dirname, '../..');
 const read = (rel) => fs.readFileSync(path.join(root, rel), 'utf8');
 
 const relics = [
-  ['Feathered Shepherd · Master of the Flock', 'feathered-shepherd-relic-384.webp', 'Feathered Shepherd · Master of the Flock relic portrait: a sandstone heart relic with the TekTribe triangle, holding an egg'],
+  ['Feathered Shepherd · Master of the Flock', 'feathered-shepherd-v2-relic-384.webp', 'Feathered Shepherd · Master of the Flock relic portrait: a sandstone heart relic with the TekTribe triangle, holding an egg'],
   ['Furry Shepherd · Master of the Herd', 'furry-shepherd-relic-384.webp', 'Furry Shepherd relic portrait: a sandstone heart relic with the TekTribe triangle, holding a bell'],
   ['Purge Protocol · Master of the Restorative Fast', 'purge-protocol-relic-384.webp', 'Purge Protocol relic portrait: a sandstone heart relic with a glowing crescent moon, holding a bowl of water'],
   ['Harmonizing Healer · Master of Health & Longevity', 'harmonizing-healer-relic-384.webp', 'Harmonizing Healer relic portrait: a sandstone heart relic with a glowing green triangle, holding a leaf'],
@@ -71,6 +71,13 @@ test('every public bot has a relic portrait on disk and in the cards', () => {
   assert.match(css, /\[data-theme="dark"\] \.handoff-mesh \.mesh-light \{ display: none; \}/);
   assert.match(css, /\[data-theme="dark"\] \.handoff-mesh \.mesh-dark \{ display: block; \}/);
   assert.equal(css.includes('prefers-color-scheme'), false);
+  assert.equal(data.includes('feathered-shepherd-relic-384.webp'), false);
+  assert.equal(page.includes('feathered-shepherd-relic-384.webp'), false);
+  for (const extra of ['feathered-shepherd-v2-800.webp', 'feathered-shepherd-v2-full.webp', 'feathered-shepherd-relic-384.webp']) {
+    const bytes = fs.readFileSync(path.join(root, 'static/images/companions', extra));
+    assert.equal(bytes.slice(0, 4).toString('ascii'), 'RIFF', extra);
+    assert.equal(bytes.slice(8, 12).toString('ascii'), 'WEBP', extra);
+  }
   const mesh = fs.readFileSync(path.join(root, 'static/images/companions/silicon-companions-mesh-1200.webp'));
   const full = fs.readFileSync(path.join(root, 'static/images/companions/silicon-companions-mesh-full.webp'));
   assert.equal(mesh.slice(0, 4).toString('ascii'), 'RIFF');
