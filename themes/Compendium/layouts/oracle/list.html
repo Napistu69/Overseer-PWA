@@ -460,7 +460,8 @@
           file_path: f.path,
           file_title: f.title,
           file_part: f.part,
-          file_type: f.type
+          file_type: f.type,
+          url: f.url || ''
         })));
         searchMeta = { total_chunks: searchIndex.length, total_files: (data.files || []).length };
         document.getElementById('oracle-stats').textContent = 
@@ -513,11 +514,7 @@
         const heading = item.heading || item.file_title || 'General';
         const source = item.file_title || item.source || 'Unknown';
         const part = item.file_part || '';
-        const filePath = item.file_path || '';
-        // Derive Hugo URL: handle Windows backslashes, strip .md, lowercase
-        const fileName = filePath.split(/[/\\]/).pop() || '';
-        const slug = fileName.replace(/\.md$/, '').replace(/\s+/g, '-').toLowerCase();
-        const permalink = part && slug ? `/${part}/${slug}/` : '';
+        const permalink = item.url || '';
         // Truncate source path for display
         const sourceDisplay = source.length > 50 ? '...' + source.slice(-47) : source;
         
@@ -613,11 +610,7 @@
         let response = intro + '\n\n';
         results.forEach((r, i) => {
           const snippet = (r.text || r.content || '').substring(0, 180);
-          const filePath = r.file_path || '';
-          const fileName = filePath.split(/[/\\]/).pop() || '';
-          const slug = fileName.replace(/\.md$/, '').replace(/\s+/g, '-').toLowerCase();
-          const part = r.file_part || '';
-          const permalink = part && slug ? `https://overseer.ae/${part}/${slug}/` : '';
+          const permalink = r.url ? ('https://overseer.ae' + r.url) : '';
           const title = r.heading || r.file_title || 'General';
           response += `**${i+1}. ${title}**\n${snippet}...${permalink ? '\n' + permalink : ''}\n\n`;
         });

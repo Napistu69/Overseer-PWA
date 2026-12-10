@@ -6,12 +6,15 @@ This is a COMPENDIUM-only index — not the full Akashic research archive.
 Run this script before Hugo build to regenerate the search index.
 """
 
+import csv
 import os
 import re
 import json
 import hashlib
+import subprocess
 from pathlib import Path
 from datetime import datetime
+from urllib.parse import urlparse
 
 # Configuration — derive paths from script location for cross-platform compat
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -125,7 +128,19 @@ def sliding_window_chunk(text, heading, source_path, chunk_size=CHUNK_SIZE, over
     
     return chunks
 
-def index_file(filepath):
+def permalinks_by_content_path():
+    """Hugo's own permalink for each content file. This is .RelPermalink."""
+    raw = subprocess.check_output(["hugo", "list", "all"], cwd=SITE_DIR, text=True)
+    found = {}
+    for row in csv.DictReader(raw.splitlines()):
+        rel = row["path"].replace("\\", "/")
+        if rel.startswith("content/"):
+            rel = rel[len("content/"):]
+        found[rel] = urlparse(row["permalink"]).path
+    return found
+
+
+def index_file(filepath, urls):
     """Index a single markdown file."""
     try:
         with open(filepath, 'r', encoding='utf-8') as f:
@@ -172,7 +187,8 @@ def index_file(filepath):
         "frontmatter": fm,
         "content": body,
         "content_hash": hashlib.md5(body.encode()).hexdigest()[:12],
-        "indexed_at": datetime.now().isoformat()
+        "indexed_at": datetime.now().isoformat(),
+        "url": urls.get(rel_path, ""),
     }
     
     # Build search chunks
@@ -217,12 +233,13 @@ def main():
     
     indexed_files = []
     all_chunks = []
+    urls = permalinks_by_content_path()
     
     for filepath in files:
         filepath_str = str(filepath)
         print(f"  Indexing: {os.path.relpath(filepath_str, CONTENT_DIR)}")
         
-        entry = index_file(filepath_str)
+        entry = index_file(filepath_str, urls)
         if entry:
             indexed_files.append(entry)
             all_chunks.extend(entry["chunks"])
