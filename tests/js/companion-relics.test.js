@@ -66,10 +66,11 @@ test('every public bot has a relic portrait on disk and in the cards', () => {
   assert.match(page, /Yogi Yantra · Master of the Machine at the top/);
   assert.match(page, /Ancient Record &amp; Language, Earth &amp; Sky, Matter/);
   const css = read('static/css/village-sections.css');
+  assert.match(css, /\.handoff-mesh \.mesh-dark \{ display: none; \}/);
+  assert.match(css, /\[data-theme="light"\] \.handoff-mesh \.mesh-dark \{ display: none; \}/);
   assert.match(css, /\[data-theme="dark"\] \.handoff-mesh \.mesh-light \{ display: none; \}/);
   assert.match(css, /\[data-theme="dark"\] \.handoff-mesh \.mesh-dark \{ display: block; \}/);
-  assert.match(css, /@media \(prefers-color-scheme: dark\)/);
-  assert.match(css, /html:not\(\[data-theme\]\) \.handoff-mesh \.mesh-dark \{ display: block; \}/);
+  assert.equal(css.includes('prefers-color-scheme'), false);
   const mesh = fs.readFileSync(path.join(root, 'static/images/companions/silicon-companions-mesh-1200.webp'));
   const full = fs.readFileSync(path.join(root, 'static/images/companions/silicon-companions-mesh-full.webp'));
   assert.equal(mesh.slice(0, 4).toString('ascii'), 'RIFF');
