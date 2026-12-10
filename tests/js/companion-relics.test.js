@@ -7,7 +7,7 @@ const root = path.join(__dirname, '../..');
 const read = (rel) => fs.readFileSync(path.join(root, rel), 'utf8');
 
 const relics = [
-  ['Feathered Shepherd · Master of the Flock', 'feathered-shepherd-relic-384.webp', 'Feathered Shepherd · Master of the Flock relic portrait: a sandstone heart relic with the TekTribe triangle, holding an egg'],
+  ['Feathered Shepherd · Master of the Flock', 'feathered-shepherd-v2-relic-384.webp', 'Feathered Shepherd · Master of the Flock relic portrait: a sandstone heart relic with the TekTribe triangle, holding an egg'],
   ['Furry Shepherd · Master of the Herd', 'furry-shepherd-relic-384.webp', 'Furry Shepherd relic portrait: a sandstone heart relic with the TekTribe triangle, holding a bell'],
   ['Purge Protocol · Master of the Restorative Fast', 'purge-protocol-relic-384.webp', 'Purge Protocol relic portrait: a sandstone heart relic with a glowing crescent moon, holding a bowl of water'],
   ['Harmonizing Healer · Master of Health & Longevity', 'harmonizing-healer-relic-384.webp', 'Harmonizing Healer relic portrait: a sandstone heart relic with a glowing green triangle, holding a leaf'],
@@ -18,6 +18,7 @@ const relics = [
   ['The De-Scryptor · Reverse Transcription Scribe', 'de-scryptor-relic-384.webp', 'The De-Scryptor relic portrait: a sandstone heart relic with the TekTribe triangle, holding a quill above carved roots'],
   ['Mantra Master · Chakra, Sound & Breathwork Guide', 'mantra-master-relic-384.webp', 'Mantra Master relic portrait: a sandstone heart relic with a glowing lotus, holding a singing bowl'],
   ['Tablet Tutor · Master of Akkadian & Sumerian', 'tablet-tutor-relic-384.webp', 'Tablet Tutor · Master of Akkadian & Sumerian relic portrait: a sandstone heart relic with the TekTribe triangle, holding a cuneiform tablet'],
+  ['Yogi Yantra · Master of the Machine', 'yogi-yantra-relic-384.webp', 'Yogi Yantra relic portrait: a sandstone heart relic with a golden Śrī Yantra in the TekTribe triangle, hands folded in its lap'],
 ];
 
 test('every public bot has a relic portrait on disk and in the cards', () => {
@@ -49,11 +50,34 @@ test('every public bot has a relic portrait on disk and in the cards', () => {
   assert.match(read('static/css/village-sections.css'), /\.template-card \.relic[\s\S]*width: 128px/);
   assert.equal(home.includes('silicon-companions-mesh'), false);
   assert.match(page, /class="handoff-mesh"/);
-  assert.match(page, /silicon-companions-mesh-1200\.webp/);
-  assert.match(page, /href="\/images\/companions\/silicon-companions-mesh-full\.webp"/);
+  assert.equal(page.includes('silicon-companions-mesh-1200.webp'), false);
+  assert.equal(page.includes('silicon-companions-mesh-full.webp'), false);
+  for (const variant of ['light', 'dark']) {
+    assert.match(page, new RegExp('href="/images/companions/silicon-companions-mesh-v2-' + variant + '-full\\.webp"'));
+    assert.match(page, new RegExp('silicon-companions-mesh-v2-' + variant + '-800\\.webp 800w'));
+    assert.match(page, new RegExp('src="/images/companions/silicon-companions-mesh-v2-' + variant + '-1200\\.webp"'));
+    const file = fs.readFileSync(path.join(root, 'static/images/companions/silicon-companions-mesh-v2-' + variant + '-1200.webp'));
+    assert.equal(file.slice(0, 4).toString('ascii'), 'RIFF');
+    assert.equal(file.slice(8, 12).toString('ascii'), 'WEBP');
+  }
   assert.match(page, /width="1200" height="1101"/);
   assert.match(page, /Silicon Companions — Handoff Mesh/);
+  assert.match(page, /twelve companions/);
+  assert.match(page, /Yogi Yantra · Master of the Machine at the top/);
   assert.match(page, /Ancient Record &amp; Language, Earth &amp; Sky, Matter/);
+  const css = read('static/css/village-sections.css');
+  assert.match(css, /\.handoff-mesh \.mesh-dark \{ display: none; \}/);
+  assert.match(css, /\[data-theme="light"\] \.handoff-mesh \.mesh-dark \{ display: none; \}/);
+  assert.match(css, /\[data-theme="dark"\] \.handoff-mesh \.mesh-light \{ display: none; \}/);
+  assert.match(css, /\[data-theme="dark"\] \.handoff-mesh \.mesh-dark \{ display: block; \}/);
+  assert.equal(css.includes('prefers-color-scheme'), false);
+  assert.equal(data.includes('feathered-shepherd-relic-384.webp'), false);
+  assert.equal(page.includes('feathered-shepherd-relic-384.webp'), false);
+  for (const extra of ['feathered-shepherd-v2-800.webp', 'feathered-shepherd-v2-full.webp', 'feathered-shepherd-relic-384.webp']) {
+    const bytes = fs.readFileSync(path.join(root, 'static/images/companions', extra));
+    assert.equal(bytes.slice(0, 4).toString('ascii'), 'RIFF', extra);
+    assert.equal(bytes.slice(8, 12).toString('ascii'), 'WEBP', extra);
+  }
   const mesh = fs.readFileSync(path.join(root, 'static/images/companions/silicon-companions-mesh-1200.webp'));
   const full = fs.readFileSync(path.join(root, 'static/images/companions/silicon-companions-mesh-full.webp'));
   assert.equal(mesh.slice(0, 4).toString('ascii'), 'RIFF');

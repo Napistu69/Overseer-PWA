@@ -52,6 +52,9 @@ static/images/*
 # Companion relic portraits and the handoff mesh.
 !static/images/companions/
 !static/images/companions/feathered-shepherd-relic-384.webp
+!static/images/companions/feathered-shepherd-v2-relic-384.webp
+!static/images/companions/feathered-shepherd-v2-800.webp
+!static/images/companions/feathered-shepherd-v2-full.webp
 !static/images/companions/furry-shepherd-relic-384.webp
 !static/images/companions/harmonizing-healer-relic-384.webp
 !static/images/companions/purge-protocol-relic-384.webp
@@ -64,6 +67,13 @@ static/images/*
 !static/images/companions/elemental-alchemist-relic-384.webp
 !static/images/companions/silicon-companions-mesh-1200.webp
 !static/images/companions/silicon-companions-mesh-full.webp
+!static/images/companions/silicon-companions-mesh-v2-light-800.webp
+!static/images/companions/silicon-companions-mesh-v2-light-1200.webp
+!static/images/companions/silicon-companions-mesh-v2-light-full.webp
+!static/images/companions/silicon-companions-mesh-v2-dark-800.webp
+!static/images/companions/silicon-companions-mesh-v2-dark-1200.webp
+!static/images/companions/silicon-companions-mesh-v2-dark-full.webp
+!static/images/companions/yogi-yantra-relic-384.webp
 
 # Deprecated content — kept locally for reference, not deployed
 deprecated/

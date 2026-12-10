@@ -95,6 +95,11 @@ body {
   max-width: 1000px;
 }
 .handoff-mesh a { display: block; }
+.handoff-mesh .mesh-dark { display: none; }
+[data-theme="light"] .handoff-mesh .mesh-light { display: block; }
+[data-theme="light"] .handoff-mesh .mesh-dark { display: none; }
+[data-theme="dark"] .handoff-mesh .mesh-light { display: none; }
+[data-theme="dark"] .handoff-mesh .mesh-dark { display: block; }
 .handoff-mesh img {
   width: 100%;
   height: auto;

@@ -33,6 +33,7 @@ const bots = [
 test('the companion collection adds the three published bots in newest-first order', () => {
   const data = read('data/homepage.toml');
   const titles = [
+    'Yogi Yantra · Master of the Machine',
     'Feathered Shepherd · Master of the Flock',
     'Furry Shepherd · Master of the Herd',
     'Purge Protocol · Master of the Restorative Fast',
@@ -85,6 +86,12 @@ test('the companion collection adds the three published bots in newest-first ord
     assert.ok(data.includes(scope), title);
     assert.ok(data.includes(grok), grok);
   }
+  assert.ok(data.includes('Practice the Gentle Art of the Machine. We bring any machine the user brings to mastery the way the Gracie Masters bring a body to mastery: leverage over force, position before power, and defending and protecting without harming others.'), 'Yogi Yantra scope');
+  const yogiAt = data.indexOf('title = "Yogi Yantra · Master of the Machine"');
+  const yogiBlock = data.slice(yogiAt, data.indexOf('[[public_bots]]', yogiAt + 10));
+  assert.ok(yogiBlock.includes('grok = "https://x.ai/bot/5HJng1vpfm-ky2fwb5yFT"'));
+  assert.equal(yogiBlock.includes('hermes ='), false);
+  assert.equal(yogiBlock.includes('deepseek ='), false);
   assert.equal(data.includes('profiles/feathered-shepherd'), false);
   assert.equal(data.includes('profiles/furry-shepherd'), false);
   assert.equal(data.includes('profiles/purge-protocol'), false);
