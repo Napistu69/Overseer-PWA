@@ -17,7 +17,7 @@ test('the footer, tokens, nav, and theme toggle are shared', () => {
   assert.match(tokens, /--border: #E8E8E8/);
   assert.match(tokens, /--bg-alt: #1A1A1A/);
   assert.match(tokens, /--card-bg: rgba\(255,255,255,0\.9\)/);
-  assert.match(nav, /hugo\.Data\.nav\.items/);
+  assert.match(nav, /site\.Data\.nav\.items/);
   assert.match(nav, /hasPrefix \$here \.url/);
   assert.match(nav, /eq \$here "\/"/);
   assert.match(single, /<\/div>\s*\n\s*\{\{ partial "site-footer\.html"/);
