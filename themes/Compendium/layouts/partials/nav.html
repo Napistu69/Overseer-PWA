@@ -12,7 +12,7 @@
     <div class="nav-container">
 {{- $prev := "" }}
 {{- $here := $.RelPermalink }}
-{{- range site.Data.nav.items }}
+{{- range hugo.Data.nav.items }}
 {{- if and $prev (ne $prev .group) (eq .group "compendium") }}
       <span class="nav-divider" aria-hidden="true"></span>
       <h2 class="nav-compendium-title" id="nav-compendium-title">Compendium of The Collective</h2>
