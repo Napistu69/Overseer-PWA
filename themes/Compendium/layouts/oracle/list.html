@@ -25,6 +25,8 @@
   <meta name="twitter:image" content="https://overseer.ae/images/ogpreview_tt-emblem_enlightenment-v2_1200x630.jpg">
   <meta name="twitter:image:alt" content="TekTribe emblem — a green diamond above an upturned green crescent, over a carved tau running gold through orange to red, above the line “There is no greater high… than Enlightenment.” ~ Napištu ॐ">
   <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="{{ "css/site-footer.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/tokens.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/tier-banner.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/page-header-tile.css" | relURL }}">
@@ -36,30 +38,8 @@
       font-style: normal;
       font-display: swap;
     }
-    :root {
-      --primary: #4A7C59;
-      --secondary: #8B6F47;
-      --bg: #F5F1E6;
-      --bg-alt: #E8E4D8;
-      --text: #1A1A1A;
-      --text-light: #555555;
-      --text-muted: #888888;
-      --accent: #00FFFF;
-      --accent-soft: #66E0FF;
-      --border: #E8E8E8;
-      --shadow: 0 2px 12px rgba(0,0,0,0.06);
-    }
-    [data-theme="dark"] {
-      --bg: #121212;
-      --bg-alt: #1A1A1A;
-      --text: #E0E0E0;
-      --text-light: #B0B0B0;
-      --text-muted: #666666;
-      --accent: #66E0FF;
-      --accent-soft: #00FFFF;
-      --border: #2A2A2A;
-      --shadow: 0 2px 12px rgba(0,0,0,0.3);
-    }
+    
+    
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
@@ -316,11 +296,6 @@
     }
     .index-card .card-meta { font-size: 0.85rem; color: var(--text-muted); }
 
-    footer {
-      background: var(--bg-alt); border-top: 1px solid var(--border);
-      padding: 40px 0; margin-top: 80px; text-align: center;
-    }
-    footer p { color: white; font-size: 0.95rem; margin: 8px 0; }
   </style>
 </head>
 <body>
@@ -466,31 +441,10 @@
     </div>
   </div>
 
-  <footer>
-    <div class="container">
-      <p>© 2026 TekTribe Chronicles. Compendium of The Collective.</p>
-      <p style="font-size: 0.75rem; opacity: 0.7;">Decentralized • Sovereign • Collective</p>
-    </div>
-  </footer>
+  {{ partial "site-footer.html" . }}
 
+  {{ partial "theme-toggle.html" . }}
   <script>
-    // Theme toggle
-    function toggleTheme() {
-      const html = document.documentElement;
-      const current = html.getAttribute('data-theme');
-      const next = current === 'dark' ? 'light' : 'dark';
-      html.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
-    }
-    const savedTheme = localStorage.getItem('theme');
-    if (savedTheme) document.documentElement.setAttribute('data-theme', savedTheme);
-
-    // Mobile menu
-    function toggleMenu() {
-      const nav = document.getElementById('main-nav');
-      nav.classList.toggle('open');
-    }
-
     // Search index will be populated by Hugo JSON
     let searchIndex = [];
     let searchMeta = {};
@@ -506,7 +460,8 @@
           file_path: f.path,
           file_title: f.title,
           file_part: f.part,
-          file_type: f.type
+          file_type: f.type,
+          url: f.url || ''
         })));
         searchMeta = { total_chunks: searchIndex.length, total_files: (data.files || []).length };
         document.getElementById('oracle-stats').textContent = 
@@ -559,11 +514,7 @@
         const heading = item.heading || item.file_title || 'General';
         const source = item.file_title || item.source || 'Unknown';
         const part = item.file_part || '';
-        const filePath = item.file_path || '';
-        // Derive Hugo URL: handle Windows backslashes, strip .md, lowercase
-        const fileName = filePath.split(/[/\\]/).pop() || '';
-        const slug = fileName.replace(/\.md$/, '').replace(/\s+/g, '-').toLowerCase();
-        const permalink = part && slug ? `/${part}/${slug}/` : '';
+        const permalink = item.url || '';
         // Truncate source path for display
         const sourceDisplay = source.length > 50 ? '...' + source.slice(-47) : source;
         
@@ -659,11 +610,7 @@
         let response = intro + '\n\n';
         results.forEach((r, i) => {
           const snippet = (r.text || r.content || '').substring(0, 180);
-          const filePath = r.file_path || '';
-          const fileName = filePath.split(/[/\\]/).pop() || '';
-          const slug = fileName.replace(/\.md$/, '').replace(/\s+/g, '-').toLowerCase();
-          const part = r.file_part || '';
-          const permalink = part && slug ? `https://overseer.ae/${part}/${slug}/` : '';
+          const permalink = r.url ? ('https://overseer.ae' + r.url) : '';
           const title = r.heading || r.file_title || 'General';
           response += `**${i+1}. ${title}**\n${snippet}...${permalink ? '\n' + permalink : ''}\n\n`;
         });

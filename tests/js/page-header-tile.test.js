@@ -22,7 +22,7 @@ test('the three Village pages share one header tile and a single page title', ()
   const bars = read('data/village_bars.toml');
   const pages = [
     ['themes/Compendium/layouts/partials/tribe-tools.html', 'tribe-tools', 'tribe-tools-heading', 'tribe-tools', 'Tek Forged Freely for the Tribe — MIT-Licensed, Open to All'],
-    ['themes/Compendium/layouts/partials/published-bots.html', 'templates', 'templates-heading', 'droid-companions', 'Companions Crafted for the Whole Tribe — Published Public Bots, Free to Adopt'],
+    ['themes/Compendium/layouts/partials/published-bots.html', 'templates', 'templates-heading', 'silicon-companions', 'Companions Crafted for the Whole Tribe — Published Public Bots, Free to Adopt'],
     ['themes/Compendium/layouts/partials/shared-value.html', 'shared-value', 'shared-value-heading', 'sharing-is-caring', "Value Shared Is Value Multiplied — The TekTribe's Communal Resource Pools"],
   ];
   for (const [file, sectionId, headingId, barKey, subtitle] of pages) {
@@ -46,6 +46,7 @@ test('the other core pages use the same header tile and drop the old title block
   const pages = [
     'themes/Compendium/layouts/about/list.html',
     'themes/Compendium/layouts/voices/list.html',
+    'themes/Compendium/layouts/music/list.html',
     'themes/Compendium/layouts/oracle/list.html',
     'themes/Compendium/layouts/solitary-architect/list.html',
     'themes/Compendium/layouts/governance/list.html',

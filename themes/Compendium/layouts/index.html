@@ -29,15 +29,17 @@
     (function () {
       var hash = location.hash;
       var moved = {
-        '#templates': '/droid-companions/',
+        '#templates': '/silicon-companions/',
         '#tribe-tools': '/tribe-tools/',
         '#shared-value': '/sharing-is-caring/'
       };
       if (moved[hash]) location.replace(moved[hash] + hash);
-      else if (hash.indexOf('#platform-') === 0) location.replace('/droid-companions/' + hash);
+      else if (hash.indexOf('#platform-') === 0) location.replace('/silicon-companions/' + hash);
     })();
   </script>
   <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="{{ "css/site-footer.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/tokens.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/tier-banner.css" | relURL }}">
   <style>
@@ -49,29 +51,8 @@
       font-display: swap;
     }
     :root {
-      --primary: #4A7C59;
-      --secondary: #8B6F47;
-      --bg: #F5F1E6;
-      --bg-alt: #E8E4D8;
-      --text: #2D2D2D;
-      --text-light: #4A4A4A;
-      --accent: #00FFFF;
-      --gold: #B8860B;
-      --border: #D4D0C4;
-      --shadow: 0 4px 20px rgba(0,0,0,0.08);
-      --card-bg: rgba(255,255,255,0.9);
       --tt-main-pad: 40px;
       --audio-dock-height: 0px;
-    }
-    [data-theme="dark"] {
-      --bg: #1A1A1A;
-      --bg-alt: #242424;
-      --text: #E0E0E0;
-      --text-light: #B0B0B0;
-      --accent: #66E0FF;
-      --border: #404040;
-      --shadow: 0 4px 20px rgba(0,0,0,0.3);
-      --card-bg: rgba(36,36,36,0.9);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -203,17 +184,7 @@
     }
     .section-header p { color: var(--text-light); }
     .section-header a { color: var(--primary); font-weight: 600; }
-    
-    /* Footer */
-    footer {
-      background: var(--bg-alt);
-      border-top: 1px solid var(--border);
-      padding: 40px 0;
-      margin-top: 80px;
-      text-align: center;
-    }
-    footer p { color: var(--text-muted); font-size: 0.95rem; margin: 8px 0; }
-    
+
     .daily-card { border-left: 4px solid var(--gold); }
     .daily-kicker, .panel-kicker {
       font-size: 0.78rem;
@@ -456,9 +427,9 @@
           <h2 id="bots-teaser-heading">Silicon Companions Collection</h2>
         </div>
         <div class="card">
-          {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "droid-companions")) }}
+          {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "silicon-companions")) }}
           <p>Published templates for the public bots. Setup instructions stay with the source.</p>
-          <a href="/droid-companions/">Open Silicon Companions</a>
+          <a href="/silicon-companions/">Open Silicon Companions</a>
         </div>
         <div class="village-showcase" id="companion-showcase" data-state="static" data-count="3">
           {{- range first 3 site.Data.homepage.public_bots }}
@@ -549,33 +520,10 @@
     </main>
   </div>
 
-  <footer>
-    <div class="container">
-      <p>© 2026 TekTribe Chronicles. Compendium of The Collective.</p>
-      <p style="font-size: 0.85rem; margin-top: 8px; opacity: 0.7;">Decentralized • Sovereign • Collective</p>
-    </div>
-  </footer>
+  {{ partial "site-footer.html" . }}
 
+  {{ partial "theme-toggle.html" . }}
   <script>
-    function toggleTheme() {
-      const html = document.documentElement;
-      const current = html.getAttribute('data-theme');
-      const next = current === 'dark' ? 'light' : 'dark';
-      html.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
-    }
-    const savedTheme = localStorage.getItem('theme');
-    if (savedTheme) document.documentElement.setAttribute('data-theme', savedTheme);
-    function toggleMenu() {
-      document.getElementById('main-nav').classList.toggle('open');
-    }
-    document.addEventListener('click', function(event) {
-      const nav = document.getElementById('main-nav');
-      const toggle = document.querySelector('.menu-toggle');
-      if (!nav.contains(event.target) && !toggle.contains(event.target) && nav.classList.contains('open')) {
-        nav.classList.remove('open');
-      }
-    });
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       anchor.addEventListener('click', function(e) {
         e.preventDefault();

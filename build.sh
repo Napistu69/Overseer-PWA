@@ -87,6 +87,13 @@ echo "Step 4: Rendered-Shape Check"
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 python scripts/check_rendered_shape.py
 
+# Step 4b: Every URL the Oracle search can return must be a built page.
+echo ""
+echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+echo "Step 4b: Search Link Check"
+echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+python scripts/check_search_links.py
+
 # Summary
 echo ""
 echo "╔══════════════════════════════════════════════════════════╗"

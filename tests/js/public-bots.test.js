@@ -99,16 +99,16 @@ test('the companion collection adds the three published bots in newest-first ord
 
 test('the page keeps its title and drops the shoved-in collection heading', () => {
   const html = read('themes/Compendium/layouts/partials/published-bots.html');
-  const markdown = read('themes/Compendium/layouts/droid-companions/list.markdown.md');
+  const markdown = read('themes/Compendium/layouts/silicon-companions/list.markdown.md');
   const home = read('themes/Compendium/layouts/index.html');
   assert.equal(html.includes('TekTribe Companion Collection'), false);
   assert.equal(html.includes('companion-collection-heading'), false);
   assert.equal(markdown.includes('TekTribe Companion Collection'), false);
   assert.match(html, /if \$url/);
   assert.match(markdown, /if \$url/);
-  assert.match(read('content/droid-companions/_index.md'), /title: "Silicon Companions"/);
+  assert.match(read('content/silicon-companions/_index.md'), /title: "Silicon Companions"/);
   assert.match(read('data/nav.toml'), /label = "Silicon Companions"/);
-  assert.match(read('data/nav.toml'), /url = "\/droid-companions\/"/);
+  assert.match(read('data/nav.toml'), /url = "\/silicon-companions\/"/);
   assert.match(home, /bots-teaser-heading">Silicon Companions Collection</);
   assert.match(read('data/village_bars.toml'), /Companions Crafted for the Whole Tribe — Published Public Bots, Free to Adopt/);
 });

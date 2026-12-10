@@ -25,31 +25,14 @@
   <meta name="twitter:image" content="https://overseer.ae/images/ogpreview_tt-emblem_enlightenment-v2_1200x630.jpg">
   <meta name="twitter:image:alt" content="TekTribe emblem — a green diamond above an upturned green crescent, over a carved tau running gold through orange to red, above the line “There is no greater high… than Enlightenment.” ~ Napištu ॐ">
   <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="{{ "css/site-footer.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/tokens.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/page-header-tile.css" | relURL }}">
   <style>
     :root {
-      --primary: #4A7C59;
-      --secondary: #8B6F47;
-      --bg: #F5F1E6;
-      --bg-alt: #E8E4D8;
-      --text: #2D2D2D;
-      --text-light: #4A4A4A;
-      --gold: #B8860B;
-      --accent: #00FFFF;
-      --border: #D4D0C4;
-      --card-bg: rgba(255,255,255,0.92);
       --tt-main-pad: 48px;
       --audio-dock-height: 0px;
-    }
-    [data-theme="dark"] {
-      --bg: #1A1A1A;
-      --bg-alt: #242424;
-      --text: #E0E0E0;
-      --text-light: #B0B0B0;
-      --accent: #66E0FF;
-      --border: #404040;
-      --card-bg: rgba(36,36,36,0.94);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -135,14 +118,6 @@
     .voice-by { color: var(--text-light); font-size: 0.92rem; }
     .voice-body p, .voice-body ul { margin: 0.8rem 0; }
     .voice-body a { color: var(--primary); }
-    footer {
-      background: var(--bg-alt);
-      border-top: 1px solid var(--border);
-      padding: 32px 0;
-      margin-top: 48px;
-      text-align: center;
-      color: var(--text-light);
-    }
     @media (max-width: 768px) {
       h1 { font-size: 1.7rem; }
       .tier-banner { font-size: 0.92rem; }
@@ -196,31 +171,8 @@
       </section>
     </main>
   </div>
-  <footer>
-    <p>© 2026 TekTribe Chronicles. Compendium of The Collective.</p>
-  </footer>
-  <script>
-    function toggleTheme() {
-      const html = document.documentElement;
-      const current = html.getAttribute('data-theme');
-      const next = current === 'dark' ? 'light' : 'dark';
-      html.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
-    }
-    const savedTheme = localStorage.getItem('theme');
-    if (savedTheme) document.documentElement.setAttribute('data-theme', savedTheme);
-    function toggleMenu() {
-      document.getElementById('main-nav').classList.toggle('open');
-    }
-    document.addEventListener('click', function(event) {
-      const nav = document.getElementById('main-nav');
-      const toggle = document.querySelector('.menu-toggle');
-      if (!nav || !toggle) return;
-      if (!nav.contains(event.target) && !toggle.contains(event.target) && nav.classList.contains('open')) {
-        nav.classList.remove('open');
-      }
-    });
-  </script>
+  {{ partial "site-footer.html" . }}
+  {{ partial "theme-toggle.html" . }}
   <script src="/js/voices-sanitize.js"></script>
   <script src="/js/voices.js"></script>
   <script src="/js/registerSW.js"></script>

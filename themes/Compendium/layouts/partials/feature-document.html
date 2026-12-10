@@ -26,6 +26,8 @@
   <meta name="twitter:image" content="https://overseer.ae/images/ogpreview_tt-emblem_enlightenment-v2_1200x630.jpg">
   <meta name="twitter:image:alt" content="TekTribe emblem — a green diamond above an upturned green crescent, over a carved tau running gold through orange to red, above the line “There is no greater high… than Enlightenment.” ~ Napištu ॐ">
   <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="{{ "css/site-footer.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/tokens.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/tier-banner.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/page-header-tile.css" | relURL }}">
@@ -33,8 +35,8 @@
 </head>
 <body>
   {{ partial "nav.html" . }}
-  {{- if eq .Section "droid-companions" }}
-  {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "droid-companions") "id" "templates-heading") }}
+  {{- if eq .Section "silicon-companions" }}
+  {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "silicon-companions") "id" "templates-heading") }}
   {{- else if eq .Section "tribe-tools" }}
   {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "tribe-tools") "id" "tribe-tools-heading") }}
   {{- else if eq .Section "sharing-is-caring" }}
@@ -42,7 +44,7 @@
   {{- end }}
   <div class="container">
     <main>
-      {{- if eq .Section "droid-companions" }}
+      {{- if eq .Section "silicon-companions" }}
       {{ partial "published-bots.html" . }}
       {{- else if eq .Section "tribe-tools" }}
       {{ partial "tribe-tools.html" . }}
@@ -51,33 +53,8 @@
       {{- end }}
     </main>
   </div>
-  <footer>
-    <div class="container">
-      <p>© 2026 TekTribe Chronicles. Compendium of The Collective.</p>
-      <p style="font-size: 0.85rem; margin-top: 8px; opacity: 0.7;">Decentralized • Sovereign • Collective</p>
-    </div>
-  </footer>
-  <script>
-    function toggleTheme() {
-      const html = document.documentElement;
-      const current = html.getAttribute('data-theme');
-      const next = current === 'dark' ? 'light' : 'dark';
-      html.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
-    }
-    const savedTheme = localStorage.getItem('theme');
-    if (savedTheme) document.documentElement.setAttribute('data-theme', savedTheme);
-    function toggleMenu() {
-      document.getElementById('main-nav').classList.toggle('open');
-    }
-    document.addEventListener('click', function(event) {
-      const nav = document.getElementById('main-nav');
-      const toggle = document.querySelector('.menu-toggle');
-      if (!nav.contains(event.target) && !toggle.contains(event.target) && nav.classList.contains('open')) {
-        nav.classList.remove('open');
-      }
-    });
-  </script>
+  {{ partial "site-footer.html" . }}
+  {{ partial "theme-toggle.html" . }}
   {{- if eq .Section "sharing-is-caring" }}
   <script src="/js/shared-value.js"></script>
   {{- end }}

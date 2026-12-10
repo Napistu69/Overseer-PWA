@@ -1,0 +1,32 @@
+/* One colour set for every page.
+   Where the Village pages disagreed with the part and thread pages, the
+   part and thread values are the ones kept. --card-bg is the card colour
+   the Village pages already painted, so a thread card is not transparent. */
+:root {
+  --primary: #4A7C59;
+  --secondary: #8B6F47;
+  --bg: #F5F1E6;
+  --bg-alt: #E8E4D8;
+  --text: #1A1A1A;
+  --text-light: #555555;
+  --text-muted: #888888;
+  --accent: #00FFFF;
+  --accent-soft: #66E0FF;
+  --gold: #B8860B;
+  --border: #E8E8E8;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06);
+  --card-bg: rgba(255,255,255,0.9);
+}
+
+[data-theme="dark"] {
+  --bg: #121212;
+  --bg-alt: #1A1A1A;
+  --text: #E0E0E0;
+  --text-light: #B0B0B0;
+  --text-muted: #666666;
+  --accent: #66E0FF;
+  --accent-soft: #00FFFF;
+  --border: #2A2A2A;
+  --shadow: 0 2px 12px rgba(0,0,0,0.3);
+  --card-bg: rgba(36,36,36,0.9);
+}

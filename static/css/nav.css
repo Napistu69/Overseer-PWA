@@ -101,9 +101,9 @@
   height: 36px;
   padding: 0;
   border-radius: 8px;
-  border: 1px solid var(--border, #D4D0C4);
+  border: 1px solid var(--border, #E8E8E8);
   background: var(--bg-alt, #E8E4D8);
-  color: var(--text, #2D2D2D);
+  color: var(--text, #1A1A1A);
   cursor: pointer;
   box-shadow: var(--shadow);
 }
@@ -238,7 +238,7 @@
 }
 
 [data-theme="dark"] #main-nav a[data-group="compendium"] {
-  background: color-mix(in srgb, var(--primary, #4A7C59) 40%, var(--bg-alt, #242424));
+  background: color-mix(in srgb, var(--primary, #4A7C59) 40%, var(--bg-alt, #1A1A1A));
 }
 
 /* Neutral hairlines only between core tabs. The first tab's left edge
@@ -254,7 +254,7 @@
   top: 16px;
   bottom: 16px;
   width: 1px;
-  background: color-mix(in srgb, var(--text, #2D2D2D) 22%, var(--bg-alt, #E8E4D8));
+  background: color-mix(in srgb, var(--text, #1A1A1A) 22%, var(--bg-alt, #E8E4D8));
   pointer-events: none;
 }
 

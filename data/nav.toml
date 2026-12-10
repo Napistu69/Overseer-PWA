@@ -31,9 +31,9 @@ url = "/voices/"
 group = "core"
 
 [[items]]
-# Nav label matches the page title. The URL stays /droid-companions/.
+# Nav label matches the page title.
 label = "Silicon Companions"
-url = "/droid-companions/"
+url = "/silicon-companions/"
 group = "core"
 
 [[items]]

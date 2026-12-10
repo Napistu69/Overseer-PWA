@@ -9,31 +9,6 @@
   font-display: swap;
 }
 
-:root {
-  --primary: #4A7C59;
-  --secondary: #8B6F47;
-  --bg: #F5F1E6;
-  --bg-alt: #E8E4D8;
-  --text: #2D2D2D;
-  --text-light: #4A4A4A;
-  --text-muted: #888888;
-  --gold: #B8860B;
-  --border: #D4D0C4;
-  --shadow: 0 4px 20px rgba(0,0,0,0.08);
-  --card-bg: rgba(255,255,255,0.9);
-}
-
-[data-theme="dark"] {
-  --bg: #1A1A1A;
-  --bg-alt: #242424;
-  --text: #E0E0E0;
-  --text-light: #B0B0B0;
-  --text-muted: #888888;
-  --border: #404040;
-  --shadow: 0 4px 20px rgba(0,0,0,0.3);
-  --card-bg: rgba(36,36,36,0.9);
-}
-
 *, *::before, *::after { box-sizing: border-box; }
 
 body {
@@ -265,15 +240,6 @@ body {
   border-radius: 2px;
 }
 .tool-note { color: var(--text-light); margin-top: 10px; font-size: 0.95rem; }
-
-footer {
-  background: var(--bg-alt);
-  border-top: 1px solid var(--border);
-  padding: 40px 0;
-  margin-top: 80px;
-  text-align: center;
-}
-footer p { color: var(--text-muted); font-size: 0.95rem; margin: 8px 0; }
 
 @media (max-width: 768px) {
   .wallet-qr-desktop { display: none; }

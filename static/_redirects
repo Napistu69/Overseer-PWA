@@ -1,0 +1,67 @@
+# Old page addresses. Cloudflare Pages applies these before the file is served.
+/bot-templates /silicon-companions/ 301
+/bot-templates/ /silicon-companions/ 301
+/droid-companions /silicon-companions/ 301
+/droid-companions/ /silicon-companions/ 301
+/open-source-software /tribe-tools/ 301
+/open-source-software/ /tribe-tools/ 301
+
+# Retitled published threads. The current search no longer emits these.
+/part1/the_spectral_dome /part1/the_spectrasphere/ 301
+/part1/the_spectral_dome/ /part1/the_spectrasphere/ 301
+/part3/the_tourist_and_the_citizen /part3/the_shamans_path/ 301
+/part3/the_tourist_and_the_citizen/ /part3/the_shamans_path/ 301
+/part4/plan-demic_manipulation /part4/pandemic_era_exploitation/ 301
+/part4/plan-demic_manipulation/ /part4/pandemic_era_exploitation/ 301
+/part4/recommendation_engine_apotheosis /part4/recommendation_engine_era/ 301
+/part4/recommendation_engine_apotheosis/ /part4/recommendation_engine_era/ 301
+/part6/the_upanishadic_prana_doctrine_five_winds_one_field /part6/pranayama_the_full_regulation_of_the_breath/ 301
+/part6/the_upanishadic_prana_doctrine_five_winds_one_field/ /part6/pranayama_the_full_regulation_of_the_breath/ 301
+
+# URLs the old filename slugger built for published pages. Hugo's permalink differs.
+/part1/the_mind's_eye_and_the_supraliminal_library /part1/the_minds_eye_and_the_supraliminal_library/ 301
+/part1/the_mind's_eye_and_the_supraliminal_library/ /part1/the_minds_eye_and_the_supraliminal_library/ 301
+/part5/celestial_&_geopolitical_convergence /part5/celestial__geopolitical_convergence/ 301
+/part5/celestial_&_geopolitical_convergence/ /part5/celestial__geopolitical_convergence/ 301
+/about/_index /about/ 301
+/about/_index/ /about/ 301
+/droid-companions/_index /silicon-companions/ 301
+/droid-companions/_index/ /silicon-companions/ 301
+/governance/_index /governance/ 301
+/governance/_index/ /governance/ 301
+/music/_index /music/ 301
+/music/_index/ /music/ 301
+/oracle/_index /oracle/ 301
+/oracle/_index/ /oracle/ 301
+/part1/_index /part1/ 301
+/part1/_index/ /part1/ 301
+/part2/_index /part2/ 301
+/part2/_index/ /part2/ 301
+/part3/_index /part3/ 301
+/part3/_index/ /part3/ 301
+/part4/_index /part4/ 301
+/part4/_index/ /part4/ 301
+/part5/_index /part5/ 301
+/part5/_index/ /part5/ 301
+/part6/_index /part6/ 301
+/part6/_index/ /part6/ 301
+/part7/_index /part7/ 301
+/part7/_index/ /part7/ 301
+/part8/_index /part8/ 301
+/part8/_index/ /part8/ 301
+/part9/_index /part9/ 301
+/part9/_index/ /part9/ 301
+/part10/_index /part10/ 301
+/part10/_index/ /part10/ 301
+/preamble/_index /preamble/ 301
+/preamble/_index/ /preamble/ 301
+/sharing-is-caring/_index /sharing-is-caring/ 301
+/sharing-is-caring/_index/ /sharing-is-caring/ 301
+/silicon-companions/_index /silicon-companions/ 301
+/silicon-companions/_index/ /silicon-companions/ 301
+/solitary-architect/_index /solitary-architect/ 301
+/solitary-architect/_index/ /solitary-architect/ 301
+/tribe-tools/_index /tribe-tools/ 301
+/tribe-tools/_index/ /tribe-tools/ 301
+/voices/_index /voices/ 301
+/voices/_index/ /voices/ 301
