@@ -172,28 +172,7 @@
     </main>
   </div>
   {{ partial "site-footer.html" . }}
-  <script>
-    function toggleTheme() {
-      const html = document.documentElement;
-      const current = html.getAttribute('data-theme');
-      const next = current === 'dark' ? 'light' : 'dark';
-      html.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
-    }
-    const savedTheme = localStorage.getItem('theme');
-    if (savedTheme) document.documentElement.setAttribute('data-theme', savedTheme);
-    function toggleMenu() {
-      document.getElementById('main-nav').classList.toggle('open');
-    }
-    document.addEventListener('click', function(event) {
-      const nav = document.getElementById('main-nav');
-      const toggle = document.querySelector('.menu-toggle');
-      if (!nav || !toggle) return;
-      if (!nav.contains(event.target) && !toggle.contains(event.target) && nav.classList.contains('open')) {
-        nav.classList.remove('open');
-      }
-    });
-  </script>
+  {{ partial "theme-toggle.html" . }}
   <script src="/js/voices-sanitize.js"></script>
   <script src="/js/voices.js"></script>
   <script src="/js/registerSW.js"></script>
