@@ -46,6 +46,7 @@ test('the other core pages use the same header tile and drop the old title block
   const pages = [
     'themes/Compendium/layouts/about/list.html',
     'themes/Compendium/layouts/voices/list.html',
+    'themes/Compendium/layouts/music/list.html',
     'themes/Compendium/layouts/oracle/list.html',
     'themes/Compendium/layouts/solitary-architect/list.html',
     'themes/Compendium/layouts/governance/list.html',

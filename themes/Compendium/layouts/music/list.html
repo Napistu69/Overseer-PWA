@@ -138,18 +138,15 @@
     }
   </style>
   <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/tier-banner.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/page-header-tile.css" | relURL }}">
 </head>
 <body>
   {{ partial "nav.html" . }}
+  {{ partial "tier-banner.html" (dict "text" .Description) }}
 
   <div class="container">
-    <header class="page-header">
-          <h1>{{ .Title }}</h1>
-          <p class="subtitle">{{ .Description | default .Params.summary }}</p>
-          {{- with .Params.version }}
-          <p class="doc-version">Version {{ . }}</p>
-          {{- end }}
-        </header>
+    {{ partial "page-header-tile.html" (dict "title" .Title "version" .Params.version "paragraphs" (slice (.Description | default .Params.summary))) }}
 
     <div class="part-intro">
           {{ .Content }}
