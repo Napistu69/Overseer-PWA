@@ -38,6 +38,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="{{ "css/site-footer.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/tier-banner.css" | relURL }}">
   <style>
@@ -203,17 +204,7 @@
     }
     .section-header p { color: var(--text-light); }
     .section-header a { color: var(--primary); font-weight: 600; }
-    
-    /* Footer */
-    footer {
-      background: var(--bg-alt);
-      border-top: 1px solid var(--border);
-      padding: 40px 0;
-      margin-top: 80px;
-      text-align: center;
-    }
-    footer p { color: var(--text-muted); font-size: 0.95rem; margin: 8px 0; }
-    
+
     .daily-card { border-left: 4px solid var(--gold); }
     .daily-kicker, .panel-kicker {
       font-size: 0.78rem;
@@ -549,12 +540,7 @@
     </main>
   </div>
 
-  <footer>
-    <div class="container">
-      <p>© 2026 TekTribe Chronicles. Compendium of The Collective.</p>
-      <p style="font-size: 0.85rem; margin-top: 8px; opacity: 0.7;">Decentralized • Sovereign • Collective</p>
-    </div>
-  </footer>
+  {{ partial "site-footer.html" . }}
 
   <script>
     function toggleTheme() {

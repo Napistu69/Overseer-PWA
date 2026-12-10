@@ -13,6 +13,7 @@
   <title>Not in the Weave - {{ .Site.Title }}</title>
   <meta name="robots" content="noindex">
   <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="{{ "css/site-footer.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
   <style>
     @font-face {
@@ -67,11 +68,6 @@
       background: var(--primary); color: #fff;
     }
     .notfound a.ghost { background: transparent; color: var(--primary); border: 1px solid var(--primary); }
-    footer {
-      background: var(--bg-alt); border-top: 1px solid var(--border);
-      padding: 40px 0; margin-top: 80px; text-align: center;
-    }
-    footer p { color: white; font-size: 0.95rem; margin: 8px 0; }
   </style>
 </head>
 <body>
@@ -90,12 +86,7 @@
     </div>
   </div>
 
-  <footer>
-    <div class="container">
-      <p>© 2026 TekTribe Chronicles. Compendium of The Collective.</p>
-      <p style="font-size: 0.75rem; opacity: 0.7;">Decentralized • Sovereign • Collective</p>
-    </div>
-  </footer>
+  {{ partial "site-footer.html" . }}
 
   <script>
     function toggleTheme() {

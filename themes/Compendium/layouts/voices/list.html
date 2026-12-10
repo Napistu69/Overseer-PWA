@@ -25,6 +25,7 @@
   <meta name="twitter:image" content="https://overseer.ae/images/ogpreview_tt-emblem_enlightenment-v2_1200x630.jpg">
   <meta name="twitter:image:alt" content="TekTribe emblem — a green diamond above an upturned green crescent, over a carved tau running gold through orange to red, above the line “There is no greater high… than Enlightenment.” ~ Napištu ॐ">
   <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="{{ "css/site-footer.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/nav.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/page-header-tile.css" | relURL }}">
   <style>
@@ -135,14 +136,6 @@
     .voice-by { color: var(--text-light); font-size: 0.92rem; }
     .voice-body p, .voice-body ul { margin: 0.8rem 0; }
     .voice-body a { color: var(--primary); }
-    footer {
-      background: var(--bg-alt);
-      border-top: 1px solid var(--border);
-      padding: 32px 0;
-      margin-top: 48px;
-      text-align: center;
-      color: var(--text-light);
-    }
     @media (max-width: 768px) {
       h1 { font-size: 1.7rem; }
       .tier-banner { font-size: 0.92rem; }
@@ -196,9 +189,7 @@
       </section>
     </main>
   </div>
-  <footer>
-    <p>© 2026 TekTribe Chronicles. Compendium of The Collective.</p>
-  </footer>
+  {{ partial "site-footer.html" . }}
   <script>
     function toggleTheme() {
       const html = document.documentElement;

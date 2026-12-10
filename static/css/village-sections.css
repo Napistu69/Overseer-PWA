@@ -266,15 +266,6 @@ body {
 }
 .tool-note { color: var(--text-light); margin-top: 10px; font-size: 0.95rem; }
 
-footer {
-  background: var(--bg-alt);
-  border-top: 1px solid var(--border);
-  padding: 40px 0;
-  margin-top: 80px;
-  text-align: center;
-}
-footer p { color: var(--text-muted); font-size: 0.95rem; margin: 8px 0; }
-
 @media (max-width: 768px) {
   .wallet-qr-desktop { display: none; }
   .wallet-qr-mobile { display: block; margin-top: 12px; }
