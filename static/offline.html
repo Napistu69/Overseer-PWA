@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Offline - TekTribe Chronicles</title>
   <meta name="theme-color" content="#1A1A1A">
+  <link rel="stylesheet" href="/css/tokens.css">
   <style>
     @font-face {
       font-family: 'Jokerman';
@@ -13,18 +14,7 @@
       font-style: normal;
       font-display: swap;
     }
-    :root {
-      --primary: #4A7C59;
-      --secondary: #8B6F47;
-      --bg: #121212;
-      --bg-alt: #1A1A1A;
-      --text: #E0E0E0;
-      --text-light: #B0B0B0;
-      --text-muted: #666666;
-      --accent: #66E0FF;
-      --border: #2A2A2A;
-      --shadow: 0 2px 12px rgba(0,0,0,0.3);
-    }
+    
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
@@ -71,7 +61,9 @@
     <p>The Oracle awaits your return.</p>
     <p style="font-size: 0.85rem; color: var(--text-muted);">Once you reconnect, the full Compendium and the Oracle search will be available.</p>
   </div>
-  <style>:root { --audio-dock-height: 0px; } main { padding-bottom: calc(var(--tt-main-pad, 0px) + var(--audio-dock-height)); }</style>
+  <style>:root {
+ --audio-dock-height: 0px; 
+} main { padding-bottom: calc(var(--tt-main-pad, 0px) + var(--audio-dock-height)); }</style>
   <div id="tt-audio-dock" data-phase="2" hidden></div>
 </body>
 </html>
