@@ -35,8 +35,8 @@
 </head>
 <body>
   {{ partial "nav.html" . }}
-  {{- if eq .Section "droid-companions" }}
-  {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "droid-companions") "id" "templates-heading") }}
+  {{- if eq .Section "silicon-companions" }}
+  {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "silicon-companions") "id" "templates-heading") }}
   {{- else if eq .Section "tribe-tools" }}
   {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "tribe-tools") "id" "tribe-tools-heading") }}
   {{- else if eq .Section "sharing-is-caring" }}
@@ -44,7 +44,7 @@
   {{- end }}
   <div class="container">
     <main>
-      {{- if eq .Section "droid-companions" }}
+      {{- if eq .Section "silicon-companions" }}
       {{ partial "published-bots.html" . }}
       {{- else if eq .Section "tribe-tools" }}
       {{ partial "tribe-tools.html" . }}

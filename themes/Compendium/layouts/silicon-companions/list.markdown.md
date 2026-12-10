@@ -1,4 +1,4 @@
-{{- /* Markdown mirror of /droid-companions/. Cards stay in data/homepage.toml. */ -}}
+{{- /* Markdown mirror of /silicon-companions/. Cards stay in data/homepage.toml. */ -}}
 # {{ .Title }}
 
 {{ .Description }}

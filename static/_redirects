@@ -1,0 +1,7 @@
+# Old page addresses. Cloudflare Pages applies these before the file is served.
+/bot-templates /silicon-companions/ 301
+/bot-templates/ /silicon-companions/ 301
+/droid-companions /silicon-companions/ 301
+/droid-companions/ /silicon-companions/ 301
+/open-source-software /tribe-tools/ 301
+/open-source-software/ /tribe-tools/ 301

@@ -29,12 +29,12 @@
     (function () {
       var hash = location.hash;
       var moved = {
-        '#templates': '/droid-companions/',
+        '#templates': '/silicon-companions/',
         '#tribe-tools': '/tribe-tools/',
         '#shared-value': '/sharing-is-caring/'
       };
       if (moved[hash]) location.replace(moved[hash] + hash);
-      else if (hash.indexOf('#platform-') === 0) location.replace('/droid-companions/' + hash);
+      else if (hash.indexOf('#platform-') === 0) location.replace('/silicon-companions/' + hash);
     })();
   </script>
   <link rel="stylesheet" href="/fonts/fonts.css">
@@ -427,9 +427,9 @@
           <h2 id="bots-teaser-heading">Silicon Companions Collection</h2>
         </div>
         <div class="card">
-          {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "droid-companions")) }}
+          {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "silicon-companions")) }}
           <p>Published templates for the public bots. Setup instructions stay with the source.</p>
-          <a href="/droid-companions/">Open Silicon Companions</a>
+          <a href="/silicon-companions/">Open Silicon Companions</a>
         </div>
         <div class="village-showcase" id="companion-showcase" data-state="static" data-count="3">
           {{- range first 3 site.Data.homepage.public_bots }}

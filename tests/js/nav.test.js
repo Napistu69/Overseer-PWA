@@ -41,7 +41,7 @@ test('core tabs come first, then the compendium, and nothing follows it', () => 
     ['Village', '/'],
     ['Vision', '/about/'],
     ['Tribemember Voices', '/voices/'],
-    ['Silicon Companions', '/droid-companions/'],
+    ['Silicon Companions', '/silicon-companions/'],
     ['Tribe Tools', '/tribe-tools/'],
         ['TekTribe Music', '/music/'],
         ['Sharing is Caring', '/sharing-is-caring/'],
