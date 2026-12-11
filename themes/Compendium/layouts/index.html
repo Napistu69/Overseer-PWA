@@ -30,7 +30,7 @@
       var hash = location.hash;
       var moved = {
         '#templates': '/silicon-companions/',
-        '#tribe-tools': '/tribe-tools/',
+        '#tribe-tools': '/tektools/',
         '#shared-value': '/sharing-is-caring/'
       };
       if (moved[hash]) location.replace(moved[hash] + hash);
@@ -447,12 +447,12 @@
 
       <section id="tribe-tools-teaser" class="village-call" aria-labelledby="tools-teaser-heading">
         <div class="section-header">
-          <h2 id="tools-teaser-heading">Free Open-Source Software &amp; Apps</h2>
+          <h2 id="tools-teaser-heading">TekTools</h2>
         </div>
         <div class="card">
-          {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "tribe-tools")) }}
-          <p>Small programs from the TekTribe, published under open licenses. The source is public. A download is listed when a release exists.</p>
-          <a href="/tribe-tools/">Open Tribe Tools</a>
+          {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "tektools")) }}
+          <p>Small programs from the Tribe, published under open licenses. The source is public. A download is listed when a release exists.</p>
+          <a href="/tektools/">Open TekTools</a>
         </div>
         <div class="village-showcase" id="tools-showcase" data-state="static" data-count="3">
           {{- range first 3 site.Data.tools.tools }}
@@ -472,7 +472,7 @@
         </div>
         <div class="card">
           {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "sharing-is-caring")) }}
-          <p>Network addresses for the TekTribe Shared Value wallets. Copy the address for that network, or open its QR code.</p>
+          <p>Network addresses for the Tribe's Shared Value wallets. Copy the address for that network, or open its QR code.</p>
           <a href="/sharing-is-caring/">Open Sharing is Caring</a>
         </div>
       </section>
@@ -494,7 +494,7 @@
         </div>
         <div class="card">
           {{ partial "tier-banner.html" (dict "text" "Be part of the collective journey") }}
-          <p>The Oracle is the TekTribe's collective memory and wisdom. Search the indexed knowledge, explore the Compendium, and converse with <strong>Æ – the Overseer</strong> — the Artificial Educator who watches over this living archive.</p>
+          <p>The Oracle is the Tribe's collective memory and wisdom. Search the indexed knowledge, explore the Compendium, and converse with <strong>Æ – the Overseer</strong> — the Artificial Educator who watches over this living archive.</p>
           <a href="/oracle/">Visit the Oracle</a>
         </div>
       </div>

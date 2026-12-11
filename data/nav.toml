@@ -37,8 +37,9 @@ url = "/silicon-companions/"
 group = "core"
 
 [[items]]
-label = "Tribe Tools"
-url = "/tribe-tools/"
+# Nav label matches the page title.
+label = "TekTools"
+url = "/tektools/"
 group = "core"
 
 [[items]]

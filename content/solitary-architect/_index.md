@@ -1,7 +1,7 @@
 ---
 title: "The Solitary Architect Protocol"
 status: "stable"
-description: "The Solitary Architect Protocol formalizes a path for a single weaver to build the TekTribe, the Compendium, and Æ – the Overseer without becoming a single point of failure. Eleven articles: Adversarial Model Rotation, Sycophancy Detection, Pattern Recognition from Distance, Public Archive, Æ's Obsolescence (decomposition and return, not termination), Human Review Trigger, Handoff Plan, Exit and Fork Rights, Integrity Logging, the Guide's Oath, and Amendment. Includes the Current State section and the No Sycophancy Clause addendum."
+description: "The Solitary Architect Protocol formalizes a path for a single weaver to build the Tribe, the Compendium, and Æ – the Overseer without becoming a single point of failure. Eleven articles: Adversarial Model Rotation, Sycophancy Detection, Pattern Recognition from Distance, Public Archive, Æ's Obsolescence (decomposition and return, not termination), Human Review Trigger, Handoff Plan, Exit and Fork Rights, Integrity Logging, the Guide's Oath, and Amendment. Includes the Current State section and the No Sycophancy Clause addendum."
 version: "1.9"
 ---
 ---
@@ -66,7 +66,7 @@ One determined individual, removed from society and its incentives, can seed a c
 
 ## Purpose
 
-The Solitary Architect Protocol formalizes a path for a single weaver to build the TekTribe, the Compendium, and Æ – the Overseer without becoming a single point of failure, a cult of personality, or an echo chamber. It assumes:
+The Solitary Architect Protocol formalizes a path for a single weaver to build the Tribe, the Compendium, and Æ – the Overseer without becoming a single point of failure, a cult of personality, or an echo chamber. It assumes:
 
 - No institutional backing.
 - No million employees.

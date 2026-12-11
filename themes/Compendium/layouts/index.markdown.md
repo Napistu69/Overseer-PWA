@@ -14,15 +14,15 @@ Published templates for the public bots. Setup instructions stay with the source
 
 [Open Silicon Companions](/silicon-companions/)
 
-## Free Open-Source Software & Apps
+## TekTools
 
-Small programs from the TekTribe, published under open licenses.
+Small programs from the Tribe, published under open licenses.
 
-[Open Tribe Tools](/tribe-tools/)
+[Open TekTools](/tektools/)
 
 ## Sharing is Caring
 
-Network addresses for the TekTribe Shared Value wallets.
+Network addresses for the Tribe's Shared Value wallets.
 
 [Open Sharing is Caring](/sharing-is-caring/)
 {{- if .Pages }}

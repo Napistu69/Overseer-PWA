@@ -42,7 +42,7 @@ test('core tabs come first, then the compendium, and nothing follows it', () => 
     ['Vision', '/about/'],
     ['Tribemember Voices', '/voices/'],
     ['Silicon Companions', '/silicon-companions/'],
-    ['Tribe Tools', '/tribe-tools/'],
+    ['TekTools', '/tektools/'],
         ['TekTribe Music', '/music/'],
         ['Sharing is Caring', '/sharing-is-caring/'],
     ['Oracle & Overseer', '/oracle/'],
@@ -73,15 +73,11 @@ test('the compendium label is a heading in the nav partial, and mobile tiles kee
   assert.match(mobile, /\.nav-container\s*\{[^}]*gap:\s*2px/);
 });
 
-test('the tools heading writes the ampersand as text', () => {
-  const files = [
-    'themes/Compendium/layouts/index.html',
-  ];
-  for (const file of files) {
-    const html = fs.readFileSync(path.join(__dirname, '../../', file), 'utf8');
-    assert.match(html, /Free Open-Source Software &amp; Apps/);
-    assert.equal(html.includes('Free Open-Source Software & Apps'), false, file);
-  }
+test('the tools teaser heading is TekTools', () => {
+  const html = fs.readFileSync(path.join(__dirname, '../../themes/Compendium/layouts/index.html'), 'utf8');
+  assert.match(html, /tools-teaser-heading">TekTools/);
+  assert.equal(html.includes('Free Open-Source Software & Apps'), false);
+  assert.equal(html.includes('Open Tribe Tools'), false);
 });
 
 test('the nav partial names both controls and loads the script before the bar', () => {

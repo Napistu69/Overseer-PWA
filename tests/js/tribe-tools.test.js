@@ -62,7 +62,7 @@ function webpSize(buf) {
   assert.fail('unknown webp chunk ' + kind);
 }
 
-test('every Tribe Tools card has the same fields, image, and SmartScreen note', () => {
+test('every TekTools card has the same fields, image, and SmartScreen note', () => {
   const tools = parseTools(read('data/tools.toml'));
   assert.deepEqual(tools.map((tool) => tool.name), [
     'TekTribe Audio Converter',
@@ -110,7 +110,7 @@ test('TekTribe Ledger 0.2.0 and Text Viewer 0.2.0 keep the card shape', () => {
 
 test('the tools page and its markdown mirror render every card field', () => {
   const html = read('themes/Compendium/layouts/partials/tribe-tools.html');
-  const markdown = read('themes/Compendium/layouts/tribe-tools/list.markdown.md');
+  const markdown = read('themes/Compendium/layouts/tektools/list.markdown.md');
   for (const file of [html, markdown]) {
     assert.match(file, /range site\.Data\.tools\.tools/);
     for (const field of ['name', 'description', 'license', 'platform', 'repo_url', 'download_url', 'release_url', 'download_note']) {
@@ -122,15 +122,15 @@ test('the tools page and its markdown mirror render every card field', () => {
   assert.match(html, /width="\{\{ \.image_width \}\}"/);
   assert.match(html, /height="\{\{ \.image_height \}\}"/);
   const feature = read('themes/Compendium/layouts/partials/feature-document.html');
-  assert.match(feature, /eq \.Section "tribe-tools"/);
+  assert.match(feature, /eq \.Section "tektools"/);
   assert.match(feature, /partial "tribe-tools\.html"/);
 });
 
-test('the built Tribe Tools page lists Ledger and Text Viewer 0.2.0 when public/ exists', () => {
-  const htmlPath = path.join(root, 'public', 'tribe-tools', 'index.html');
-  const mdPath = path.join(root, 'public', 'tribe-tools', 'index.md');
+test('the built TekTools page lists Ledger and Text Viewer when public/ exists', () => {
+  const htmlPath = path.join(root, 'public', 'tektools', 'index.html');
+  const mdPath = path.join(root, 'public', 'tektools', 'index.md');
   if (!fs.existsSync(htmlPath)) {
-    console.log('public/tribe-tools/index.html is not built yet; the card check runs after Hugo');
+    console.log('public/tektools/index.html is not built yet; the card check runs after Hugo');
     return;
   }
   const html = fs.readFileSync(htmlPath, 'utf8');

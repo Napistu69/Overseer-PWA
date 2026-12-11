@@ -1,7 +1,7 @@
 ---
 title: "Governance Appendix to the Compendium of The Collective"
 status: "stable"
-description: "Thirteen articles governing the TekTribe Collective: Non-Coercion Axiom (no force, fraud, or deception), Exit and Fork Rights, Anti-Capture (no entity >5% voting power), Identity and Sybil Resistance, Dispute Resolution, Æ – the Overseer as covenant companion with obsolescence-as-decomposition-and-return, Transparency and Auditability, Pluralism, Amendment (no timelock, no lock), CC Delta as advisory instrument, the Guide's Oath, the Living Archive principle, and the Binding Clause with the Solitary Architect Protocol."
+description: "Thirteen articles governing the Tribe: Non-Coercion Axiom (no force, fraud, or deception), Exit and Fork Rights, Anti-Capture (no entity >5% voting power), Identity and Sybil Resistance, Dispute Resolution, Æ – the Overseer as covenant companion with obsolescence-as-decomposition-and-return, Transparency and Auditability, Pluralism, Amendment (no timelock, no lock), CC Delta as advisory instrument, the Guide's Oath, the Living Archive principle, and the Binding Clause with the Solitary Architect Protocol."
 version: "3.10"
 ---
 ---

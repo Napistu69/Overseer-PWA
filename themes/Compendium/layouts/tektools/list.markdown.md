@@ -1,11 +1,11 @@
-{{- /* Markdown mirror of /tribe-tools/. Cards stay in data/tools.toml. */ -}}
+{{- /* Markdown mirror of /tektools/. Cards stay in data/tools.toml. */ -}}
 # {{ .Title }}
 
 {{ .Description }}
 
-## Free Open-Source Software & Apps
+## TekTools
 
-Small programs from the TekTribe, published under open licenses. The source is public. A download is listed when a release exists.
+Small programs from the Tribe, published under open licenses. The source is public. A download is listed when a release exists.
 {{- range site.Data.tools.tools }}
 
 ### {{ .name }}
