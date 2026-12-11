@@ -3,8 +3,10 @@
 /bot-templates/ /silicon-companions/ 301
 /droid-companions /silicon-companions/ 301
 /droid-companions/ /silicon-companions/ 301
-/open-source-software /tribe-tools/ 301
-/open-source-software/ /tribe-tools/ 301
+/open-source-software /tektools/ 301
+/open-source-software/ /tektools/ 301
+/tribe-tools /tektools/ 301
+/tribe-tools/ /tektools/ 301
 
 # Retitled published threads. The current search no longer emits these.
 /part1/the_spectral_dome /part1/the_spectrasphere/ 301
@@ -61,7 +63,7 @@
 /silicon-companions/_index/ /silicon-companions/ 301
 /solitary-architect/_index /solitary-architect/ 301
 /solitary-architect/_index/ /solitary-architect/ 301
-/tribe-tools/_index /tribe-tools/ 301
-/tribe-tools/_index/ /tribe-tools/ 301
+/tribe-tools/_index /tektools/ 301
+/tribe-tools/_index/ /tektools/ 301
 /voices/_index /voices/ 301
 /voices/_index/ /voices/ 301

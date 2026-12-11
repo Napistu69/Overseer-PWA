@@ -28,8 +28,8 @@ test('teaser lines sit in the shared bar and the old links stay', () => {
   );
   const shared = [
     ['bots-teaser-heading">Silicon Companions Collection', 'partial "village-bar-line.html" "silicon-companions"', 'Companions Crafted for the Whole Tribe — Published Public Bots, Free to Adopt', 'href="/silicon-companions/">Open Silicon Companions'],
-    ['tools-teaser-heading">Free Open-Source Software &amp; Apps', 'partial "village-bar-line.html" "tribe-tools"', 'Tek Forged Freely for the Tribe — MIT-Licensed, Open to All', 'href="/tribe-tools/">Open Tribe Tools'],
-    ['sharing-teaser-heading">Sharing is Caring', 'partial "village-bar-line.html" "sharing-is-caring"', "Value Shared Is Value Multiplied — The TekTribe's Communal Resource Pools", 'href="/sharing-is-caring/">Open Sharing is Caring'],
+    ['tools-teaser-heading">TekTools', 'partial "village-bar-line.html" "tektools"', 'Tek Forged Freely for the Tribe — MIT-Licensed, Open to All', 'href="/tektools/">Open TekTools'],
+    ['sharing-teaser-heading">Sharing is Caring', 'partial "village-bar-line.html" "sharing-is-caring"', "Value Shared Is Value Multiplied — The Tribe's Communal Resource Pools", 'href="/sharing-is-caring/">Open Sharing is Caring'],
   ];
   for (const [heading, call, line, link] of shared) {
     const at = layout.indexOf(heading);

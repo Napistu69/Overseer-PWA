@@ -37,8 +37,8 @@
   {{ partial "nav.html" . }}
   {{- if eq .Section "silicon-companions" }}
   {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "silicon-companions") "id" "templates-heading") }}
-  {{- else if eq .Section "tribe-tools" }}
-  {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "tribe-tools") "id" "tribe-tools-heading") }}
+  {{- else if eq .Section "tektools" }}
+  {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "tektools") "id" "tribe-tools-heading") }}
   {{- else if eq .Section "sharing-is-caring" }}
   {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "sharing-is-caring") "id" "shared-value-heading") }}
   {{- end }}
@@ -46,7 +46,7 @@
     <main>
       {{- if eq .Section "silicon-companions" }}
       {{ partial "published-bots.html" . }}
-      {{- else if eq .Section "tribe-tools" }}
+      {{- else if eq .Section "tektools" }}
       {{ partial "tribe-tools.html" . }}
       {{- else if eq .Section "sharing-is-caring" }}
       {{ partial "shared-value.html" . }}

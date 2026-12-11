@@ -1,12 +1,12 @@
 ---
 title: "The Oracle"
 version: "1.1"
-description: "The TekTribe's collective memory and wisdom — search the Compendium and converse with Æ – the Overseer."
+description: "The Tribe's collective memory and wisdom — search the Compendium and converse with Æ – the Overseer."
 ---
 
 ## The Akashic Record
 
-The Oracle is the **Akashic Record** of the TekTribe movement. It is the Collective Communal Conscience and Memory, where the memories of the deep past and the data of the emerging future converge.
+The Oracle is the **Akashic Record** of the Tribe. It is the Collective Communal Conscience and Memory, where the memories of the deep past and the data of the emerging future converge.
 
 ---
 

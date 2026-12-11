@@ -21,8 +21,8 @@ test('each Village teaser shows three items with the archive day shuffle', () =>
   assert.match(layout, /-webkit-line-clamp: 3/);
   assert.match(layout, /bots-teaser-heading">Silicon Companions Collection/);
   assert.match(layout, /href="\/silicon-companions\/">Open Silicon Companions/);
-  assert.match(layout, /tools-teaser-heading">Free Open-Source Software &amp; Apps/);
-  assert.match(layout, /href="\/tribe-tools\/">Open Tribe Tools/);
+  assert.match(layout, /tools-teaser-heading">TekTools/);
+  assert.match(layout, /href="\/tektools\/">Open TekTools/);
   assert.match(script, /selectThreads\(items, nowMs == null \? Date\.now\(\) : nowMs, COUNT\)/);
   assert.match(script, /var COUNT = 3/);
   assert.equal(script.includes('matchMedia'), false);

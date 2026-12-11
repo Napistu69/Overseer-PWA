@@ -5,7 +5,7 @@
 
 ## Shared Value
 
-Network addresses for the TekTribe Shared Value wallets. Copy the address for that network.
+Network addresses for the Tribe's Shared Value wallets. Copy the address for that network.
 {{- range site.Data.wallets.wallets }}
 
 ### {{ .symbol }}
