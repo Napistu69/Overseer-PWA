@@ -203,8 +203,32 @@ def main() -> int:
         m = FM.match(raw_site)
         head = m.group(0) if m else ""
         ctext = cp.read_text(encoding="utf-8", errors="replace")
-        body_txt = strip_scaffold(body(ctext), frontmatter(ctext).get("title", ""))
+        cfm = frontmatter(ctext)
+        body_txt = strip_scaffold(body(ctext), cfm.get("title", ""))
         body_txt = re.sub(r"\r\n|\r|\n", nl, body_txt)
+        # Version sync. The site frontmatter is preserved verbatim and only the body is replaced,
+        # so a body-only mirror leaves the DISPLAYED version stale - the Record moves to v1.7 while
+        # the site keeps serving v1.5. Pull version (and revised, where the site carries it) from
+        # the corpus, and print the delta so the sync is checkable rather than silent.
+        v_new = cfm.get("version")
+        if v_new is not None and str(v_new).strip():
+            v_new = str(v_new).strip()
+            v_hit = re.search(r"^version:\s*(.+)$", head, re.M)
+            if v_hit:
+                v_old = v_hit.group(1).strip().strip('"').strip("'")
+                if v_old != v_new:
+                    head = head[:v_hit.start()] + f'version: "{v_new}"' + head[v_hit.end():]
+                    print(f"  version {v_old} -> {v_new}  {rel}")
+            else:
+                head = head.replace("---", f'---\nversion: "{v_new}"', 1)
+                print(f"  version (absent) -> {v_new}  {rel}")
+        r_new = cfm.get("revised")
+        r_hit = re.search(r"^revised:\s*(.+)$", head, re.M)
+        if r_new is not None and r_hit:
+            r_old = r_hit.group(1).strip().strip('"').strip("'")
+            if r_old != str(r_new).strip():
+                head = head[:r_hit.start()] + f'revised: "{str(r_new).strip()}"' + head[r_hit.end():]
+                print(f"  revised {r_old} -> {r_new}  {rel}")
         new = head + body_txt + nl
         with open(sf, "w", encoding="utf-8", newline="") as fh:
             fh.write(new)

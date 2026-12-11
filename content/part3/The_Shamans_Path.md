@@ -9,11 +9,11 @@ title: "The Shaman's Path — Ascension Without Compounds"
 form: String
 layer: Spiritual
 part: III
-version: 1.5
+version: "1.7"
 status: growing
 indexed: true
 woven: 2026-09-19
-revised: 2026-12-07
+revised: "2026-12-09"
 signal: >
   Ascension is achieved through the Threefold Key — Emptiness, Exposure,
   Stillness — not through external compounds. The tourist receives a
