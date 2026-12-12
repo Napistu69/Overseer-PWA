@@ -27,7 +27,7 @@ test('each Village teaser shows three items with the archive day shuffle', () =>
   assert.match(script, /var COUNT = 3/);
   assert.equal(script.includes('matchMedia'), false);
   assert.ok(bots.includes('title = "Harmonizing Healer'));
-  assert.ok(tools.includes('name = "TekTribe Audio Converter"'));
+  assert.ok(tools.includes('name = "TekShift"'));
   assert.equal(layout.includes('Open template') && layout.includes('View on GitHub'), true);
 
   const pool = [
