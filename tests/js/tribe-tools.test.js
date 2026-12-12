@@ -73,7 +73,7 @@ test('every TekTools card has the same fields, image, and SmartScreen note', () 
   for (const tool of tools) {
     assert.equal(tool.license, 'MIT', tool.name);
     assert.equal(tool.platform, 'Windows', tool.name);
-    assert.match(tool.repo_url, /^https:\/\/github\.com\/Napistu69\/TekTribe-/);
+    assert.match(tool.repo_url, /^https:\/\/github\.com\/Napistu69\/Tek[A-Za-z0-9-]+$/);
     assert.match(tool.download_url, /\/releases\/latest\/download\/[A-Za-z0-9._-]+\.(?:exe|zip)$/);
     assert.match(tool.release_url, /\/releases\/tag\/v\d+\.\d+\.\d+$/);
     assert.match(tool.download_note, /^Windows only, about \d+(?:\.\d+)? MB\. Unsigned, so Windows SmartScreen may warn\./);
@@ -92,16 +92,16 @@ test('TekTribe Ledger 0.2.0 and Text Viewer 0.2.0 keep the card shape', () => {
   const ledger = tools.find((tool) => tool.name === 'TekTribe Ledger');
   const viewer = tools.find((tool) => tool.name === 'TekTribe Text Viewer');
   assert.equal(ledger.description, 'A free Windows app for a small shop\'s books — money in and out, community tabs, invoices, bills and reports. Now with New/Open Ledger, one-click backup, and a live \\"Saved ✓\\" indicator. Version 0.2.0.');
-  assert.equal(ledger.repo_url, 'https://github.com/Napistu69/TekTribe-Ledger');
-  assert.equal(ledger.download_url, 'https://github.com/Napistu69/TekTribe-Ledger/releases/latest/download/TekLedger.exe');
-  assert.equal(ledger.release_url, 'https://github.com/Napistu69/TekTribe-Ledger/releases/tag/v0.3.0');
+  assert.equal(ledger.repo_url, 'https://github.com/Napistu69/TekLedger');
+  assert.equal(ledger.download_url, 'https://github.com/Napistu69/TekLedger/releases/latest/download/TekLedger.exe');
+  assert.equal(ledger.release_url, 'https://github.com/Napistu69/TekLedger/releases/tag/v0.3.0');
   assert.equal(ledger.download_note, 'Windows only, about 4.8 MB. Unsigned, so Windows SmartScreen may warn.');
   assert.equal(ledger.image, '/images/tools/tektribe-ledger.webp');
   assert.deepEqual([ledger.image_width, ledger.image_height], [1240, 800]);
   assert.match(ledger.image_alt, /sample shop/);
   assert.equal(viewer.description, 'A free Windows viewer-and-editor for text, code and Markdown — colour syntax, a rendered Markdown view, and now full Notepad-style editing (New/Open/Save/Save As, undo/redo, edit in Plain or Syntax). Version 0.2.0.');
-  assert.equal(viewer.download_url, 'https://github.com/Napistu69/TekTribe-Text-Viewer/releases/latest/download/TekPad-0.3.0-win64.zip');
-  assert.equal(viewer.release_url, 'https://github.com/Napistu69/TekTribe-Text-Viewer/releases/tag/v0.3.0');
+  assert.equal(viewer.download_url, 'https://github.com/Napistu69/TekPad/releases/latest/download/TekPad-0.3.0-win64.zip');
+  assert.equal(viewer.release_url, 'https://github.com/Napistu69/TekPad/releases/tag/v0.3.0');
   assert.equal(viewer.download_note, 'Windows only, about 30.4 MB. Unsigned, so Windows SmartScreen may warn.');
   assert.equal(viewer.image, '/images/tools/tektribe-text-viewer.webp');
   assert.match(viewer.image_alt, /Syntax view while editing/);
@@ -138,10 +138,10 @@ test('the built TekTools page lists Ledger and Text Viewer when public/ exists',
   for (const body of [html, md]) {
     assert.ok(body.includes('TekTribe Ledger'), 'ledger name');
     assert.ok(body.includes('TekLedger.exe'), 'ledger download');
-    assert.ok(body.includes('TekTribe-Ledger/releases/tag/v0.3.0'), 'ledger release');
+    assert.ok(body.includes('TekLedger/releases/tag/v0.3.0'), 'ledger release');
     assert.ok(body.includes('about 4.8 MB'), 'ledger note');
     assert.ok(body.includes('TekTribe Text Viewer'), 'viewer name');
-    assert.ok(body.includes('TekTribe-Text-Viewer/releases/tag/v0.3.0'), 'viewer release');
+    assert.ok(body.includes('TekPad/releases/tag/v0.3.0'), 'viewer release');
     assert.ok(body.includes('about 30.4 MB'), 'viewer note');
     assert.equal(body.includes('TekTribe Tomes'), false);
     assert.equal(body.includes('TekTribeTomes.exe'), false);
