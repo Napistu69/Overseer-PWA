@@ -13,10 +13,10 @@ repo_url = "https://github.com/Napistu69/TekShift"
 download_url = "https://github.com/Napistu69/TekShift/releases/latest/download/TekShift.exe"
 release_url = "https://github.com/Napistu69/TekShift/releases/tag/v2.0.0"
 download_note = "Windows only, about 2.7 MB. Unsigned, so Windows SmartScreen may warn. Requires ffmpeg installed."
-image = "/images/tools/tektribe-audio-converter.webp"
-image_alt = "Audio converter window. A source-masters track list, track details with lyrics, and a status log. Album tags with cover art, format presets for M4A, MP3, Opus, and FLAC, an output folder, and convert progress. The header shows ffmpeg status, About, and Settings."
-image_width = 1280
-image_height = 780
+image = "/images/tools/tekshift.webp"
+image_alt = "TekShift Convert window on Audio, version 2.0.0. M4A, MP3, Opus, and FLAC are on; OGG Vorbis, ALAC, and WAV are off. Album tags are kept, and loudness is off. The save folder ends in TekShift, and nothing has been added yet. The sidebar shows Convert, Album tags, History, Settings, and About."
+image_width = 1920
+image_height = 1200
 
 [[tools]]
 name = "TekSQL"
@@ -27,10 +27,10 @@ repo_url = "https://github.com/Napistu69/TekSQL"
 download_url = "https://github.com/Napistu69/TekSQL/releases/latest/download/TekSQL-0.2.0-win64.zip"
 release_url = "https://github.com/Napistu69/TekSQL/releases/tag/v0.2.0"
 download_note = "Windows only, about 28.5 MB. Unsigned, so Windows SmartScreen may warn. Portable zip — unzip and run TekSQL.exe."
-image = "/images/tools/tektribe-oracle-viewer.webp"
-image_alt = "Read-only search of sample passages in a local Chroma database. The query is the word lantern. Results list a notes file and two chunks from The Lantern Keeper's Almanac. The detail pane shows the selected passage, highlighted matches, and fields such as collection, source, and content. The header shows Recent databases, Open database, Find database in folder, About, and Settings."
-image_width = 1240
-image_height = 800
+image = "/images/tools/teksql.webp"
+image_alt = "TekSQL search, version 0.2.0, marked read-only over 39 chunks. The query is lantern, matching all words, best match first. Three results: notes.md and two chunks of The Lantern Keeper's Almanac, with lantern highlighted. The detail pane lists fields such as collection, source, and content."
+image_width = 1700
+image_height = 1000
 
 [[tools]]
 name = "TekPad"
@@ -41,10 +41,10 @@ repo_url = "https://github.com/Napistu69/TekPad"
 download_url = "https://github.com/Napistu69/TekPad/releases/latest/download/TekPad-0.3.0-win64.zip"
 release_url = "https://github.com/Napistu69/TekPad/releases/tag/v0.3.0"
 download_note = "Windows only, about 30.4 MB. Unsigned, so Windows SmartScreen may warn. Portable zip — unzip and run TekPad.exe."
-image = "/images/tools/tektribe-text-viewer.webp"
-image_alt = "Notepad window in Syntax view while editing a sample file. Two tabs, notes.md marked unsaved and garden.py. The notes are a Seed Notes list with a heading, a to-do, a quote, and a short Python block. The bar shows File, Edit, Save, Recent, Plain, Syntax, and Rendered, with Syntax selected. The status line says unsaved changes."
-image_width = 1240
-image_height = 800
+image = "/images/tools/tekpad.webp"
+image_alt = "TekPad editor, version 0.3.0, with README.md open in Rendered view. Other tabs are quickbar.py and CHANGELOG.md. Menus are File, Edit, View, and Recent, with a row of quick-action icons. Plain, Syntax, and Rendered sit under the tabs, Rendered selected, with wrap and line numbers. The status line names README.md and Rendered."
+image_width = 1600
+image_height = 1000
 
 [[tools]]
 name = "TekLedger"
@@ -55,7 +55,7 @@ repo_url = "https://github.com/Napistu69/TekLedger"
 download_url = "https://github.com/Napistu69/TekLedger/releases/latest/download/TekLedger.exe"
 release_url = "https://github.com/Napistu69/TekLedger/releases/tag/v0.3.0"
 download_note = "Windows only, about 4.8 MB. Unsigned, so Windows SmartScreen may warn."
-image = "/images/tools/tektribe-ledger.webp"
-image_alt = "Shop books home for a sample shop. The open file is shop.tekledger, and the status line says all changes saved. Money in this month, money out, net, amount owed, unpaid bills, and cash in the till. Biggest tabs list Lin's Bakery, the Okafor family, Rosa Méndez, and Old Tom. Latest money in and out shows sample sales, rent, and a starting cash line. The sidebar has Home, Tabs, Money in and out, Invoices, Bills, People, and Reports."
-image_width = 1240
-image_height = 800
+image = "/images/tools/tekledger.webp"
+image_alt = "TekLedger home, version 0.3.0, for Corner Market.tekledger, with all changes saved. Money in this month, money out, net, amount owed, unpaid bills, and cash in the till and bank. Biggest tabs list Lin's Bakery, the Okafor family, Rosa Méndez, and Old Tom. Latest lines include sales, a paid bill, rent, and starting cash. The sidebar has Home, Tabs, Money in and out, Invoices, Bills, People, and Reports."
+image_width = 1480
+image_height = 900
