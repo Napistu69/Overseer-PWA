@@ -59,3 +59,31 @@ image = "/images/tools/tekledger.webp"
 image_alt = "TekLedger home, version 0.3.0, for Corner Market.tekledger, with all changes saved. Money in this month, money out, net, amount owed, unpaid bills, and cash in the till and bank. Biggest tabs list Lin's Bakery, the Okafor family, Rosa Méndez, and Old Tom. Latest lines include sales, a paid bill, rent, and starting cash. The sidebar has Home, Tabs, Money in and out, Invoices, Bills, People, and Reports."
 image_width = 1480
 image_height = 900
+
+[[tools]]
+name = "TekGrab"
+description = "A free, MIT-licensed Windows video and audio downloader in the Tribe's glass look, built on yt-dlp with ffmpeg and Deno bundled. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekGrab"
+download_url = "https://github.com/Napistu69/TekGrab/releases/latest/download/TekGrab-0.1.0-win64.zip"
+release_url = "https://github.com/Napistu69/TekGrab/releases/tag/v0.1.0"
+download_note = "Windows only, about 230.5 MB. Unsigned, so Windows SmartScreen may warn. Portable zip with ffmpeg and Deno included — unzip and run TekGrab.exe."
+image = "/images/tools/tekgrab.webp"
+image_alt = "TekGrab Download window, version 0.1.0. The link field is empty and the card says no link yet. Video and MP4 are selected at 1080p, best or original. Subtitles, embed in video, and Smart Mode are off. Presets list Video 1080p MP4, Music MP3 320, Podcast Opus, and Archive MKV. The live monitor is idle. The engine lists yt-dlp, ffmpeg, and a YouTube helper, and the save folder ends in TekGrab."
+image_width = 2400
+image_height = 1500
+
+[[tools]]
+name = "TekNote"
+description = "A free, MIT-licensed Windows notes app with floating Quick Stickies, plain Markdown notebooks, instant full-text search, Markdown/Obsidian and Sticky Notes importers, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekNote"
+download_url = "https://github.com/Napistu69/TekNote/releases/latest/download/TekNote_0.1.0_x64-setup.exe"
+release_url = "https://github.com/Napistu69/TekNote/releases/tag/v0.1.0"
+download_note = "Windows only, about 2.9 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
+image = "/images/tools/teknote.webp"
+image_alt = "TekNote window with the page Stat calculator open under ARK, Breeding, marked saved. The note has a checklist and a current-best table for Rex and Therizino. The sidebar shows Inbox, Pinned, Stickies, saved searches, and notebooks. The search field reads tag:ark is:sticky -draft."
+image_width = 2160
+image_height = 1350

@@ -2,6 +2,17 @@
 # {{ .Title }}
 
 {{ .Description }}
+{{- with .Params.version }}
+
+Version {{ . }}
+{{- end }}
+{{- with .Params.changelog }}
+
+## Changes
+{{- range . }}
+- {{ . }}
+{{- end }}
+{{- end }}
 
 ## TekTools
 
