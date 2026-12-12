@@ -64,13 +64,23 @@ test('core tabs come first, then the compendium, and nothing follows it', () => 
 test('the compendium label is a heading in the nav partial, and mobile tiles keep the desktop gap', () => {
   const html = fs.readFileSync(path.join(__dirname, '../../themes/Compendium/layouts/partials/nav.html'), 'utf8');
   const section = fs.readFileSync(path.join(__dirname, '../../themes/Compendium/layouts/_default/section.html'), 'utf8');
-  assert.match(html, /<h2 class="nav-compendium-title"[^>]*>Compendium of The Collective<\/h2>/);
+  const cotc = html.indexOf('<h2 class="nav-cotc-title" id="nav-cotc-title">Compendium of The Collective</h2>');
+  const divider = html.indexOf('class="nav-divider"');
+  const chronicles = html.indexOf('<h2 class="nav-compendium-title" id="nav-compendium-title">TekTribe Chronicles</h2>');
+  assert.ok(cotc !== -1 && divider !== -1 && chronicles !== -1);
+  assert.ok(cotc < divider && divider < chronicles);
+  assert.equal(html.includes('hugo.Data.nav'), false);
+  assert.match(html, /range site\.Data\.nav\.items/);
   assert.equal(/<a[^>]*>\s*Compendium of The Collective\s*<\/a>/.test(html), false);
+  assert.equal(/<a[^>]*>\s*TekTribe Chronicles\s*<\/a>/.test(html), false);
   assert.match(section, /partial "nav.html"/);
   assert.match(section, /Compendium of The Collective/);
+  assert.match(section, /TekTribe Chronicles/);
   const css = fs.readFileSync(path.join(__dirname, '../../static/css/nav.css'), 'utf8');
   const mobile = css.split('@media (max-width: 768px)')[1];
   assert.match(mobile, /\.nav-container\s*\{[^}]*gap:\s*2px/);
+  assert.match(mobile, /\.nav-cotc-title/);
+  assert.match(css, /\[data-theme="dark"\] #main-nav \.nav-cotc-title/);
 });
 
 test('the tools teaser heading is TekTools', () => {
