@@ -14,10 +14,13 @@ Version {{ . }}
 {{- end }}
 {{- end }}
 
-## TekTools
-
 Small programs from the Tribe, published under open licenses. The source is public. A download is listed when a release exists.
-{{- range site.Data.tools.tools }}
+{{- range $cat := site.Data.tools.categories }}
+{{- $items := where site.Data.tools.tools "category" $cat.id }}
+{{- if $items }}
+
+## {{ $cat.heading }}
+{{- range $items }}
 
 ### {{ .name }}
 
@@ -37,5 +40,7 @@ Small programs from the Tribe, published under open licenses. The source is publ
 {{- if .download_note }}
 
 {{ .download_note }}
+{{- end }}
+{{- end }}
 {{- end }}
 {{- end }}

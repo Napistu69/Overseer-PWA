@@ -61,8 +61,10 @@
   {{- if eq .Section "sharing-is-caring" }}
   <script src="/js/shared-value.js"></script>
   {{- end }}
-  {{- if eq .Section "silicon-companions" }}
+  {{- if or (eq .Section "silicon-companions") (eq .Section "tektools") }}
   <script src="/js/companion-sections.js"></script>
+  {{- end }}
+  {{- if eq .Section "silicon-companions" }}
   <script src="/js/companions-demo.js"></script>
   {{- end }}
   <script src="/js/registerSW.js"></script>

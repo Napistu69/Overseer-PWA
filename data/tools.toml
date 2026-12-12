@@ -1,109 +1,25 @@
 # TekTools cards on /tektools/.
-# Add another tool by appending a [[tools]] entry. Nothing else has to change.
+# Section order is [[categories]]. A new tool only needs category set to one
+# of those ids. Within a section, cards follow [[tools]] order.
 #
 # download_url is the direct file. Leave it empty and the card shows only the note.
 # release_url is optional release notes. image is one swappable path.
 
-[[tools]]
-name = "TekShift"
-description = "A free Windows audio and video converter and album tagger in the Tribe's Ember glass UI. It converts audio (M4A, MP3, Opus, OGG Vorbis, FLAC, ALAC, and WAV, with cover art) and video (MP4, WebM, and MKV, with sharing size targets, optional loudness levelling, and NVIDIA NVENC support). Version 2.0.0."
-license = "MIT"
-platform = "Windows"
-repo_url = "https://github.com/Napistu69/TekShift"
-download_url = "https://github.com/Napistu69/TekShift/releases/latest/download/TekShift.exe"
-release_url = "https://github.com/Napistu69/TekShift/releases/tag/v2.0.0"
-download_note = "Windows only, about 2.7 MB. Unsigned, so Windows SmartScreen may warn. Requires ffmpeg installed."
-image = "/images/tools/tekshift.webp"
-image_alt = "TekShift Convert window on Audio, version 2.0.0. M4A, MP3, Opus, and FLAC are on; OGG Vorbis, ALAC, and WAV are off. Album tags are kept, and loudness is off. The save folder ends in TekShift, and nothing has been added yet. The sidebar shows Convert, Album tags, History, Settings, and About."
-image_width = 1920
-image_height = 1200
+[[categories]]
+id = "productivity"
+heading = "Productivity"
 
-[[tools]]
-name = "TekSQL"
-description = "A free, read-only Windows app for searching and browsing local Chroma SQLite databases (the Oracle corpus and agent memory) in the Tribe's glass look. Version 0.2.0."
-license = "MIT"
-platform = "Windows"
-repo_url = "https://github.com/Napistu69/TekSQL"
-download_url = "https://github.com/Napistu69/TekSQL/releases/latest/download/TekSQL-0.2.0-win64.zip"
-release_url = "https://github.com/Napistu69/TekSQL/releases/tag/v0.2.0"
-download_note = "Windows only, about 28.5 MB. Unsigned, so Windows SmartScreen may warn. Portable zip — unzip and run TekSQL.exe."
-image = "/images/tools/teksql.webp"
-image_alt = "TekSQL search, version 0.2.0, marked read-only over 39 chunks. The query is lantern, matching all words, best match first. Three results: notes.md and two chunks of The Lantern Keeper's Almanac, with lantern highlighted. The detail pane lists fields such as collection, source, and content."
-image_width = 1700
-image_height = 1000
+[[categories]]
+id = "media"
+heading = "Music, Video & Photo"
 
-[[tools]]
-name = "TekPad"
-description = "A free Windows notepad with tabs, Plain, Syntax, and Rendered Markdown views, a 16-button quick-action toolbar with overflow menu, and the Tribe's glass look. Version 0.3.0."
-license = "MIT"
-platform = "Windows"
-repo_url = "https://github.com/Napistu69/TekPad"
-download_url = "https://github.com/Napistu69/TekPad/releases/latest/download/TekPad-0.3.0-win64.zip"
-release_url = "https://github.com/Napistu69/TekPad/releases/tag/v0.3.0"
-download_note = "Windows only, about 30.4 MB. Unsigned, so Windows SmartScreen may warn. Portable zip — unzip and run TekPad.exe."
-image = "/images/tools/tekpad.webp"
-image_alt = "TekPad editor, version 0.3.0, with README.md open in Rendered view. Other tabs are quickbar.py and CHANGELOG.md. Menus are File, Edit, View, and Recent, with a row of quick-action icons. Plain, Syntax, and Rendered sit under the tabs, Rendered selected, with wrap and line numbers. The status line names README.md and Rendered."
-image_width = 1600
-image_height = 1000
-
-[[tools]]
-name = "TekLedger"
-description = "A free, local-first Windows app for a small shop's books — money in and out, customer tabs, invoices, bills, PDF invoices, reports, and single-file .tekledger backups in the Tribe's Ember glass UI. Version 0.3.0."
-license = "MIT"
-platform = "Windows"
-repo_url = "https://github.com/Napistu69/TekLedger"
-download_url = "https://github.com/Napistu69/TekLedger/releases/latest/download/TekLedger.exe"
-release_url = "https://github.com/Napistu69/TekLedger/releases/tag/v0.3.0"
-download_note = "Windows only, about 4.8 MB. Unsigned, so Windows SmartScreen may warn."
-image = "/images/tools/tekledger.webp"
-image_alt = "TekLedger home, version 0.3.0, for Corner Market.tekledger, with all changes saved. Money in this month, money out, net, amount owed, unpaid bills, and cash in the till and bank. Biggest tabs list Lin's Bakery, the Okafor family, Rosa Méndez, and Old Tom. Latest lines include sales, a paid bill, rent, and starting cash. The sidebar has Home, Tabs, Money in and out, Invoices, Bills, People, and Reports."
-image_width = 1480
-image_height = 900
-
-[[tools]]
-name = "TekGrab"
-description = "A free, MIT-licensed Windows video and audio downloader in the Tribe's glass look, built on yt-dlp with ffmpeg and Deno bundled. Version 0.1.0."
-license = "MIT"
-platform = "Windows"
-repo_url = "https://github.com/Napistu69/TekGrab"
-download_url = "https://github.com/Napistu69/TekGrab/releases/latest/download/TekGrab-0.1.0-win64.zip"
-release_url = "https://github.com/Napistu69/TekGrab/releases/tag/v0.1.0"
-download_note = "Windows only, about 230.5 MB. Unsigned, so Windows SmartScreen may warn. Portable zip with ffmpeg and Deno included — unzip and run TekGrab.exe."
-image = "/images/tools/tekgrab.webp"
-image_alt = "TekGrab Download window, version 0.1.0. The link field is empty and the card says no link yet. Video and MP4 are selected at 1080p, best or original. Subtitles, embed in video, and Smart Mode are off. Presets list Video 1080p MP4, Music MP3 320, Podcast Opus, and Archive MKV. The live monitor is idle. The engine lists yt-dlp, ffmpeg, and a YouTube helper, and the save folder ends in TekGrab."
-image_width = 2400
-image_height = 1500
-
-[[tools]]
-name = "TekNote"
-description = "A free, MIT-licensed Windows notes app with floating Quick Stickies, plain Markdown notebooks, instant full-text search, Markdown/Obsidian and Sticky Notes importers, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
-license = "MIT"
-platform = "Windows"
-repo_url = "https://github.com/Napistu69/TekNote"
-download_url = "https://github.com/Napistu69/TekNote/releases/latest/download/TekNote_0.1.0_x64-setup.exe"
-release_url = "https://github.com/Napistu69/TekNote/releases/tag/v0.1.0"
-download_note = "Windows only, about 2.9 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
-image = "/images/tools/teknote.webp"
-image_alt = "TekNote window with the page Stat calculator open under ARK, Breeding, marked saved. The note has a checklist and a current-best table for Rex and Therizino. The sidebar shows Inbox, Pinned, Stickies, saved searches, and notebooks. The search field reads tag:ark is:sticky -draft."
-image_width = 2160
-image_height = 1350
-
-[[tools]]
-name = "TekSheet"
-description = "A free, MIT-licensed offline Windows spreadsheet with 497 Excel-compatible formulas, native .xlsx, .csv, and .tsv files, atomic saves and snapshots, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
-license = "MIT"
-platform = "Windows"
-repo_url = "https://github.com/Napistu69/TekSheet"
-download_url = "https://github.com/Napistu69/TekSheet/releases/latest/download/TekSheet_0.1.0_x64-setup.exe"
-release_url = "https://github.com/Napistu69/TekSheet/releases/tag/v0.1.0"
-download_note = "Windows only, about 3.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
-image = "/images/tools/teksheet.webp"
-image_alt = "TekSheet window with sample-harvest.xlsx open on the Harvest sheet, Ember theme, all changes saved. The name box is D2:D11 and the formula bar shows 182. Columns are Crop, Bed, Planted, Yield (kg) with bars, Price / kg, and Value. Totals are 1303 and $3,898.70, East beds $1,219.60, and best crop Garlic. Sheet tabs are Harvest, Seeds, and Budget 2027. The status bar reads Sum 1,303, Average 130.3, Min 18, Max 310, and Count 10."
-image_width = 2880
-image_height = 1800
+[[categories]]
+id = "books-data"
+heading = "Books & Data"
 
 [[tools]]
 name = "TekDoc"
+category = "productivity"
 description = "A free, MIT-licensed offline Windows word processor with Pageless and Paged modes, headings and an outline, tables and images, .tkdoc documents, .docx and Markdown import, .docx, PDF, Markdown, and HTML export, version history, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
 license = "MIT"
 platform = "Windows"
@@ -117,7 +33,23 @@ image_width = 2880
 image_height = 1800
 
 [[tools]]
+name = "TekSheet"
+category = "productivity"
+description = "A free, MIT-licensed offline Windows spreadsheet with 497 Excel-compatible formulas, native .xlsx, .csv, and .tsv files, atomic saves and snapshots, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekSheet"
+download_url = "https://github.com/Napistu69/TekSheet/releases/latest/download/TekSheet_0.1.0_x64-setup.exe"
+release_url = "https://github.com/Napistu69/TekSheet/releases/tag/v0.1.0"
+download_note = "Windows only, about 3.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
+image = "/images/tools/teksheet.webp"
+image_alt = "TekSheet window with sample-harvest.xlsx open on the Harvest sheet, Ember theme, all changes saved. The name box is D2:D11 and the formula bar shows 182. Columns are Crop, Bed, Planted, Yield (kg) with bars, Price / kg, and Value. Totals are 1303 and $3,898.70, East beds $1,219.60, and best crop Garlic. Sheet tabs are Harvest, Seeds, and Budget 2027. The status bar reads Sum 1,303, Average 130.3, Min 18, Max 310, and Count 10."
+image_width = 2880
+image_height = 1800
+
+[[tools]]
 name = "TekPDF"
+category = "productivity"
 description = "A free, MIT-licensed offline Windows PDF reader and editor with tabs, highlight, underline, sticky notes, ink, and shapes, form filling, visual signatures, merge, split, rotate, and delete pages, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
 license = "MIT"
 platform = "Windows"
@@ -131,21 +63,53 @@ image_width = 2040
 image_height = 1350
 
 [[tools]]
-name = "TekPix"
-description = "A free, MIT-licensed offline Windows photo and thumbnail editor with social size presets, crop and resize, colour adjustments and 10 looks, text, shapes, and arrows, blur, pixelate, and burn-in redact, PNG, JPG, WebP, and AVIF export with metadata stripped, .tekpix projects, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
+name = "TekNote"
+category = "productivity"
+description = "A free, MIT-licensed Windows notes app with floating Quick Stickies, plain Markdown notebooks, instant full-text search, Markdown/Obsidian and Sticky Notes importers, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
 license = "MIT"
 platform = "Windows"
-repo_url = "https://github.com/Napistu69/TekPix"
-download_url = "https://github.com/Napistu69/TekPix/releases/latest/download/TekPix_0.1.0_x64-setup.exe"
-release_url = "https://github.com/Napistu69/TekPix/releases/tag/v0.1.0"
-download_note = "Windows only, about 2.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
-image = "/images/tools/tekpix.webp"
-image_alt = "TekPix welcome screen, Ember theme. Thumbnail in a minute. Pick a size, or bring in a picture. Size cards are YouTube Thumbnail 1280 x 720, X Post 1200 x 675, Instagram Square 1080 x 1080, Instagram Portrait 1080 x 1350, and Story / Reel 1080 x 1920, plus Custom size 1600 x 900 with Create. Below are Open image, Paste from clipboard, and Open .tekpix, and the line Offline. Nothing leaves this computer."
+repo_url = "https://github.com/Napistu69/TekNote"
+download_url = "https://github.com/Napistu69/TekNote/releases/latest/download/TekNote_0.1.0_x64-setup.exe"
+release_url = "https://github.com/Napistu69/TekNote/releases/tag/v0.1.0"
+download_note = "Windows only, about 2.9 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
+image = "/images/tools/teknote.webp"
+image_alt = "TekNote window with the page Stat calculator open under ARK, Breeding, marked saved. The note has a checklist and a current-best table for Rex and Therizino. The sidebar shows Inbox, Pinned, Stickies, saved searches, and notebooks. The search field reads tag:ark is:sticky -draft."
 image_width = 2160
 image_height = 1350
 
 [[tools]]
+name = "TekPad"
+category = "productivity"
+description = "A free Windows notepad with tabs, Plain, Syntax, and Rendered Markdown views, a 16-button quick-action toolbar with overflow menu, and the Tribe's glass look. Version 0.3.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekPad"
+download_url = "https://github.com/Napistu69/TekPad/releases/latest/download/TekPad-0.3.0-win64.zip"
+release_url = "https://github.com/Napistu69/TekPad/releases/tag/v0.3.0"
+download_note = "Windows only, about 30.4 MB. Unsigned, so Windows SmartScreen may warn. Portable zip — unzip and run TekPad.exe."
+image = "/images/tools/tekpad.webp"
+image_alt = "TekPad editor, version 0.3.0, with README.md open in Rendered view. Other tabs are quickbar.py and CHANGELOG.md. Menus are File, Edit, View, and Recent, with a row of quick-action icons. Plain, Syntax, and Rendered sit under the tabs, Rendered selected, with wrap and line numbers. The status line names README.md and Rendered."
+image_width = 1600
+image_height = 1000
+
+[[tools]]
+name = "TekWave"
+category = "media"
+description = "A free, MIT-licensed offline Windows multitrack audio editor with microphone recording, non-destructive clip editing, fades, waveform view, per-track and master EQ, loudness metering and normalization, WAV and FLAC export, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekWave"
+download_url = "https://github.com/Napistu69/TekWave/releases/latest/download/TekWave_0.1.0_x64-setup.exe"
+release_url = "https://github.com/Napistu69/TekWave/releases/tag/v0.1.0"
+download_note = "Windows only, about 2.7 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
+image = "/images/tools/tekwave.webp"
+image_alt = "TekWave window, Ember theme, with the TekWave demo project open: 3 tracks and 3 clips. Voice holds a red waveform clip, Music bed a gold stereo waveform, and Tones a teal clip with short blocks. Markers read Intro and Main. The transport shows 00:00.000 at 48 kHz. The right panel shows EQ for the Voice track and the Master EQ. The status bar reads 3 tracks, 3 clips and Offline. No account, no tracking."
+image_width = 2880
+image_height = 1800
+
+[[tools]]
 name = "TekStudio"
+category = "media"
 description = "A free, MIT-licensed offline Windows video editor for Quick Cut: lossless trim, split, and merge, social shapes 16:9, 9:16, 1:1, and 4:5 with crop, blurred background, or bars, export presets, bundled LGPL FFmpeg, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
 license = "MIT"
 platform = "Windows"
@@ -159,15 +123,76 @@ image_width = 2160
 image_height = 1350
 
 [[tools]]
-name = "TekWave"
-description = "A free, MIT-licensed offline Windows multitrack audio editor with microphone recording, non-destructive clip editing, fades, waveform view, per-track and master EQ, loudness metering and normalization, WAV and FLAC export, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
+name = "TekPix"
+category = "media"
+description = "A free, MIT-licensed offline Windows photo and thumbnail editor with social size presets, crop and resize, colour adjustments and 10 looks, text, shapes, and arrows, blur, pixelate, and burn-in redact, PNG, JPG, WebP, and AVIF export with metadata stripped, .tekpix projects, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
 license = "MIT"
 platform = "Windows"
-repo_url = "https://github.com/Napistu69/TekWave"
-download_url = "https://github.com/Napistu69/TekWave/releases/latest/download/TekWave_0.1.0_x64-setup.exe"
-release_url = "https://github.com/Napistu69/TekWave/releases/tag/v0.1.0"
-download_note = "Windows only, about 2.7 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
-image = "/images/tools/tekwave.webp"
-image_alt = "TekWave window, Ember theme, with the TekWave demo project open: 3 tracks and 3 clips. Voice holds a red waveform clip, Music bed a gold stereo waveform, and Tones a teal clip with short blocks. Markers read Intro and Main. The transport shows 00:00.000 at 48 kHz. The right panel shows EQ for the Voice track and the Master EQ. The status bar reads 3 tracks, 3 clips and Offline. No account, no tracking."
-image_width = 2880
-image_height = 1800
+repo_url = "https://github.com/Napistu69/TekPix"
+download_url = "https://github.com/Napistu69/TekPix/releases/latest/download/TekPix_0.1.0_x64-setup.exe"
+release_url = "https://github.com/Napistu69/TekPix/releases/tag/v0.1.0"
+download_note = "Windows only, about 2.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
+image = "/images/tools/tekpix.webp"
+image_alt = "TekPix welcome screen, Ember theme. Thumbnail in a minute. Pick a size, or bring in a picture. Size cards are YouTube Thumbnail 1280 x 720, X Post 1200 x 675, Instagram Square 1080 x 1080, Instagram Portrait 1080 x 1350, and Story / Reel 1080 x 1920, plus Custom size 1600 x 900 with Create. Below are Open image, Paste from clipboard, and Open .tekpix, and the line Offline. Nothing leaves this computer."
+image_width = 2160
+image_height = 1350
+
+[[tools]]
+name = "TekShift"
+category = "media"
+description = "A free Windows audio and video converter and album tagger in the Tribe's Ember glass UI. It converts audio (M4A, MP3, Opus, OGG Vorbis, FLAC, ALAC, and WAV, with cover art) and video (MP4, WebM, and MKV, with sharing size targets, optional loudness levelling, and NVIDIA NVENC support). Version 2.0.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekShift"
+download_url = "https://github.com/Napistu69/TekShift/releases/latest/download/TekShift.exe"
+release_url = "https://github.com/Napistu69/TekShift/releases/tag/v2.0.0"
+download_note = "Windows only, about 2.7 MB. Unsigned, so Windows SmartScreen may warn. Requires ffmpeg installed."
+image = "/images/tools/tekshift.webp"
+image_alt = "TekShift Convert window on Audio, version 2.0.0. M4A, MP3, Opus, and FLAC are on; OGG Vorbis, ALAC, and WAV are off. Album tags are kept, and loudness is off. The save folder ends in TekShift, and nothing has been added yet. The sidebar shows Convert, Album tags, History, Settings, and About."
+image_width = 1920
+image_height = 1200
+
+[[tools]]
+name = "TekGrab"
+category = "media"
+description = "A free, MIT-licensed Windows video and audio downloader in the Tribe's glass look, built on yt-dlp with ffmpeg and Deno bundled. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekGrab"
+download_url = "https://github.com/Napistu69/TekGrab/releases/latest/download/TekGrab-0.1.0-win64.zip"
+release_url = "https://github.com/Napistu69/TekGrab/releases/tag/v0.1.0"
+download_note = "Windows only, about 230.5 MB. Unsigned, so Windows SmartScreen may warn. Portable zip with ffmpeg and Deno included — unzip and run TekGrab.exe."
+image = "/images/tools/tekgrab.webp"
+image_alt = "TekGrab Download window, version 0.1.0. The link field is empty and the card says no link yet. Video and MP4 are selected at 1080p, best or original. Subtitles, embed in video, and Smart Mode are off. Presets list Video 1080p MP4, Music MP3 320, Podcast Opus, and Archive MKV. The live monitor is idle. The engine lists yt-dlp, ffmpeg, and a YouTube helper, and the save folder ends in TekGrab."
+image_width = 2400
+image_height = 1500
+
+[[tools]]
+name = "TekLedger"
+category = "books-data"
+description = "A free, local-first Windows app for a small shop's books — money in and out, customer tabs, invoices, bills, PDF invoices, reports, and single-file .tekledger backups in the Tribe's Ember glass UI. Version 0.3.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekLedger"
+download_url = "https://github.com/Napistu69/TekLedger/releases/latest/download/TekLedger.exe"
+release_url = "https://github.com/Napistu69/TekLedger/releases/tag/v0.3.0"
+download_note = "Windows only, about 4.8 MB. Unsigned, so Windows SmartScreen may warn."
+image = "/images/tools/tekledger.webp"
+image_alt = "TekLedger home, version 0.3.0, for Corner Market.tekledger, with all changes saved. Money in this month, money out, net, amount owed, unpaid bills, and cash in the till and bank. Biggest tabs list Lin's Bakery, the Okafor family, Rosa Méndez, and Old Tom. Latest lines include sales, a paid bill, rent, and starting cash. The sidebar has Home, Tabs, Money in and out, Invoices, Bills, People, and Reports."
+image_width = 1480
+image_height = 900
+
+[[tools]]
+name = "TekSQL"
+category = "books-data"
+description = "A free, read-only Windows app for searching and browsing local Chroma SQLite databases (the Oracle corpus and agent memory) in the Tribe's glass look. Version 0.2.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekSQL"
+download_url = "https://github.com/Napistu69/TekSQL/releases/latest/download/TekSQL-0.2.0-win64.zip"
+release_url = "https://github.com/Napistu69/TekSQL/releases/tag/v0.2.0"
+download_note = "Windows only, about 28.5 MB. Unsigned, so Windows SmartScreen may warn. Portable zip — unzip and run TekSQL.exe."
+image = "/images/tools/teksql.webp"
+image_alt = "TekSQL search, version 0.2.0, marked read-only over 39 chunks. The query is lantern, matching all words, best match first. Three results: notes.md and two chunks of The Lantern Keeper's Almanac, with lantern highlighted. The detail pane lists fields such as collection, source, and content."
+image_width = 1700
+image_height = 1000

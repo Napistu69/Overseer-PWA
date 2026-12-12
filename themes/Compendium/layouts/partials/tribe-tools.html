@@ -4,26 +4,47 @@
       "version" .Params.version
       "paragraphs" (slice "Small programs from the Tribe, published under open licenses. The source is public. A download is listed when a release exists.")
   ) }}
-  <div class="tools-grid">
-    {{- range site.Data.tools.tools }}
-    <article class="card tool-card">
-      <p class="tool-kicker">{{ .license }} · {{ .platform }}</p>
-      <h3>{{ .name }}</h3>
-      <p class="scope">{{ .description }}</p>
-      <div class="tool-shot">
-        <img src="{{ .image }}" alt="{{ .image_alt }}" width="{{ .image_width }}" height="{{ .image_height }}" loading="lazy" decoding="async">
-      </div>
-      <a class="outbound" href="{{ .repo_url }}" rel="noopener noreferrer">View on GitHub</a>
-      {{- if .download_url }}
-      <a class="outbound" href="{{ .download_url }}" rel="noopener noreferrer">Download {{ .name }} for {{ .platform }}</a>
+  <div class="companion-fold-controls" role="group" aria-label="TekTools sections">
+    <button type="button" id="tool-expand-all" aria-controls="tool-sections">Expand all</button>
+    <button type="button" id="tool-collapse-all" aria-controls="tool-sections">Collapse all</button>
+  </div>
+  <div id="tool-sections">
+  {{- /* Order is data/tools.toml [[categories]]. A new card only needs category. */ -}}
+  {{- range $cat := site.Data.tools.categories }}
+  {{- $items := where site.Data.tools.tools "category" $cat.id }}
+  {{- if $items }}
+  <details class="companion-section tool-section" id="section-{{ $cat.id }}">
+    <summary class="companion-section-summary">
+      <h2 id="section-{{ $cat.id }}-heading">{{ $cat.heading }}</h2>
+      <span class="tool-section-count">{{ len $items }}</span>
+      <svg class="companion-section-chevron" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+        <path d="M3 6 L8 11 L13 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </summary>
+    <div class="tools-grid" id="section-{{ $cat.id }}-panel">
+      {{- range $items }}
+      <article class="card tool-card" id="tool-{{ .name | lower }}">
+        <p class="tool-kicker">{{ .license }} · {{ .platform }}</p>
+        <h3>{{ .name }}</h3>
+        <p class="scope">{{ .description }}</p>
+        <div class="tool-shot">
+          <img src="{{ .image }}" alt="{{ .image_alt }}" width="{{ .image_width }}" height="{{ .image_height }}" loading="lazy" decoding="async">
+        </div>
+        <a class="outbound" href="{{ .repo_url }}" rel="noopener noreferrer">View on GitHub</a>
+        {{- if .download_url }}
+        <a class="outbound" href="{{ .download_url }}" rel="noopener noreferrer">Download {{ .name }} for {{ .platform }}</a>
+        {{- end }}
+        {{- if .release_url }}
+        <a class="outbound" href="{{ .release_url }}" rel="noopener noreferrer">Release notes</a>
+        {{- end }}
+        {{- if .download_note }}
+        <p class="tool-note">{{ .download_note }}</p>
+        {{- end }}
+      </article>
       {{- end }}
-      {{- if .release_url }}
-      <a class="outbound" href="{{ .release_url }}" rel="noopener noreferrer">Release notes</a>
-      {{- end }}
-      {{- if .download_note }}
-      <p class="tool-note">{{ .download_note }}</p>
-      {{- end }}
-    </article>
-    {{- end }}
+    </div>
+  </details>
+  {{- end }}
+  {{- end }}
   </div>
 </section>

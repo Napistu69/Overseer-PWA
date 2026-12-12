@@ -1,7 +1,7 @@
-/* Companions page disclosures. Grok Bot, Hermes Desktop, and DeepSeek
-   Harness all start closed. A #hash that names a section, its heading, or
-   its card panel opens that section. Expand all and Collapse all follow
-   the same platform order as the page. */
+/* Folding sections. Companions: Grok Bot, Hermes Desktop, and DeepSeek
+   Harness all start closed. TekTools categories start closed too. A #hash
+   that names a section, its heading, its panel, or a card inside it opens
+   that section. Expand all and Collapse all follow the section order. */
 (function (root, factory) {
   var api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api;
@@ -63,30 +63,48 @@
     return out;
   }
 
-  function platformIdsFrom(root) {
+  function sectionIdsFrom(root, sectionClass, prefix) {
+    var lead = new RegExp('^' + prefix);
     return Array.prototype.map.call(
-      root.querySelectorAll('details.companion-section'),
+      root.querySelectorAll('details.' + sectionClass),
       function (el) {
-        return (el.id || '').replace(/^platform-/, '');
+        return (el.id || '').replace(lead, '');
       }
     ).filter(Boolean);
   }
 
-  function currentOpen(root, platformIds) {
+  function currentOpen(foldRoot, sectionIds, prefix) {
     var out = {};
-    for (var i = 0; i < platformIds.length; i++) {
-      var key = 'platform-' + platformIds[i];
-      var el = root.querySelector('#' + key);
+    for (var i = 0; i < sectionIds.length; i++) {
+      var key = prefix + sectionIds[i];
+      var el = foldRoot.querySelector('#' + key);
       out[key] = !!(el && el.open);
     }
     return out;
   }
 
-  function applyOpen(root, openMap) {
-    Object.keys(openMap).forEach(function (key) {
-      var el = root.querySelector('#' + key);
-      if (el) el.open = !!openMap[key];
+  function applyOpen(foldRoot, openState) {
+    Object.keys(openState).forEach(function (key) {
+      var el = foldRoot.querySelector('#' + key);
+      if (el) el.open = !!openState[key];
     });
+  }
+
+  /* Tools use the same expand and collapse rules as companions. The hash
+     path opens a section with revealTarget, including a #tool- card. */
+  function foldOpen(sectionIds, current, command, prefix) {
+    if (prefix === 'platform-') return nextOpen(sectionIds, current, '', command);
+    var out = {};
+    for (var i = 0; i < sectionIds.length; i++) {
+      var key = prefix + sectionIds[i];
+      var open = current && Object.prototype.hasOwnProperty.call(current, key)
+        ? !!current[key]
+        : defaultOpen(i);
+      if (command === 'expand') open = true;
+      else if (command === 'collapse') open = false;
+      out[key] = open;
+    }
+    return out;
   }
 
   /* Open every details ancestor, including the target when it is a details. */
@@ -110,19 +128,18 @@
     return Math.round(navBottom) + 12;
   }
 
-  function mount() {
-    if (typeof document === 'undefined') return;
-    var root = document.getElementById('companion-sections');
-    if (!root || root.getAttribute('data-bound') === '1') return;
-    root.setAttribute('data-bound', '1');
+  function bindFold(opts) {
+    var foldRoot = document.getElementById(opts.rootId);
+    if (!foldRoot || foldRoot.getAttribute('data-bound') === '1') return;
+    foldRoot.setAttribute('data-bound', '1');
 
     function run(command) {
-      var ids = platformIdsFrom(root);
-      applyOpen(root, nextOpen(ids, currentOpen(root, ids), location.hash, command));
+      var ids = sectionIdsFrom(foldRoot, opts.sectionClass, opts.prefix);
+      applyOpen(foldRoot, foldOpen(ids, currentOpen(foldRoot, ids, opts.prefix), command, opts.prefix));
     }
 
-    var expand = document.getElementById('companion-expand-all');
-    var collapse = document.getElementById('companion-collapse-all');
+    var expand = document.getElementById(opts.expandId);
+    var collapse = document.getElementById(opts.collapseId);
     if (expand) expand.addEventListener('click', function () { run('expand'); });
     if (collapse) collapse.addEventListener('click', function () { run('collapse'); });
 
@@ -143,7 +160,7 @@
       var id = hashId(location.hash);
       if (!id) return;
       var target = document.getElementById(id);
-      if (!target || !root.contains(target)) return;
+      if (!target || !foldRoot.contains(target)) return;
       revealTarget(target);
       scrollToTarget(target);
       if (typeof requestAnimationFrame === 'function') {
@@ -157,6 +174,24 @@
 
     revealHash();
     window.addEventListener('hashchange', revealHash);
+  }
+
+  function mount() {
+    if (typeof document === 'undefined') return;
+    bindFold({
+      rootId: 'companion-sections',
+      expandId: 'companion-expand-all',
+      collapseId: 'companion-collapse-all',
+      sectionClass: 'companion-section',
+      prefix: 'platform-',
+    });
+    bindFold({
+      rootId: 'tool-sections',
+      expandId: 'tool-expand-all',
+      collapseId: 'tool-collapse-all',
+      sectionClass: 'tool-section',
+      prefix: 'section-',
+    });
   }
 
   return {
