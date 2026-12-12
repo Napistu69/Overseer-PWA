@@ -55,7 +55,7 @@ test('core tabs come first, then the compendium, and nothing follows it', () => 
     ['Companions', '/silicon-companions/'],
     ['TekTools', '/tektools/'],
     ['TekTribe Music', '/music/'],
-    ['Resource wells', '/sharing-is-caring/'],
+    ['Resource Pools', '/sharing-is-caring/'],
     ['Oracle & Overseer', '/oracle/'],
     ['Solitary Architect', '/solitary-architect/'],
     ['Governance', '/governance/'],

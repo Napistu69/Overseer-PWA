@@ -50,7 +50,7 @@ group = "core"
 
 [[items]]
 # Short nav label. The page title stays Sharing is Caring.
-label = "Resource wells"
+label = "Resource Pools"
 url = "/sharing-is-caring/"
 group = "core"
 

@@ -16,7 +16,7 @@ Version {{ . }}
 
 ## Shared Value
 
-{{ .Description }} Copy the address for that network.
+Copy the address for that network.
 {{- range site.Data.wallets.wallets }}
 
 ### {{ .symbol }}
