@@ -10,14 +10,38 @@
   <div class="nav-panel">
     <div class="nav-panel-inner">
     <div class="nav-container">
-      <h2 class="nav-cotc-title" id="nav-cotc-title">Compendium of The Collective</h2>
 {{- $prev := "" }}
 {{- $here := $.RelPermalink }}
 {{- /* site.Data: hugo.Data arrived in Hugo 0.156. Cloudflare Pages builds with 0.147.7. */ -}}
 {{- range site.Data.nav.items }}
-{{- if and $prev (ne $prev .group) (eq .group "compendium") }}
+{{- if and (eq $prev "") (eq .group "core") }}
+      <div class="nav-section" data-nav-section="core">
+        <div class="nav-section-head">
+          <h2 class="nav-cotc-title" id="nav-cotc-title">Compendium of The Collective</h2>
+          <button class="nav-section-toggle" type="button" aria-expanded="true" aria-controls="nav-core-panel" aria-label="Collapse Compendium of The Collective">
+            <svg class="nav-section-chevron" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+              <path d="M3 6 L8 11 L13 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+        <div class="nav-section-panel" id="nav-core-panel">
+          <div class="nav-section-links">
+{{- else if and $prev (ne $prev .group) (eq .group "compendium") }}
+          </div>
+        </div>
+      </div>
       <span class="nav-divider" aria-hidden="true"></span>
-      <h2 class="nav-compendium-title" id="nav-compendium-title">TekTribe Chronicles</h2>
+      <div class="nav-section" data-nav-section="chronicles">
+        <div class="nav-section-head">
+          <h2 class="nav-compendium-title" id="nav-compendium-title">TekTribe Chronicles</h2>
+          <button class="nav-section-toggle" type="button" aria-expanded="true" aria-controls="nav-chronicles-panel" aria-label="Collapse TekTribe Chronicles">
+            <svg class="nav-section-chevron" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+              <path d="M3 6 L8 11 L13 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+        <div class="nav-section-panel" id="nav-chronicles-panel">
+          <div class="nav-section-links">
 {{- end }}
 {{- $active := false }}
 {{- if eq .url "/" }}
@@ -25,9 +49,12 @@
 {{- else }}
   {{- $active = or (eq $here .url) (hasPrefix $here .url) }}
 {{- end }}
-      <a href="{{ if eq .url "/" }}{{ $.Site.BaseURL }}{{ else }}{{ .url | relURL }}{{ end }}" data-group="{{ .group }}"{{ if $active }} class="active"{{ end }}>{{ .label }}</a>
+            <a href="{{ if eq .url "/" }}{{ $.Site.BaseURL }}{{ else }}{{ .url | relURL }}{{ end }}" data-group="{{ .group }}"{{ if $active }} class="active"{{ end }}>{{ .label }}</a>
 {{- $prev = .group }}
 {{- end }}
+          </div>
+        </div>
+      </div>
     </div>
     <div class="nav-collapse-row">
       <button class="nav-collapse" type="button" aria-controls="main-nav" aria-expanded="true" aria-label="Collapse navigation">

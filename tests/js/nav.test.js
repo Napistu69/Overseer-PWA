@@ -2,7 +2,18 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const { KEY, isCollapsedValue, expanded, trapPointerEvents } = require('../../static/js/nav.js');
+const {
+  KEY,
+  CORE_KEY,
+  CHRONICLES_KEY,
+  isCollapsedValue,
+  expanded,
+  trapPointerEvents,
+  chroniclesPath,
+  initialSectionOpen,
+  readStored,
+  writeStored,
+} = require('../../static/js/nav.js');
 
 test('only the collapsed token closes the desktop nav', () => {
   assert.equal(KEY, 'tektribe-nav');
@@ -98,5 +109,49 @@ test('the nav partial names both controls and loads the script before the bar', 
   assert.match(html, /aria-label="Collapse navigation"/);
   assert.match(html, /aria-label="Open navigation"/);
   assert.match(html, /aria-controls="main-nav"/);
+  assert.match(html, /aria-controls="nav-core-panel"/);
+  assert.match(html, /aria-controls="nav-chronicles-panel"/);
   assert.equal(html.includes('onclick="toggleMenu()"'), false);
+});
+
+test('CotC starts open and Chronicles starts collapsed on a Core page', () => {
+  assert.equal(initialSectionOpen(null, true, true), true);
+  assert.equal(initialSectionOpen(null, false, false), false);
+  assert.equal(chroniclesPath('/'), false);
+  assert.equal(chroniclesPath('/about/'), false);
+  assert.equal(chroniclesPath('/tektools/'), false);
+});
+
+test('a Preamble or Part page opens Chronicles', () => {
+  for (const path of ['/preamble/', '/preamble/index.html', '/part1/', '/part10/', '/part3/some-thread/']) {
+    assert.equal(chroniclesPath(path), true, path);
+    assert.equal(initialSectionOpen(null, false, true), true);
+  }
+  assert.equal(chroniclesPath('/part/'), false);
+  assert.equal(chroniclesPath('/part11/'), false);
+  assert.equal(chroniclesPath('/partition/'), false);
+  assert.equal(initialSectionOpen('collapsed', false, true), true);
+});
+
+test('section toggles persist independently, and a blocked store is ignored', () => {
+  const memory = {
+    values: {},
+    getItem(key) { return Object.prototype.hasOwnProperty.call(this.values, key) ? this.values[key] : null; },
+    setItem(key, value) { this.values[key] = String(value); },
+  };
+  writeStored(memory, CORE_KEY, false);
+  writeStored(memory, CHRONICLES_KEY, true);
+  assert.equal(readStored(memory, CORE_KEY), 'collapsed');
+  assert.equal(readStored(memory, CHRONICLES_KEY), 'open');
+  assert.equal(readStored(memory, KEY), null);
+  assert.equal(initialSectionOpen(readStored(memory, CHRONICLES_KEY), false, false), true);
+  assert.equal(initialSectionOpen(readStored(memory, CORE_KEY), true, false), false);
+  const blocked = {
+    getItem() { throw new Error('blocked'); },
+    setItem() { throw new Error('blocked'); },
+  };
+  assert.equal(readStored(blocked, CORE_KEY), null);
+  writeStored(blocked, CHRONICLES_KEY, false);
+  assert.equal(initialSectionOpen(null, true, false), true);
+  assert.equal(initialSectionOpen(null, false, false), false);
 });

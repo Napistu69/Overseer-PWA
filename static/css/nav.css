@@ -6,6 +6,7 @@
    variable is missing and the script leaves every tile tappable. */
 :root {
   --nav-collapse: 1;
+  --nav-sections: 1;
 }
 
 /* Theme Toggle - Fixed top right, HIGHEST z-index */
@@ -55,12 +56,14 @@
 }
 .menu-toggle:focus-visible,
 .nav-collapse:focus-visible,
+.nav-section-toggle:focus-visible,
 .theme-toggle:focus-visible {
   outline: 2px solid #2F6F4E;
   outline-offset: 3px;
 }
 [data-theme="dark"] .menu-toggle:focus-visible,
 [data-theme="dark"] .nav-collapse:focus-visible,
+[data-theme="dark"] .nav-section-toggle:focus-visible,
 [data-theme="dark"] .theme-toggle:focus-visible {
   outline-color: #9ED4AC;
 }
@@ -144,6 +147,8 @@
   #main-nav,
   .menu-toggle,
   .nav-collapse,
+  .nav-section-panel,
+  .nav-section-chevron,
   .theme-toggle {
     transition: none;
   }
@@ -167,13 +172,12 @@
 /* Five per row, and any partial row (4 site links, a lone Beast Below) centres itself
    instead of sitting flush left. A fixed nth-child offset would break the moment the
    nav gains or loses an item; a wrapping centred flex row cannot. */
-#main-nav .nav-container > a {
+#main-nav .nav-section-links > a {
   flex: 0 0 calc(20% - 2px);
   max-width: calc(20% - 2px);
 }
-#main-nav .nav-container > .nav-divider,
-#main-nav .nav-container > .nav-cotc-title,
-#main-nav .nav-container > .nav-compendium-title {
+#main-nav .nav-container > .nav-section,
+#main-nav .nav-container > .nav-divider {
   flex: 0 0 100%;
   max-width: 100%;
 }
@@ -206,8 +210,65 @@
   min-height: 56px;
 }
 
-/* The CotC title is the first row. The rule and the Chronicles title sit on
-   their own rows, between the core tabs and the parts. */
+/* Each heading is its own row. The rule sits between the two sections. */
+#main-nav .nav-section-head {
+  position: relative;
+  width: 100%;
+  padding: 0 48px;
+  box-sizing: border-box;
+}
+#main-nav .nav-section-toggle {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 8px;
+  border: 1px solid var(--border, #E8E8E8);
+  background: var(--bg-alt, #E8E4D8);
+  color: var(--text, #1A1A1A);
+  cursor: pointer;
+}
+#main-nav .nav-section-toggle:hover {
+  background: var(--primary, #4A7C59);
+  color: #F5F1E6;
+  border-color: var(--primary, #4A7C59);
+}
+#main-nav .nav-section-chevron {
+  display: block;
+  transition: transform 0.2s ease;
+}
+html.nav-core-collapsed #main-nav .nav-section[data-nav-section="core"] .nav-section-chevron,
+#main-nav .nav-section[data-nav-section="core"].is-collapsed .nav-section-chevron,
+html.nav-chronicles-collapsed #main-nav .nav-section[data-nav-section="chronicles"] .nav-section-chevron,
+#main-nav .nav-section[data-nav-section="chronicles"].is-collapsed .nav-section-chevron {
+  transform: rotate(-90deg);
+}
+#main-nav .nav-section-panel {
+  display: grid;
+  grid-template-rows: 1fr;
+  width: 100%;
+  transition: grid-template-rows 0.3s ease;
+}
+#main-nav .nav-section-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px;
+  min-height: 0;
+  overflow: hidden;
+}
+html.nav-core-collapsed #main-nav .nav-section[data-nav-section="core"] .nav-section-panel,
+#main-nav .nav-section[data-nav-section="core"].is-collapsed .nav-section-panel,
+html.nav-chronicles-collapsed #main-nav .nav-section[data-nav-section="chronicles"] .nav-section-panel,
+#main-nav .nav-section[data-nav-section="chronicles"].is-collapsed .nav-section-panel {
+  grid-template-rows: 0fr;
+}
 #main-nav .nav-divider {
   grid-column: 1 / -1;
   justify-self: stretch;
