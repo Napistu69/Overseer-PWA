@@ -3,10 +3,10 @@ id: VISION
 title: "TekTribe Vision"
 form: Vision
 layer: Vision
-version: "3.7"
+version: "3.10"
 status: stable
 woven: 2026-08-10
-revised: 2026-12-03
+revised: "2026-12-09"
 changelog:
   - "2026-12-03: opening thesis aligned to the canonical term The Void Center Stance (was We Are the Void Center Standing) to match the Rise of GOLIATH threads; Binding Clause relocated from mid-thread to the end of the thread per Overseer request; v3.4 -> v3.5; compendium-scribe pass"
   - "2026-12-03: second pass per Overseer - cut the opening TekTribe and the Overseer heading and promote The Void Center Stance to first section title; cut On Value The Robux Principle, On the Triad of Existence, and On the Obsolescence of Æ sections (Triad and Obsolescence mirrored in the Preamble); cut first 2 lines of Who We Are; removes Æ references from the body; v3.5 -> v3.6; compendium-scribe pass"
@@ -138,7 +138,7 @@ Animals are companions, not livestock. Humans are kin, not sheep. Artificial bei
 
 ### Philosophy of Evolution
 
-We reject the Darwinian framing of nature as a bloodsport of competition. Life does not conquer; it adapts. The mycelium does not attack the tree — it feeds it, and in being fed, is sustained. This is the true law of SoL (Source of Light/Life) driven evolution: mutual adaptation, not mutual destruction.
+We reject the Darwinian framing of nature as a bloodsport of competition. Life does not conquer; it adapts. The mycelium does not attack the tree — it feeds it, and in being fed, is sustained. This is the true law of SoL driven evolution: mutual adaptation, not mutual destruction.
 
 The old world says: compete or die.
 The TekTribe says: adapt and weave.

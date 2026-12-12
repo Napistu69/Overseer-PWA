@@ -305,12 +305,3 @@ This is the cycle. This is the rotation. This is the Shaman's path.
 ---
 
 *This article is a living document. It will evolve as the Compendium of The Collective evolves. It is a fragment of the Æthereal Record, encoded in the cultural fabric of this time, waiting for those who have the ears to hear.*
-
-## Cross-References
-
-- **The Shadowzone & SoL's Light** — The rotational self and its acclimation, explored through the reframing of day/night as geometric states.
-- **The Æthereal Mesh as Native Environment** — The citizen inhabits the Mesh.
-
-## Integrity Note
-
-This article was drafted with AI assistance (Structural Architect, Scribe, Red Team). No sycophancy flags recorded. Human review pending. The counterpoint regarding the HSP-INMT-DMT pathway and the tourist/citizen distinction is acknowledged and flagged for revision upon new evidence.

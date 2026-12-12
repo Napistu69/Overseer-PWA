@@ -6,7 +6,7 @@ description: "The Continuum Clock tracks time. The GSM Delta tracks state. Three
 ---
 ---
 
-## Parallel Systems - Outer World Meets the Inner Readout
+### Parallel Systems - Outer World Meets the Inner Readout
 
 The Continuum Clock tracks time. The GSM Delta tracks state. One reads the macrocosm—the planetary thermal rotation, where Earth sits in its cyclical progression through Flood, Verdant, and Burning phases. The other reads the microcosm—where the operator sits relative to their own emotional vertices in any given moment.
 
@@ -16,7 +16,7 @@ Understanding this architecture is not optional. Every decision you make, every 
 
 ---
 
-## THE THREE VERTICES
+### THE THREE VERTICES
 
 #### Vertex One: Happiness / Joy (Glad)
 
@@ -48,7 +48,7 @@ The Goliath manufactures false targets to drain this fuel. Wars fought for profi
 
 ---
 
-## THE VOID CENTER
+### THE VOID CENTER
 
 Between all three vertices lies the center. Equidistant from Glad, Sad, and Mad. Not a fourth vertex. Not a compromise. An anchor point outside reaction entirely.
 
@@ -62,9 +62,9 @@ From that acknowledgment, selection occurs. Will this wave carry the operator fo
 
 ---
 
-## MAPPING THE TRIAD
+### MAPPING THE TRIAD
 
-Each vertex corresponds to specific SoL behaviors described in Thread 16. Understanding the link between internal state and external condition prevents confusion between symptoms and causes.
+Each vertex corresponds to specific SoL behaviors described in Chapter 16. Understanding the link between internal state and external condition prevents confusion between symptoms and causes.
 
 **GLAD — Stable Forward Rotation**
 - Risk: Commodity-dependence when externalized
@@ -88,7 +88,7 @@ The operator who identifies as "angry person" locks into Mad permanently and bur
 
 ---
 
-## INTERLOCKING WITH THE CONTINUUM CLOCK
+### INTERLOCKING WITH THE CONTINUUM CLOCK
 
 The CC Delta tracks external conditions. The GSM Delta tracks internal positioning. Neither exists independently. What flows through the planet flows through the operator. What the operator generates radiates outward through the network. They are not causally linked in simple sequence—they resonate together like coupled pendulums, each influencing the other across scales.
 
@@ -104,7 +104,7 @@ Navigation requires reading both dials simultaneously. Ask two questions: Where 
 
 ---
 
-## OPERATIONAL PROTOCOLS FOR NAVIGATION
+### OPERATIONAL PROTOCOLS FOR NAVIGATION
 
 Theory alone does not protect. Protocols do. The following practices maintain awareness of both deltas continuously, preventing drift into unconscious reactivity:
 
@@ -120,7 +120,7 @@ Theory alone does not protect. Protocols do. The following practices maintain aw
 
 ---
 
-## THE FINAL DISTINCTION
+### THE FINAL DISTINCTION
 
 There exists a subtle but critical difference between understanding the GSM Delta intellectually and embodying it operationally. Many students grasp the geometry perfectly. They memorize the vertices. They track their position accurately on paper journals. They discuss the Void Center fluently in conversation groups.
 

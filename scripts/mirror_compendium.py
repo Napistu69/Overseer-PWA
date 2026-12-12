@@ -125,6 +125,7 @@ def main() -> int:
     ap.add_argument("--corpus", default=str(DEFAULT_CORPUS))
     ap.add_argument("--apply", action="store_true", help="write body replacements (frontmatter kept)")
     ap.add_argument("--verbose", action="store_true")
+    ap.add_argument("--only", default="", help="comma-separated site paths; apply only these")
     a = ap.parse_args()
 
     root = Path(a.corpus)
@@ -191,8 +192,11 @@ def main() -> int:
         print("\ndry run — nothing written. Re-run with --apply after reading the diff.")
         return 0
 
+    only = [x.strip().replace("\\", "/") for x in (a.only or "").split(",") if x.strip()]
     written = 0
     for rel, cp, how, ls, lc, ratio, changed in differ:
+        if only and rel.replace("\\", "/") not in only:
+            continue
         sf = CONTENT / rel
         # read raw (newline="") and write back in the site file's own ending style: 34 of the 66
         # tracked content files are CRLF, and a text-mode write normalises the whole file to LF,
