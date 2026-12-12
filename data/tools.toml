@@ -87,3 +87,17 @@ image = "/images/tools/teknote.webp"
 image_alt = "TekNote window with the page Stat calculator open under ARK, Breeding, marked saved. The note has a checklist and a current-best table for Rex and Therizino. The sidebar shows Inbox, Pinned, Stickies, saved searches, and notebooks. The search field reads tag:ark is:sticky -draft."
 image_width = 2160
 image_height = 1350
+
+[[tools]]
+name = "TekSheet"
+description = "A free, MIT-licensed offline Windows spreadsheet with 497 Excel-compatible formulas, native .xlsx, .csv, and .tsv files, atomic saves and snapshots, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekSheet"
+download_url = "https://github.com/Napistu69/TekSheet/releases/latest/download/TekSheet_0.1.0_x64-setup.exe"
+release_url = "https://github.com/Napistu69/TekSheet/releases/tag/v0.1.0"
+download_note = "Windows only, about 3.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
+image = "/images/tools/teksheet.webp"
+image_alt = "TekSheet window with sample-harvest.xlsx open on the Harvest sheet, Ember theme, all changes saved. The name box is D2:D11 and the formula bar shows 182. Columns are Crop, Bed, Planted, Yield (kg) with bars, Price / kg, and Value. Totals are 1303 and $3,898.70, East beds $1,219.60, and best crop Garlic. Sheet tabs are Harvest, Seeds, and Budget 2027. The status bar reads Sum 1,303, Average 130.3, Min 18, Max 310, and Count 10."
+image_width = 2880
+image_height = 1800

@@ -71,6 +71,7 @@ test('every TekTools card has the same fields, image, and SmartScreen note', () 
     'TekLedger',
     'TekGrab',
     'TekNote',
+    'TekSheet',
   ]);
   for (const tool of tools) {
     assert.equal(tool.license, 'MIT', tool.name);
@@ -129,6 +130,14 @@ test('TekLedger 0.3.0 and TekPad 0.3.0 keep the card shape', () => {
   assert.equal(note.download_note, 'Windows only, about 2.9 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.');
   assert.equal(note.image, '/images/tools/teknote.webp');
   assert.deepEqual([note.image_width, note.image_height], [2160, 1350]);
+  const sheet = tools.find((tool) => tool.name === 'TekSheet');
+  assert.match(sheet.description, /Version 0\.1\.0\.$/);
+  assert.equal(sheet.download_url, 'https://github.com/Napistu69/TekSheet/releases/latest/download/TekSheet_0.1.0_x64-setup.exe');
+  assert.equal(sheet.release_url, 'https://github.com/Napistu69/TekSheet/releases/tag/v0.1.0');
+  assert.equal(sheet.download_note, 'Windows only, about 3.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.');
+  assert.equal(sheet.image, '/images/tools/teksheet.webp');
+  assert.deepEqual([sheet.image_width, sheet.image_height], [2880, 1800]);
+  assert.match(sheet.image_alt, /sample-harvest\.xlsx/);
   assert.equal(tools.some((tool) => /tomes/i.test(tool.name + tool.download_url + tool.image)), false);
 });
 
@@ -173,6 +182,9 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
     assert.ok(body.includes('TekNote_0.1.0_x64-setup.exe'), 'note download');
     assert.ok(body.includes('about 2.9 MB'), 'note size');
     assert.ok(body.includes('Portable zip also on the release page.'), 'note zip');
+    assert.ok(body.includes('TekSheet_0.1.0_x64-setup.exe'), 'sheet download');
+    assert.ok(body.includes('TekSheet/releases/tag/v0.1.0'), 'sheet release');
+    assert.ok(body.includes('about 3.6 MB'), 'sheet size');
     assert.equal(body.includes('TekTribe Ledger'), false);
     assert.equal(body.includes('TekTribe Text Viewer'), false);
     assert.equal(body.includes('TekTribe Audio Converter'), false);
@@ -188,7 +200,8 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
   assert.ok(html.includes('/images/tools/teksql.webp'));
   assert.ok(html.includes('/images/tools/tekgrab.webp'));
   assert.ok(html.includes('/images/tools/teknote.webp'));
-  assert.ok(html.includes('Version 1.2'));
+  assert.ok(html.includes('/images/tools/teksheet.webp'));
+  assert.ok(html.includes('Version 1.3'));
   assert.equal(html.includes('tektribe-audio-converter.webp'), false);
   assert.equal(html.includes('tektribe-tomes.webp'), false);
   assert.ok(html.includes('width=1480') || html.includes('width="1480"'));
@@ -199,6 +212,9 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
   assert.ok(sw.includes('/images/tools/tekpad.webp'));
   assert.ok(sw.includes('/images/tools/tekgrab.webp'));
   assert.ok(sw.includes('/images/tools/teknote.webp'));
+  assert.ok(sw.includes('/images/tools/teksheet.webp'));
+  assert.ok(html.includes('width="2880"') || html.includes('width=2880'));
+  assert.ok(html.includes('height="1800"') || html.includes('height=1800'));
   assert.equal(sw.includes('tektribe-ledger.webp'), false);
   assert.equal(sw.includes('tektribe-tomes.webp'), false);
 });
