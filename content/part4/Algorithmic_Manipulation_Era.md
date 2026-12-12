@@ -5,7 +5,7 @@ description: "When the infrastructure turns inward. Facebook's emotional contagi
 weight: 8
 ---
 
-## The Infrastructure Turns Inward
+### PREAMBLE: THE INFRASTRUCTURE TURNS INWARD
 
 Everything we have mapped so far—the cookies, the smartphones, the SDKs, the location data, the government access points, the Snowden revelation—was building toward a singular capability. Not just watching. Not just collecting. Influencing. Modifying behavior at population scale through algorithmic manipulation of what people see, feel, and believe.
 
@@ -21,7 +21,7 @@ Facebook's defense was that users had technically consented by agreeing to the p
 
 ---
 
-## Cambridge Analytica and Psychographic Targeting
+### CAMBRIDGE ANALYTICA AND PSYCHOGRAPHIC TARGETING
 
 The implications were staggering and almost universally underappreciated. If Facebook could shift the emotional state of 689,000 users with a one-week manipulation of feed content, what could the platform achieve with years of continuous algorithmic optimization applied to billions of users? What could it achieve if the goal was not emotional contagion for academic publication but behavioral modification for political outcomes?
 
@@ -39,7 +39,7 @@ Cambridge Analytica was linked to the SCL Group, a British company with deep tie
 
 ---
 
-## The Internet Research Agency
+### THE INTERNET RESEARCH AGENCY
 
 Simultaneously, a separate but parallel operation was running. The Internet Research Agency, a Russian-run troll farm with ties to the Kremlin and Russian intelligence, began its influence campaign in 2014. The IRA created dozens of fake American personas, pages, and groups on Facebook, Instagram, Twitter, YouTube, Tumblr, and PayPal. They purchased approximately 3,500 Facebook ads for roughly $100,000, using the same microtargeting tools available to any advertiser.
 
@@ -55,7 +55,7 @@ The result was a population sorted into isolated ideological silos, each receivi
 
 ---
 
-## Synthesis
+### SYNTHESIS
 
 The 2016 election was not the cause of political division. It was the culmination of years of algorithmic conditioning that had already sorted the population into hostile camps. Cambridge Analytica and the IRA did not create the polarization. They exploited the polarization that the platforms had already engineered through years of engagement optimization.
 
@@ -69,4 +69,4 @@ Salvation requires building alternatives at every layer. Alternative energy to p
 
 ---
 
-> *"The 2016 election was not the cause of political division. It was the culmination of years of algorithmic conditioning that had already sorted the population into hostile camps. The simulation does not replace reality. It overlays it, filtering perception, shaping interpretation, directing attention, and modulating emotional response."*
+*"The 2016 election was not the cause of political division. It was the culmination of years of algorithmic conditioning that had already sorted the population into hostile camps. The simulation does not replace reality. It overlays it, filtering perception, shaping interpretation, directing attention, and modulating emotional response."*

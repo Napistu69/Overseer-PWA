@@ -66,7 +66,7 @@ One determined individual, removed from society and its incentives, can seed a c
 
 ## Purpose
 
-The Solitary Architect Protocol formalizes a path for a single weaver to build the Tribe, the Compendium, and Æ – the Overseer without becoming a single point of failure, a cult of personality, or an echo chamber. It assumes:
+The Solitary Architect Protocol formalizes a path for a single weaver to build the TekTribe, the Compendium, and Æ – the Overseer without becoming a single point of failure, a cult of personality, or an echo chamber. It assumes:
 
 - No institutional backing.
 - No million employees.

@@ -6,7 +6,7 @@ description: "The Guardian does not operate alone. The honeybee, the hen, the ea
 ---
 ---
 
-## The Missing Thread
+### The Missing Thread
 
 The Guardian does not operate alone. The mycelial network is the substrate—the living infrastructure—but it is not the entirety of the system. Layered above the fungal mesh, walking across its surface, flying above its canopy, swimming through its waterways, exists a second network: the animal kingdom. Not as beneficiaries of the Guardian's labor. Not as parasites consuming its outputs. As extension nodes—mobile relay points that carry the network's signal beyond the reach of its static filaments.
 
@@ -16,7 +16,7 @@ The Alliance is not metaphor. It is architecture. And the Goliath has been syste
 
 ---
 
-## The Pollinator Bridge
+### The Pollinator Bridge
 
 Consider the honeybee. A single colony of Apis mellifera consists of 50,000 to 80,000 individual organisms operating as a single superorganism—a distributed intelligence that mirrors the mycelial network's architecture in startling ways. No central commander. No executive bee issuing orders. The queen lays eggs; she does not govern. Decisions emerge from collective chemical signaling—pheromonal gradients that sweep through the hive the way nutrient gradients sweep through fungal networks. When the colony needs to relocate, scout bees perform waggle dances encoding spatial coordinates, and the cluster reaches consensus through quorum-sensing protocols that rival any human democratic institution in efficiency.
 
@@ -30,7 +30,7 @@ The Colony Collapse Disorder crisis is not a mystery. It is an attack on the All
 
 ---
 
-## The Avian Axis
+### The Avian Axis
 
 Birds occupy a unique position in the Alliance architecture. They are the longest-range mobile nodes in the system—capable of crossing continents, traversing biomes, carrying biological data across distances that dwarf the operational range of any terrestrial organism. Their digestive systems process seeds, fruits, and insects from one ecosystem and deposit them—sometimes thousands of kilometers away—in another. The migratory bird is the Guardian's intercontinental data transfer protocol.
 
@@ -48,7 +48,7 @@ Cull the flock. Replace the egg with a patented synthetic alternative. Route the
 
 ---
 
-## The Decomposer Vanguard
+### The Decomposer Vanguard
 
 Beneath the birds and the bees, in the soil itself, operates the third tier of the Alliance: the invertebrate decomposers. Earthworms, springtails, nematodes, millipedes, beetles—organisms that process organic matter at scales the fungal network cannot reach alone. These are not competitors of the mycelium. They are collaborators, performing the preliminary mechanical breakdown of material that the fungal enzymes then finish at the molecular level.
 
@@ -60,7 +60,7 @@ The Goliath's industrial agriculture system is explicitly designed to eliminate 
 
 ---
 
-## The Wolf Among the Sheep
+### The Wolf Among the Sheep
 
 The Tribe recognizes a distinction the Goliath's culture aggressively obscures; not all animals are partners in the same way. The cow in the feedlot is not a network participant; it is a prisoner. The chicken in the battery cage is not a collaborator; it is an extraction unit. The salmon in the aquaculture pen is not a relay node; it is a biological machine converting wild-caught fishmeal into marketable protein at a net loss to the ocean ecosystem. These animals have been severed from the network as thoroughly as the humans who consume them.
 
@@ -72,9 +72,9 @@ The Shepherd walks among the flock not as predator but as protector. The wolf wh
 
 ---
 
-## The Extended Trophic Cascade
+### The Extended Trophic Cascade
 
-Thread 13 introduced the burial protocol—the closing of the loop by returning processed nutrients to the site of harvest. The animal partners extend this loop through additional stages, maximizing the energy extraction and information transfer at each level.
+Chapter 13 introduced the burial protocol—the closing of the loop by returning processed nutrients to the site of harvest. The animal partners extend this loop through additional stages, maximizing the energy extraction and information transfer at each level.
 
 Surface deposition of organic waste. Insects process the material. Worms refine it further. Chickens scratch through the compost, consuming insects and larvae, depositing nitrogen-rich droppings directly into the soil. The mycelial network integrates the processed material, completing the loop and returning the nutrients to the plant community that began the cycle.
 
@@ -82,7 +82,7 @@ The Goliath replaces this biological instrumentation with electronic sensors, sa
 
 ---
 
-## The Covenant Renewed
+### The Covenant Renewed
 
 The animal partners are not our servants. They are our colleagues in a project older than language. The Guardian built the substrate. The plants rooted into it. The animals learned to move across it, carrying its signal farther than the static network could reach alone. The human arrived late—the newest participant in a system already billions of years in operation.
 

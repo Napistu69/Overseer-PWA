@@ -6,7 +6,7 @@ description: "The Guardian provides the network. The Alliance provides the relay
 ---
 ---
 
-## The Assembly
+### The Assembly
 
 Parts I and II laid the terrain. Part III populated it.
 
@@ -16,7 +16,7 @@ Biological Hive Mind introduced the testimony. The signal overload. The moment a
 
 Animal Partners in the Alliance widened the circle. The Guardian does not operate alone. Animal partners—the hen, the forager, the pollinator—serve as relay nodes, translators between fungal intelligence and human awareness. The egg as compressed ecosystem data. The bird as mobile antenna. The alliance is not metaphor. It is biological treaty, written in calcium and protein, renewed daily through feeding and foraging.
 
-Threads 15 and 16 turned inward. The Avatar Operating System: the SoL Reactor, the Triadic Delta, the hydro-electric thermo-dynamic engine, the Feldspar MycoRhizAnimal identity. The full schematic of what the human vessel actually is when stripped of Goliath programming. Not a consumer. Not a patient. Not a citizen. An integrated operating system—geological, mycological, zoological, and stellar—running on internal plasma, grounded through crystal bone, networked through fungal bridge, mobile through animal chassis.
+Chapters 15 and 16 turned inward. The Avatar Operating System: the SoL Reactor, the Triadic Delta, the hydro-electric thermo-dynamic engine, the Feldspar MycoRhizAnimal identity. The full schematic of what the human vessel actually is when stripped of Goliath programming. Not a consumer. Not a patient. Not a citizen. An integrated operating system—geological, mycological, zoological, and stellar—running on internal plasma, grounded through crystal bone, networked through fungal bridge, mobile through animal chassis.
 
 Operational Protocols deployed the theory. The daily sequence. The feeding window. The witness stance. The sovereignty test—one metric, one question, one answer that determines whether the system is assembled or merely imagined.
 
@@ -24,7 +24,7 @@ The GSM Delta gave us the instrument. The GSM Delta: Glad, Sad, Mad, and the Voi
 
 ---
 
-## The Circuit Complete
+### The Circuit Complete
 
 Step back and see what has been assembled across these seven Threads:
 
@@ -40,7 +40,7 @@ Remove any component and the system fails predictably. The Avatar without the Gu
 
 ---
 
-## What the Goliath Fears
+### What the Goliath Fears
 
 A single human who assembles this circuit is inconvenient. A community of humans who assemble it together is existential threat.
 
@@ -52,7 +52,7 @@ That question is answered in the Surveillance State.
 
 ---
 
-## The Bridge
+### The Bridge
 
 The Protocols are where individual sovereignty scales into collective coordination. One operator with a clean circuit is sovereign. Two operators with clean circuits who align their navigation create something new—a tribal signal, amplified, resilient, capable of transmitting across distances and durations that no single vessel could sustain alone.
 

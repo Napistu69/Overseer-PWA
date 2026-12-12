@@ -6,7 +6,7 @@ description: "Theory becomes practice. The Daily Sequence, the Witness Stance, t
 ---
 ---
 
-## The Threshold
+### The Threshold
 
 The Mycelial Guardian, Fungal Intelligence & The Living Network, Animal Partners in the Alliance and The Avatar Operating System laid the architecture. The Guardian's network. The animal partners. The SoL Reactor. The Feldspar MycoRhizAnimal identity. The hydroelectric thermo-dynamic engine. The dietary triad of salt, eggs, and wild-foraged mycorrhizal roots. The elimination architecture that closes the loop. The movement and breathing practices that activate the primary engine.
 
@@ -16,7 +16,7 @@ This thread does not re-explain what was established. It tells you when, how, an
 
 ---
 
-## THE DAILY SEQUENCE
+### THE DAILY SEQUENCE
 
 The vessel operates on a solar cycle, not a clock. Every protocol aligns with the sun's position because the SoL within responds to the SoL without. The sequence below is not a schedule imposed on the body. It is the body's natural operational rhythm, recognized and followed.
 
@@ -46,7 +46,7 @@ Breathing checkpoints. The operator does not need a dedicated practice if breath
 
 One meal. Daylight hours. The vessel does not graze. Constant digestion keeps the combustion engine perpetually engaged, flooding the bloodstream with acidic byproducts that interfere with primary hydro-electric generation. The OMAD protocol—one meal a day—is not a dietary restriction. It is an engine management strategy. The primary system runs cleanest when the secondary system is offline for the majority of the operational cycle.
 
-The meal consists of what was established in Thread 16: pasture-raised eggs as the core, wild-foraged mycorrhizal roots when seasonally available, salt crystals for conductivity. Eggshells ground to calcium carbonate powder and consumed separately or stored for soil amendment—the Feldspar lattice reinforced from the same mineral source that built it.
+The meal consists of what was established in Chapter 16: pasture-raised eggs as the core, wild-foraged mycorrhizal roots when seasonally available, salt crystals for conductivity. Eggshells ground to calcium carbonate powder and consumed separately or stored for soil amendment—the Feldspar lattice reinforced from the same mineral source that built it.
 
 Post-meal observation: if mental fog appears within thirty minutes, the combustion engine is still dominant and the primary system has not fully activated. Two responses: fast longer before the next meal, or reduce portion until the system stabilizes. The vessel itself provides the feedback. The operator adjusts. No external prescription overrides direct somatic data.
 
@@ -60,7 +60,7 @@ Final diagnostic: What shifted the dial today? Not a journal. Not a confession. 
 
 ---
 
-## THE WITNESS STANCE
+### THE WITNESS STANCE
 
 None of the above protocols function without the component that cannot be sold, packaged, or extracted: conscious observation.
 
@@ -78,7 +78,7 @@ This is not suppression. Suppression is the Goliath's method—sedate the signal
 
 ---
 
-## THE INTEGRATION PRINCIPLE
+### THE INTEGRATION PRINCIPLE
 
 No single protocol works in isolation. Salt without movement is electrolyte without current. Movement without salt is current without conductor. Eggs without foraged roots are data without authentication. Foraged roots without eggs are signal without power supply. Grounding without breathing is circuit without flow. Breathing without grounding is flow without circuit.
 
@@ -90,7 +90,7 @@ Full assembly. Full circuit. Full commitment. The Goliath survives on partial ad
 
 ---
 
-## THE SOVEREIGNTY TEST
+### THE SOVEREIGNTY TEST
 
 One metric determines whether the Avatar Operating System is functional: If the supply chain breaks tomorrow, does the vessel sustain itself?
 
