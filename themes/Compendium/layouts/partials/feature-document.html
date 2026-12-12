@@ -58,6 +58,9 @@
   {{- if eq .Section "sharing-is-caring" }}
   <script src="/js/shared-value.js"></script>
   {{- end }}
+  {{- if eq .Section "silicon-companions" }}
+  <script src="/js/companion-sections.js"></script>
+  {{- end }}
   <script src="/js/registerSW.js"></script>
   {{ partial "audio-dock.html" . }}
 </body>
