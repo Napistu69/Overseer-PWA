@@ -2,10 +2,21 @@
 # {{ .Title }}
 
 {{ .Description }}
+{{- with .Params.version }}
+
+Version {{ . }}
+{{- end }}
+{{- with .Params.changelog }}
+
+## Changes
+{{- range . }}
+- {{ . }}
+{{- end }}
+{{- end }}
 
 ## Shared Value
 
-Network addresses for the Tribe's Shared Value wallets. Copy the address for that network.
+Copy the address for that network.
 {{- range site.Data.wallets.wallets }}
 
 ### {{ .symbol }}
