@@ -66,7 +66,7 @@ body {
   margin: 0 0 12px;
 }
 .handoff-mesh {
-  margin: 36px auto 8px;
+  margin: 0 auto 8px;
   max-width: 1000px;
 }
 .handoff-mesh a { display: block; }
@@ -240,6 +240,103 @@ body {
   border-radius: 2px;
 }
 .tool-note { color: var(--text-light); margin-top: 10px; font-size: 0.95rem; }
+
+/* Companion platforms fold independently. The chevron matches the nav:
+   down when open, turned to the side when closed. */
+.companion-fold-controls {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0 8px;
+}
+.companion-fold-controls button {
+  background: var(--bg-alt);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 8px 16px;
+  min-height: 44px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.companion-fold-controls button:hover {
+  background: var(--primary);
+  color: #F5F1E6;
+  border-color: var(--primary);
+}
+.companion-fold-controls button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+.companion-section {
+  margin: 20px 0 0;
+  border: 1px solid color-mix(in srgb, var(--gold) 48%, var(--border));
+  border-radius: 16px;
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+  scroll-margin-top: 320px;
+}
+.companion-section > summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  min-height: 44px;
+  padding: 18px 52px;
+}
+.companion-section > summary::-webkit-details-marker { display: none; }
+.companion-section > summary::marker { content: ""; }
+.companion-section > summary h2 {
+  font-family: 'Jokerman', Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.35rem, 4vw, 2rem);
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--primary);
+  margin: 0;
+  text-align: center;
+  scroll-margin-top: 320px;
+}
+.companion-section > summary:hover {
+  background: color-mix(in srgb, var(--gold) 10%, transparent);
+}
+.companion-section > summary:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -3px;
+}
+.companion-section-chevron {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  display: block;
+  color: var(--gold);
+  transform: translateY(-50%);
+  transition: transform 0.2s ease;
+}
+.companion-section:not([open]) .companion-section-chevron {
+  transform: translateY(-50%) rotate(-90deg);
+}
+.companion-section .template-grid {
+  padding: 4px 16px 20px;
+}
+[data-theme="dark"] .companion-section > summary h2 { color: #E0C48A; }
+[data-theme="dark"] .companion-section-chevron { color: #E0C48A; }
+[data-theme="dark"] .companion-section > summary:focus-visible,
+[data-theme="dark"] .companion-fold-controls button:focus-visible {
+  outline-color: #E0C48A;
+}
+@media (max-width: 768px) {
+  .companion-fold-controls button { flex: 1 1 auto; }
+  .companion-section > summary { padding: 14px 44px; }
+  .companion-section,
+  .companion-section > summary h2 { scroll-margin-top: 76px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .companion-section-chevron { transition: none; }
+}
 
 @media (max-width: 768px) {
   .wallet-qr-desktop { display: none; }
