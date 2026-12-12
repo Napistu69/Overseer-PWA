@@ -65,10 +65,10 @@ function webpSize(buf) {
 test('every TekTools card has the same fields, image, and SmartScreen note', () => {
   const tools = parseTools(read('data/tools.toml'));
   assert.deepEqual(tools.map((tool) => tool.name), [
-    'TekTribe Audio Converter',
-    'TekTribe Oracle Viewer',
-    'TekTribe Text Viewer',
-    'TekTribe Ledger',
+    'TekShift',
+    'TekSQL',
+    'TekPad',
+    'TekLedger',
   ]);
   for (const tool of tools) {
     assert.equal(tool.license, 'MIT', tool.name);
@@ -87,11 +87,19 @@ test('every TekTools card has the same fields, image, and SmartScreen note', () 
   }
 });
 
-test('TekTribe Ledger 0.2.0 and Text Viewer 0.2.0 keep the card shape', () => {
+test('TekLedger 0.3.0 and TekPad 0.3.0 keep the card shape', () => {
   const tools = parseTools(read('data/tools.toml'));
-  const ledger = tools.find((tool) => tool.name === 'TekTribe Ledger');
-  const viewer = tools.find((tool) => tool.name === 'TekTribe Text Viewer');
-  assert.equal(ledger.description, 'A free Windows app for a small shop\'s books — money in and out, community tabs, invoices, bills and reports. Now with New/Open Ledger, one-click backup, and a live \\"Saved ✓\\" indicator. Version 0.2.0.');
+  const shift = tools.find((tool) => tool.name === 'TekShift');
+  const sql = tools.find((tool) => tool.name === 'TekSQL');
+  const ledger = tools.find((tool) => tool.name === 'TekLedger');
+  const viewer = tools.find((tool) => tool.name === 'TekPad');
+  assert.match(shift.description, /Version 2\.0\.0\.$/);
+  assert.equal(shift.download_url, 'https://github.com/Napistu69/TekShift/releases/latest/download/TekShift.exe');
+  assert.equal(shift.release_url, 'https://github.com/Napistu69/TekShift/releases/tag/v2.0.0');
+  assert.equal(shift.download_note, 'Windows only, about 2.7 MB. Unsigned, so Windows SmartScreen may warn. Requires ffmpeg installed.');
+  assert.match(sql.description, /Version 0\.2\.0\.$/);
+  assert.equal(sql.download_note, 'Windows only, about 28.5 MB. Unsigned, so Windows SmartScreen may warn. Portable zip — unzip and run TekSQL.exe.');
+  assert.equal(ledger.description, 'A free, local-first Windows app for a small shop\'s books — money in and out, customer tabs, invoices, bills, PDF invoices, reports, and single-file .tekledger backups in the Tribe\'s Ember glass UI. Version 0.3.0.');
   assert.equal(ledger.repo_url, 'https://github.com/Napistu69/TekLedger');
   assert.equal(ledger.download_url, 'https://github.com/Napistu69/TekLedger/releases/latest/download/TekLedger.exe');
   assert.equal(ledger.release_url, 'https://github.com/Napistu69/TekLedger/releases/tag/v0.3.0');
@@ -99,10 +107,10 @@ test('TekTribe Ledger 0.2.0 and Text Viewer 0.2.0 keep the card shape', () => {
   assert.equal(ledger.image, '/images/tools/tektribe-ledger.webp');
   assert.deepEqual([ledger.image_width, ledger.image_height], [1240, 800]);
   assert.match(ledger.image_alt, /sample shop/);
-  assert.equal(viewer.description, 'A free Windows viewer-and-editor for text, code and Markdown — colour syntax, a rendered Markdown view, and now full Notepad-style editing (New/Open/Save/Save As, undo/redo, edit in Plain or Syntax). Version 0.2.0.');
+  assert.equal(viewer.description, 'A free Windows notepad with tabs, Plain, Syntax, and Rendered Markdown views, a 16-button quick-action toolbar with overflow menu, and the Tribe\'s glass look. Version 0.3.0.');
   assert.equal(viewer.download_url, 'https://github.com/Napistu69/TekPad/releases/latest/download/TekPad-0.3.0-win64.zip');
   assert.equal(viewer.release_url, 'https://github.com/Napistu69/TekPad/releases/tag/v0.3.0');
-  assert.equal(viewer.download_note, 'Windows only, about 30.4 MB. Unsigned, so Windows SmartScreen may warn.');
+  assert.equal(viewer.download_note, 'Windows only, about 30.4 MB. Unsigned, so Windows SmartScreen may warn. Portable zip — unzip and run TekPad.exe.');
   assert.equal(viewer.image, '/images/tools/tektribe-text-viewer.webp');
   assert.match(viewer.image_alt, /Syntax view while editing/);
   assert.equal(tools.some((tool) => /tomes/i.test(tool.name + tool.download_url + tool.image)), false);
@@ -126,7 +134,7 @@ test('the tools page and its markdown mirror render every card field', () => {
   assert.match(feature, /partial "tribe-tools\.html"/);
 });
 
-test('the built TekTools page lists Ledger and Text Viewer when public/ exists', () => {
+test('the built TekTools page lists TekLedger and TekPad when public/ exists', () => {
   const htmlPath = path.join(root, 'public', 'tektools', 'index.html');
   const mdPath = path.join(root, 'public', 'tektools', 'index.md');
   if (!fs.existsSync(htmlPath)) {
@@ -136,13 +144,19 @@ test('the built TekTools page lists Ledger and Text Viewer when public/ exists',
   const html = fs.readFileSync(htmlPath, 'utf8');
   const md = fs.readFileSync(mdPath, 'utf8');
   for (const body of [html, md]) {
-    assert.ok(body.includes('TekTribe Ledger'), 'ledger name');
+    assert.ok(body.includes('TekLedger'), 'ledger name');
     assert.ok(body.includes('TekLedger.exe'), 'ledger download');
     assert.ok(body.includes('TekLedger/releases/tag/v0.3.0'), 'ledger release');
     assert.ok(body.includes('about 4.8 MB'), 'ledger note');
-    assert.ok(body.includes('TekTribe Text Viewer'), 'viewer name');
+    assert.ok(body.includes('TekPad'), 'viewer name');
     assert.ok(body.includes('TekPad/releases/tag/v0.3.0'), 'viewer release');
     assert.ok(body.includes('about 30.4 MB'), 'viewer note');
+    assert.ok(body.includes('Portable zip — unzip and run TekPad.exe.'), 'viewer zip note');
+    assert.equal(body.includes('TekTribe Ledger'), false);
+    assert.equal(body.includes('TekTribe Text Viewer'), false);
+    assert.equal(body.includes('TekTribe Audio Converter'), false);
+    assert.equal(body.includes('TekTribe Oracle Viewer'), false);
+    assert.equal(body.includes('Version 1.1.2'), false);
     assert.equal(body.includes('TekTribe Tomes'), false);
     assert.equal(body.includes('TekTribeTomes.exe'), false);
     assert.equal(body.includes('TechTribe'), false);

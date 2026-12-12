@@ -5,8 +5,8 @@
 # release_url is optional release notes. image is one swappable path.
 
 [[tools]]
-name = "TekTribe Audio Converter"
-description = "A free Windows desktop app. It converts audio between MP3, M4A, FLAC, Opus, and WAV, and edits tags, including cover art. Powered by ffmpeg. Version 1.1.2 adds settings for themes, fonts, and UI scale on 4K screens, an About panel, and an optional update check."
+name = "TekShift"
+description = "A free Windows audio and video converter and album tagger in the Tribe's Ember glass UI. It converts audio (M4A, MP3, Opus, OGG Vorbis, FLAC, ALAC, and WAV, with cover art) and video (MP4, WebM, and MKV, with sharing size targets, optional loudness levelling, and NVIDIA NVENC support). Version 2.0.0."
 license = "MIT"
 platform = "Windows"
 repo_url = "https://github.com/Napistu69/TekShift"
@@ -14,41 +14,41 @@ download_url = "https://github.com/Napistu69/TekShift/releases/latest/download/T
 release_url = "https://github.com/Napistu69/TekShift/releases/tag/v2.0.0"
 download_note = "Windows only, about 2.7 MB. Unsigned, so Windows SmartScreen may warn. Requires ffmpeg installed."
 image = "/images/tools/tektribe-audio-converter.webp"
-image_alt = "TekTribe Audio Converter window. A source-masters track list, track details with lyrics, and a status log. Album tags with cover art, format presets for M4A, MP3, Opus, and FLAC, an output folder, and convert progress. The header shows ffmpeg status, About, and Settings."
+image_alt = "Audio converter window. A source-masters track list, track details with lyrics, and a status log. Album tags with cover art, format presets for M4A, MP3, Opus, and FLAC, an output folder, and convert progress. The header shows ffmpeg status, About, and Settings."
 image_width = 1280
 image_height = 780
 
 [[tools]]
-name = "TekTribe Oracle Viewer"
-description = "A free Windows app that searches and browses a local Chroma vector database (the Oracle and agent memory), read-only. Version 0.1.0 works offline apart from an optional update check."
+name = "TekSQL"
+description = "A free, read-only Windows app for searching and browsing local Chroma SQLite databases (the Oracle corpus and agent memory) in the Tribe's glass look. Version 0.2.0."
 license = "MIT"
 platform = "Windows"
 repo_url = "https://github.com/Napistu69/TekSQL"
 download_url = "https://github.com/Napistu69/TekSQL/releases/latest/download/TekSQL-0.2.0-win64.zip"
 release_url = "https://github.com/Napistu69/TekSQL/releases/tag/v0.2.0"
-download_note = "Windows only, about 28.5 MB. Unsigned, so Windows SmartScreen may warn."
+download_note = "Windows only, about 28.5 MB. Unsigned, so Windows SmartScreen may warn. Portable zip — unzip and run TekSQL.exe."
 image = "/images/tools/tektribe-oracle-viewer.webp"
-image_alt = "TekTribe Oracle Viewer window. A read-only search of sample passages in a local Chroma database. The query is the word lantern. Results list a notes file and two chunks from The Lantern Keeper's Almanac. The detail pane shows the selected passage, highlighted matches, and fields such as collection, source, and content. The header shows Recent databases, Open database, Find database in folder, About, and Settings."
+image_alt = "Read-only search of sample passages in a local Chroma database. The query is the word lantern. Results list a notes file and two chunks from The Lantern Keeper's Almanac. The detail pane shows the selected passage, highlighted matches, and fields such as collection, source, and content. The header shows Recent databases, Open database, Find database in folder, About, and Settings."
 image_width = 1240
 image_height = 800
 
 [[tools]]
-name = "TekTribe Text Viewer"
-description = "A free Windows viewer-and-editor for text, code and Markdown — colour syntax, a rendered Markdown view, and now full Notepad-style editing (New/Open/Save/Save As, undo/redo, edit in Plain or Syntax). Version 0.2.0."
+name = "TekPad"
+description = "A free Windows notepad with tabs, Plain, Syntax, and Rendered Markdown views, a 16-button quick-action toolbar with overflow menu, and the Tribe's glass look. Version 0.3.0."
 license = "MIT"
 platform = "Windows"
 repo_url = "https://github.com/Napistu69/TekPad"
 download_url = "https://github.com/Napistu69/TekPad/releases/latest/download/TekPad-0.3.0-win64.zip"
 release_url = "https://github.com/Napistu69/TekPad/releases/tag/v0.3.0"
-download_note = "Windows only, about 30.4 MB. Unsigned, so Windows SmartScreen may warn."
+download_note = "Windows only, about 30.4 MB. Unsigned, so Windows SmartScreen may warn. Portable zip — unzip and run TekPad.exe."
 image = "/images/tools/tektribe-text-viewer.webp"
-image_alt = "TekTribe Text Viewer window in Syntax view while editing a sample file. Two tabs, notes.md marked unsaved and garden.py. The notes are a Seed Notes list with a heading, a to-do, a quote, and a short Python block. The bar shows File, Edit, Save, Recent, Plain, Syntax, and Rendered, with Syntax selected. The status line says unsaved changes."
+image_alt = "Notepad window in Syntax view while editing a sample file. Two tabs, notes.md marked unsaved and garden.py. The notes are a Seed Notes list with a heading, a to-do, a quote, and a short Python block. The bar shows File, Edit, Save, Recent, Plain, Syntax, and Rendered, with Syntax selected. The status line says unsaved changes."
 image_width = 1240
 image_height = 800
 
 [[tools]]
-name = "TekTribe Ledger"
-description = "A free Windows app for a small shop's books — money in and out, community tabs, invoices, bills and reports. Now with New/Open Ledger, one-click backup, and a live \"Saved ✓\" indicator. Version 0.2.0."
+name = "TekLedger"
+description = "A free, local-first Windows app for a small shop's books — money in and out, customer tabs, invoices, bills, PDF invoices, reports, and single-file .tekledger backups in the Tribe's Ember glass UI. Version 0.3.0."
 license = "MIT"
 platform = "Windows"
 repo_url = "https://github.com/Napistu69/TekLedger"
@@ -56,6 +56,6 @@ download_url = "https://github.com/Napistu69/TekLedger/releases/latest/download/
 release_url = "https://github.com/Napistu69/TekLedger/releases/tag/v0.3.0"
 download_note = "Windows only, about 4.8 MB. Unsigned, so Windows SmartScreen may warn."
 image = "/images/tools/tektribe-ledger.webp"
-image_alt = "TekTribe Ledger home for a sample shop. The header reads TekTribe Ledger and shop.tekledger, with all changes saved. Money in this month, money out, net, amount owed, unpaid bills, and cash in the till. Biggest tabs list Lin's Bakery, the Okafor family, Rosa Méndez, and Old Tom. Latest money in and out shows sample sales, rent, and a starting cash line. The sidebar has Home, Tabs, Money in and out, Invoices, Bills, People, and Reports."
+image_alt = "Shop books home for a sample shop. The open file is shop.tekledger, and the status line says all changes saved. Money in this month, money out, net, amount owed, unpaid bills, and cash in the till. Biggest tabs list Lin's Bakery, the Okafor family, Rosa Méndez, and Old Tom. Latest money in and out shows sample sales, rent, and a starting cash line. The sidebar has Home, Tabs, Money in and out, Invoices, Bills, People, and Reports."
 image_width = 1240
 image_height = 800
