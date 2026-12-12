@@ -38,14 +38,19 @@ test('platform sections stay Grok Bot, Hermes Desktop, DeepSeek Harness', () => 
   ]);
 });
 
-test('each platform is a disclosure and only the first starts open', () => {
+test('each platform is a disclosure and all three start closed', () => {
   const html = read('themes/Compendium/layouts/partials/published-bots.html');
   const css = read('static/css/village-sections.css');
   const feature = read('themes/Compendium/layouts/partials/feature-document.html');
   const page = read('content/silicon-companions/_index.md');
-  assert.match(html, /range \$index, \$platform := site\.Data\.homepage\.bot_platforms/);
+  assert.match(html, /range \$platform := site\.Data\.homepage\.bot_platforms/);
   assert.equal(html.includes('hugo.Data'), false);
-  assert.match(html, /<details class="companion-section" id="platform-\{\{ \$platform\.id \}\}"\{\{ if eq \$index 0 \}\} open\{\{ end \}\}>/);
+  assert.match(html, /<details class="companion-section" id="platform-\{\{ \$platform\.id \}\}">/);
+  assert.equal(/<details class="companion-section"[^>]*\sopen/.test(html), false);
+  const meshAt = html.indexOf('class="handoff-mesh"');
+  const controlsAt = html.indexOf('companion-fold-controls');
+  const sectionsAt = html.indexOf('id="companion-sections"');
+  assert.ok(meshAt !== -1 && meshAt < controlsAt && controlsAt < sectionsAt);
   assert.match(html, /<summary class="companion-section-summary">/);
   assert.match(html, /<h2 id="platform-\{\{ \$platform\.id \}\}-heading">\{\{ \$platform\.heading \}\}<\/h2>/);
   assert.match(html, /class="companion-section-chevron"/);
@@ -66,16 +71,17 @@ test('each platform is a disclosure and only the first starts open', () => {
   assert.match(feature, /silicon-companions/);
   assert.match(feature, /\/js\/companion-sections\.js/);
   assert.match(page, /version: "1\.2"/);
-  assert.match(page, /2026-12-12:/);
+  assert.match(page, /all three start closed/);
+  assert.match(page, /v3 handoff mesh sits above them/);
   assert.equal(page.includes('TechTribe'), false);
 });
 
-test('the first section starts open and a hash opens its own section', () => {
-  assert.equal(defaultOpen(0), true);
+test('all three sections start closed and a hash opens its own section', () => {
+  assert.equal(defaultOpen(0), false);
   assert.equal(defaultOpen(1), false);
   assert.equal(defaultOpen(2), false);
   assert.deepEqual(nextOpen(ORDER, null, '', null), {
-    'platform-grok': true,
+    'platform-grok': false,
     'platform-hermes': false,
     'platform-deepseek': false,
   });
@@ -93,7 +99,7 @@ test('the first section starts open and a hash opens its own section', () => {
   assert.equal(sectionIdForHash('#handoff-mesh', ORDER), null);
 
   const fromHash = nextOpen(ORDER, null, '#platform-deepseek', 'hash');
-  assert.equal(fromHash['platform-grok'], true);
+  assert.equal(fromHash['platform-grok'], false);
   assert.equal(fromHash['platform-hermes'], false);
   assert.equal(fromHash['platform-deepseek'], true);
 

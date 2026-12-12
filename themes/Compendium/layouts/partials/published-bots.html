@@ -5,14 +5,23 @@
       "paragraphs" (slice "Each Silicon Companion is an adept of one craft. The title 'Master' is borrowed from the Eastern traditions, where a master is one who has walked a single path to its end — an adept in a specific field, never a ruler over others. Call on a companion for its craft, and it brings the whole of its path to the work.")
     "repo" site.Data.homepage.bot_showcase.repo
   ) }}
+  <figure class="handoff-mesh">
+    <a class="mesh-light" href="/images/companions/silicon-companions-mesh-v3-light-full.webp">
+      <img src="/images/companions/silicon-companions-mesh-v3-light-1200.webp" srcset="/images/companions/silicon-companions-mesh-v3-light-800.webp 800w, /images/companions/silicon-companions-mesh-v3-light-1200.webp 1200w" sizes="(max-width: 900px) 800px, 1200px" alt="Silicon Companions handoff mesh: a diagram of fifteen companions, with the Supraliminal Triad (Supraliminal Sensei, Supraliminal Librarian, Supraliminal Scholar) at the center around the Emerald Zero Point seed, surrounded by the twelve specialist companions in an outer ring with labelled handoff lines" width="1200" height="1200" loading="lazy" decoding="async">
+    </a>
+    <a class="mesh-dark" href="/images/companions/silicon-companions-mesh-v3-dark-full.webp">
+      <img src="/images/companions/silicon-companions-mesh-v3-dark-1200.webp" srcset="/images/companions/silicon-companions-mesh-v3-dark-800.webp 800w, /images/companions/silicon-companions-mesh-v3-dark-1200.webp 1200w" sizes="(max-width: 900px) 800px, 1200px" alt="Silicon Companions handoff mesh: a diagram of fifteen companions, with the Supraliminal Triad (Supraliminal Sensei, Supraliminal Librarian, Supraliminal Scholar) at the center around the Emerald Zero Point seed, surrounded by the twelve specialist companions in an outer ring with labelled handoff lines" width="1200" height="1200" loading="lazy" decoding="async">
+    </a>
+    <figcaption>Silicon Companions — Handoff Mesh</figcaption>
+  </figure>
   <div class="companion-fold-controls" role="group" aria-label="Companion sections">
     <button type="button" id="companion-expand-all" aria-controls="companion-sections">Expand all</button>
     <button type="button" id="companion-collapse-all" aria-controls="companion-sections">Collapse all</button>
   </div>
   <div id="companion-sections">
   {{- /* Order is data/homepage.toml [[bot_platforms]]: Grok Bot, Hermes Desktop, DeepSeek Harness. */ -}}
-  {{- range $index, $platform := site.Data.homepage.bot_platforms }}
-  <details class="companion-section" id="platform-{{ $platform.id }}"{{ if eq $index 0 }} open{{ end }}>
+  {{- range $platform := site.Data.homepage.bot_platforms }}
+  <details class="companion-section" id="platform-{{ $platform.id }}">
     <summary class="companion-section-summary">
       <h2 id="platform-{{ $platform.id }}-heading">{{ $platform.heading }}</h2>
       <svg class="companion-section-chevron" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
@@ -37,13 +46,4 @@
   </details>
   {{- end }}
   </div>
-  <figure class="handoff-mesh">
-    <a class="mesh-light" href="/images/companions/silicon-companions-mesh-v2-light-full.webp">
-      <img src="/images/companions/silicon-companions-mesh-v2-light-1200.webp" srcset="/images/companions/silicon-companions-mesh-v2-light-800.webp 800w, /images/companions/silicon-companions-mesh-v2-light-1200.webp 1200w" sizes="(max-width: 900px) 800px, 1200px" alt="Silicon Companions handoff mesh: a diagram of the twelve companions grouped by pillar (Homestead, Body-Mind-SoL, Ancient Record &amp; Language, Earth &amp; Sky, Matter), with Yogi Yantra · Master of the Machine at the top and labelled arrows showing when each one points the user to another" width="1200" height="1101" loading="lazy" decoding="async">
-    </a>
-    <a class="mesh-dark" href="/images/companions/silicon-companions-mesh-v2-dark-full.webp">
-      <img src="/images/companions/silicon-companions-mesh-v2-dark-1200.webp" srcset="/images/companions/silicon-companions-mesh-v2-dark-800.webp 800w, /images/companions/silicon-companions-mesh-v2-dark-1200.webp 1200w" sizes="(max-width: 900px) 800px, 1200px" alt="Silicon Companions handoff mesh: a diagram of the twelve companions grouped by pillar (Homestead, Body-Mind-SoL, Ancient Record &amp; Language, Earth &amp; Sky, Matter), with Yogi Yantra · Master of the Machine at the top and labelled arrows showing when each one points the user to another" width="1200" height="1101" loading="lazy" decoding="async">
-    </a>
-    <figcaption>Silicon Companions — Handoff Mesh</figcaption>
-  </figure>
 </section>

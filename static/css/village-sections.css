@@ -66,7 +66,7 @@ body {
   margin: 0 0 12px;
 }
 .handoff-mesh {
-  margin: 36px auto 8px;
+  margin: 0 auto 8px;
   max-width: 1000px;
 }
 .handoff-mesh a { display: block; }
@@ -248,7 +248,7 @@ body {
   justify-content: flex-end;
   flex-wrap: wrap;
   gap: 8px;
-  margin: 20px 0 4px;
+  margin: 20px 0 8px;
 }
 .companion-fold-controls button {
   background: var(--bg-alt);

@@ -1,7 +1,7 @@
-/* Companions page disclosures. Grok Bot (the first platform) starts open.
-   Hermes Desktop and DeepSeek Harness start closed. A #hash that names a
-   section, its heading, or its card panel opens that section. Expand all
-   and Collapse all follow the same platform order as the page. */
+/* Companions page disclosures. Grok Bot, Hermes Desktop, and DeepSeek
+   Harness all start closed. A #hash that names a section, its heading, or
+   its card panel opens that section. Expand all and Collapse all follow
+   the same platform order as the page. */
 (function (root, factory) {
   var api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api;
@@ -28,9 +28,10 @@
     ];
   }
 
-  /* The first platform in data order starts open. Later ones start closed. */
+  /* Every platform starts closed, whatever its place in the data order. */
   function defaultOpen(index) {
-    return index === 0;
+    if (typeof index !== 'number') return false;
+    return false;
   }
 
   function sectionIdForHash(hash, platformIds) {

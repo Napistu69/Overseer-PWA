@@ -53,18 +53,23 @@ test('every public bot has a relic portrait on disk and in the cards', () => {
   assert.equal(page.includes('silicon-companions-mesh-1200.webp'), false);
   assert.equal(page.includes('silicon-companions-mesh-full.webp'), false);
   for (const variant of ['light', 'dark']) {
-    assert.match(page, new RegExp('href="/images/companions/silicon-companions-mesh-v2-' + variant + '-full\\.webp"'));
-    assert.match(page, new RegExp('silicon-companions-mesh-v2-' + variant + '-800\\.webp 800w'));
-    assert.match(page, new RegExp('src="/images/companions/silicon-companions-mesh-v2-' + variant + '-1200\\.webp"'));
-    const file = fs.readFileSync(path.join(root, 'static/images/companions/silicon-companions-mesh-v2-' + variant + '-1200.webp'));
+    assert.match(page, new RegExp('href="/images/companions/silicon-companions-mesh-v3-' + variant + '-full\\.webp"'));
+    assert.match(page, new RegExp('silicon-companions-mesh-v3-' + variant + '-800\\.webp 800w'));
+    assert.match(page, new RegExp('src="/images/companions/silicon-companions-mesh-v3-' + variant + '-1200\\.webp"'));
+    const file = fs.readFileSync(path.join(root, 'static/images/companions/silicon-companions-mesh-v3-' + variant + '-1200.webp'));
     assert.equal(file.slice(0, 4).toString('ascii'), 'RIFF');
     assert.equal(file.slice(8, 12).toString('ascii'), 'WEBP');
   }
-  assert.match(page, /width="1200" height="1101"/);
+  assert.match(page, /width="1200" height="1200"/);
   assert.match(page, /Silicon Companions — Handoff Mesh/);
-  assert.match(page, /twelve companions/);
-  assert.match(page, /Yogi Yantra · Master of the Machine at the top/);
-  assert.match(page, /Ancient Record &amp; Language, Earth &amp; Sky, Matter/);
+  assert.match(page, /Supraliminal Triad/);
+  assert.match(page, /Emerald Zero Point seed/);
+  assert.match(page, /twelve specialist companions/);
+  assert.match(page, /outer ring with labelled handoff lines/);
+  assert.equal(page.includes('silicon-companions-mesh-v2'), false);
+  const meshAt = page.indexOf('class="handoff-mesh"');
+  const controlsAt = page.indexOf('companion-fold-controls');
+  assert.ok(meshAt !== -1 && meshAt < controlsAt);
   const css = read('static/css/village-sections.css');
   assert.match(css, /\.handoff-mesh \.mesh-dark \{ display: none; \}/);
   assert.match(css, /\[data-theme="light"\] \.handoff-mesh \.mesh-dark \{ display: none; \}/);
