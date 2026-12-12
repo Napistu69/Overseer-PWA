@@ -1,5 +1,6 @@
 ---
 weight: 10
+draft: true
 alias: COSMOLOGY-SPECTRAL-DOME-001
 id: WEAVE-I-0012
 title: The SpectraSphere — Dimensionality of the Visible and Audible Bands

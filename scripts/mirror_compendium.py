@@ -208,6 +208,9 @@ def main() -> int:
         head = m.group(0) if m else ""
         ctext = cp.read_text(encoding="utf-8", errors="replace")
         cfm = frontmatter(ctext)
+        if str(cfm.get("status", "")).strip().lower() == "deprecated":
+            print(f"  skipped (status: deprecated in the Record)  {rel}")
+            continue
         body_txt = strip_scaffold(body(ctext), cfm.get("title", ""))
         body_txt = re.sub(r"\r\n|\r|\n", nl, body_txt)
         # Version sync. The site frontmatter is preserved verbatim and only the body is replaced,
