@@ -107,7 +107,7 @@ test('the page keeps its title and drops the shoved-in collection heading', () =
   assert.match(html, /if \$url/);
   assert.match(markdown, /if \$url/);
   assert.match(read('content/silicon-companions/_index.md'), /title: "Silicon Companions"/);
-  assert.match(read('data/nav.toml'), /label = "Silicon Companions"/);
+  assert.match(read('data/nav.toml'), /label = "Companions"/);
   assert.match(read('data/nav.toml'), /url = "\/silicon-companions\/"/);
   assert.match(home, /bots-teaser-heading">Silicon Companions Collection</);
   assert.match(read('data/village_bars.toml'), /Companions Crafted for the Whole Tribe — Published Public Bots, Free to Adopt/);

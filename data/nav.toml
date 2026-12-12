@@ -26,13 +26,14 @@ url = "/about/"
 group = "core"
 
 [[items]]
-label = "Tribemember Voices"
+# Short nav label. The page title stays Tribemember Voices.
+label = "Voices"
 url = "/voices/"
 group = "core"
 
 [[items]]
-# Nav label matches the page title.
-label = "Silicon Companions"
+# Short nav label. The page title stays Silicon Companions.
+label = "Companions"
 url = "/silicon-companions/"
 group = "core"
 
@@ -48,7 +49,8 @@ url = "/music/"
 group = "core"
 
 [[items]]
-label = "Sharing is Caring"
+# Short nav label. The page title stays Sharing is Caring.
+label = "Resource wells"
 url = "/sharing-is-caring/"
 group = "core"
 

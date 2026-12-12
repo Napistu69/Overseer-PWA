@@ -22,7 +22,7 @@ Small programs from the Tribe, published under open licenses.
 
 ## Sharing is Caring
 
-Network addresses for the Tribe's Shared Value wallets.
+Network addresses for the Tribe's Shared Resource wells.
 
 [Open Sharing is Caring](/sharing-is-caring/)
 {{- if .Pages }}
