@@ -101,3 +101,73 @@ image = "/images/tools/teksheet.webp"
 image_alt = "TekSheet window with sample-harvest.xlsx open on the Harvest sheet, Ember theme, all changes saved. The name box is D2:D11 and the formula bar shows 182. Columns are Crop, Bed, Planted, Yield (kg) with bars, Price / kg, and Value. Totals are 1303 and $3,898.70, East beds $1,219.60, and best crop Garlic. Sheet tabs are Harvest, Seeds, and Budget 2027. The status bar reads Sum 1,303, Average 130.3, Min 18, Max 310, and Count 10."
 image_width = 2880
 image_height = 1800
+
+[[tools]]
+name = "TekDoc"
+description = "A free, MIT-licensed offline Windows word processor with Pageless and Paged modes, headings and an outline, tables and images, .tkdoc documents, .docx and Markdown import, .docx, PDF, Markdown, and HTML export, version history, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekDoc"
+download_url = "https://github.com/Napistu69/TekDoc/releases/latest/download/TekDoc_0.1.0_x64-setup.exe"
+release_url = "https://github.com/Napistu69/TekDoc/releases/tag/v0.1.0"
+download_note = "Windows only, about 2.2 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
+image = "/images/tools/tekdoc.webp"
+image_alt = "TekDoc window, Ember theme, with a new Untitled document in Pageless mode. The toolbar shows File, undo and redo, Body style, font, size, bold, italic, underline, lists, link, image, table, find, and the Pageless and Paged switch. The Outline panel says headings you add show up here. The blank page reads Start writing. The status bar reads 0 words, 0 characters, Pageless, 100%."
+image_width = 2880
+image_height = 1800
+
+[[tools]]
+name = "TekPDF"
+description = "A free, MIT-licensed offline Windows PDF reader and editor with tabs, highlight, underline, sticky notes, ink, and shapes, form filling, visual signatures, merge, split, rotate, and delete pages, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekPDF"
+download_url = "https://github.com/Napistu69/TekPDF/releases/latest/download/TekPDF_0.1.0_x64-setup.exe"
+release_url = "https://github.com/Napistu69/TekPDF/releases/tag/v0.1.0"
+download_note = "Windows only, about 5.2 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
+image = "/images/tools/tekpdf.webp"
+image_alt = "TekPDF start screen, Ember theme, with no file open. The toolbar holds page layout, zoom, markup tools, Sign, and search. The centre card shows the TekPDF logo and Read, mark up, fill, sign and rearrange PDFs, with Open a PDF and Merge PDFs buttons. The status bar reads Offline. Nothing leaves this computer."
+image_width = 2040
+image_height = 1350
+
+[[tools]]
+name = "TekPix"
+description = "A free, MIT-licensed offline Windows photo and thumbnail editor with social size presets, crop and resize, colour adjustments and 10 looks, text, shapes, and arrows, blur, pixelate, and burn-in redact, PNG, JPG, WebP, and AVIF export with metadata stripped, .tekpix projects, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekPix"
+download_url = "https://github.com/Napistu69/TekPix/releases/latest/download/TekPix_0.1.0_x64-setup.exe"
+release_url = "https://github.com/Napistu69/TekPix/releases/tag/v0.1.0"
+download_note = "Windows only, about 2.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
+image = "/images/tools/tekpix.webp"
+image_alt = "TekPix welcome screen, Ember theme. Thumbnail in a minute. Pick a size, or bring in a picture. Size cards are YouTube Thumbnail 1280 x 720, X Post 1200 x 675, Instagram Square 1080 x 1080, Instagram Portrait 1080 x 1350, and Story / Reel 1080 x 1920, plus Custom size 1600 x 900 with Create. Below are Open image, Paste from clipboard, and Open .tekpix, and the line Offline. Nothing leaves this computer."
+image_width = 2160
+image_height = 1350
+
+[[tools]]
+name = "TekStudio"
+description = "A free, MIT-licensed offline Windows video editor for Quick Cut: lossless trim, split, and merge, social shapes 16:9, 9:16, 1:1, and 4:5 with crop, blurred background, or bars, export presets, bundled LGPL FFmpeg, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekStudio"
+download_url = "https://github.com/Napistu69/TekStudio/releases/latest/download/TekStudio_0.1.0_x64-setup.exe"
+release_url = "https://github.com/Napistu69/TekStudio/releases/tag/v0.1.0"
+download_note = "Windows only, about 129.4 MB, FFmpeg included. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
+image = "/images/tools/tekstudio.webp"
+image_alt = "TekStudio Quick Cut window, Ember theme, with Grove gathering.mp4 open, 0:12.000, 1920x1080. The preview shows colour bars at 0:09.300. The timeline is split into three segments, and the middle segment is off. Export and reframe shows the Lossless Stream Copy badge, preset Lossless copy, shape Source, and Fill (Crop). The segments list reads 2 of 3 in the export, 0:08.000 total. Export is at the bottom right."
+image_width = 2160
+image_height = 1350
+
+[[tools]]
+name = "TekWave"
+description = "A free, MIT-licensed offline Windows multitrack audio editor with microphone recording, non-destructive clip editing, fades, waveform view, per-track and master EQ, loudness metering and normalization, WAV and FLAC export, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekWave"
+download_url = "https://github.com/Napistu69/TekWave/releases/latest/download/TekWave_0.1.0_x64-setup.exe"
+release_url = "https://github.com/Napistu69/TekWave/releases/tag/v0.1.0"
+download_note = "Windows only, about 2.7 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
+image = "/images/tools/tekwave.webp"
+image_alt = "TekWave window, Ember theme, with the TekWave demo project open: 3 tracks and 3 clips. Voice holds a red waveform clip, Music bed a gold stereo waveform, and Tones a teal clip with short blocks. Markers read Intro and Main. The transport shows 00:00.000 at 48 kHz. The right panel shows EQ for the Voice track and the Master EQ. The status bar reads 3 tracks, 3 clips and Offline. No account, no tracking."
+image_width = 2880
+image_height = 1800
