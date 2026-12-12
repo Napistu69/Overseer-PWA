@@ -10,13 +10,14 @@
   <div class="nav-panel">
     <div class="nav-panel-inner">
     <div class="nav-container">
+      <h2 class="nav-cotc-title" id="nav-cotc-title">Compendium of The Collective</h2>
 {{- $prev := "" }}
 {{- $here := $.RelPermalink }}
 {{- /* site.Data: hugo.Data arrived in Hugo 0.156. Cloudflare Pages builds with 0.147.7. */ -}}
 {{- range site.Data.nav.items }}
 {{- if and $prev (ne $prev .group) (eq .group "compendium") }}
       <span class="nav-divider" aria-hidden="true"></span>
-      <h2 class="nav-compendium-title" id="nav-compendium-title">Compendium of The Collective</h2>
+      <h2 class="nav-compendium-title" id="nav-compendium-title">TekTribe Chronicles</h2>
 {{- end }}
 {{- $active := false }}
 {{- if eq .url "/" }}
