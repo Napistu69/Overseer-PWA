@@ -70,7 +70,7 @@ test('each platform is a disclosure and all three start closed', () => {
   assert.match(css, /@media \(max-width: 768px\)/);
   assert.match(feature, /silicon-companions/);
   assert.match(feature, /\/js\/companion-sections\.js/);
-  assert.match(page, /version: "1\.2"/);
+  assert.match(page, /version: "1\.3"/);
   assert.match(page, /all three start closed/);
   assert.match(page, /v3 handoff mesh sits above them/);
   assert.equal(page.includes('TechTribe'), false);
