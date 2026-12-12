@@ -14,6 +14,50 @@
     </a>
     <figcaption>Silicon Companions — Handoff Mesh</figcaption>
   </figure>
+  <section class="companions-demo" id="companions-demo" aria-labelledby="companions-demo-heading">
+    <div class="companions-demo-mesh">
+      <h2 id="companions-demo-heading">Companion Torus &amp; Triad Handoff-Mesh</h2>
+      <p id="companions-demo-help" class="companions-demo-lead">Drag to orbit, scroll or pinch to zoom, and click a companion to focus it. The roster and the detail panel follow that choice. Every portrait is the same size.</p>
+      <p class="cd-stats">7 Core spokes · 3 Triad Delta edges · 24 specialist hand-off arcs · 24 Triad threads</p>
+      <div data-cd="torus-tools"></div>
+      <div class="cd-stage" data-cd="stage" tabindex="0" role="group" aria-label="Companion torus">
+        <canvas data-cd="canvas" aria-hidden="true"></canvas>
+        <div class="cd-nodes" data-cd="nodes"></div>
+        <p class="cd-stage-status" data-cd="status"></p>
+      </div>
+    </div>
+    <div class="companions-demo-roster">
+      <h2 id="companions-roster-heading">Companions</h2>
+      <p class="companions-demo-lead">All 23 companions. Tier, pillar, and search stay in step with the torus.</p>
+      <div class="cd-tiers" role="group" aria-label="Tier">
+        <button type="button" class="cd-pill" data-tier="all" aria-pressed="true">All</button>
+        <button type="button" class="cd-pill" data-tier="zero">Zero Point</button>
+        <button type="button" class="cd-pill" data-tier="core">Core 7</button>
+        <button type="button" class="cd-pill" data-tier="triad">Supraliminal Triad</button>
+        <button type="button" class="cd-pill" data-tier="silicon">Silicon Companion</button>
+      </div>
+      <div class="cd-filter-row">
+        <label class="cd-field">Pillar
+          <select data-cd="pillar" aria-label="Pillar">
+            <option value="all">All pillars</option>
+          </select>
+        </label>
+        <label class="cd-field cd-field-grow">Search
+          <input type="search" data-cd="search" placeholder="Name, role, pillar or hand-off target" aria-label="Search companions">
+        </label>
+      </div>
+      <p class="cd-shown" data-cd="count"></p>
+      <div class="cd-split">
+        <div class="cd-roster-col">
+          <div class="cd-roster" data-cd="roster"></div>
+          <p class="cd-empty" data-cd="empty" hidden></p>
+        </div>
+        <div class="cd-detail" data-cd="detail"></div>
+      </div>
+    </div>
+    <p class="cd-live" data-cd="live" aria-live="polite"></p>
+    <noscript><p class="companions-demo-lead">The companion torus and roster need JavaScript.</p></noscript>
+  </section>
   <div class="companion-fold-controls" role="group" aria-label="Companion sections">
     <button type="button" id="companion-expand-all" aria-controls="companion-sections">Expand all</button>
     <button type="button" id="companion-collapse-all" aria-controls="companion-sections">Collapse all</button>

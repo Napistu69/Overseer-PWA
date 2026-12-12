@@ -32,6 +32,9 @@
   <link rel="stylesheet" href="{{ "css/tier-banner.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/page-header-tile.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/village-sections.css" | relURL }}">
+  {{- if eq .Section "silicon-companions" }}
+  <link rel="stylesheet" href="{{ "css/companions-demo.css" | relURL }}">
+  {{- end }}
 </head>
 <body>
   {{ partial "nav.html" . }}
@@ -60,6 +63,7 @@
   {{- end }}
   {{- if eq .Section "silicon-companions" }}
   <script src="/js/companion-sections.js"></script>
+  <script src="/js/companions-demo.js"></script>
   {{- end }}
   <script src="/js/registerSW.js"></script>
   {{ partial "audio-dock.html" . }}
