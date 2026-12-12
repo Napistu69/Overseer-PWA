@@ -319,9 +319,30 @@ body {
 .companion-section:not([open]) .companion-section-chevron {
   transform: translateY(-50%) rotate(-90deg);
 }
-.companion-section .template-grid {
+.companion-section .template-grid,
+.tool-section .tools-grid {
   padding: 4px 16px 20px;
 }
+.tool-section > summary {
+  gap: 12px;
+}
+.tool-section-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.75rem;
+  height: 1.75rem;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--gold) 18%, transparent);
+  border: 1px solid color-mix(in srgb, var(--gold) 48%, var(--border));
+  color: var(--primary);
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1;
+  flex: 0 0 auto;
+}
+[data-theme="dark"] .tool-section-count { color: #E0C48A; }
 [data-theme="dark"] .companion-section > summary h2 { color: #E0C48A; }
 [data-theme="dark"] .companion-section-chevron { color: #E0C48A; }
 [data-theme="dark"] .companion-section > summary:focus-visible,

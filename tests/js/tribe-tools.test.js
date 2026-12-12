@@ -8,6 +8,7 @@ const read = (rel) => fs.readFileSync(path.join(root, rel), 'utf8');
 
 const FIELDS = [
   'name',
+  'category',
   'description',
   'license',
   'platform',
@@ -65,21 +66,42 @@ function webpSize(buf) {
 test('every TekTools card has the same fields, image, and SmartScreen note', () => {
   const tools = parseTools(read('data/tools.toml'));
   assert.deepEqual(tools.map((tool) => tool.name), [
-    'TekShift',
-    'TekSQL',
-    'TekPad',
-    'TekLedger',
-    'TekGrab',
-    'TekNote',
+    'TekDoc',
     'TekSheet',
+    'TekPDF',
+    'TekNote',
+    'TekPad',
+    'TekWave',
+    'TekStudio',
+    'TekPix',
+    'TekShift',
+    'TekGrab',
+    'TekLedger',
+    'TekSQL',
   ]);
+  const sections = [
+    ['productivity', 'Productivity', ['TekDoc', 'TekSheet', 'TekPDF', 'TekNote', 'TekPad']],
+    ['media', 'Music, Video & Photo', ['TekWave', 'TekStudio', 'TekPix', 'TekShift', 'TekGrab']],
+    ['books-data', 'Books & Data', ['TekLedger', 'TekSQL']],
+  ];
+  const toml = read('data/tools.toml');
+  const categoryBlocks = toml.split(/^\[\[categories\]\]$/m).slice(1).map((block) => {
+    const id = block.match(/^id = "(.*)"/m);
+    const heading = block.match(/^heading = "(.*)"/m);
+    return { id: id[1], heading: heading[1] };
+  });
+  assert.deepEqual(categoryBlocks.map((row) => row.id), sections.map((row) => row[0]));
+  assert.deepEqual(categoryBlocks.map((row) => row.heading), sections.map((row) => row[1]));
+  for (const [id, , names] of sections) {
+    assert.deepEqual(tools.filter((tool) => tool.category === id).map((tool) => tool.name), names);
+  }
   for (const tool of tools) {
     assert.equal(tool.license, 'MIT', tool.name);
     assert.equal(tool.platform, 'Windows', tool.name);
     assert.match(tool.repo_url, /^https:\/\/github\.com\/Napistu69\/Tek[A-Za-z0-9-]+$/);
     assert.match(tool.download_url, /\/releases\/latest\/download\/[A-Za-z0-9._-]+\.(?:exe|zip)$/);
     assert.match(tool.release_url, /\/releases\/tag\/v\d+\.\d+\.\d+$/);
-    assert.match(tool.download_note, /^Windows only, about \d+(?:\.\d+)? MB\. Unsigned, so Windows SmartScreen may warn\./);
+    assert.match(tool.download_note, /^Windows only, about \d+(?:\.\d+)? MB(?:, [^.]*)?\. Unsigned, so Windows SmartScreen may warn\./);
     assert.equal(tool.image.startsWith('/images/tools/'), true, tool.name);
     assert.equal(/TechTribe|zero network|fully offline/i.test(tool.description + tool.image_alt), false, tool.name);
     assert.equal(/\b(?:donations?|donate|tips)\b/i.test(JSON.stringify(tool)), false, tool.name);
@@ -138,14 +160,36 @@ test('TekLedger 0.3.0 and TekPad 0.3.0 keep the card shape', () => {
   assert.equal(sheet.image, '/images/tools/teksheet.webp');
   assert.deepEqual([sheet.image_width, sheet.image_height], [2880, 1800]);
   assert.match(sheet.image_alt, /sample-harvest\.xlsx/);
+  const added = [
+    ['TekDoc', 'https://github.com/Napistu69/TekDoc/releases/latest/download/TekDoc_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekDoc/releases/tag/v0.1.0', 'Windows only, about 2.2 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekdoc.webp', [2880, 1800], /Pageless/],
+    ['TekPDF', 'https://github.com/Napistu69/TekPDF/releases/latest/download/TekPDF_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekPDF/releases/tag/v0.1.0', 'Windows only, about 5.2 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekpdf.webp', [2040, 1350], /Merge PDFs/],
+    ['TekPix', 'https://github.com/Napistu69/TekPix/releases/latest/download/TekPix_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekPix/releases/tag/v0.1.0', 'Windows only, about 2.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekpix.webp', [2160, 1350], /YouTube Thumbnail/],
+    ['TekStudio', 'https://github.com/Napistu69/TekStudio/releases/latest/download/TekStudio_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekStudio/releases/tag/v0.1.0', 'Windows only, about 129.4 MB, FFmpeg included. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekstudio.webp', [2160, 1350], /Lossless Stream Copy/],
+    ['TekWave', 'https://github.com/Napistu69/TekWave/releases/latest/download/TekWave_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekWave/releases/tag/v0.1.0', 'Windows only, about 2.7 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekwave.webp', [2880, 1800], /Music bed/],
+  ];
+  for (const [name, download, release, note, image, size, alt] of added) {
+    const tool = tools.find((item) => item.name === name);
+    assert.ok(tool, name);
+    assert.match(tool.description, /Version 0\.1\.0\.$/);
+    assert.equal(tool.download_url, download);
+    assert.equal(tool.release_url, release);
+    assert.equal(tool.download_note, note);
+    assert.equal(tool.image, image);
+    assert.deepEqual([tool.image_width, tool.image_height], size);
+    assert.match(tool.image_alt, alt);
+  }
   assert.equal(tools.some((tool) => /tomes/i.test(tool.name + tool.download_url + tool.image)), false);
 });
 
 test('the tools page and its markdown mirror render every card field', () => {
   const html = read('themes/Compendium/layouts/partials/tribe-tools.html');
   const markdown = read('themes/Compendium/layouts/tektools/list.markdown.md');
+  const css = read('static/css/village-sections.css');
+  const script = read('static/js/companion-sections.js');
   for (const file of [html, markdown]) {
-    assert.match(file, /range site\.Data\.tools\.tools/);
+    assert.match(file, /range \$cat := site\.Data\.tools\.categories/);
+    assert.match(file, /where site\.Data\.tools\.tools "category" \$cat\.id/);
+    assert.equal(file.includes('hugo.Data'), false);
     for (const field of ['name', 'description', 'license', 'platform', 'repo_url', 'download_url', 'release_url', 'download_note']) {
       assert.match(file, new RegExp('\\{\\{ \\.' + field + ' \\}\\}'));
     }
@@ -154,9 +198,31 @@ test('the tools page and its markdown mirror render every card field', () => {
   assert.match(html, /\{\{ \.image_alt \}\}/);
   assert.match(html, /width="\{\{ \.image_width \}\}"/);
   assert.match(html, /height="\{\{ \.image_height \}\}"/);
+  assert.match(html, /<details class="companion-section tool-section" id="section-\{\{ \$cat\.id \}\}">/);
+  assert.equal(/<details class="companion-section tool-section"[^>]*\sopen/.test(html), false);
+  assert.match(html, /<summary class="companion-section-summary">/);
+  assert.match(html, /<h2 id="section-\{\{ \$cat\.id \}\}-heading">\{\{ \$cat\.heading \}\}<\/h2>/);
+  assert.match(html, /class="tool-section-count">\{\{ len \$items \}\}<\/span>/);
+  assert.match(html, /class="companion-section-chevron"/);
+  assert.match(html, /id="tool-expand-all"/);
+  assert.match(html, /id="tool-collapse-all"/);
+  assert.match(html, /aria-controls="tool-sections"/);
+  assert.match(html, /id="tool-\{\{ \.name \| lower \}\}"/);
+  assert.match(markdown, /## \{\{ \$cat\.heading \}\}/);
+  assert.match(css, /\.companion-section:not\(\[open\]\) \.companion-section-chevron/);
+  assert.match(css, /\.tool-section-count/);
+  assert.match(css, /min-height:\s*44px/);
+  assert.match(script, /rootId: 'tool-sections'/);
+  assert.match(script, /prefix: 'section-'/);
+  assert.match(script, /revealTarget\(target\)/);
   const feature = read('themes/Compendium/layouts/partials/feature-document.html');
   assert.match(feature, /eq \.Section "tektools"/);
   assert.match(feature, /partial "tribe-tools\.html"/);
+  assert.match(feature, /eq \.Section "tektools"/);
+  assert.match(feature, /\/js\/companion-sections\.js/);
+  const page = read('content/tektools/_index.md');
+  assert.match(page, /version: "1\.4"/);
+  assert.match(page, /collapsible category sections: Productivity, Music, Video & Photo, and Books & Data/);
 });
 
 test('the built TekTools page lists TekLedger and TekPad when public/ exists', () => {
@@ -185,6 +251,21 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
     assert.ok(body.includes('TekSheet_0.1.0_x64-setup.exe'), 'sheet download');
     assert.ok(body.includes('TekSheet/releases/tag/v0.1.0'), 'sheet release');
     assert.ok(body.includes('about 3.6 MB'), 'sheet size');
+    assert.ok(body.includes('TekDoc_0.1.0_x64-setup.exe'), 'doc download');
+    assert.ok(body.includes('TekDoc/releases/tag/v0.1.0'), 'doc release');
+    assert.ok(body.includes('about 2.2 MB'), 'doc size');
+    assert.ok(body.includes('TekPDF_0.1.0_x64-setup.exe'), 'pdf download');
+    assert.ok(body.includes('TekPDF/releases/tag/v0.1.0'), 'pdf release');
+    assert.ok(body.includes('about 5.2 MB'), 'pdf size');
+    assert.ok(body.includes('TekPix_0.1.0_x64-setup.exe'), 'pix download');
+    assert.ok(body.includes('TekPix/releases/tag/v0.1.0'), 'pix release');
+    assert.ok(body.includes('about 2.6 MB'), 'pix size');
+    assert.ok(body.includes('TekStudio_0.1.0_x64-setup.exe'), 'studio download');
+    assert.ok(body.includes('TekStudio/releases/tag/v0.1.0'), 'studio release');
+    assert.ok(body.includes('about 129.4 MB'), 'studio size');
+    assert.ok(body.includes('TekWave_0.1.0_x64-setup.exe'), 'wave download');
+    assert.ok(body.includes('TekWave/releases/tag/v0.1.0'), 'wave release');
+    assert.ok(body.includes('about 2.7 MB'), 'wave size');
     assert.equal(body.includes('TekTribe Ledger'), false);
     assert.equal(body.includes('TekTribe Text Viewer'), false);
     assert.equal(body.includes('TekTribe Audio Converter'), false);
@@ -201,7 +282,59 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
   assert.ok(html.includes('/images/tools/tekgrab.webp'));
   assert.ok(html.includes('/images/tools/teknote.webp'));
   assert.ok(html.includes('/images/tools/teksheet.webp'));
-  assert.ok(html.includes('Version 1.3'));
+  assert.ok(html.includes('/images/tools/tekdoc.webp'));
+  assert.ok(html.includes('/images/tools/tekpdf.webp'));
+  assert.ok(html.includes('/images/tools/tekpix.webp'));
+  assert.ok(html.includes('/images/tools/tekstudio.webp'));
+  assert.ok(html.includes('/images/tools/tekwave.webp'));
+  assert.ok(html.includes('Version 1.4'));
+  assert.equal((html.match(/<details class="companion-section tool-section"/g) || []).length, 3);
+  assert.equal(/<details class="companion-section tool-section"[^>]*\sopen/.test(html), false);
+  const attr = (name, value) => html.includes(name + '="' + value + '"') || html.includes(name + '=' + value);
+  assert.ok(attr('id', 'tool-expand-all'));
+  assert.ok(attr('id', 'tool-collapse-all'));
+  assert.ok(attr('id', 'section-productivity'));
+  assert.ok(attr('id', 'section-media'));
+  assert.ok(attr('id', 'section-books-data'));
+  assert.ok(html.includes('>Productivity</h2>'));
+  assert.ok(html.includes('>Music, Video &amp; Photo</h2>') || html.includes('>Music, Video & Photo</h2>'));
+  assert.ok(html.includes('>Books &amp; Data</h2>') || html.includes('>Books & Data</h2>'));
+  assert.ok(attr('id', 'tool-tekdoc'));
+  assert.ok(attr('id', 'tool-tekwave'));
+  assert.ok(attr('id', 'tool-tekledger'));
+  assert.ok(html.includes('companion-sections'));
+  const at = (id) => {
+    const quoted = html.indexOf('id="' + id + '"');
+    return quoted === -1 ? html.indexOf('id=' + id) : quoted;
+  };
+  const productivity = html.slice(at('section-productivity'), at('section-media'));
+  const media = html.slice(at('section-media'), at('section-books-data'));
+  const books = html.slice(at('section-books-data'));
+  for (const name of ['TekDoc', 'TekSheet', 'TekPDF', 'TekNote', 'TekPad']) {
+    assert.ok(productivity.includes(name), name);
+  }
+  for (const name of ['TekWave', 'TekStudio', 'TekPix', 'TekShift', 'TekGrab']) {
+    assert.ok(media.includes(name), name);
+  }
+  for (const name of ['TekLedger', 'TekSQL']) {
+    assert.ok(books.includes(name), name);
+    assert.equal(productivity.includes('>' + name + '<'), false, name);
+    assert.equal(media.includes('>' + name + '<'), false, name);
+  }
+  assert.ok(md.includes('Version 1.4'));
+  assert.ok(md.includes('added TekDoc 0.1.0, TekPDF 0.1.0, TekPix 0.1.0, TekStudio 0.1.0, and TekWave 0.1.0'));
+  assert.ok(md.includes('collapsible category sections: Productivity, Music, Video & Photo, and Books & Data'));
+  const mdProductivity = md.slice(md.indexOf('\n## Productivity'), md.indexOf('\n## Music, Video & Photo'));
+  const mdMedia = md.slice(md.indexOf('\n## Music, Video & Photo'), md.indexOf('\n## Books & Data'));
+  const mdBooks = md.slice(md.indexOf('\n## Books & Data'));
+  assert.ok(mdProductivity.includes('### TekDoc') && mdProductivity.includes('### TekPad'));
+  assert.ok(mdMedia.includes('### TekWave') && mdMedia.includes('### TekGrab'));
+  assert.ok(mdBooks.includes('### TekLedger') && mdBooks.includes('### TekSQL'));
+  assert.equal(mdProductivity.includes('### TekShift'), false);
+  assert.equal(mdBooks.includes('### TekDoc'), false);
+  for (const image of ['tekdoc.webp', 'tekpdf.webp', 'tekpix.webp', 'tekstudio.webp', 'tekwave.webp']) {
+    assert.equal(fs.existsSync(path.join(root, 'public', 'images', 'tools', image)), true, image);
+  }
   assert.equal(html.includes('tektribe-audio-converter.webp'), false);
   assert.equal(html.includes('tektribe-tomes.webp'), false);
   assert.ok(html.includes('width=1480') || html.includes('width="1480"'));
@@ -213,6 +346,11 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
   assert.ok(sw.includes('/images/tools/tekgrab.webp'));
   assert.ok(sw.includes('/images/tools/teknote.webp'));
   assert.ok(sw.includes('/images/tools/teksheet.webp'));
+  assert.ok(sw.includes('/images/tools/tekdoc.webp'));
+  assert.ok(sw.includes('/images/tools/tekpdf.webp'));
+  assert.ok(sw.includes('/images/tools/tekpix.webp'));
+  assert.ok(sw.includes('/images/tools/tekstudio.webp'));
+  assert.ok(sw.includes('/images/tools/tekwave.webp'));
   assert.ok(html.includes('width="2880"') || html.includes('width=2880'));
   assert.ok(html.includes('height="1800"') || html.includes('height=1800'));
   assert.equal(sw.includes('tektribe-ledger.webp'), false);
