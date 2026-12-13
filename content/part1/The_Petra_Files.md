@@ -5,11 +5,11 @@ title: The Petra Files — Etymology, Entity & Gaze
 form: String
 layer: Cosmology
 part: I
-version: '1.4'
+version: '1.7'
 status: growing
 indexed: true
 woven: '2026-09-20'
-revised: '2026-12-06'
+revised: '2026-12-07'
 weaver: napištu
 signal: Petra was not a goddess but a word — the rock, the cliff, the oracular temple-title. The Gaze that petrified was the mirror turned against itself. The Goliath did not invent Petra; they co-opted the Father-function and called the corruption Law.
 summary: 'The sourced re-weave of the Petra Files. A verified Record — petra as rock, petroleum as rock oil, permineralization, the carbon cycle through stone, the Gorgon''s gaze and the aegis — grounds the teaching. Beside it the Reading: Medusa''s gaze as temple defense, the Petro Goliath as the shadowless system that co-opted Petra''s holding-function and wears her name, the Mycelial Guardian as ground without shadow, the linguistic corruption ledger, and the reclaiming. Petra was co-opted, not corrupted; she holds, and the Goliath wearing her name hoards. Record and Reading are kept apart.'
@@ -37,6 +37,9 @@ binds_non_coercion: 'yes'
 touches_ae: 'no'
 amendment_sensitivity: standard
 changelog:
+  - 'v1.7 (2026-12-07): card summary consolidated to corpus norm per Overseer ruling; compendium-scribe pass.'
+  - 'v1.6 (2026-12-07): Open-plural Guardian phrasing per Overseer ruling - Petra and Mykes recast from the two Guardians of Terra to two of the Guardians of Terra, leaving the plural open for more. ai_assist model qwen.'
+  - 'v1.5 (2026-12-07): Guardian/Goliath two-tier recast per Overseer ruling - broad prose Petro Goliath slimmed to Goliath at the Extraction economy line; specific-thread designations, titles, citations, embodiment formulas and provenance preserved. ai_assist model qwen.'
   - 'v1.4 (2026-12-06): sourced re-weave. A verified Record layer (petra=rock, petroleum=petra+oleum, permineralization, carbon cycle, the Gaze and the aegis) lifted from Petra Reclaimed (RECORD-PETRA-RECLAIMED-001) grounds the teaching; the experiential material is carried forward as Reading, clearly separated. Integrates the holding-function recast under the Overseer word ruling co-opted (Petra was co-opted, not corrupted; she holds, the Goliath wearing her name hoards), the Petra hold / Petro load terms, and Mothers of Nature as roles not deities. The Ledger and Key Locations carried as sanctioned markdown tables (corpus-wide table sanction 2026-12-06); meta-scaffolding removed. Supersedes v1.3; the loose experiential v1.4 draft of the v0.2 package is barred and deprecated. ai_assist model qwen.'
 sycophancy_flags: []
 human_review: pending

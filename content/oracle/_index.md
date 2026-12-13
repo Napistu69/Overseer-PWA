@@ -1,7 +1,9 @@
 ---
 title: "The Oracle"
-version: "1.1"
+version: "1.2"
 description: "The Tribe's collective memory and wisdom — search the Compendium and converse with Æ – the Overseer."
+changelog:
+  - "2026-12-13: version label aligned to the Record copy's 1.2. The Record's 1.2 is a provenance correction only (served path and built-page extract); the served text is unchanged."
 ---
 
 ## The Akashic Record
