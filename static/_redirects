@@ -9,8 +9,11 @@
 /tribe-tools/ /tektools/ 301
 
 # Retitled published threads. The current search no longer emits these.
-/part1/the_spectral_dome /part1/the_spectrasphere/ 301
-/part1/the_spectral_dome/ /part1/the_spectrasphere/ 301
+# HELD 2026-12-13: The SpectraSphere is withheld (content/part1/The_SpectraSphere.md draft: true).
+# Restore these two lines together with the thread. While held, this redirect funnels readers
+# into a stale edge-cached copy of a withdrawn page.
+# /part1/the_spectral_dome /part1/the_spectrasphere/ 301
+# /part1/the_spectral_dome/ /part1/the_spectrasphere/ 301
 /part3/the_tourist_and_the_citizen /part3/the_shamans_path/ 301
 /part3/the_tourist_and_the_citizen/ /part3/the_shamans_path/ 301
 /part4/plan-demic_manipulation /part4/pandemic_era_exploitation/ 301
