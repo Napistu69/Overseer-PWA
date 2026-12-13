@@ -82,7 +82,7 @@ test('icon size is strictly uniform across all 23 companions in every view', () 
   assert.match(css, /prefers-reduced-motion:\s*reduce/);
 });
 
-test('the torus sits below the v3 mesh and above the platform sections', () => {
+test('the torus sits below the v4 mesh and above the platform sections', () => {
   const html = read('themes/Compendium/layouts/partials/published-bots.html');
   const feature = read('themes/Compendium/layouts/partials/feature-document.html');
   const page = read('content/silicon-companions/_index.md');
@@ -116,9 +116,13 @@ test('the torus sits below the v3 mesh and above the platform sections', () => {
   assert.match(js, /prefers-reduced-motion/);
   assert.match(js, /Reset view/);
   assert.match(js, /pointerdown/);
-  assert.match(page, /version: "1\.3"/);
+  assert.match(page, /version: "1\.4"/);
   assert.match(page, /2026-12-12:/);
+  assert.match(page, /v1\.3 -> v1\.4/);
   assert.match(page, /v1\.2 -> v1\.3/);
+  assert.match(page, /TribeCore/);
+  assert.match(js, /TribeCore/);
+  assert.match(js, /tribecore: true/);
   const atlas = fs.readFileSync(path.join(root, 'static/images/companions/relic-atlas.webp'));
   assert.equal(atlas.slice(0, 4).toString('ascii'), 'RIFF');
   assert.equal(atlas.slice(8, 12).toString('ascii'), 'WEBP');
@@ -141,4 +145,67 @@ test('tier, pillar, and search filters agree with the roster', () => {
   const origin = demo.project([0, 0, 0], demo.PRESETS['Solar Oblique'], 0, 800, 600);
   assert.ok(Math.abs(origin[0] - 400) < 0.001);
   assert.ok(Math.abs(origin[1] - 300) < 0.001);
+});
+
+test('TribeCore on keeps all 23 and off leaves the 15 public companions at one icon size', () => {
+  const on = demo.filterCompanions({ tier: 'all', pillar: 'all', q: '', tribecore: true });
+  const off = demo.filterCompanions({ tier: 'all', pillar: 'all', q: '', tribecore: false });
+  assert.equal(on.length, 23);
+  assert.equal(off.length, 15);
+  assert.equal(off.filter((c) => c.tier === 'triad').length, 3);
+  assert.equal(off.filter((c) => c.tier === 'silicon').length, 12);
+  assert.equal(off.some((c) => demo.isTribeCore(c)), false);
+  assert.equal(on.filter((c) => demo.isTribeCore(c)).length, 8);
+  const offEdges = demo.visibleEdges({ tribecore: false });
+  assert.equal(offEdges.some((e) => e.kind === 'spoke'), false);
+  assert.equal(offEdges.length, demo.EDGES.length - 7);
+  for (const edge of offEdges) {
+    const a = demo.COMPANIONS.find((c) => c.id === edge.a);
+    const b = demo.COMPANIONS.find((c) => c.id === edge.b);
+    assert.equal(demo.isTribeCore(a) || demo.isTribeCore(b), false);
+  }
+  assert.equal(demo.visibleEdges({ tribecore: true }).length, demo.EDGES.length);
+  assert.equal(demo.visibleConnections('overseer', { tribecore: true }).length, 7);
+  assert.equal(demo.visibleConnections('overseer', { tribecore: false }).length, 0);
+  const senseiOff = demo.visibleConnections('sensei', { tribecore: false });
+  assert.equal(senseiOff.some((link) => demo.isTribeCore(demo.COMPANIONS.find((c) => c.id === link.other))), false);
+  assert.equal(senseiOff.length, demo.visibleConnections('sensei', { tribecore: true }).length);
+  for (const view of VIEWS) {
+    const sizes = new Set();
+    for (const companion of on) sizes.add(demo.iconSizeFor(view, companion));
+    for (const companion of off) sizes.add(demo.iconSizeFor(view, companion));
+    assert.equal(sizes.size, 1, view);
+    for (const companion of off) {
+      const html = demo.medallionHtml(companion, view);
+      assert.equal(html.includes('--cd-size:' + demo.ICON[view] + 'px'), true);
+    }
+  }
+  const offState = { tier: 'all', pillar: 'all', q: '', tribecore: false };
+  assert.equal(demo.selectionAfterTribeCore('overseer', offState), 'sensei');
+  assert.equal(demo.selectionAfterTribeCore('web-architect', offState), 'sensei');
+  assert.equal(demo.selectionAfterTribeCore('scholar', offState), 'scholar');
+  assert.equal(demo.selectionAfterTribeCore('yogi-yantra', { tier: 'silicon', pillar: 'all', q: '', tribecore: false }), 'yogi-yantra');
+  assert.equal(demo.selectionAfterTribeCore('overseer', { tier: 'core', pillar: 'all', q: '', tribecore: false }), null);
+  assert.equal(demo.selectionAfterTribeCore('overseer', { tier: 'all', pillar: 'all', q: '', tribecore: true }), 'overseer');
+});
+
+test('an explicit Play click starts the orbit even when reduced motion is on', () => {
+  assert.equal(demo.initialOrbitPlaying(true), false);
+  assert.equal(demo.initialOrbitPlaying(false), true);
+  assert.equal(demo.playControlDisabled(), false);
+  const started = demo.afterPlayClick(false);
+  assert.equal(started.play, true);
+  assert.equal(started.disabled, false);
+  assert.ok(demo.orbitStep(started.play, 0.016) > 0);
+  const paused = demo.afterPlayClick(true);
+  assert.equal(paused.play, false);
+  assert.equal(paused.disabled, false);
+  assert.equal(demo.orbitStep(paused.play, 0.016), 0);
+  const js = read('static/js/companions-demo.js');
+  assert.equal(/playBtn\.disabled\s*=\s*true/.test(js), false);
+  assert.equal(/key === 'play' && !motionOK\(\)/.test(js), false);
+  assert.match(js, /initialOrbitPlaying\(motionQuery\.matches\)/);
+  assert.match(js, /orbitStep\(true, dt\)/);
+  assert.match(js, /afterPlayClick\(toggles\.play\)/);
+  assert.match(js, /playBtn\.disabled = playControlDisabled\(\)/);
 });

@@ -2,7 +2,8 @@
    Twenty-three companions, one icon size per view. Overseer, the Core 7,
    the Supraliminal Triad, and the twelve specialists share that size in
    the torus, the roster cards, the connection chips, and the detail panel.
-   Tier never changes the box. */
+   Tier never changes the box. TribeCore hides Overseer and the Core 7
+   together. Reduced motion starts the orbit paused; Play still starts it. */
 (function (root, factory) {
   var api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api;
@@ -184,6 +185,14 @@
     return '<span class="cd-medallion" style="--cd-size:' + size + 'px;--cd-x:' + (-col * size) + 'px;--cd-y:' + (-row * size) + 'px;--cd-ring:' + ringOf(c) + '" aria-hidden="true"></span>';
   }
 
+  function isTribeCore(companion) {
+    return !!companion && (companion.tier === 'zero' || companion.tier === 'core');
+  }
+
+  function tribeCoreOn(state) {
+    return !state || state.tribecore !== false;
+  }
+
   function filterCompanions(state) {
     var tier = state && state.tier ? state.tier : 'all';
     var pillar = state && state.pillar ? state.pillar : 'all';
@@ -192,10 +201,11 @@
     for (var i = 0; i < COMPANIONS.length; i++) {
       var c = COMPANIONS[i];
       if (tier !== 'all' && c.tier !== tier) continue;
+      if (!tribeCoreOn(state) && isTribeCore(c)) continue;
       if (pillar !== 'all' && c.pillar !== pillar) continue;
       if (q) {
         var hay = [c.name, c.title, c.role, c.desc, c.pillar, c.cluster || ''];
-        var links = CONNS[c.id];
+        var links = visibleConnections(c.id, state);
         for (var j = 0; j < links.length; j++) {
           hay.push(BY[links[j].other].name);
           hay.push(links[j].label);
@@ -205,6 +215,56 @@
       out.push(c);
     }
     return out;
+  }
+
+  function visibleEdges(state) {
+    if (tribeCoreOn(state)) return EDGES;
+    var out = [];
+    for (var i = 0; i < EDGES.length; i++) {
+      var edge = EDGES[i];
+      if (isTribeCore(BY[edge.a]) || isTribeCore(BY[edge.b])) continue;
+      out.push(edge);
+    }
+    return out;
+  }
+
+  function visibleConnections(id, state) {
+    var links = CONNS[id] || [];
+    if (tribeCoreOn(state)) return links;
+    var out = [];
+    for (var i = 0; i < links.length; i++) {
+      if (isTribeCore(BY[links[i].other])) continue;
+      out.push(links[i]);
+    }
+    return out;
+  }
+
+  function selectionAfterTribeCore(selectedId, state) {
+    var visible = filterCompanions(state || {});
+    for (var i = 0; i < visible.length; i++) {
+      if (visible[i].id === selectedId) return selectedId;
+    }
+    var selected = BY[selectedId];
+    if (selected && isTribeCore(selected) && !tribeCoreOn(state)) {
+      return visible.length ? visible[0].id : null;
+    }
+    return selectedId || null;
+  }
+
+  function initialOrbitPlaying(reducedMotion) {
+    return !reducedMotion;
+  }
+
+  function playControlDisabled() {
+    return false;
+  }
+
+  function orbitStep(playing, dt) {
+    return playing ? dt * 0.05 : 0;
+  }
+
+  function afterPlayClick(playing) {
+    return { play: !playing, disabled: playControlDisabled() };
   }
 
   var CORE_ANG = {
@@ -330,7 +390,7 @@
     if (!rootEl || rootEl.getAttribute('data-cd-ready') === '1') return;
     rootEl.setAttribute('data-cd-ready', '1');
 
-    var state = { tier: 'all', pillar: 'all', q: '', sel: 'overseer' };
+    var state = { tier: 'all', pillar: 'all', q: '', sel: 'overseer', tribecore: true };
     var stage = rootEl.querySelector('[data-cd="stage"]');
     var canvas = rootEl.querySelector('[data-cd="canvas"]');
     var nodesEl = rootEl.querySelector('[data-cd="nodes"]');
@@ -346,7 +406,7 @@
 
     function motionOK() { return !motionQuery.matches; }
 
-    var toggles = { field: true, arcs: true, delta: true, labels: true, play: motionOK() };
+    var toggles = { field: true, arcs: true, delta: true, labels: true, tribecore: true, play: initialOrbitPlaying(motionQuery.matches) };
     var cam = { yaw: PRESETS['Solar Oblique'].yaw, pitch: PRESETS['Solar Oblique'].pitch, dist: PRESETS['Solar Oblique'].dist, panX: 0, panY: 0 };
     var target = null;
     var vel = { yaw: 0, pitch: 0 };
@@ -486,7 +546,7 @@
         ctx.shadowBlur = 0;
       }
 
-      var animate = motionOK() && toggles.play;
+      var animate = !!toggles.play;
       if (toggles.field) {
         ctx.lineWidth = 1;
         ctx.strokeStyle = pal.field;
@@ -510,9 +570,10 @@
       ctx.fill();
 
       var near = {};
-      near[state.sel] = true;
+      if (state.sel) near[state.sel] = true;
       for (var e = 0; e < EDGES.length; e++) {
         var edge = EDGES[e];
+        if (!tribeCoreOn(state) && (isTribeCore(BY[edge.a]) || isTribeCore(BY[edge.b]))) continue;
         var on = edge.kind === 'spoke' || (edge.kind === 'handoff' ? toggles.arcs : toggles.delta);
         if (!on) continue;
         var hot = edge.a === state.sel || edge.b === state.sel;
@@ -544,6 +605,17 @@
       for (var rank = 0; rank < order.length; rank++) {
         var node = order[rank];
         var el = nodeButtons[node.id];
+        if (!tribeCoreOn(state) && isTribeCore(BY[node.id])) {
+          el.hidden = true;
+          el.setAttribute('aria-hidden', 'true');
+          el.tabIndex = -1;
+          el.classList.remove('is-selected');
+          el.setAttribute('aria-pressed', 'false');
+          continue;
+        }
+        el.hidden = false;
+        if (el.getAttribute('aria-hidden') === 'true') el.removeAttribute('aria-hidden');
+        if (el.tabIndex === -1) el.tabIndex = 0;
         var box = nodeBox(icon);
         el.style.transform = 'translate(' + (node.q[0] - box.width / 2).toFixed(1) + 'px,' + (node.q[1] - box.height / 2).toFixed(1) + 'px)';
         el.style.zIndex = String(10 + rank);
@@ -556,7 +628,7 @@
 
     function needsLoop() {
       if (dragging) return true;
-      if (motionOK() && toggles.play) return true;
+      if (toggles.play) return true;
       if (motionOK() && target) return true;
       if (motionOK() && (Math.abs(vel.yaw) > 0.0001 || Math.abs(vel.pitch) > 0.0001)) return true;
       return false;
@@ -566,9 +638,9 @@
       raf = 0;
       var dt = last ? Math.min(0.05, (now - last) / 1000) : 0.016;
       last = now;
-      if (motionOK() && toggles.play) {
+      if (toggles.play) {
         time += dt;
-        spin += dt * 0.05;
+        spin += orbitStep(true, dt);
       }
       if (target && motionOK()) {
         var k = 1 - Math.pow(0.002, dt);
@@ -732,10 +804,33 @@
       }
       sync();
       b.addEventListener('click', function () {
-        if (key === 'play' && !motionOK()) return;
-        toggles[key] = !toggles[key];
+        if (key === 'play') {
+          var nextPlay = afterPlayClick(toggles.play);
+          toggles.play = nextPlay.play;
+          b.disabled = nextPlay.disabled;
+        } else {
+          toggles[key] = !toggles[key];
+        }
         sync();
         if (key === 'labels') stage.classList.toggle('is-labels-off', !toggles.labels);
+        if (key === 'tribecore') {
+          state.tribecore = toggles.tribecore;
+          var nextId = selectionAfterTribeCore(state.sel, state);
+          if (nextId !== state.sel) {
+            if (nextId) select(nextId, 'tribecore');
+            else {
+              state.sel = null;
+              renderRoster();
+              renderDetail();
+              writeStatus();
+              if (live) live.textContent = 'No companion focused';
+            }
+          } else {
+            renderRoster();
+            renderDetail();
+            writeStatus();
+          }
+        }
         draw();
         ensureLoop();
       });
@@ -761,6 +856,7 @@
     rowA.appendChild(makeToggle('arcs', function () { return 'Hand-off arcs'; }));
     rowA.appendChild(makeToggle('delta', function () { return 'Triad Delta'; }));
     rowA.appendChild(makeToggle('labels', function () { return 'Labels'; }));
+    rowA.appendChild(makeToggle('tribecore', function () { return 'TribeCore'; }));
     var playBtn = makeToggle('play', function (on) { return on ? 'Pause' : 'Play'; });
     rowA.appendChild(playBtn);
     var presetNames = ['Solar Oblique', 'Top-Down Torus', 'Triad Focus'];
@@ -776,19 +872,9 @@
     tools.appendChild(rowB);
 
     function syncMotion() {
-      if (!motionOK()) {
-        toggles.play = false;
-        playBtn.textContent = 'Play';
-        playBtn.setAttribute('aria-pressed', 'false');
-        playBtn.disabled = true;
-        playBtn.title = 'Animation stays off while reduced motion is requested.';
-        target = null;
-        vel.yaw = 0;
-        vel.pitch = 0;
-      } else {
-        playBtn.disabled = false;
-        playBtn.title = '';
-      }
+      playBtn.disabled = playControlDisabled();
+      playBtn.textContent = toggles.play ? 'Pause' : 'Play';
+      playBtn.setAttribute('aria-pressed', toggles.play ? 'true' : 'false');
       stage.classList.toggle('is-labels-off', !toggles.labels);
       draw();
       ensureLoop();
@@ -842,10 +928,11 @@
         html.push(medallionHtml(c, 'roster'));
         html.push('<span class="cd-card-body"><span class="cd-card-name">' + esc(c.name) + '</span>');
         html.push('<span class="cd-card-role">' + esc(c.role) + '</span>');
-        html.push('<span class="cd-card-meta">' + tierTag(c) + '<span class="cd-links">' + CONNS[c.id].length + ' links</span></span></span></button>');
+        html.push('<span class="cd-card-meta">' + tierTag(c) + '<span class="cd-links">' + visibleConnections(c.id, state).length + ' links</span></span></span></button>');
       }
       roster.innerHTML = html.join('');
-      countEl.textContent = list.length + ' of 23 shown';
+      var universe = filterCompanions({ tier: 'all', pillar: 'all', q: '', tribecore: state.tribecore });
+      countEl.textContent = list.length + ' of ' + universe.length + ' shown';
       if (list.length === 0) {
         emptyEl.hidden = false;
         emptyEl.textContent = 'Nothing matches “' + state.q + '”. Clear the search or pick another tier.';
@@ -856,6 +943,10 @@
     }
 
     function renderDetail() {
+      if (!state.sel || !BY[state.sel]) {
+        detail.innerHTML = '<p class="cd-outside">No companion is focused.</p>';
+        return;
+      }
       var c = BY[state.sel];
       var list = filterCompanions(state);
       var shown = false;
@@ -874,7 +965,7 @@
       html.push('</div></div></div>');
       html.push('<p class="cd-role">' + esc(c.role) + '</p>');
       html.push('<p class="cd-desc">' + esc(c.desc) + '</p>');
-      var conns = CONNS[c.id];
+      var conns = visibleConnections(c.id, state);
       html.push('<p class="cd-kicker">Active hand-off connections · ' + conns.length + '</p>');
       var kinds = ['spoke', 'triad', 'handoff', 'thread'];
       for (var kd = 0; kd < kinds.length; kd++) {
@@ -902,13 +993,18 @@
     }
 
     function writeStatus() {
-      var c = BY[state.sel];
       var status = rootEl.querySelector('[data-cd="status"]');
-      status.innerHTML = 'Focused: <span class="cd-focus-name">' + esc(c.name) + '</span> · ' + CONNS[c.id].length + ' links · drag to orbit, Shift or right-drag to pan, wheel or pinch to zoom';
+      if (!state.sel || !BY[state.sel]) {
+        status.textContent = 'No companion focused · drag to orbit, Shift or right-drag to pan, wheel or pinch to zoom';
+        return;
+      }
+      var c = BY[state.sel];
+      status.innerHTML = 'Focused: <span class="cd-focus-name">' + esc(c.name) + '</span> · ' + visibleConnections(c.id, state).length + ' links · drag to orbit, Shift or right-drag to pan, wheel or pinch to zoom';
     }
 
     function select(id, source) {
       if (!BY[id]) return;
+      if (!tribeCoreOn(state) && isTribeCore(BY[id])) return;
       state.sel = id;
       renderRoster();
       renderDetail();
@@ -986,6 +1082,14 @@
     nodeBox: nodeBox,
     medallionHtml: medallionHtml,
     filterCompanions: filterCompanions,
+    isTribeCore: isTribeCore,
+    visibleEdges: visibleEdges,
+    visibleConnections: visibleConnections,
+    selectionAfterTribeCore: selectionAfterTribeCore,
+    initialOrbitPlaying: initialOrbitPlaying,
+    playControlDisabled: playControlDisabled,
+    orbitStep: orbitStep,
+    afterPlayClick: afterPlayClick,
     project: project,
     mount: mount
   };

@@ -7,6 +7,9 @@ const root = path.join(__dirname, '../..');
 const read = (rel) => fs.readFileSync(path.join(root, rel), 'utf8');
 
 const relics = [
+  ['Supraliminal Sensei · Master of Theories', 'supraliminal-sensei-relic-384.webp', 'Supraliminal Sensei relic portrait: a sandstone tablet relic with a golden sun and orbiting ring above two triangles, arms raised'],
+  ['Supraliminal Librarian · Keeper of the Vidya Archive', 'supraliminal-librarian-relic-384.webp', 'Supraliminal Librarian relic portrait: a sandstone owl relic with a keyhole on its chest, holding a sealed scroll'],
+  ['Supraliminal Scholar · Student of the Unseen', 'supraliminal-scholar-relic-384.webp', 'Supraliminal Scholar relic portrait: a sandstone triangle relic with a green gem, holding a small disc'],
   ['Feathered Shepherd · Master of the Flock', 'feathered-shepherd-v2-relic-384.webp', 'Feathered Shepherd · Master of the Flock relic portrait: a sandstone heart relic with the TekTribe triangle, holding an egg'],
   ['Furry Shepherd · Master of the Herd', 'furry-shepherd-relic-384.webp', 'Furry Shepherd relic portrait: a sandstone heart relic with the TekTribe triangle, holding a bell'],
   ['Purge Protocol · Master of the Restorative Fast', 'purge-protocol-relic-384.webp', 'Purge Protocol relic portrait: a sandstone heart relic with a glowing crescent moon, holding a bowl of water'],
@@ -27,6 +30,9 @@ test('every public bot has a relic portrait on disk and in the cards', () => {
   const home = read('themes/Compendium/layouts/index.html');
   const item = read('themes/Compendium/layouts/partials/village-showcase-item.html');
   assert.equal((data.match(/^\[\[public_bots\]\]/gm) || []).length, relics.length);
+  assert.equal((data.match(/^grok = "/gm) || []).length, 15);
+  assert.equal((data.match(/^hermes = "/gm) || []).length, 15);
+  assert.equal((data.match(/^deepseek = "/gm) || []).length, 15);
   for (const [title, file, alt] of relics) {
     const titleAt = data.indexOf('title = "' + title + '"');
     assert.ok(titleAt > -1, title);
@@ -53,12 +59,20 @@ test('every public bot has a relic portrait on disk and in the cards', () => {
   assert.equal(page.includes('silicon-companions-mesh-1200.webp'), false);
   assert.equal(page.includes('silicon-companions-mesh-full.webp'), false);
   for (const variant of ['light', 'dark']) {
-    assert.match(page, new RegExp('href="/images/companions/silicon-companions-mesh-v3-' + variant + '-full\\.webp"'));
-    assert.match(page, new RegExp('silicon-companions-mesh-v3-' + variant + '-800\\.webp 800w'));
-    assert.match(page, new RegExp('src="/images/companions/silicon-companions-mesh-v3-' + variant + '-1200\\.webp"'));
-    const file = fs.readFileSync(path.join(root, 'static/images/companions/silicon-companions-mesh-v3-' + variant + '-1200.webp'));
+    assert.match(page, new RegExp('href="/images/companions/silicon-companions-mesh-v4-' + variant + '-full\\.webp"'));
+    assert.match(page, new RegExp('silicon-companions-mesh-v4-' + variant + '-800\\.webp 800w'));
+    assert.match(page, new RegExp('src="/images/companions/silicon-companions-mesh-v4-' + variant + '-1200\\.webp"'));
+    const file = fs.readFileSync(path.join(root, 'static/images/companions/silicon-companions-mesh-v4-' + variant + '-1200.webp'));
     assert.equal(file.slice(0, 4).toString('ascii'), 'RIFF');
     assert.equal(file.slice(8, 12).toString('ascii'), 'WEBP');
+  }
+  assert.equal(page.includes('silicon-companions-mesh-v3'), false);
+  for (const variant of ['light', 'dark']) {
+    for (const size of ['800', '1200', 'full']) {
+      const kept = fs.readFileSync(path.join(root, 'static/images/companions/silicon-companions-mesh-v3-' + variant + '-' + size + '.webp'));
+      assert.equal(kept.slice(0, 4).toString('ascii'), 'RIFF', 'v3 ' + variant + ' ' + size);
+      assert.equal(kept.slice(8, 12).toString('ascii'), 'WEBP', 'v3 ' + variant + ' ' + size);
+    }
   }
   assert.match(page, /width="1200" height="1200"/);
   assert.match(page, /Silicon Companions — Handoff Mesh/);

@@ -33,6 +33,9 @@ const bots = [
 test('the companion collection adds the three published bots in newest-first order', () => {
   const data = read('data/homepage.toml');
   const titles = [
+    'Supraliminal Sensei · Master of Theories',
+    'Supraliminal Librarian · Keeper of the Vidya Archive',
+    'Supraliminal Scholar · Student of the Unseen',
     'Yogi Yantra · Master of the Machine',
     'Feathered Shepherd · Master of the Flock',
     'Furry Shepherd · Master of the Herd',
@@ -86,15 +89,52 @@ test('the companion collection adds the three published bots in newest-first ord
     assert.ok(data.includes(scope), title);
     assert.ok(data.includes(grok), grok);
   }
+  const triad = [
+    ['Supraliminal Sensei · Master of Theories', 'Synthesizes, discerns, and teaches theoretical frameworks across mathematics, physics, earth sciences, cosmology, systems theory, sacred geometry, and philosophy. Separates every claim into established theory, speculative hypothesis, and open unknown with clean modular domain boundaries.', 'https://x.ai/bot/MHT3wm3f4XMStEmV8w8tK'],
+    ['Supraliminal Librarian · Keeper of the Vidya Archive', 'Hunts down, verifies, catalogs, and cross-references external primary papers, historical treatises, open datasets, and bibliographies across major theoretical domains with strict provenance, edition tracking, and contradiction flags. Built for researchers, polymaths, and archivists who demand live-verified citations and zero clutter.', 'https://x.ai/bot/fAjybqMHuuqM46SlyUXXW'],
+    ['Supraliminal Scholar · Student of the Unseen', 'Runs thought experiments, numerical and mathematical simulations, geometric checks, and hypothesis stress-tests across theoretical domains to see what holds under real constraints and what breaks. Built for curious thinkers and researchers who want reproducible math, explicit boundary conditions, and plain epistemic verdicts.', 'https://x.ai/bot/VfFUwMKbnzNVFST3Rw6oq'],
+  ];
+  for (const [title, scope, grok] of triad) {
+    const at = data.indexOf('title = "' + title + '"');
+    assert.ok(at > -1, title);
+    const block = data.slice(at, data.indexOf('[[public_bots]]', at + 10));
+    assert.ok(block.includes(scope), title);
+    assert.ok(block.includes('grok = "' + grok + '"'), grok);
+    assert.ok(block.includes('hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/' + title.split(' · ')[0].toLowerCase().replace(/ /g, '-') + '"'), title);
+    assert.ok(block.includes('deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/' + title.split(' · ')[0].toLowerCase().replace(/ /g, '-') + '"'), title);
+  }
   assert.ok(data.includes('Practice the Gentle Art of the Machine. We bring any machine the user brings to mastery the way the Gracie Masters bring a body to mastery: leverage over force, position before power, and defending and protecting without harming others.'), 'Yogi Yantra scope');
   const yogiAt = data.indexOf('title = "Yogi Yantra · Master of the Machine"');
   const yogiBlock = data.slice(yogiAt, data.indexOf('[[public_bots]]', yogiAt + 10));
   assert.ok(yogiBlock.includes('grok = "https://x.ai/bot/5HJng1vpfm-ky2fwb5yFT"'));
-  assert.equal(yogiBlock.includes('hermes ='), false);
-  assert.equal(yogiBlock.includes('deepseek ='), false);
-  assert.equal(data.includes('profiles/feathered-shepherd'), false);
-  assert.equal(data.includes('profiles/furry-shepherd'), false);
-  assert.equal(data.includes('profiles/purge-protocol'), false);
+  assert.ok(yogiBlock.includes('hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/yogi-yantra"'));
+  assert.ok(yogiBlock.includes('deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/yogi-yantra"'));
+  const slugs = [
+    'supraliminal-sensei',
+    'supraliminal-librarian',
+    'supraliminal-scholar',
+    'yogi-yantra',
+    'feathered-shepherd',
+    'furry-shepherd',
+    'purge-protocol',
+    'harmonizing-healer',
+    'stone-studier',
+    'celestial-cartographer',
+    'akashic-advisor',
+    'elemental-alchemist',
+    'the-descryptor',
+    'mantra-master',
+    'tablet-tutor',
+  ];
+  const root = 'https://github.com/Napistu69/tektribe-public-bots/tree/main/';
+  assert.equal((data.match(/^\[\[public_bots\]\]/gm) || []).length, slugs.length);
+  assert.equal((data.match(/^grok = "/gm) || []).length, slugs.length);
+  assert.equal((data.match(/^hermes = "/gm) || []).length, slugs.length);
+  assert.equal((data.match(/^deepseek = "/gm) || []).length, slugs.length);
+  for (const slug of slugs) {
+    assert.ok(data.includes('hermes = "' + root + 'profiles/' + slug + '"'), slug);
+    assert.ok(data.includes('deepseek = "' + root + 'harness/' + slug + '"'), slug);
+  }
 });
 
 test('the page keeps its title and drops the shoved-in collection heading', () => {
