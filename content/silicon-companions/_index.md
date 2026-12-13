@@ -3,9 +3,10 @@ aliases:
   - /droid-companions/
   - /bot-templates/
 title: "Silicon Companions"
-version: "1.3"
+version: "1.4"
 description: "Published templates for the public bots. Setup instructions stay with the source."
 changelog:
+  - "2026-12-12: The Supraliminal Triad is published — Supraliminal Sensei, Supraliminal Librarian, and Supraliminal Scholar — bringing the page to 15 Silicon Companions. The static handoff mesh is now v4, in cream and dark. The interactive demo adds a TribeCore toggle (Overseer and the 7 Core companions), and an explicit Play click starts the torus orbit even when reduced motion is enabled. v1.3 -> v1.4."
   - "2026-12-12: An interactive Companion Torus and roster sit directly below the v3 handoff mesh. All 23 companions share one icon size in the torus, the roster, the connection chips, and the detail panel. v1.2 -> v1.3."
   - "2026-12-12: Grok Bot, Hermes Desktop, and DeepSeek Harness each open and close on their own, and all three start closed. The v3 handoff mesh sits above them. The platform order is unchanged. v1.1 -> v1.2."
 ---

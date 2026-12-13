@@ -70,7 +70,13 @@ test('each platform is a disclosure and all three start closed', () => {
   assert.match(css, /@media \(max-width: 768px\)/);
   assert.match(feature, /silicon-companions/);
   assert.match(feature, /\/js\/companion-sections\.js/);
-  assert.match(page, /version: "1\.3"/);
+  assert.match(page, /version: "1\.4"/);
+  assert.match(page, /Supraliminal Sensei, Supraliminal Librarian, and Supraliminal Scholar/);
+  assert.match(page, /15 Silicon Companions/);
+  assert.match(page, /handoff mesh is now v4, in cream and dark/);
+  assert.match(page, /TribeCore toggle \(Overseer and the 7 Core companions\)/);
+  assert.match(page, /explicit Play click starts the torus orbit even when reduced motion is enabled/);
+  assert.match(page, /v1\.3 -> v1\.4/);
   assert.match(page, /all three start closed/);
   assert.match(page, /v3 handoff mesh sits above them/);
   assert.equal(page.includes('TechTribe'), false);

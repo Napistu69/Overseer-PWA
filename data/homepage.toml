@@ -40,6 +40,33 @@ link_label = "Open harness"
 # A platform URL is omitted when that mirror is not in tektribe-public-bots yet.
 
 [[public_bots]]
+title = "Supraliminal Sensei · Master of Theories"
+image = "/images/companions/supraliminal-sensei-relic-384.webp"
+image_alt = "Supraliminal Sensei relic portrait: a sandstone tablet relic with a golden sun and orbiting ring above two triangles, arms raised"
+image_width = 384
+image_height = 384
+scope = "Synthesizes, discerns, and teaches theoretical frameworks across mathematics, physics, earth sciences, cosmology, systems theory, sacred geometry, and philosophy. Separates every claim into established theory, speculative hypothesis, and open unknown with clean modular domain boundaries."
+grok = "https://x.ai/bot/MHT3wm3f4XMStEmV8w8tK"
+
+[[public_bots]]
+title = "Supraliminal Librarian · Keeper of the Vidya Archive"
+image = "/images/companions/supraliminal-librarian-relic-384.webp"
+image_alt = "Supraliminal Librarian relic portrait: a sandstone owl relic with a keyhole on its chest, holding a sealed scroll"
+image_width = 384
+image_height = 384
+scope = "Hunts down, verifies, catalogs, and cross-references external primary papers, historical treatises, open datasets, and bibliographies across major theoretical domains with strict provenance, edition tracking, and contradiction flags. Built for researchers, polymaths, and archivists who demand live-verified citations and zero clutter."
+grok = "https://x.ai/bot/fAjybqMHuuqM46SlyUXXW"
+
+[[public_bots]]
+title = "Supraliminal Scholar · Student of the Unseen"
+image = "/images/companions/supraliminal-scholar-relic-384.webp"
+image_alt = "Supraliminal Scholar relic portrait: a sandstone triangle relic with a green gem, holding a small disc"
+image_width = 384
+image_height = 384
+scope = "Runs thought experiments, numerical and mathematical simulations, geometric checks, and hypothesis stress-tests across theoretical domains to see what holds under real constraints and what breaks. Built for curious thinkers and researchers who want reproducible math, explicit boundary conditions, and plain epistemic verdicts."
+grok = "https://x.ai/bot/VfFUwMKbnzNVFST3Rw6oq"
+
+[[public_bots]]
 title = "Yogi Yantra · Master of the Machine"
 image = "/images/companions/yogi-yantra-relic-384.webp"
 image_alt = "Yogi Yantra relic portrait: a sandstone heart relic with a golden Śrī Yantra in the TekTribe triangle, hands folded in its lap"
