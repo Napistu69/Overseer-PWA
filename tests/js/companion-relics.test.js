@@ -30,6 +30,9 @@ test('every public bot has a relic portrait on disk and in the cards', () => {
   const home = read('themes/Compendium/layouts/index.html');
   const item = read('themes/Compendium/layouts/partials/village-showcase-item.html');
   assert.equal((data.match(/^\[\[public_bots\]\]/gm) || []).length, relics.length);
+  assert.equal((data.match(/^grok = "/gm) || []).length, 15);
+  assert.equal((data.match(/^hermes = "/gm) || []).length, 15);
+  assert.equal((data.match(/^deepseek = "/gm) || []).length, 15);
   for (const [title, file, alt] of relics) {
     const titleAt = data.indexOf('title = "' + title + '"');
     assert.ok(titleAt > -1, title);

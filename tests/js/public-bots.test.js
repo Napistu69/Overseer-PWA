@@ -100,18 +100,41 @@ test('the companion collection adds the three published bots in newest-first ord
     const block = data.slice(at, data.indexOf('[[public_bots]]', at + 10));
     assert.ok(block.includes(scope), title);
     assert.ok(block.includes('grok = "' + grok + '"'), grok);
-    assert.equal(block.includes('hermes ='), false, title);
-    assert.equal(block.includes('deepseek ='), false, title);
+    assert.ok(block.includes('hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/' + title.split(' · ')[0].toLowerCase().replace(/ /g, '-') + '"'), title);
+    assert.ok(block.includes('deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/' + title.split(' · ')[0].toLowerCase().replace(/ /g, '-') + '"'), title);
   }
   assert.ok(data.includes('Practice the Gentle Art of the Machine. We bring any machine the user brings to mastery the way the Gracie Masters bring a body to mastery: leverage over force, position before power, and defending and protecting without harming others.'), 'Yogi Yantra scope');
   const yogiAt = data.indexOf('title = "Yogi Yantra · Master of the Machine"');
   const yogiBlock = data.slice(yogiAt, data.indexOf('[[public_bots]]', yogiAt + 10));
   assert.ok(yogiBlock.includes('grok = "https://x.ai/bot/5HJng1vpfm-ky2fwb5yFT"'));
-  assert.equal(yogiBlock.includes('hermes ='), false);
-  assert.equal(yogiBlock.includes('deepseek ='), false);
-  assert.equal(data.includes('profiles/feathered-shepherd'), false);
-  assert.equal(data.includes('profiles/furry-shepherd'), false);
-  assert.equal(data.includes('profiles/purge-protocol'), false);
+  assert.ok(yogiBlock.includes('hermes = "https://github.com/Napistu69/tektribe-public-bots/tree/main/profiles/yogi-yantra"'));
+  assert.ok(yogiBlock.includes('deepseek = "https://github.com/Napistu69/tektribe-public-bots/tree/main/harness/yogi-yantra"'));
+  const slugs = [
+    'supraliminal-sensei',
+    'supraliminal-librarian',
+    'supraliminal-scholar',
+    'yogi-yantra',
+    'feathered-shepherd',
+    'furry-shepherd',
+    'purge-protocol',
+    'harmonizing-healer',
+    'stone-studier',
+    'celestial-cartographer',
+    'akashic-advisor',
+    'elemental-alchemist',
+    'the-descryptor',
+    'mantra-master',
+    'tablet-tutor',
+  ];
+  const root = 'https://github.com/Napistu69/tektribe-public-bots/tree/main/';
+  assert.equal((data.match(/^\[\[public_bots\]\]/gm) || []).length, slugs.length);
+  assert.equal((data.match(/^grok = "/gm) || []).length, slugs.length);
+  assert.equal((data.match(/^hermes = "/gm) || []).length, slugs.length);
+  assert.equal((data.match(/^deepseek = "/gm) || []).length, slugs.length);
+  for (const slug of slugs) {
+    assert.ok(data.includes('hermes = "' + root + 'profiles/' + slug + '"'), slug);
+    assert.ok(data.includes('deepseek = "' + root + 'harness/' + slug + '"'), slug);
+  }
 });
 
 test('the page keeps its title and drops the shoved-in collection heading', () => {

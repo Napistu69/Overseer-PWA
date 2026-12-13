@@ -73,6 +73,7 @@ test('each platform is a disclosure and all three start closed', () => {
   assert.match(page, /version: "1\.4"/);
   assert.match(page, /Supraliminal Sensei, Supraliminal Librarian, and Supraliminal Scholar/);
   assert.match(page, /15 Silicon Companions/);
+  assert.match(page, /All 15 Silicon Companions now have Grok Bot, Hermes Desktop, and DeepSeek Harness links/);
   assert.match(page, /handoff mesh is now v4, in cream and dark/);
   assert.match(page, /TribeCore toggle \(Overseer and the 7 Core companions\)/);
   assert.match(page, /explicit Play click starts the torus orbit even when reduced motion is enabled/);
