@@ -141,3 +141,12 @@ test('a hash target inside a closed disclosure opens that disclosure', () => {
   assert.equal(scrollOffset(0), 16);
   assert.equal(scrollOffset(-120), 16);
 });
+
+test('a #tool-tekstudio alias inside the TekCut card opens the closed tool section', () => {
+  const section = { tagName: 'DETAILS', open: false, parentElement: null };
+  const card = { tagName: 'ARTICLE', parentElement: section };
+  const alias = { tagName: 'SPAN', parentElement: card };
+  assert.equal(hashId('#tool-tekstudio'), 'tool-tekstudio');
+  assert.equal(revealTarget(alias), true);
+  assert.equal(section.open, true);
+});

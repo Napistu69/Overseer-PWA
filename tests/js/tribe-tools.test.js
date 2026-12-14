@@ -216,7 +216,7 @@ test('the tools page and its markdown mirror render every card field', () => {
   assert.match(html, /id="tool-expand-all"/);
   assert.match(html, /id="tool-collapse-all"/);
   assert.match(html, /aria-controls="tool-sections"/);
-  assert.match(html, /id="tool-\{\{ \.name \| lower \}\}"/);
+  assert.match(html, /id="tool-\{\{ \.id \}\}"/);
   assert.match(markdown, /## \{\{ \$cat\.heading \}\}/);
   assert.match(css, /\.companion-section:not\(\[open\]\) \.companion-section-chevron/);
   assert.match(css, /\.tool-section-count/);
@@ -230,7 +230,7 @@ test('the tools page and its markdown mirror render every card field', () => {
   assert.match(feature, /eq \.Section "tektools"/);
   assert.match(feature, /\/js\/companion-sections\.js/);
   const page = read('content/tektools/_index.md');
-  assert.match(page, /version: "1\.5\.1"/);
+  assert.match(page, /version: "1\.5\.2"/);
   assert.match(page, /renamed TekCut \(formerly TekStudio\) 0\.1\.0/);
   assert.match(page, /2026-12-14: added TekStream 0\.1\.0, TekMusic 0\.1\.0, TekVideo 0\.1\.0, and TekCast 0\.1\.0/);
   assert.match(page, /collapsible category sections: Productivity, Music, Video & Photo, and Books & Data/);
@@ -300,7 +300,7 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
   assert.ok(html.includes('/images/tools/tekpix.webp'));
   assert.ok(html.includes('/images/tools/tekstudio.webp'));
   assert.ok(html.includes('/images/tools/tekwave.webp'));
-  assert.ok(html.includes('Version 1.5.1'));
+  assert.ok(html.includes('Version 1.5.2'));
   for (const img of ['tekstream', 'tekmusic', 'tekvideo', 'tekcast']) assert.ok(html.includes('/images/tools/' + img + '.webp'), img);
   assert.equal((html.match(/class="?tool-icon"?/g) || []).length, 1);
   assert.equal((html.match(/<details class="companion-section tool-section"/g) || []).length, 3);
@@ -336,7 +336,7 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
     assert.equal(productivity.includes('>' + name + '<'), false, name);
     assert.equal(media.includes('>' + name + '<'), false, name);
   }
-  assert.ok(md.includes('Version 1.5.1'));
+  assert.ok(md.includes('Version 1.5.2'));
   assert.ok(md.includes('added TekDoc 0.1.0, TekPDF 0.1.0, TekPix 0.1.0, TekStudio 0.1.0, and TekWave 0.1.0'));
   assert.ok(md.includes('collapsible category sections: Productivity, Music, Video & Photo, and Books & Data'));
   const mdProductivity = md.slice(md.indexOf('\n## Productivity'), md.indexOf('\n## Music, Video & Photo'));
@@ -370,4 +370,41 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
   assert.ok(html.includes('height="1800"') || html.includes('height=1800'));
   assert.equal(sw.includes('tektribe-ledger.webp'), false);
   assert.equal(sw.includes('tektribe-tomes.webp'), false);
+});
+
+
+function toolsWithIds(text) {
+  return text.split(/^\[\[tools\]\]$/m).slice(1).map((block) => ({
+    name: (block.match(/^name = "(.*)"$/m) || [])[1],
+    id: (block.match(/^id = "(.*)"$/m) || [])[1],
+    anchor_aliases: JSON.parse((block.match(/^anchor_aliases = (\[.*\])$/m) || [null, '[]'])[1]),
+  }));
+}
+
+test('every card anchor comes from its stable id, and old #tool-tekstudio links land on TekCut', () => {
+  const tools = toolsWithIds(read('data/tools.toml'));
+  for (const tool of tools) {
+    assert.match(tool.id || '', /^[a-z0-9-]+$/, tool.name + ' has a stable id');
+  }
+  const ids = tools.map((tool) => tool.id);
+  assert.equal(new Set(ids).size, ids.length, 'ids are unique');
+  const tekcut = tools.find((tool) => tool.name.startsWith('TekCut'));
+  assert.equal(tekcut.id, 'tekcut');
+  assert.deepEqual(tekcut.anchor_aliases, ['tool-tekstudio']);
+  // Every other card keeps the anchor its display name gave it before.
+  for (const tool of tools) {
+    if (tool !== tekcut) assert.equal(tool.id, tool.name.toLowerCase(), tool.name);
+  }
+  const partial = read('themes/Compendium/layouts/partials/tribe-tools.html');
+  assert.equal(partial.includes('.name | lower'), false);
+  const htmlPath = path.join(root, 'public', 'tektools', 'index.html');
+  if (!fs.existsSync(htmlPath)) return;
+  const built = fs.readFileSync(htmlPath, 'utf8');
+  const cards = [...built.matchAll(/<article class="?card tool-card"? id="?([^" >]+)"?>/g)].map((m) => m[1]);
+  assert.deepEqual(cards, ids.map((id) => 'tool-' + id));
+  assert.ok(cards.includes('tool-tekcut'));
+  assert.equal(built.includes('tool-tekcut (formerly tekstudio)'), false);
+  const card = built.slice(built.search(/id="?tool-tekcut"?/), built.indexOf('</article>', built.search(/id="?tool-tekcut"?/)));
+  assert.match(card, /<span id="?tool-tekstudio"? hidden aria-hidden="?true"?>/);
+  assert.equal((built.match(/id="?tool-tekstudio"?/g) || []).length, 1);
 });

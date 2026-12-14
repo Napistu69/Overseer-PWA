@@ -10,7 +10,7 @@
 <main>
   <header class="page-header">
     <h1>{{ .Title }}</h1>
-    <p>{{ .Description | default .Params.summary | default "Thread from the Compendium of The Collective." }}</p>
+    <p>{{ .Description | default .Params.summary | default "Thread from the TekTribe Chronicles." }}</p>
     {{- with .Params.version }}
     <p class="doc-version">Version {{ . }}</p>
     {{- end }}
@@ -21,7 +21,7 @@
 </main>
 <footer>
   <div class="container">
-    <p>© 2026 TekTribe Chronicles. Compendium of The Collective.</p>
+    <p>© 2026 TekTribe Chronicles · the root lore of the Compendium of the Collective.</p>
     <p style="font-size: 0.75rem; opacity: 0.7;">Decentralized • Sovereign • Collective</p>
   </div>
 </footer>

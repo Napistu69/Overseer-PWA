@@ -23,7 +23,10 @@
     </summary>
     <div class="tools-grid" id="section-{{ $cat.id }}-panel">
       {{- range $items }}
-      <article class="card tool-card" id="tool-{{ .name | lower }}">
+      <article class="card tool-card" id="tool-{{ .id }}">
+        {{- range .anchor_aliases }}
+        <span id="{{ . }}" hidden aria-hidden="true"></span>
+        {{- end }}
         <p class="tool-kicker">{{ .license }} · {{ .platform }}</p>
         <h3>{{ .name }}</h3>
         <p class="scope">{{ .description }}</p>

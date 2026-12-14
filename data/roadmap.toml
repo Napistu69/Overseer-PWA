@@ -11,11 +11,11 @@ page_route = "/roadmap/"
 
 [strip]
 # Computed by the template from the rows below:
-#   "16 TekTools shipped · 15 Silicon Companions · 78 Compendium Threads live · Parts I–VI live"
+#   "16 TekTools shipped · 15 Silicon Companions · 78 Chronicles Threads live · Parts I–VI live"
 
 [[tracks]]
 id = "compendium"
-name = "Compendium"
+name = "Chronicles"
 status = "live"
 
   [[tracks.milestones]]

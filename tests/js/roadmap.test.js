@@ -9,7 +9,7 @@ const read = (rel) => fs.readFileSync(path.join(root, rel), 'utf8');
 test('the roadmap page is a versioned Site Page driven by site.Data.roadmap', () => {
   const page = read('content/roadmap/_index.md');
   assert.match(page, /title: "Roadmap & Milestones"/);
-  assert.match(page, /version: "1\.0"/);
+  assert.match(page, /version: "1\.0\.1"/);
   assert.match(page, /changelog:\n  - "\d{4}-\d{2}-\d{2}: /);
   assert.match(page, /- \/milestones\//);
   for (const rel of ['themes/Compendium/layouts/partials/roadmap.html', 'themes/Compendium/layouts/roadmap/list.markdown.md', 'themes/Compendium/layouts/partials/roadmap-counts.html']) {
@@ -39,7 +39,7 @@ test('the built roadmap shows computed counts when public/ exists', () => {
   const html = fs.readFileSync(htmlPath, 'utf8');
   const md = fs.readFileSync(path.join(root, 'public', 'roadmap', 'index.md'), 'utf8');
   for (const body of [html, md]) {
-    assert.match(body, /\d+ TekTools shipped · \d+ Silicon Companions · \d+ Compendium Threads live · Parts I–[IVX]+ live/);
+    assert.match(body, /\d+ TekTools shipped · \d+ Silicon Companions · \d+ Chronicles Threads live · Parts I–[IVX]+ live/);
     assert.ok(body.includes('Version 1.0'));
     assert.ok(body.includes('Next up'));
   }

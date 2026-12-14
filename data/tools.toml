@@ -18,6 +18,7 @@ id = "books-data"
 heading = "Books & Data"
 
 [[tools]]
+id = "tekdoc"
 name = "TekDoc"
 category = "productivity"
 description = "A free, MIT-licensed offline Windows word processor with Pageless and Paged modes, headings and an outline, tables and images, .tkdoc documents, .docx and Markdown import, .docx, PDF, Markdown, and HTML export, version history, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
@@ -33,6 +34,7 @@ image_width = 2880
 image_height = 1800
 
 [[tools]]
+id = "teksheet"
 name = "TekSheet"
 category = "productivity"
 description = "A free, MIT-licensed offline Windows spreadsheet with 497 Excel-compatible formulas, native .xlsx, .csv, and .tsv files, atomic saves and snapshots, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
@@ -48,6 +50,7 @@ image_width = 2880
 image_height = 1800
 
 [[tools]]
+id = "tekpdf"
 name = "TekPDF"
 category = "productivity"
 description = "A free, MIT-licensed offline Windows PDF reader and editor with tabs, highlight, underline, sticky notes, ink, and shapes, form filling, visual signatures, merge, split, rotate, and delete pages, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
@@ -63,6 +66,7 @@ image_width = 2040
 image_height = 1350
 
 [[tools]]
+id = "teknote"
 name = "TekNote"
 category = "productivity"
 description = "A free, MIT-licensed Windows notes app with floating Quick Stickies, plain Markdown notebooks, instant full-text search, Markdown/Obsidian and Sticky Notes importers, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
@@ -78,6 +82,7 @@ image_width = 2160
 image_height = 1350
 
 [[tools]]
+id = "tekpad"
 name = "TekPad"
 category = "productivity"
 description = "A free Windows notepad with tabs, Plain, Syntax, and Rendered Markdown views, a 16-button quick-action toolbar with overflow menu, and the Tribe's glass look. Version 0.3.1."
@@ -93,6 +98,7 @@ image_width = 1600
 image_height = 1000
 
 [[tools]]
+id = "tekwave"
 name = "TekWave"
 category = "media"
 description = "A free, MIT-licensed offline Windows multitrack audio editor with microphone recording, non-destructive clip editing, fades, waveform view, per-track and master EQ, loudness metering and normalization, WAV and FLAC export, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
@@ -110,6 +116,8 @@ image_height = 1800
 [[tools]]
 # Renamed from TekStudio (repo renamed Dec 14, 2026). The 0.1.0 installer file name still says TekStudio.
 # For TekCut 0.2.0 later: change name to "TekCut", the version at the end of description, and the three URLs/asset name.
+id = "tekcut"
+anchor_aliases = ["tool-tekstudio"]
 name = "TekCut (formerly TekStudio)"
 category = "media"
 description = "A free, MIT-licensed offline Windows video editor for Quick Cut: lossless trim, split, and merge, social shapes 16:9, 9:16, 1:1, and 4:5 with crop, blurred background, or bars, export presets, bundled LGPL FFmpeg, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
@@ -125,6 +133,7 @@ image_width = 2160
 image_height = 1350
 
 [[tools]]
+id = "tekpix"
 name = "TekPix"
 category = "media"
 description = "A free, MIT-licensed offline Windows photo and thumbnail editor with social size presets, crop and resize, colour adjustments and 10 looks, text, shapes, and arrows, blur, pixelate, and burn-in redact, PNG, JPG, WebP, and AVIF export with metadata stripped, .tekpix projects, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
@@ -140,6 +149,7 @@ image_width = 2160
 image_height = 1350
 
 [[tools]]
+id = "tekshift"
 name = "TekShift"
 category = "media"
 description = "A free Windows audio and video converter and album tagger in the Tribe's Ember glass UI. It converts audio (M4A, MP3, Opus, OGG Vorbis, FLAC, ALAC, and WAV, with cover art) and video (MP4, WebM, and MKV, with sharing size targets, optional loudness levelling, and NVIDIA NVENC support). Version 2.0.0."
@@ -155,6 +165,7 @@ image_width = 1920
 image_height = 1200
 
 [[tools]]
+id = "tekgrab"
 name = "TekGrab"
 category = "media"
 description = "A free, MIT-licensed Windows video and audio downloader in the Tribe's glass look, built on yt-dlp with ffmpeg and Deno bundled. Version 0.1.0."
@@ -170,6 +181,7 @@ image_width = 2400
 image_height = 1500
 
 [[tools]]
+id = "tekstream"
 name = "TekStream"
 category = "media"
 description = "A free screen recorder and livestreamer for Windows that records and goes live at the same time, with a replay buffer and sound mixer. No account, no cloud, no telemetry. Version 0.1.0."
@@ -185,6 +197,7 @@ image_width = 512
 image_height = 512
 
 [[tools]]
+id = "tekmusic"
 name = "TekMusic"
 category = "media"
 description = "A free, offline music player and library for Windows that plays the music files already on your computer, with gapless playback, search, playlists and synced lyrics. It never connects to the internet. Version 0.1.0."
@@ -200,6 +213,7 @@ image_width = 2160
 image_height = 1350
 
 [[tools]]
+id = "tekvideo"
 name = "TekVideo"
 category = "media"
 description = "A free, offline video player for Windows that plays almost any format, with styled subtitles, audio tracks, chapters, A-B loop, frame stepping and resume. No account, no tracking. Version 0.1.0."
@@ -215,6 +229,7 @@ image_width = 1600
 image_height = 900
 
 [[tools]]
+id = "tekcast"
 name = "TekCast"
 category = "media"
 description = "A free podcast player for Windows to follow shows, queue episodes and download them for offline listening, with chapters, transcripts that follow along, and each show's people and support links. No account, no tracking. Version 0.1.0."
@@ -230,6 +245,7 @@ image_width = 1600
 image_height = 900
 
 [[tools]]
+id = "tekledger"
 name = "TekLedger"
 category = "books-data"
 description = "A free, local-first Windows app for a small shop's books — money in and out, customer tabs, invoices, bills, PDF invoices, reports, and single-file .tekledger backups in the Tribe's Ember glass UI. Version 0.3.0."
@@ -245,6 +261,7 @@ image_width = 1480
 image_height = 900
 
 [[tools]]
+id = "teksql"
 name = "TekSQL"
 category = "books-data"
 description = "A free, read-only Windows app for searching and browsing local Chroma SQLite databases (the Oracle corpus and agent memory) in the Tribe's glass look. Version 0.2.0."
