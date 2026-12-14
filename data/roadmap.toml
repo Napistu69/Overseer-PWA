@@ -100,10 +100,10 @@ route = "/"
 
   [[tracks.milestones]]
   title = "Silicon Companions page"
-  version = "1.4"
+  version = "1.5"
   route = "/silicon-companions/"
   state = "shipped"
-  date = "2026-12-12"
+  date = "2026-12-14"
   public = true
 
   [[tracks.milestones]]

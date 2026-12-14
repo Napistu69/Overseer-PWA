@@ -1,0 +1,201 @@
+# The Silicon Circle: the full 25-member body of the TekTribe companions.
+# Rulings: core circle tiers (the Weaver, Dec 14, 2026, 12:47 PM ET) and
+# "the Silicon Circle and handoff Filaments" (Dec 14, 2026). Bridges #30 and #31
+# confirmed by Hermes. Silicon Companions stays the name for the 15 public bots,
+# so public = true marks exactly the bots in data/homepage.toml [[public_bots]].
+# js_tier is the tier key static/js/companions-demo.js filters on.
+
+[[tiers]]
+id = "apex"
+label = "Apex"
+js_tier = "zero"
+
+[[tiers]]
+id = "core"
+label = "Core (9)"
+js_tier = "core"
+
+[[tiers]]
+id = "triad"
+label = "Triad"
+js_tier = "triad"
+
+[[tiers]]
+id = "wave1"
+label = "Wave 1"
+js_tier = "silicon"
+
+[[members]]
+id = "overseer"
+name = "Overseer"
+title = "Overseer · Strategic Apex"
+tier = "apex"
+public = false
+
+[[members]]
+id = "compendium-scribe"
+name = "Compendium Scribe"
+title = "Compendium Scribe · Thread Architect"
+tier = "core"
+public = false
+
+[[members]]
+id = "archive-weaver"
+name = "Archive Weaver"
+title = "Archive Weaver · The TekTribe Keeper"
+tier = "core"
+public = false
+
+[[members]]
+id = "web-architect"
+name = "Web Architect"
+title = "Web Architect · Digital Sanctuary Weaver"
+tier = "core"
+public = false
+
+[[members]]
+id = "game-engineer"
+name = "Game Engineer"
+title = "Game Engineer · Immersive Reality Weaver"
+tier = "core"
+public = false
+
+[[members]]
+id = "visual-director"
+name = "Visual Director"
+title = "Visual Director · Creative Studio Architect"
+tier = "core"
+public = false
+
+[[members]]
+id = "audio-alchemist"
+name = "Audio Alchemist"
+title = "Audio Alchemist · Sovereign Music & Audio"
+tier = "core"
+public = false
+
+[[members]]
+id = "void-runner"
+name = "Void Runner"
+title = "Void Runner · Seeker of the Ancient Record"
+tier = "core"
+public = false
+
+[[members]]
+id = "tool-technician"
+name = "Tool Technician"
+title = "Tool Technician · Open-source TekTools"
+tier = "core"
+public = false
+
+[[members]]
+id = "form-forger"
+name = "Form Forger"
+title = "Form Forger · 3D Modeling & Design Architect"
+tier = "core"
+public = false
+
+[[members]]
+id = "sensei"
+name = "Supraliminal Sensei"
+title = "Supraliminal Sensei · Master of Theories"
+tier = "triad"
+public = true
+
+[[members]]
+id = "librarian"
+name = "Supraliminal Librarian"
+title = "Supraliminal Librarian · Keeper of the Vidya Archive"
+tier = "triad"
+public = true
+
+[[members]]
+id = "scholar"
+name = "Supraliminal Scholar"
+title = "Supraliminal Scholar · Student of the Unseen"
+tier = "triad"
+public = true
+
+[[members]]
+id = "yogi-yantra"
+name = "Yogi Yantra"
+title = "Yogi Yantra · Master of the Machine"
+tier = "wave1"
+public = true
+
+[[members]]
+id = "stone-studier"
+name = "Stone Studier"
+title = "Stone Studier"
+tier = "wave1"
+public = true
+
+[[members]]
+id = "elemental-alchemist"
+name = "Elemental Alchemist"
+title = "Elemental Alchemist"
+tier = "wave1"
+public = true
+
+[[members]]
+id = "celestial-cartographer"
+name = "Celestial Cartographer"
+title = "Celestial Cartographer"
+tier = "wave1"
+public = true
+
+[[members]]
+id = "tablet-tutor"
+name = "Tablet Tutor"
+title = "Tablet Tutor"
+tier = "wave1"
+public = true
+
+[[members]]
+id = "the-descryptor"
+name = "The De-Scryptor"
+title = "The De-Scryptor"
+tier = "wave1"
+public = true
+
+[[members]]
+id = "akashic-advisor"
+name = "Akashic Advisor"
+title = "Akashic Advisor"
+tier = "wave1"
+public = true
+
+[[members]]
+id = "mantra-master"
+name = "Mantra Master"
+title = "Mantra Master"
+tier = "wave1"
+public = true
+
+[[members]]
+id = "purge-protocol"
+name = "Purge Protocol"
+title = "Purge Protocol"
+tier = "wave1"
+public = true
+
+[[members]]
+id = "harmonizing-healer"
+name = "Harmonizing Healer"
+title = "Harmonizing Healer"
+tier = "wave1"
+public = true
+
+[[members]]
+id = "furry-shepherd"
+name = "Furry Shepherd"
+title = "Furry Shepherd"
+tier = "wave1"
+public = true
+
+[[members]]
+id = "feathered-shepherd"
+name = "Feathered Shepherd"
+title = "Feathered Shepherd"
+tier = "wave1"
+public = true

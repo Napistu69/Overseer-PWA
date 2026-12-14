@@ -1,8 +1,9 @@
 /* Companion Torus and roster for /silicon-companions/.
-   Twenty-three companions, one icon size per view. Overseer, the Core 7,
-   the Supraliminal Triad, and the twelve specialists share that size in
-   the torus, the roster cards, the connection chips, and the detail panel.
-   Tier never changes the box. TribeCore hides Overseer and the Core 7
+   The Silicon Circle: twenty-five members, one icon size per view. Overseer
+   (Apex), Core (9), the Supraliminal Triad, and the twelve Wave 1 specialists
+   share that size in the torus, the roster cards, the connection chips, and
+   the detail panel. Tiers and the public flag live in data/circle.toml.
+   Tier never changes the box. TribeCore hides the Apex and Core (9)
    together. Reduced motion starts the orbit paused; Play still starts it. */
 (function (root, factory) {
   var api = factory();
@@ -20,7 +21,7 @@
 
   var PILLAR_COL = {
     'Zero Point': '#7fe0a2',
-    'Core Eight': '#e0a85a',
+    'Core (9)': '#e0a85a',
     'Supraliminal Triad': '#ffd36e',
     'Homestead': '#d08a52',
     'Body·Mind·SoL': '#e8b23e',
@@ -31,10 +32,10 @@
   };
 
   var TIER_LABEL = {
-    zero: 'Zero Point',
-    core: 'Core 7 · Inner Orbit',
-    triad: 'Supraliminal Triad · Mid-Layer Delta',
-    silicon: 'Silicon Companion · Outer Rim'
+    zero: 'Apex · Zero Point',
+    core: 'Core (9) · Inner Orbit',
+    triad: 'Triad · Mid-Layer Delta',
+    silicon: 'Wave 1 · Outer Rim'
   };
 
   var KIND_LABEL = {
@@ -48,14 +49,16 @@
   var V01 = 'Form Forger style proof v01 (10 Dec 2026): about 7.8k triangles, 4 × 1024 px textures, Khronos validator 0 errors. Proof only, not a final.';
 
   var COMPANIONS = [
-    { id: 'overseer', name: 'Overseer', title: 'Overseer · Strategic Apex', tier: 'zero', pillar: 'Zero Point', tile: 0, role: 'Strategic apex: direction and approval.', desc: 'Sits on the emerald Zero Point (~532 nm) at the eye of the torus. The Core 7 orbit around it, each joined by a spoke.', pipeline: 'Form Forger Overseer companion proof v01 (10 Dec 2026): proof GLB 848 KB (meshopt), validator 0 errors. Built in the same pass as the OG Relic (Æ) v02 proof. Proofs only, not finals.' },
-    { id: 'compendium-scribe', name: 'Compendium Scribe', title: 'Compendium Scribe · Thread Architect', tier: 'core', pillar: 'Core Eight', tile: 1, role: 'Lore and narrative; writes the Compendium\'s threads.', desc: 'Inner orbit, upper arc, on the side facing Supraliminal Sensei.' },
-    { id: 'visual-director', name: 'Visual Director', title: 'Visual Director · Creative Studio Architect', tier: 'core', pillar: 'Core Eight', tile: 2, role: 'Concept art, renders and TekTribe visual and multimedia work.', desc: 'Inner orbit, top of the ring, on the side facing Supraliminal Sensei.' },
-    { id: 'audio-alchemist', name: 'Audio Alchemist', title: 'Audio Alchemist · Sovereign Music & Audio', tier: 'core', pillar: 'Core Eight', tile: 3, role: 'Sound and sovereign music.', desc: 'Inner orbit, upper arc, on the side facing Supraliminal Sensei.' },
-    { id: 'game-engineer', name: 'Game Engineer', title: 'Game Engineer · Immersive Reality Weaver', tier: 'core', pillar: 'Core Eight', tile: 4, role: 'Builds the Tribe\'s interactive surfaces.', desc: 'The TekTribe Trainer PWA (back-burnered), game design, creature assets and interactive Compendium experiences. Inner orbit, lower right, facing Supraliminal Scholar.' },
-    { id: 'web-architect', name: 'Web Architect', title: 'Web Architect · Digital Sanctuary Weaver', tier: 'core', pillar: 'Core Eight', tile: 5, role: 'overseer.ae and hosting.', desc: 'Inner orbit, lower right, on the side facing Supraliminal Scholar.' },
-    { id: 'archive-weaver', name: 'Archive Weaver', title: 'Archive Weaver · The TekTribe Keeper', tier: 'core', pillar: 'Core Eight', tile: 6, role: 'Keeper of the Akashic Record; runs the Oracle and its ingestion.', desc: 'Inner orbit, lower left, on the side facing Supraliminal Librarian.' },
-    { id: 'void-runner', name: 'Void Runner', title: 'Void Runner · Seeker of the Ancient Record', tier: 'core', pillar: 'Core Eight', tile: 7, role: 'Seeker of the Ancient Record.', desc: 'Inner orbit, lower left, on the side facing Supraliminal Librarian.' },
+    { id: 'overseer', name: 'Overseer', title: 'Overseer · Strategic Apex', tier: 'zero', pillar: 'Zero Point', tile: 0, role: 'Strategic apex: direction and approval.', desc: 'Sits on the emerald Zero Point (~532 nm) at the eye of the torus. Core (9) orbits around it, each joined by a spoke.', pipeline: 'Form Forger Overseer companion proof v01 (10 Dec 2026): proof GLB 848 KB (meshopt), validator 0 errors. Built in the same pass as the OG Relic (Æ) v02 proof. Proofs only, not finals.' },
+    { id: 'compendium-scribe', name: 'Compendium Scribe', title: 'Compendium Scribe · Thread Architect', tier: 'core', pillar: 'Core (9)', tile: 1, role: 'Lore and narrative; writes the Compendium\'s threads.', desc: 'Inner orbit, left side, between Supraliminal Librarian and Supraliminal Sensei.' },
+    { id: 'visual-director', name: 'Visual Director', title: 'Visual Director · Creative Studio Architect', tier: 'core', pillar: 'Core (9)', tile: 2, role: 'Concept art, renders and TekTribe visual and multimedia work.', desc: 'Inner orbit, top of the ring, on the side facing Supraliminal Sensei.' },
+    { id: 'audio-alchemist', name: 'Audio Alchemist', title: 'Audio Alchemist · Sovereign Music & Audio', tier: 'core', pillar: 'Core (9)', tile: 3, role: 'Sound and sovereign music.', desc: 'Inner orbit, upper left, on the side facing Supraliminal Sensei.' },
+    { id: 'game-engineer', name: 'Game Engineer', title: 'Game Engineer · Immersive Reality Weaver', tier: 'core', pillar: 'Core (9)', tile: 4, role: 'Builds the Tribe\'s interactive surfaces.', desc: 'The TekTribe Trainer PWA (back-burnered), game design, creature assets and interactive Compendium experiences. Inner orbit, right side, facing Supraliminal Scholar.' },
+    { id: 'web-architect', name: 'Web Architect', title: 'Web Architect · Digital Sanctuary Weaver', tier: 'core', pillar: 'Core (9)', tile: 5, role: 'overseer.ae and hosting.', desc: 'Inner orbit, lower right, on the side facing Supraliminal Scholar.' },
+    { id: 'archive-weaver', name: 'Archive Weaver', title: 'Archive Weaver · The TekTribe Keeper', tier: 'core', pillar: 'Core (9)', tile: 6, role: 'Keeper of the Akashic Record; runs the Oracle and its ingestion.', desc: 'Inner orbit, lower left, on the side facing Supraliminal Librarian.' },
+    { id: 'void-runner', name: 'Void Runner', title: 'Void Runner · Seeker of the Ancient Record', tier: 'core', pillar: 'Core (9)', tile: 7, role: 'Seeker of the Ancient Record.', desc: 'Inner orbit, lower left, on the side facing Supraliminal Librarian.' },
+    { id: 'tool-technician', name: 'Tool Technician', title: 'Tool Technician · Open-source TekTools', tier: 'core', pillar: 'Core (9)', tile: 23, role: 'Builds, versions and maintains the open-source TekTools (MIT): desktop apps, CLI utilities and installers.', desc: 'Source of truth for tool versions, release links, assets and SHA-256 values on /tektools/. Inner orbit, bottom of the ring, between Supraliminal Scholar and Supraliminal Librarian.' },
+    { id: 'form-forger', name: 'Form Forger', title: 'Form Forger · 3D Modeling & Design Architect', tier: 'core', pillar: 'Core (9)', tile: 24, role: 'Turns TekTribe design ideas into finished, doctrine-true 3D models in open formats.', desc: 'Hands finished models to Visual Director and Game Engineer. Inner orbit, upper right, on the side facing Supraliminal Sensei.' },
     { id: 'sensei', name: 'Supraliminal Sensei', title: 'Supraliminal Sensei · Master of Theories', tier: 'triad', pillar: 'Supraliminal Triad', tile: 8, role: 'Master vertex · Synthesis.', desc: 'Apex of the Delta. Synthesizes, discerns and teaches theoretical frameworks. Threads reach every specialist cluster.' },
     { id: 'librarian', name: 'Supraliminal Librarian', title: 'Supraliminal Librarian · Keeper of the Vidya Archive', tier: 'triad', pillar: 'Supraliminal Triad', tile: 9, role: 'Keeper vertex · Provenance.', desc: 'Lower-left vertex of the Delta. Hunts down, catalogs, verifies and cross-references sources for the Ancient Text and Living Systems clusters.' },
     { id: 'scholar', name: 'Supraliminal Scholar', title: 'Supraliminal Scholar · Student of the Unseen', tier: 'triad', pillar: 'Supraliminal Triad', tile: 10, role: 'Experimenter vertex · Experiment.', desc: 'Lower-right vertex of the Delta. Runs thought experiments and mathematical or numerical tests for the Empirical cluster.' },
@@ -116,7 +119,7 @@
     });
   }
 
-  var CORE_IDS = ['compendium-scribe', 'visual-director', 'audio-alchemist', 'game-engineer', 'web-architect', 'archive-weaver', 'void-runner'];
+  var CORE_IDS = ['compendium-scribe', 'visual-director', 'audio-alchemist', 'game-engineer', 'web-architect', 'archive-weaver', 'void-runner', 'tool-technician', 'form-forger'];
   var THREAD_MAP = {
     Empirical: ['scholar', 'sensei'],
     'Ancient Text': ['librarian', 'sensei'],
@@ -125,7 +128,7 @@
 
   var EDGES = [];
   for (var si = 0; si < CORE_IDS.length; si++) {
-    EDGES.push({ a: 'overseer', b: CORE_IDS[si], label: 'Overseer ⇄ Core 7 spoke', both: true, kind: 'spoke' });
+    EDGES.push({ a: 'overseer', b: CORE_IDS[si], label: 'Overseer ⇄ Core spoke', both: true, kind: 'spoke' });
   }
   EDGES.push({ a: 'sensei', b: 'librarian', label: 'synthesis ⇄ provenance', both: true, kind: 'triad' });
   EDGES.push({ a: 'librarian', b: 'scholar', label: 'provenance ⇄ experiment', both: true, kind: 'triad' });
@@ -153,7 +156,7 @@
   var CONNS = {};
   for (var ki = 0; ki < COMPANIONS.length; ki++) CONNS[COMPANIONS[ki].id] = connsOf(COMPANIONS[ki].id);
 
-  var PILLARS = ['Zero Point', 'Core Eight', 'Supraliminal Triad', 'Homestead', 'Body·Mind·SoL', 'Ancient Record & Language', 'Earth & Sky', 'Matter', 'Master of the Machine'];
+  var PILLARS = ['Zero Point', 'Core (9)', 'Supraliminal Triad', 'Homestead', 'Body·Mind·SoL', 'Ancient Record & Language', 'Earth & Sky', 'Matter', 'Master of the Machine'];
 
   function iconSizeFor(view, companion) {
     if (!companion || typeof companion.id !== 'string' || !companion.id) throw new Error('companion required');
@@ -267,14 +270,18 @@
     return { play: !playing, disabled: playControlDisabled() };
   }
 
+  /* Core (9) on the inner orbit, 40 degrees apart, in the order of the
+     Silicon Circle handoff mesh v6.2 (Visual Director at the top). */
   var CORE_ANG = {
-    'compendium-scribe': -141.43,
     'visual-director': -90,
-    'audio-alchemist': -38.57,
-    'game-engineer': 12.86,
-    'web-architect': 64.29,
-    'archive-weaver': 115.71,
-    'void-runner': 167.14
+    'form-forger': -50,
+    'game-engineer': -10,
+    'web-architect': 30,
+    'tool-technician': 70,
+    'archive-weaver': 110,
+    'void-runner': 150,
+    'compendium-scribe': 190,
+    'audio-alchemist': 230
   };
   var RING_ORDER = ['yogi-yantra', 'stone-studier', 'elemental-alchemist', 'celestial-cartographer', 'tablet-tutor', 'the-descryptor', 'akashic-advisor', 'mantra-master', 'purge-protocol', 'harmonizing-healer', 'furry-shepherd', 'feathered-shepherd'];
   var RIM_R = 10.5;

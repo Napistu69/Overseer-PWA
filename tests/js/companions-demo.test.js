@@ -9,14 +9,14 @@ const read = (rel) => fs.readFileSync(path.join(root, rel), 'utf8');
 
 const VIEWS = ['torus', 'roster', 'chip', 'detail'];
 
-test('all 23 companions, 7 spokes, 3 triad edges, 24 handoffs, and 24 triad threads', () => {
-  assert.equal(demo.COMPANIONS.length, 23);
+test('all 25 Silicon Circle members, 9 spokes, 3 triad edges, 24 handoffs, and 24 triad threads', () => {
+  assert.equal(demo.COMPANIONS.length, 25);
   const ids = demo.COMPANIONS.map((c) => c.id);
-  assert.equal(new Set(ids).size, 23);
+  assert.equal(new Set(ids).size, 25);
   const tiles = demo.COMPANIONS.map((c) => c.tile).sort((a, b) => a - b);
-  assert.deepEqual(tiles, Array.from({ length: 23 }, (_, i) => i));
+  assert.deepEqual(tiles, Array.from({ length: 25 }, (_, i) => i));
   assert.equal(demo.COMPANIONS.filter((c) => c.tier === 'zero').length, 1);
-  assert.equal(demo.COMPANIONS.filter((c) => c.tier === 'core').length, 7);
+  assert.equal(demo.COMPANIONS.filter((c) => c.tier === 'core').length, 9);
   assert.equal(demo.COMPANIONS.filter((c) => c.tier === 'triad').length, 3);
   assert.equal(demo.COMPANIONS.filter((c) => c.tier === 'silicon').length, 12);
   assert.equal(demo.HANDOFFS.length, 24);
@@ -26,9 +26,11 @@ test('all 23 companions, 7 spokes, 3 triad edges, 24 handoffs, and 24 triad thre
     assert.equal(demo.EPTS[demo.EDGES.indexOf(edge)].length, 29);
     tally[edge.kind] += 1;
   }
-  assert.deepEqual(tally, { spoke: 7, triad: 3, handoff: 24, thread: 24 });
-  assert.equal(Object.keys(demo.POS).length, 23);
-  assert.equal(demo.CONNS.overseer.length, 7);
+  assert.deepEqual(tally, { spoke: 9, triad: 3, handoff: 24, thread: 24 });
+  assert.equal(Object.keys(demo.POS).length, 25);
+  const coreAngles = demo.COMPANIONS.filter((c) => c.tier === 'core').map((c) => (Math.atan2(demo.POS[c.id][2], demo.POS[c.id][0]) * 180) / Math.PI).map((a) => (a + 360) % 360).sort((a, b) => a - b);
+  for (let i = 1; i < coreAngles.length; i++) assert.ok(Math.abs(coreAngles[i] - coreAngles[i - 1] - 40) < 0.01, 'Core inner orbit at 40 degree spacing');
+  assert.equal(demo.CONNS.overseer.length, 9);
   assert.equal(demo.CONNS.sensei.filter((k) => k.kind === 'thread').length, 12);
   assert.equal(demo.CONNS.librarian.filter((k) => k.kind === 'thread').length, 8);
   assert.equal(demo.CONNS.scholar.filter((k) => k.kind === 'thread').length, 4);
@@ -42,7 +44,7 @@ test('all 23 companions, 7 spokes, 3 triad edges, 24 handoffs, and 24 triad thre
   }
 });
 
-test('icon size is strictly uniform across all 23 companions in every view', () => {
+test('icon size is strictly uniform across all 25 Silicon Circle members in every view', () => {
   assert.equal(demo.iconSizeFor.toString().includes('tier'), false);
   assert.equal(demo.nodeBox.toString().includes('tier'), false);
   assert.deepEqual(demo.nodeBox(40), { width: 40, height: 40 });
@@ -82,7 +84,7 @@ test('icon size is strictly uniform across all 23 companions in every view', () 
   assert.match(css, /prefers-reduced-motion:\s*reduce/);
 });
 
-test('the torus sits below the v4 mesh and above the platform sections', () => {
+test('the torus sits below the v6.2 Silicon Circle mesh and above the platform sections', () => {
   const html = read('themes/Compendium/layouts/partials/published-bots.html');
   const feature = read('themes/Compendium/layouts/partials/feature-document.html');
   const page = read('content/silicon-companions/_index.md');
@@ -96,10 +98,12 @@ test('the torus sits below the v4 mesh and above the platform sections', () => {
   assert.ok(demoAt < controls && controls < sections);
   assert.match(html, /Companion Torus &amp; Triad Handoff-Mesh/);
   assert.match(html, /data-tier="all"/);
-  assert.match(html, /Zero Point/);
-  assert.match(html, /Core 7/);
-  assert.match(html, /Supraliminal Triad/);
-  assert.match(html, /Silicon Companion/);
+  assert.match(html, /range \$circle\.tiers \}\}/);
+  assert.match(html, /data-tier="\{\{ \.js_tier \}\}">\{\{ \.label \}\}/);
+  assert.match(html, /site\.Data\.circle/);
+  assert.match(html, /\{\{ len \$core \}\} Core spokes/);
+  assert.match(html, /All \{\{ len \$circle\.members \}\} members of the Silicon Circle/);
+  assert.equal(/Core 7|Core Eight|TekTribe Circle/i.test(html + js), false);
   assert.match(html, /data-cd="pillar"/);
   assert.match(html, /data-cd="search"/);
   assert.match(html, /data-cd="detail"/);
@@ -116,7 +120,8 @@ test('the torus sits below the v4 mesh and above the platform sections', () => {
   assert.match(js, /prefers-reduced-motion/);
   assert.match(js, /Reset view/);
   assert.match(js, /pointerdown/);
-  assert.match(page, /version: "1\.4"/);
+  assert.match(page, /version: "1\.5"/);
+  assert.match(page, /v1\.4 -> v1\.5/);
   assert.match(page, /2026-12-12:/);
   assert.match(page, /v1\.3 -> v1\.4/);
   assert.match(page, /v1\.2 -> v1\.3/);
@@ -130,9 +135,9 @@ test('the torus sits below the v4 mesh and above the platform sections', () => {
 });
 
 test('tier, pillar, and search filters agree with the roster', () => {
-  assert.equal(demo.filterCompanions({ tier: 'all', pillar: 'all', q: '' }).length, 23);
+  assert.equal(demo.filterCompanions({ tier: 'all', pillar: 'all', q: '' }).length, 25);
   assert.deepEqual(demo.filterCompanions({ tier: 'zero' }).map((c) => c.id), ['overseer']);
-  assert.equal(demo.filterCompanions({ tier: 'core' }).length, 7);
+  assert.equal(demo.filterCompanions({ tier: 'core' }).length, 9);
   assert.equal(demo.filterCompanions({ tier: 'triad' }).length, 3);
   assert.equal(demo.filterCompanions({ tier: 'silicon' }).length, 12);
   assert.deepEqual(
@@ -147,25 +152,25 @@ test('tier, pillar, and search filters agree with the roster', () => {
   assert.ok(Math.abs(origin[1] - 300) < 0.001);
 });
 
-test('TribeCore on keeps all 23 and off leaves the 15 public companions at one icon size', () => {
+test('TribeCore on keeps all 25 and off leaves the 15 public companions at one icon size', () => {
   const on = demo.filterCompanions({ tier: 'all', pillar: 'all', q: '', tribecore: true });
   const off = demo.filterCompanions({ tier: 'all', pillar: 'all', q: '', tribecore: false });
-  assert.equal(on.length, 23);
+  assert.equal(on.length, 25);
   assert.equal(off.length, 15);
   assert.equal(off.filter((c) => c.tier === 'triad').length, 3);
   assert.equal(off.filter((c) => c.tier === 'silicon').length, 12);
   assert.equal(off.some((c) => demo.isTribeCore(c)), false);
-  assert.equal(on.filter((c) => demo.isTribeCore(c)).length, 8);
+  assert.equal(on.filter((c) => demo.isTribeCore(c)).length, 10);
   const offEdges = demo.visibleEdges({ tribecore: false });
   assert.equal(offEdges.some((e) => e.kind === 'spoke'), false);
-  assert.equal(offEdges.length, demo.EDGES.length - 7);
+  assert.equal(offEdges.length, demo.EDGES.length - 9);
   for (const edge of offEdges) {
     const a = demo.COMPANIONS.find((c) => c.id === edge.a);
     const b = demo.COMPANIONS.find((c) => c.id === edge.b);
     assert.equal(demo.isTribeCore(a) || demo.isTribeCore(b), false);
   }
   assert.equal(demo.visibleEdges({ tribecore: true }).length, demo.EDGES.length);
-  assert.equal(demo.visibleConnections('overseer', { tribecore: true }).length, 7);
+  assert.equal(demo.visibleConnections('overseer', { tribecore: true }).length, 9);
   assert.equal(demo.visibleConnections('overseer', { tribecore: false }).length, 0);
   const senseiOff = demo.visibleConnections('sensei', { tribecore: false });
   assert.equal(senseiOff.some((link) => demo.isTribeCore(demo.COMPANIONS.find((c) => c.id === link.other))), false);
