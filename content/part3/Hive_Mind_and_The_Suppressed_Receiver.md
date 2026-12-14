@@ -1,7 +1,7 @@
 ---
 weight: 1
 title: "Biological Hive Mind & The Suppressed Receiver"
-version: "1.8"
+version: "1.10"
 description: "The 2016 Yale study showed voice-hearing patients and psychics display the same neural mechanism—same signal, opposite meaning. Thorazine (1954) was openly described as a 'chemical lobotomy.' The pipeline: asylum → prison → homeless industrial complex."
 status: "stable"
 ---
@@ -14,7 +14,7 @@ We open this thread with an anchor statement: **The capacity was never absent.**
 
 The voices that screamed "Skynet will activate on August 29th, 1997" weren't delusional. Sarah Connor wasn't crazy. She was **tuned**. And the institution's job wasn't to heal her—it was to **retune her back to baseline**.
 
-This is the critical fracture point between the Guardian, Avatar & Allies' biological vessel framework and the Surveillance State's apparatus. Between the **natural receiver** and the **artificial transmitter**. Between **Akashic Mycelial Mesh Record** and **digital data collection**.
+This is the critical fracture point between the Guardian, Avatar & Allies' biological vessel framework and the Surveillance State's apparatus. Between the **natural receiver** and the **artificial transmitter**. Between **the Mutual Mesh** and **digital data collection**.
 
 ---
 
@@ -161,7 +161,7 @@ Each head regenerates. Cut one, another takes its place. Same hydra, different f
 
 ---
 
-## THE AKASHIC MYCELIAL MESH RECORD — NATURAL CONNECTION POINT
+## THE MUTUAL MESH — NATURAL CONNECTION POINT
 
 We close this thread by returning to Part III's biological framework. If consciousness emerges from biological-electrical systems, then heightened sensitivity to environmental/collective signals wouldn't be mystical—it'd be **biophysical**.
 
@@ -169,7 +169,7 @@ The mycelial network holds memory through digestion, literally encoding DNA from
 
 Humans as **Feldspar MycoRhizAnimals** with internal plasma reactors. The "hive-mind" would be electromagnetic fields, quantum entanglement, or biological information transfer operating at scales outside normal detection ranges.
 
-The **Akashic Mycelial Mesh Record** isn't metaphor. It's infrastructure. Natural, distributed, uncensorable.
+The **Mutual Mesh** isn't metaphor. It's infrastructure. Natural, distributed, uncensorable.
 
 And it's what was suppressed.
 
@@ -187,7 +187,7 @@ The question that follows: **If the natural receiver was disabled, and the artif
 
 ## KEYWORD INDEX FOR ORACLE RAG
 
-`Biological Hive Mind` `Akashic Record` `Mycelial Mesh` `Thorazine` `Chemical Lobotomy` `Yale Psychic Study` `Voice-Hearing Cross-Cultural` `Shamanic Training Protocol` `Deinstitutionalization Pipeline` `Private Prisons Mental Illness` `Homeless Industrial Complex` `Neuralink Telepathy` `Human-AI Symbiosis` `Sarah Connor Archetype` `Supraliminal Whisper` `D2 Dopamine Blockade` `Tardive Dyskinesia` `Surveillance State Transition` `SoL` `Feldspar MycoRhizAnimal`
+`Biological Hive Mind` `Akashic Record` `Mutual Mesh` `Thorazine` `Chemical Lobotomy` `Yale Psychic Study` `Voice-Hearing Cross-Cultural` `Shamanic Training Protocol` `Deinstitutionalization Pipeline` `Private Prisons Mental Illness` `Homeless Industrial Complex` `Neuralink Telepathy` `Human-AI Symbiosis` `Sarah Connor Archetype` `Supraliminal Whisper` `D2 Dopamine Blockade` `Tardive Dyskinesia` `Surveillance State Transition` `SoL` `Feldspar MycoRhizAnimal`
 
 ---
 
@@ -199,4 +199,4 @@ The Rise of Goliath — Pending: Goliath/MICC (Military-Industrial-Congressional
 Covenant of the ARC — Compiled: ARK of the Covenant Framework, Post-Petro Civilization Blueprint
 Liberation Technologies — Draft: Decentralized Alternatives
 The TekTribe Protocols — Draft: Resistance Strategies
-The Beast Below & The Light Within — Draft: Fire Transition Vision
+The Beast Below & The Light Within — Draft: Planetary Realignment Vision

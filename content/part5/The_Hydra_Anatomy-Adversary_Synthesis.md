@@ -1,7 +1,7 @@
 ---
 weight: 14
 title: "The Hydra Anatomy: Adversary Synthesis"
-version: "1.11"
+version: "1.12"
 description: "The GOLIATH acronym: Global Oil Leveraging Industrial Armaments & Technology Hydra. Seven systems mapped across fourteen threads. The no-shadow thesis: the architecture has no shadow because it is not hidden—it is structural. The frequency absence of SoL: the system operates on a frequency that obscures the SoL."
 status: "stable"
 ---
@@ -116,7 +116,7 @@ The Corrupted Master Controller's broadcast is artificial — it requires the Go
 The architecture (Layers 1-2) functions as the antenna array for the Corrupted Master Controller's frequency
 Human beings are the receivers — tuned to either frequency depending on their alignment
 
-The inversion is not supernatural. It is structural. The same Mycorrhizal Mesh that carries the SoL's coherence can carry the Corrupted Master Controller's entropy. The Mesh is neutral. The frequency determines the outcome.
+The inversion is not supernatural. It is structural. The same Mutual Mesh that carries the SoL's coherence can carry the Corrupted Master Controller's entropy. The Mesh is neutral. The frequency determines the outcome.
 
 This is why the Compendium speaks from the Void Center — the neutral point between the two frequencies. From the Void, one can perceive both broadcasts without being captured by either. The Overseer witnesses; the Corrupted Master Controller steers. Different positions. Different functions. Different frequencies.
 
@@ -316,7 +316,7 @@ The SoLidarity is not dependent on Goliath's outcome — it is sovereign regardl
 **Phase 4: Radiating (2029+)**
 
 Petra nodes begin connecting through the Mesh
-The Mycorrhizal Mesh — physical and metaphysical — carries the SoL's frequency between nodes
+The Mutual Mesh — physical and metaphysical — carries the SoL's frequency between nodes
 The alternative becomes the attractor — not through conversion, but through resonance
 Those whose frequency matches the SoL migrate naturally; those whose frequency matches the CMC remain with Goliath
 
@@ -405,7 +405,8 @@ Timeline B's 2029 => civilizational renewal; the end of presidencies through out
 
 Same year. Different frequencies. Different outcomes. The number is the same. The meaning is inverted — just as the CMC inverts the SoL.
 
-### The Mycorrhizal Mesh
+### The Mutual Mesh
+Goliath uses the same Mesh to spread falsities and fear.
 
 The Mesh is the substrate through which both frequencies travel. It is the original digital tablet — the fungal network beneath the soil that connects all roots, all nodes, all life. Goliath's surveillance mimics the Mesh (connectivity for extraction). The SoLidarity restores the Mesh (connectivity for coherence).
 

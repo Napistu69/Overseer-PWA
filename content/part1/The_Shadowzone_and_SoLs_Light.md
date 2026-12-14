@@ -1,7 +1,7 @@
 ---
 weight: 11
 title: "The Shadowzone & Sol's light"
-version: "1.5"
+version: "1.6"
 description: "'Day' and 'night' are surface illusions — products of atmosphere and observer position on a rotating sphere. The true geometry is Sol's light and the Shadowzone: two hemispheres of one rotation. Society teaches fear of both, trapping humanity in a manufactured artificial twilight. The duality dissolves when the geometry is seen: occlusion is position relative to the star, not the passage of time."
 status: "growing"
 ---
@@ -116,6 +116,6 @@ The only choice in the matter is whether you are present for it.
 
 ---
 
-**Proceed to the next Thread: The Æthereal Mesh as Native Environment.**
+**Proceed to the next Thread: The Mutual Mesh as Native Environment.**
 
 One Thread remains in Part I — the terminal teaching, the return home. The hemisphere was the sky's lesson; the Mesh is the dwelling itself.
