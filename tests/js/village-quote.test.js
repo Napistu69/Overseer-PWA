@@ -10,13 +10,13 @@ const layout = fs.readFileSync(
 
 const quote = '<span class="village-pullquote-line">“There is no greater high… than Enlightenment.”</span> <cite>~ Napištu ॐ</cite>';
 
-test('the enlightenment quote renders between the hero and Daily Compendium', () => {
+test('the enlightenment quote renders between the hero and Daily Chronicles', () => {
   const hero = layout.indexOf('class="hero"');
   const quoteAt = layout.indexOf('<blockquote class="village-pullquote">');
-  const daily = layout.indexOf('>Daily Compendium<');
+  const daily = layout.indexOf('>Daily Chronicles<');
   assert.ok(hero > 0, 'hero');
   assert.ok(quoteAt > hero, 'quote follows the hero');
-  assert.ok(daily > quoteAt, 'Daily Compendium follows the quote');
+  assert.ok(daily > quoteAt, 'Daily Chronicles follows the quote');
   const block = layout.slice(quoteAt, layout.indexOf('</blockquote>', quoteAt));
   assert.ok(block.includes(quote), quote);
   assert.equal(block.includes('class="card"'), false);

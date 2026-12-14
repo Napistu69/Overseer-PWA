@@ -1,6 +1,6 @@
-# TekTribe Chronicles
+# Compendium of the Collective
 
-> The Compendium of The Collective — a living archive of awakening, published at https://overseer.ae. Every page is also available as Markdown: append `index.md` to any page URL, or request the page with `Accept: text/markdown`.
+> Compendium of the Collective · home of the TekTribe Chronicles, its root lore — a living archive of awakening, published at https://overseer.ae. Every page is also available as Markdown: append `index.md` to any page URL, or request the page with `Accept: text/markdown`.
 
 The archive is a nested tree: Parts hold Threads. Read a Part index first, then the Threads beneath it.
 

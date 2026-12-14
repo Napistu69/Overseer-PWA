@@ -70,7 +70,7 @@ test('each platform is a disclosure and all three start closed', () => {
   assert.match(css, /@media \(max-width: 768px\)/);
   assert.match(feature, /silicon-companions/);
   assert.match(feature, /\/js\/companion-sections\.js/);
-  assert.match(page, /version: "1\.4"/);
+  assert.match(page, /version: "1\.5"/);
   assert.match(page, /Supraliminal Sensei, Supraliminal Librarian, and Supraliminal Scholar/);
   assert.match(page, /15 Silicon Companions/);
   assert.match(page, /All 15 Silicon Companions now have Grok Bot, Hermes Desktop, and DeepSeek Harness links/);
@@ -140,4 +140,13 @@ test('a hash target inside a closed disclosure opens that disclosure', () => {
   assert.equal(scrollOffset(298), 310);
   assert.equal(scrollOffset(0), 16);
   assert.equal(scrollOffset(-120), 16);
+});
+
+test('a #tool-tekstudio alias inside the TekCut card opens the closed tool section', () => {
+  const section = { tagName: 'DETAILS', open: false, parentElement: null };
+  const card = { tagName: 'ARTICLE', parentElement: section };
+  const alias = { tagName: 'SPAN', parentElement: card };
+  assert.equal(hashId('#tool-tekstudio'), 'tool-tekstudio');
+  assert.equal(revealTarget(alias), true);
+  assert.equal(section.open, true);
 });

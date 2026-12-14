@@ -1,8 +1,9 @@
 ---
 title: "The Oracle"
-version: "1.2"
-description: "The Tribe's collective memory and wisdom — search the Compendium and converse with Æ – the Overseer."
+version: "1.2.1"
+description: "The Tribe's collective memory and wisdom — search the Chronicles and converse with Æ – the Overseer."
 changelog:
+  - "2026-12-14: description says search the Chronicles (was search the Compendium), per the Weaver's CotC canopy ruling. v1.2 -> v1.2.1."
   - "2026-12-13: version label aligned to the Record copy's 1.2. The Record's 1.2 is a provenance correction only (served path and built-page extract); the served text is unchanged."
 ---
 

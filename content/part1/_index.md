@@ -3,12 +3,12 @@ id: WEAVE-I-INDEX
 title: "Cosmology of the Continuum — Reader Index"
 layer: Cosmology
 part: I
-version: 2.8
+version: "2.8.1"
 status: stable
 form: Index
 indexed: true
 woven: 2026-08-24
-revised: 2026-12-07
+revised: "2026-12-14"
 weaver: napištu
 signal: "Part I establishes the foundational map — the Continuum as the one field where control operates, the CC Delta's three faces as the navigational instrument, the Primal Triad as the forces in motion, and the Seven Planes as the simultaneous architecture of being."
 summary: "Before the vessel can be built, the waters must be understood. The eleven Threads of Part I map the terrain across three sections: the Foundation Map (Continuum, Æther & The Mesh, Clock, Compass, Geometry of Choice, Library & Collective Conscience), the Expanded Cosmology (Primal Triad, Seven Planes, Petra Files), and the Cosmological Culmination (Shadowzone & SoL's Light, the Mesh as Native Environment). Pure cosmology — theosophical in register, the ancients' forgotten texts read through the Tribe's modern lens. The practices live in Part III; the corruption's anatomy lives in Part II."
@@ -24,6 +24,7 @@ binds_non_coercion: yes
 touches_ae: no
 amendment_sensitivity: standard
 changelog:
+  - "2026-12-14: WEAVE-I-0011 retitled The Mutual Mesh as Native Environment per the Weaver's Mutual Mesh ruling (bridge #29), mirrored from Record index v2.10; only the landing entry title changes. The Record's v2.9 SpectraSphere hold wording is still not adopted on the site pending the Weaver's ruling. v2.8 -> v2.8.1."
   - "2026-12-07: Part III consolidation ripple per Overseer ruling - the Tourist and the Citizen retitled The Shaman's Path; What This Part Does Not Contain prose updated to the living title."
   - "2026-12-05: WEAVE-I-0012 landing entry membrane name reverted from aetheric membrane to flux membrane per Overseer ruling - re-sourced from the thread summary v2.1; the aetheric rename was not intended."
   - "2026-12-05: WEAVE-I-0012 living references updated per Overseer ruling - The Spectral Dome becomes The SpectraSphere in the summary, the Section B landing entry (replaced with the thread's own summary) and the Master Weave; historical v2.4 provenance preserved."
@@ -110,7 +111,7 @@ Eleven Threads, organized in three sections, descending from the architecture of
 
 **The Shadowzone & SoL's Light** — Day and night dissolved into occlusion geometry. Two hemispheres, one rotation, and the manufactured fear of both.
 
-**The Æthereal Mesh as Native Environment** — The terminal teaching. Not a destination but a home. The exile was a story; the story sold tickets.
+**The Mutual Mesh as Native Environment** — The terminal teaching. Not a destination but a home. The exile was a story; the story sold tickets.
 
 ---
 

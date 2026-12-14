@@ -4,6 +4,13 @@
 #
 # download_url is the direct file. Leave it empty and the card shows only the note.
 # release_url is optional release notes. image is one swappable path.
+#
+# Optional card header fields (Dec 14, 2026):
+# icon / icon_2x: the app icon in the upper right of the card, opposite the
+#   title (128px and 256px square WebP). No icon field, no icon slot.
+# title_split: the two parts of the split-colour title, e.g. ["Tek", "Doc"].
+# title_colors_light / title_colors_dark: [first, second] hex colours for the
+#   site's light and dark themes. Without title_split the plain name shows.
 
 [[categories]]
 id = "productivity"
@@ -18,7 +25,13 @@ id = "books-data"
 heading = "Books & Data"
 
 [[tools]]
+id = "tekdoc"
 name = "TekDoc"
+icon = "/images/tools/icons/tekdoc.webp"
+icon_2x = "/images/tools/icons/tekdoc-256.webp"
+title_split = ["Tek", "Doc"]
+title_colors_light = ["#D9A441", "#E5573B"]
+title_colors_dark = ["#D9A441", "#E5573B"]
 category = "productivity"
 description = "A free, MIT-licensed offline Windows word processor with Pageless and Paged modes, headings and an outline, tables and images, .tkdoc documents, .docx and Markdown import, .docx, PDF, Markdown, and HTML export, version history, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
 license = "MIT"
@@ -33,7 +46,13 @@ image_width = 2880
 image_height = 1800
 
 [[tools]]
+id = "teksheet"
 name = "TekSheet"
+icon = "/images/tools/icons/teksheet.webp"
+icon_2x = "/images/tools/icons/teksheet-256.webp"
+title_split = ["Tek", "Sheet"]
+title_colors_light = ["#D9A441", "#E5573B"]
+title_colors_dark = ["#D9A441", "#E5573B"]
 category = "productivity"
 description = "A free, MIT-licensed offline Windows spreadsheet with 497 Excel-compatible formulas, native .xlsx, .csv, and .tsv files, atomic saves and snapshots, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
 license = "MIT"
@@ -48,7 +67,13 @@ image_width = 2880
 image_height = 1800
 
 [[tools]]
+id = "tekpdf"
 name = "TekPDF"
+icon = "/images/tools/icons/tekpdf.webp"
+icon_2x = "/images/tools/icons/tekpdf-256.webp"
+title_split = ["Tek", "PDF"]
+title_colors_light = ["#D9A441", "#E5573B"]
+title_colors_dark = ["#D9A441", "#E5573B"]
 category = "productivity"
 description = "A free, MIT-licensed offline Windows PDF reader and editor with tabs, highlight, underline, sticky notes, ink, and shapes, form filling, visual signatures, merge, split, rotate, and delete pages, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
 license = "MIT"
@@ -63,7 +88,13 @@ image_width = 2040
 image_height = 1350
 
 [[tools]]
+id = "teknote"
 name = "TekNote"
+icon = "/images/tools/icons/teknote.webp"
+icon_2x = "/images/tools/icons/teknote-256.webp"
+title_split = ["Tek", "Note"]
+title_colors_light = ["#D9A441", "#E5573B"]
+title_colors_dark = ["#D9A441", "#E5573B"]
 category = "productivity"
 description = "A free, MIT-licensed Windows notes app with floating Quick Stickies, plain Markdown notebooks, instant full-text search, Markdown/Obsidian and Sticky Notes importers, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
 license = "MIT"
@@ -78,22 +109,34 @@ image_width = 2160
 image_height = 1350
 
 [[tools]]
+id = "tekpad"
 name = "TekPad"
+icon = "/images/tools/icons/tekpad.webp"
+icon_2x = "/images/tools/icons/tekpad-256.webp"
+title_split = ["Tek", "Pad"]
+title_colors_light = ["#D9A441", "#E5573B"]
+title_colors_dark = ["#D9A441", "#E5573B"]
 category = "productivity"
-description = "A free Windows notepad with tabs, Plain, Syntax, and Rendered Markdown views, a 16-button quick-action toolbar with overflow menu, and the Tribe's glass look. Version 0.3.0."
+description = "A free Windows notepad with tabs, Plain, Syntax, and Rendered Markdown views, a 16-button quick-action toolbar with overflow menu, and the Tribe's glass look. Version 0.3.1."
 license = "MIT"
 platform = "Windows"
 repo_url = "https://github.com/Napistu69/TekPad"
-download_url = "https://github.com/Napistu69/TekPad/releases/latest/download/TekPad-0.3.1-win64-portable.zip"
+download_url = "https://github.com/Napistu69/TekPad/releases/latest/download/TekPad-0.3.1-win64-setup.exe"
 release_url = "https://github.com/Napistu69/TekPad/releases/tag/v0.3.1"
-download_note = "Windows only, about 35.4 MB. Unsigned, so Windows SmartScreen may warn. Portable zip — unzip and run TekPad.exe."
+download_note = "Windows only, about 25.2 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
 image = "/images/tools/tekpad.webp"
-image_alt = "TekPad editor, version 0.3.1, with README.md open in Rendered view. Other tabs are quickbar.py and CHANGELOG.md. Menus are File, Edit, View, and Recent, with a row of quick-action icons. Plain, Syntax, and Rendered sit under the tabs, Rendered selected, with wrap and line numbers. The status line names README.md and Rendered."
+image_alt = "TekPad editor with README.md open in Rendered view. Other tabs are quickbar.py and CHANGELOG.md. Menus are File, Edit, View, and Recent, with a row of quick-action icons. Plain, Syntax, and Rendered sit under the tabs, Rendered selected, with wrap and line numbers. The status line names README.md and Rendered."
 image_width = 1600
 image_height = 1000
 
 [[tools]]
+id = "tekwave"
 name = "TekWave"
+icon = "/images/tools/icons/tekwave.webp"
+icon_2x = "/images/tools/icons/tekwave-256.webp"
+title_split = ["Tek", "Wave"]
+title_colors_light = ["#D9A441", "#E5573B"]
+title_colors_dark = ["#D9A441", "#E5573B"]
 category = "media"
 description = "A free, MIT-licensed offline Windows multitrack audio editor with microphone recording, non-destructive clip editing, fades, waveform view, per-track and master EQ, loudness metering and normalization, WAV and FLAC export, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
 license = "MIT"
@@ -108,22 +151,36 @@ image_width = 2880
 image_height = 1800
 
 [[tools]]
-name = "TekStudio"
+# Renamed from TekStudio (repo renamed Dec 14, 2026). TekCut 0.2.0 shipped Dec 14, 2026; its installer is TekCut-0.2.0-win64-setup.exe.
+id = "tekcut"
+anchor_aliases = ["tool-tekstudio"]
+name = "TekCut"
+icon = "/images/tools/icons/tekcut.webp"
+icon_2x = "/images/tools/icons/tekcut-256.webp"
+title_split = ["Tek", "Cut"]
+title_colors_light = ["#D9A441", "#E5573B"]
+title_colors_dark = ["#D9A441", "#E5573B"]
 category = "media"
-description = "A free, MIT-licensed offline Windows video editor for Quick Cut: lossless trim, split, and merge, social shapes 16:9, 9:16, 1:1, and 4:5 with crop, blurred background, or bars, export presets, bundled LGPL FFmpeg, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
+description = "TekCut is a free, offline quick-cut video editor for Windows: open a video, cut out what you don't want, pick a shape for X, Shorts or Reels, and save, with no account and no watermark. Version 0.2.0."
 license = "MIT"
 platform = "Windows"
-repo_url = "https://github.com/Napistu69/TekStudio"
-download_url = "https://github.com/Napistu69/TekStudio/releases/latest/download/TekStudio_0.1.0_x64-setup.exe"
-release_url = "https://github.com/Napistu69/TekStudio/releases/tag/v0.1.0"
+repo_url = "https://github.com/Napistu69/TekCut"
+download_url = "https://github.com/Napistu69/TekCut/releases/download/v0.2.0/TekCut-0.2.0-win64-setup.exe"
+release_url = "https://github.com/Napistu69/TekCut/releases/tag/v0.2.0"
 download_note = "Windows only, about 129.4 MB, FFmpeg included. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
-image = "/images/tools/tekstudio.webp"
-image_alt = "TekStudio Quick Cut window, Ember theme, with Grove gathering.mp4 open, 0:12.000, 1920x1080. The preview shows colour bars at 0:09.300. The timeline is split into three segments, and the middle segment is off. Export and reframe shows the Lossless Stream Copy badge, preset Lossless copy, shape Source, and Fill (Crop). The segments list reads 2 of 3 in the export, 0:08.000 total. Export is at the bottom right."
+image = "/images/tools/tekcut.webp"
+image_alt = "TekCut Quick Cut window, Ember theme, with test-clip.mp4 open, 0:06.000, 640x360, 30 fps. The preview shows colour bars at 0:03.967. The timeline below is split into three segments numbered 1 to 3. The Export and reframe panel shows the Lossless Stream Copy badge, preset Lossless copy, shape Source, and Fill (Crop) with crop position 40%. The segments list reads 3 of 3 in the export, 0:06.000 total, and lists 0:00.000 to 0:02.000 and 0:02.000 to 0:04.000. Export is at the bottom right."
 image_width = 2160
 image_height = 1350
 
 [[tools]]
+id = "tekpix"
 name = "TekPix"
+icon = "/images/tools/icons/tekpix.webp"
+icon_2x = "/images/tools/icons/tekpix-256.webp"
+title_split = ["Tek", "Pix"]
+title_colors_light = ["#D9A441", "#E5573B"]
+title_colors_dark = ["#D9A441", "#E5573B"]
 category = "media"
 description = "A free, MIT-licensed offline Windows photo and thumbnail editor with social size presets, crop and resize, colour adjustments and 10 looks, text, shapes, and arrows, blur, pixelate, and burn-in redact, PNG, JPG, WebP, and AVIF export with metadata stripped, .tekpix projects, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
 license = "MIT"
@@ -138,7 +195,13 @@ image_width = 2160
 image_height = 1350
 
 [[tools]]
+id = "tekshift"
 name = "TekShift"
+icon = "/images/tools/icons/tekshift.webp"
+icon_2x = "/images/tools/icons/tekshift-256.webp"
+title_split = ["Tek", "Shift"]
+title_colors_light = ["#D9A441", "#E5573B"]
+title_colors_dark = ["#D9A441", "#E5573B"]
 category = "media"
 description = "A free Windows audio and video converter and album tagger in the Tribe's Ember glass UI. It converts audio (M4A, MP3, Opus, OGG Vorbis, FLAC, ALAC, and WAV, with cover art) and video (MP4, WebM, and MKV, with sharing size targets, optional loudness levelling, and NVIDIA NVENC support). Version 2.0.0."
 license = "MIT"
@@ -153,7 +216,13 @@ image_width = 1920
 image_height = 1200
 
 [[tools]]
+id = "tekgrab"
 name = "TekGrab"
+icon = "/images/tools/icons/tekgrab.webp"
+icon_2x = "/images/tools/icons/tekgrab-256.webp"
+title_split = ["Tek", "Grab"]
+title_colors_light = ["#E08A2E", "#D9A441"]
+title_colors_dark = ["#E08A2E", "#D9A441"]
 category = "media"
 description = "A free, MIT-licensed Windows video and audio downloader in the Tribe's glass look, built on yt-dlp with ffmpeg and Deno bundled. Version 0.1.0."
 license = "MIT"
@@ -168,7 +237,97 @@ image_width = 2400
 image_height = 1500
 
 [[tools]]
+id = "tekstream"
+name = "TekStream"
+icon = "/images/tools/icons/tekstream.webp"
+icon_2x = "/images/tools/icons/tekstream-256.webp"
+title_split = ["Tek", "Stream"]
+title_colors_light = ["#D9A441", "#E5573B"]
+title_colors_dark = ["#D9A441", "#E5573B"]
+category = "media"
+description = "A free screen recorder and livestreamer for Windows that records and goes live at the same time, with a replay buffer and sound mixer. No account, no cloud, no telemetry. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekStream"
+download_url = "https://github.com/Napistu69/TekStream/releases/latest/download/TekStream_0.1.0_x64-setup.exe"
+release_url = "https://github.com/Napistu69/TekStream/releases/tag/v0.1.0"
+download_note = "Windows only, about 2.3 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page. Requires FFmpeg installed separately."
+image = "/images/tools/tekstream.webp"
+image_alt = "TekStream app icon: a glowing red-orange dot at the centre of three pairs of broadcast arcs shading from gold to orange to red, on a dark brown rounded square with a gold rim. No app screenshot is published yet."
+image_width = 512
+image_height = 512
+
+[[tools]]
+id = "tekmusic"
+name = "TekMusic"
+icon = "/images/tools/icons/tekmusic.webp"
+icon_2x = "/images/tools/icons/tekmusic-256.webp"
+title_split = ["Tek", "Music"]
+title_colors_light = ["#D9A441", "#E5573B"]
+title_colors_dark = ["#D9A441", "#E5573B"]
+category = "media"
+description = "A free, offline music player and library for Windows that plays the music files already on your computer, with gapless playback, search, playlists and synced lyrics. It never connects to the internet. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekMusic"
+download_url = "https://github.com/Napistu69/TekMusic/releases/latest/download/TekMusic_0.1.0_x64-setup.exe"
+release_url = "https://github.com/Napistu69/TekMusic/releases/tag/v0.1.0"
+download_note = "Windows only, about 6.2 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
+image = "/images/tools/tekmusic.webp"
+image_alt = "TekMusic window, Ember theme, on the Albums view with an empty library. The sidebar lists Albums (selected), Artists, Tracks, Folders, Playlists, Queue, Equalizer and ReplayGain, and reads 0 tracks, 0 albums, 0 min. The centre says Your library is empty, with an Add a music folder button and the line TekMusic only reads your files. Tags are changed only when you press Save in the tag editor. The Lyrics panel says Nothing playing. The player bar reads Nothing playing, Pick a song and press play, at 0:00."
+image_width = 2160
+image_height = 1350
+
+[[tools]]
+id = "tekvideo"
+name = "TekVideo"
+icon = "/images/tools/icons/tekvideo.webp"
+icon_2x = "/images/tools/icons/tekvideo-256.webp"
+title_split = ["Tek", "Video"]
+title_colors_light = ["#D9A441", "#E5573B"]
+title_colors_dark = ["#D9A441", "#E5573B"]
+category = "media"
+description = "A free, offline video player for Windows that plays almost any format, with styled subtitles, audio tracks, chapters, A-B loop, frame stepping and resume. No account, no tracking. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekVideo"
+download_url = "https://github.com/Napistu69/TekVideo/releases/latest/download/TekVideo-0.1.0-win64-setup.exe"
+release_url = "https://github.com/Napistu69/TekVideo/releases/tag/v0.1.0"
+download_note = "Windows only, about 57.7 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
+image = "/images/tools/tekvideo.webp"
+image_alt = "TekVideo player, Ember theme, playing sample.mkv: colour test bars with a timecode reading 00:00:05.000. The seek bar shows A and B loop markers, with A-B switched on at 1.00x speed. The Playlist panel lists sample.mkv, playing, and sample.mp4, beside a Chapters tab. Shuffle and Repeat: off sit below. The sidebar holds Player, Settings and About, and reads v0.1.0, offline."
+image_width = 1600
+image_height = 900
+
+[[tools]]
+id = "tekcast"
+name = "TekCast"
+icon = "/images/tools/icons/tekcast.webp"
+icon_2x = "/images/tools/icons/tekcast-256.webp"
+title_split = ["Tek", "Cast"]
+title_colors_light = ["#D9A441", "#E5573B"]
+title_colors_dark = ["#D9A441", "#E5573B"]
+category = "media"
+description = "A free podcast player for Windows to follow shows, queue episodes and download them for offline listening, with chapters, transcripts that follow along, and each show's people and support links. No account, no tracking. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekCast"
+download_url = "https://github.com/Napistu69/TekCast/releases/latest/download/TekCast-0.1.0-win64-setup.exe"
+release_url = "https://github.com/Napistu69/TekCast/releases/tag/v0.1.0"
+download_note = "Windows only, about 58.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
+image = "/images/tools/tekcast.webp"
+image_alt = "TekCast Listen screen, Ember theme, playing Grove Radio, Episode 3: Seeds and signals, 11 Dec 2026, 1 h 02 min, Season 1, marked downloaded and plays offline. The current chapter is Seeds. The Chapters panel lists Intro, Seeds, Story and Outro, beside Transcript and People tabs. The sidebar holds Listen, Podcasts, Queue with 2, and Find & add, and reads v0.1.0, no tracking."
+image_width = 1600
+image_height = 900
+
+[[tools]]
+id = "tekledger"
 name = "TekLedger"
+icon = "/images/tools/icons/tekledger.webp"
+icon_2x = "/images/tools/icons/tekledger-256.webp"
+title_split = ["Tek", "Ledger"]
+title_colors_light = ["#D9A441", "#E5573B"]
+title_colors_dark = ["#D9A441", "#E5573B"]
 category = "books-data"
 description = "A free, local-first Windows app for a small shop's books — money in and out, customer tabs, invoices, bills, PDF invoices, reports, and single-file .tekledger backups in the Tribe's Ember glass UI. Version 0.3.0."
 license = "MIT"
@@ -183,7 +342,13 @@ image_width = 1480
 image_height = 900
 
 [[tools]]
+id = "teksql"
 name = "TekSQL"
+icon = "/images/tools/icons/teksql.webp"
+icon_2x = "/images/tools/icons/teksql-256.webp"
+title_split = ["Tek", "SQL"]
+title_colors_light = ["#D9A441", "#E5573B"]
+title_colors_dark = ["#D9A441", "#E5573B"]
 category = "books-data"
 description = "A free, read-only Windows app for searching and browsing local Chroma SQLite databases (the Oracle corpus and agent memory) in the Tribe's glass look. Version 0.2.0."
 license = "MIT"

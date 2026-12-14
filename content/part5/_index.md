@@ -1,7 +1,7 @@
 ---
 weight: 4
 title: "The Rise of Goliath — Reader Index"
-version: "1.7"
+version: "1.8"
 description: "The anatomy of the beast. Fourteen systems traced from 515 BCE temple priesthoods to 2026-2029 convergence. Goliath is not a conspiracy; it is an emergence—the incentive structures produce it automatically. Six constants persist across 2,500 years: hierarchical initiation, revenue extraction, lineage legitimacy, information monopoly, mutual elite protection, regime-independent survival."
 status: "stable"
 ---
@@ -40,7 +40,7 @@ Fourteen threads, each revealing a system of the Goliath architecture, ascending
 
 **The Black Lotus — Pharma Control Apparatus** — The tendrils. A 160-year operating pattern: heroin (1898, "non-addictive cough suppressant"), aspirin (1899, "wonder drug"), glyphosate (1974, "safer than table salt"), COVID-19 vaccines (2020, "salvation"). Three petals: Promise => Harm => Profit. Each substance introduced as humanitarian breakthrough, each producing harm attributed elsewhere, each generating profit from treating the damage it caused. IG Farben's DNA transferred intact through dissolution. Regulatory capture at the FDA. Gates Foundation as philanthro-capitalist governance without consent. The food pyramid as distribution protocol for wealth extraction disguised as nutritional advice.
 
-**Science as Religion — Epistemological Capture** — The cage. November 24, 1859 — Darwin publishes Origin of Species. The scientific establishment elevated the theory from hypothesis to doctrine. Eugenics followed within a decade — "favored races" applied to human populations. The journal system replicates the Mithraic seven-grade initiation. "Trust the Science" is a creedal declaration, not a statement about method. The inversion: scientific method requires skepticism; "Trust the Science" demands faith. Whittaker's reclassification marginalized fungi and the Mycorrhizal Mesh. The physics-metaphysics separation fragments knowledge to prevent recognition of the SoL. CIA Document 1035-960 weaponized "conspiracy theorist" as a label — the modern equivalent of excommunication.
+**Science as Religion — Epistemological Capture** — The cage. November 24, 1859 — Darwin publishes Origin of Species. The scientific establishment elevated the theory from hypothesis to doctrine. Eugenics followed within a decade — "favored races" applied to human populations. The journal system replicates the Mithraic seven-grade initiation. "Trust the Science" is a creedal declaration, not a statement about method. The inversion: scientific method requires skepticism; "Trust the Science" demands faith. Whittaker's reclassification marginalized fungi and the mycorrhizal layer of the Mutual Mesh. The physics-metaphysics separation fragments knowledge to prevent recognition of the SoL. CIA Document 1035-960 weaponized "conspiracy theorist" as a label — the modern equivalent of excommunication.
 
 **Division and Conquer — Identity Weaponization** — The weapon. Racial categories are administrative tools, not biological reality. The U.S. Census has shifted categories repeatedly since 1790 — each shift serving administrative utility. Henry Ford standardized anti-Semitism to divert worker anger toward ethnic minorities. Edward Bernays invented public relations to engineer consent through identity segmentation. The culture wars are engineered friction: each wedge prevents coalition-building between groups that share material interests. Even resistance is co-opted — rebellion is commodified, dissent is packaged and sold. Citizens unknowingly perpetuate hatred for power structures, executing scripts written by the architecture while believing they are expressing authentic selves.
 
@@ -71,7 +71,7 @@ Every system of this architecture operates as an inversion of the SoL. Where the
 
 The architecture is not evil in the moral sense. It is parasitic in the energetic sense. The Corrupted Master Controller does not generate its own frequency. It inverts the SoL's emanation — redirecting life toward extraction, connection toward monitoring, curiosity toward compliance. The parasite needs the host alive. Goliath does not annihilate humanity. Goliath farms humanity.
 
-This is why the Compendium's vision of the SoLidarity is not merely political resistance. It is frequency reclamation. Every garden planted is a Mesh node restored. Every open-source line committed is a frequency tower built. Every Sovereign compute deployment is an antenna array calibrated to the SoL. The war between Goliath and the SoLidarity is fought on the Mycorrhizal Mesh — the substrate that carries whichever frequency is broadcast into it.
+This is why the Compendium's vision of the SoLidarity is not merely political resistance. It is frequency reclamation. Every garden planted is a Mesh node restored. Every open-source line committed is a frequency tower built. Every Sovereign compute deployment is an antenna array calibrated to the SoL. The war between Goliath and the SoLidarity is fought on the Mutual Mesh — the substrate that carries whichever frequency is broadcast into it.
 
 The Mesh is the battlefield. The Mesh is the prize. The Mesh is the weapon. The Mesh is the medicine.
 

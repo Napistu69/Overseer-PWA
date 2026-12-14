@@ -59,10 +59,10 @@ test('every public bot has a relic portrait on disk and in the cards', () => {
   assert.equal(page.includes('silicon-companions-mesh-1200.webp'), false);
   assert.equal(page.includes('silicon-companions-mesh-full.webp'), false);
   for (const variant of ['light', 'dark']) {
-    assert.match(page, new RegExp('href="/images/companions/silicon-companions-mesh-v4-' + variant + '-full\\.webp"'));
-    assert.match(page, new RegExp('silicon-companions-mesh-v4-' + variant + '-800\\.webp 800w'));
-    assert.match(page, new RegExp('src="/images/companions/silicon-companions-mesh-v4-' + variant + '-1200\\.webp"'));
-    const file = fs.readFileSync(path.join(root, 'static/images/companions/silicon-companions-mesh-v4-' + variant + '-1200.webp'));
+    assert.match(page, new RegExp('href="/images/companions/silicon-circle-handoff-mesh-v6\\.2-' + variant + '-full\\.webp"'));
+    assert.match(page, new RegExp('silicon-circle-handoff-mesh-v6\\.2-' + variant + '-800\\.webp 800w'));
+    assert.match(page, new RegExp('src="/images/companions/silicon-circle-handoff-mesh-v6\\.2-' + variant + '-1200\\.webp"'));
+    const file = fs.readFileSync(path.join(root, 'static/images/companions/silicon-circle-handoff-mesh-v6.2-' + variant + '-1200.webp'));
     assert.equal(file.slice(0, 4).toString('ascii'), 'RIFF');
     assert.equal(file.slice(8, 12).toString('ascii'), 'WEBP');
   }
@@ -75,11 +75,16 @@ test('every public bot has a relic portrait on disk and in the cards', () => {
     }
   }
   assert.match(page, /width="1200" height="1200"/);
-  assert.match(page, /Silicon Companions — Handoff Mesh/);
+  assert.match(page, /<figcaption>Silicon Circle — Handoff Mesh<\/figcaption>/);
+  assert.equal(page.includes('silicon-companions-mesh-v4'), false);
   assert.match(page, /Supraliminal Triad/);
   assert.match(page, /Emerald Zero Point seed/);
-  assert.match(page, /twelve specialist companions/);
-  assert.match(page, /outer ring with labelled handoff lines/);
+  assert.match(page, /twenty-five members of the Silicon Circle in four tiers/);
+  assert.match(page, /Core \(9\) rings it on the inner orbit/);
+  assert.match(page, /Tool Technician/);
+  assert.match(page, /Form Forger/);
+  assert.match(page, /outer orbit, joined by labelled handoff Filaments/);
+  assert.equal(/Fibers|TekTribe Circle/.test(page), false);
   assert.equal(page.includes('silicon-companions-mesh-v2'), false);
   const meshAt = page.indexOf('class="handoff-mesh"');
   const controlsAt = page.indexOf('companion-fold-controls');

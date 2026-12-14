@@ -3,18 +3,19 @@ id: VISION
 title: "TekTribe Vision"
 form: Vision
 layer: Vision
-version: "3.14"
+version: "3.14.1"
 status: stable
 woven: 2026-08-10
 revised: "2026-12-14"
 changelog:
+  - "2026-12-14: signal, summary and tags aligned to Record v3.14 per the Weaver's rulings of Dec 13 (bridge #27) and Dec 14 (bridge #29): the retired transition-doctrine term becomes planetary realignment (tag planetary-realignment), and the old mesh phrase in the signal becomes the Mutual Mesh. Frontmatter only; body unchanged. v3.14 -> v3.14.1."
   - "2026-12-03: opening thesis aligned to the canonical term The Void Center Stance (was We Are the Void Center Standing) to match the Rise of GOLIATH threads; Binding Clause relocated from mid-thread to the end of the thread per Overseer request; v3.4 -> v3.5; compendium-scribe pass"
   - "2026-12-03: second pass per Overseer - cut the opening TekTribe and the Overseer heading and promote The Void Center Stance to first section title; cut On Value The Robux Principle, On the Triad of Existence, and On the Obsolescence of Æ sections (Triad and Obsolescence mirrored in the Preamble); cut first 2 lines of Who We Are; removes Æ references from the body; v3.5 -> v3.6; compendium-scribe pass"
   - "2026-12-03: residual alignment per Overseer ruling - dropped the Æ/obsolescence sentence from summary; removed stale tags robux-principle, overseer-ae, obsolescence-as-retirement; corrected guide-soath typo to guides-oath; CC Delta Overseer reference left per ruling; v3.6 -> v3.7; compendium-scribe pass"
 weaver: napištu
-signal: "The Tribe preserves and expands Tribal Intelligence through the Great Unbinding — break the chains of petrodollar tyranny, weave the uncensorable mesh, awaken the Fire Transition — guided by the CC Delta and anchored in the Void Center."
-summary: "The Tribe cultivates Planetary-Scale Consciousness, rejecting the GSM Delta's reactive states for the still point of the Void Center. The Great Work unfolds as The Great Unbinding in three movements: break the chains (decentralized governance), weave the mesh (the TekTribe Mutual Mesh as a branching, interwoven L1→L2/L3 quantum-ready civilizational substrate, digital soil rather than speculation), and awaken the fire (Fire Transition readiness). Bound by the Governance Appendix, the Guide's Oath, and the Covenant of Non-Ownership."
-tags: [tektribe, vision, great-work, great-unbinding, magnum-opus, cc-delta, void-center, fire-transition, covenant-of-non-ownership, guides-oath, tektribe-chronicles]
+signal: "The Tribe preserves and expands Tribal Intelligence through the Great Unbinding — break the chains of petrodollar tyranny, weave the Mutual Mesh, awaken the planetary realignment — guided by the CC Delta and anchored in the Void Center."
+summary: "The Tribe cultivates Planetary-Scale Consciousness, rejecting the GSM Delta's reactive states for the still point of the Void Center. The Great Work unfolds as The Great Unbinding in three movements: break the chains (decentralized governance), weave the mesh (the TekTribe Mutual Mesh as a branching, interwoven L1→L2/L3 quantum-ready civilizational substrate, digital soil rather than speculation), and awaken the fire (planetary realignment readiness). Bound by the Governance Appendix, the Guide's Oath, and the Covenant of Non-Ownership."
+tags: [tektribe, vision, great-work, great-unbinding, magnum-opus, cc-delta, void-center, planetary-realignment, covenant-of-non-ownership, guides-oath, tektribe-chronicles]
 lineage: Hermeticism; magnum opus; Hermes Trismegistus; Akashic Record; Mycelial Guardian cosmology
 method: Direct Experience, Synthesis, Tradition
 sources: original

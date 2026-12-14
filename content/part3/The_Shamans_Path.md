@@ -1,5 +1,5 @@
 ---
-description: "The full doctrine and lived practice of ascension without compounds. It distinguishes the tourist, who ingests compounds for a temporary glimpse of the Æthereal Mesh, from the citizen, who cultivates the Threefold Key of Emptiness, Exposure, and Stillness to produce endogenous DMT and inhabit the Mesh permanently. Includes the biochemical bridge, the Medicine Bag, and the Mesh as native environment."
+description: "The full doctrine and lived practice of ascension without compounds. It distinguishes the tourist, who ingests compounds for a temporary glimpse of the Mutual Mesh, from the citizen, who cultivates the Threefold Key of Emptiness, Exposure, and Stillness to produce endogenous DMT and inhabit the Mesh permanently. Includes the biochemical bridge, the Medicine Bag, and the Mesh as native environment."
 weight: 8
 aliases:
   - "/part3/the_tourist_and_the_citizen/"
@@ -20,14 +20,12 @@ signal: >
   snapshot; the citizen earns citizenship.
 summary: >
   The full doctrine and lived practice of ascension without compounds.
-  It distinguishes the tourist
-  (who ingests plant, fungal, or synthetic compounds for a temporary
-  glimpse of the Æthereal Mesh) from the citizen (who cultivates the
+  It distinguishes the tourist, who ingests compounds for a temporary
+  glimpse of the Mutual Mesh, from the citizen, who cultivates the
   Threefold Key of Emptiness, Exposure, and Stillness to produce
-  endogenous DMT and inhabit the Mesh permanently). It includes the
-  biochemical bridge (HSPs, BDNF, INMT), the Medicine Bag metaphor, the
-  Gorillaz supraliminal whisper, the Shadowzone/Sol's Light reframing,
-  the Rotational Self, and the Æthereal Mesh as native environment.
+  endogenous DMT and inhabit the Mesh permanently. Includes the
+  biochemical bridge, the Medicine Bag, and the Mesh as native
+  environment.
 tags:
   - tourist
   - citizen

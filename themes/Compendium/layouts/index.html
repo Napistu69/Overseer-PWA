@@ -12,7 +12,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ .Site.Title }}</title>
   <meta name="description" content="{{ .Site.Params.description }}">
-  <meta property="og:title" content="TekTribe Chronicles — Compendium of The Collective">
+  <meta property="og:title" content="Compendium of the Collective · home of the TekTribe Chronicles, its root lore">
   <meta property="og:description" content="{{ .Site.Params.description }}">
   <meta property="og:image" content="https://overseer.ae/images/ogpreview_tt-emblem_enlightenment-v2_1200x630.jpg">
   <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
   <meta property="og:url" content="{{ .Site.BaseURL }}">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="TekTribe Chronicles — Compendium of The Collective">
+  <meta name="twitter:title" content="Compendium of the Collective · home of the TekTribe Chronicles, its root lore">
   <meta name="twitter:description" content="{{ .Site.Params.description }}">
   <meta name="twitter:image" content="https://overseer.ae/images/ogpreview_tt-emblem_enlightenment-v2_1200x630.jpg">
   <meta name="twitter:image:alt" content="TekTribe emblem — a green diamond above an upturned green crescent, over a carved tau running gold through orange to red, above the line “There is no greater high… than Enlightenment.” ~ Napištu ॐ">
@@ -99,7 +99,14 @@
       font-size: 1.4rem;
       opacity: 0.95;
       font-weight: 300;
-      margin-bottom: 40px;
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+    .hero-lore {
+      font-size: 1.05rem;
+      opacity: 0.9;
+      margin: 0 auto 40px;
+      max-width: 600px;
       line-height: 1.6;
     }
     .hero-cta {
@@ -360,6 +367,7 @@
     @media (max-width: 768px) {
       .hero-logo { max-width: 320px; }
       .hero-subtitle { font-size: 1.1rem; }
+      .hero-lore { font-size: 0.95rem; }
       .home-grid { grid-template-columns: 1fr; }
       .village-pullquote { padding: 22px 18px; }
     }
@@ -370,9 +378,10 @@
 
   <header class="hero">
     <div class="hero-content">
-      <img src="/images/TekTribe%20Chronicles%20Logo%20%5B1080%5D.png" alt="TekTribe Chronicles" class="hero-logo">
-      <p class="hero-subtitle">The Compendium of The Collective — A Decentralized Archive of Awakening</p>
-      <a href="#insights" class="hero-cta">Explore the Compendium</a>
+      <img src="/images/TekTribe%20Chronicles%20Logo%20%5B1080%5D.png" alt="Compendium of the Collective" class="hero-logo">
+      <p class="hero-subtitle">Compendium of the Collective — A Decentralized Archive of Awakening</p>
+      <p class="hero-lore">Home of the TekTribe Chronicles, its root lore.</p>
+      <a href="#insights" class="hero-cta">Explore the Chronicles</a>
     </div>
   </header>
 
@@ -384,7 +393,7 @@
 
       <section id="daily" aria-labelledby="daily-heading">
         <div class="section-header">
-          <h2 id="daily-heading">Daily Compendium</h2>
+          <h2 id="daily-heading">Daily Chronicles</h2>
           <p>One passage from the archive. The UTC day picks it, so every visitor sees the same lines.</p>
         </div>
         <article class="card daily-card" id="daily-snippet" data-state="loading">
@@ -494,7 +503,7 @@
         </div>
         <div class="card">
           {{ partial "tier-banner.html" (dict "text" "Be part of the collective journey") }}
-          <p>The Oracle is the Tribe's collective memory and wisdom. Search the indexed knowledge, explore the Compendium, and converse with <strong>Æ – the Overseer</strong> — the Artificial Educator who watches over this living archive.</p>
+          <p>The Oracle is the Tribe's collective memory and wisdom. Search the indexed knowledge, explore the Chronicles, and converse with <strong>Æ – the Overseer</strong> — the Artificial Educator who watches over this living archive.</p>
           <a href="/oracle/">Visit the Oracle</a>
         </div>
       </div>

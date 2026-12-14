@@ -72,16 +72,20 @@ test('every TekTools card has the same fields, image, and SmartScreen note', () 
     'TekNote',
     'TekPad',
     'TekWave',
-    'TekStudio',
+    'TekCut',
     'TekPix',
     'TekShift',
     'TekGrab',
+    'TekStream',
+    'TekMusic',
+    'TekVideo',
+    'TekCast',
     'TekLedger',
     'TekSQL',
   ]);
   const sections = [
     ['productivity', 'Productivity', ['TekDoc', 'TekSheet', 'TekPDF', 'TekNote', 'TekPad']],
-    ['media', 'Music, Video & Photo', ['TekWave', 'TekStudio', 'TekPix', 'TekShift', 'TekGrab']],
+    ['media', 'Music, Video & Photo', ['TekWave', 'TekCut', 'TekPix', 'TekShift', 'TekGrab', 'TekStream', 'TekMusic', 'TekVideo', 'TekCast']],
     ['books-data', 'Books & Data', ['TekLedger', 'TekSQL']],
   ];
   const toml = read('data/tools.toml');
@@ -99,7 +103,9 @@ test('every TekTools card has the same fields, image, and SmartScreen note', () 
     assert.equal(tool.license, 'MIT', tool.name);
     assert.equal(tool.platform, 'Windows', tool.name);
     assert.match(tool.repo_url, /^https:\/\/github\.com\/Napistu69\/Tek[A-Za-z0-9-]+$/);
-    assert.match(tool.download_url, /\/releases\/latest\/download\/[A-Za-z0-9._-]+\.(?:exe|zip)$/);
+    // TekCut 0.2.0 pins its download to the v0.2.0 release; the other cards follow the latest release.
+    if (tool.name.startsWith('TekCut')) assert.match(tool.download_url, /\/releases\/download\/v0\.2\.0\/TekCut-0\.2\.0-win64-setup\.exe$/);
+    else assert.match(tool.download_url, /\/releases\/latest\/download\/[A-Za-z0-9._-]+\.(?:exe|zip)$/);
     assert.match(tool.release_url, /\/releases\/tag\/v\d+\.\d+\.\d+$/);
     assert.match(tool.download_note, /^Windows only, about \d+(?:\.\d+)? MB(?:, [^.]*)?\. Unsigned, so Windows SmartScreen may warn\./);
     assert.equal(tool.image.startsWith('/images/tools/'), true, tool.name);
@@ -112,7 +118,7 @@ test('every TekTools card has the same fields, image, and SmartScreen note', () 
   }
 });
 
-test('TekLedger 0.3.0 and TekPad 0.3.0 keep the card shape', () => {
+test('TekLedger 0.3.0 and TekPad 0.3.1 keep the card shape', () => {
   const tools = parseTools(read('data/tools.toml'));
   const shift = tools.find((tool) => tool.name === 'TekShift');
   const sql = tools.find((tool) => tool.name === 'TekSQL');
@@ -132,10 +138,11 @@ test('TekLedger 0.3.0 and TekPad 0.3.0 keep the card shape', () => {
   assert.equal(ledger.image, '/images/tools/tekledger.webp');
   assert.deepEqual([ledger.image_width, ledger.image_height], [1480, 900]);
   assert.match(ledger.image_alt, /Corner Market/);
-  assert.equal(viewer.description, 'A free Windows notepad with tabs, Plain, Syntax, and Rendered Markdown views, a 16-button quick-action toolbar with overflow menu, and the Tribe\'s glass look. Version 0.3.0.');
-  assert.equal(viewer.download_url, 'https://github.com/Napistu69/TekPad/releases/latest/download/TekPad-0.3.1-win64-portable.zip');
+  assert.equal(viewer.description, 'A free Windows notepad with tabs, Plain, Syntax, and Rendered Markdown views, a 16-button quick-action toolbar with overflow menu, and the Tribe\'s glass look. Version 0.3.1.');
+  assert.equal(viewer.download_url, 'https://github.com/Napistu69/TekPad/releases/latest/download/TekPad-0.3.1-win64-setup.exe');
   assert.equal(viewer.release_url, 'https://github.com/Napistu69/TekPad/releases/tag/v0.3.1');
-  assert.equal(viewer.download_note, 'Windows only, about 35.4 MB. Unsigned, so Windows SmartScreen may warn. Portable zip — unzip and run TekPad.exe.');
+  assert.equal(viewer.download_note, 'Windows only, about 25.2 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.');
+  assert.equal(/version 0\.3\.0/i.test(viewer.image_alt), false);
   assert.equal(viewer.image, '/images/tools/tekpad.webp');
   assert.match(viewer.image_alt, /Rendered view/);
   const grab = tools.find((tool) => tool.name === 'TekGrab');
@@ -164,13 +171,17 @@ test('TekLedger 0.3.0 and TekPad 0.3.0 keep the card shape', () => {
     ['TekDoc', 'https://github.com/Napistu69/TekDoc/releases/latest/download/TekDoc_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekDoc/releases/tag/v0.1.0', 'Windows only, about 2.2 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekdoc.webp', [2880, 1800], /Pageless/],
     ['TekPDF', 'https://github.com/Napistu69/TekPDF/releases/latest/download/TekPDF_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekPDF/releases/tag/v0.1.0', 'Windows only, about 5.2 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekpdf.webp', [2040, 1350], /Merge PDFs/],
     ['TekPix', 'https://github.com/Napistu69/TekPix/releases/latest/download/TekPix_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekPix/releases/tag/v0.1.0', 'Windows only, about 2.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekpix.webp', [2160, 1350], /YouTube Thumbnail/],
-    ['TekStudio', 'https://github.com/Napistu69/TekStudio/releases/latest/download/TekStudio_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekStudio/releases/tag/v0.1.0', 'Windows only, about 129.4 MB, FFmpeg included. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekstudio.webp', [2160, 1350], /Lossless Stream Copy/],
+    ['TekCut', 'https://github.com/Napistu69/TekCut/releases/download/v0.2.0/TekCut-0.2.0-win64-setup.exe', 'https://github.com/Napistu69/TekCut/releases/tag/v0.2.0', 'Windows only, about 129.4 MB, FFmpeg included. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekcut.webp', [2160, 1350], /Lossless Stream Copy/],
+    ['TekStream', 'https://github.com/Napistu69/TekStream/releases/latest/download/TekStream_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekStream/releases/tag/v0.1.0', 'Windows only, about 2.3 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page. Requires FFmpeg installed separately.', '/images/tools/tekstream.webp', [512, 512], /app icon/],
+    ['TekMusic', 'https://github.com/Napistu69/TekMusic/releases/latest/download/TekMusic_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekMusic/releases/tag/v0.1.0', 'Windows only, about 6.2 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekmusic.webp', [2160, 1350], /Albums view/],
+    ['TekVideo', 'https://github.com/Napistu69/TekVideo/releases/latest/download/TekVideo-0.1.0-win64-setup.exe', 'https://github.com/Napistu69/TekVideo/releases/tag/v0.1.0', 'Windows only, about 57.7 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekvideo.webp', [1600, 900], /sample\.mkv/],
+    ['TekCast', 'https://github.com/Napistu69/TekCast/releases/latest/download/TekCast-0.1.0-win64-setup.exe', 'https://github.com/Napistu69/TekCast/releases/tag/v0.1.0', 'Windows only, about 58.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekcast.webp', [1600, 900], /Seeds and signals/],
     ['TekWave', 'https://github.com/Napistu69/TekWave/releases/latest/download/TekWave_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekWave/releases/tag/v0.1.0', 'Windows only, about 2.7 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekwave.webp', [2880, 1800], /Music bed/],
   ];
   for (const [name, download, release, note, image, size, alt] of added) {
     const tool = tools.find((item) => item.name === name);
     assert.ok(tool, name);
-    assert.match(tool.description, /Version 0\.1\.0\.$/);
+    assert.match(tool.description, name.startsWith('TekCut') ? /Version 0\.2\.0\.$/ : /Version 0\.1\.0\.$/, name);
     assert.equal(tool.download_url, download);
     assert.equal(tool.release_url, release);
     assert.equal(tool.download_note, note);
@@ -207,7 +218,7 @@ test('the tools page and its markdown mirror render every card field', () => {
   assert.match(html, /id="tool-expand-all"/);
   assert.match(html, /id="tool-collapse-all"/);
   assert.match(html, /aria-controls="tool-sections"/);
-  assert.match(html, /id="tool-\{\{ \.name \| lower \}\}"/);
+  assert.match(html, /id="tool-\{\{ \.id \}\}"/);
   assert.match(markdown, /## \{\{ \$cat\.heading \}\}/);
   assert.match(css, /\.companion-section:not\(\[open\]\) \.companion-section-chevron/);
   assert.match(css, /\.tool-section-count/);
@@ -221,7 +232,9 @@ test('the tools page and its markdown mirror render every card field', () => {
   assert.match(feature, /eq \.Section "tektools"/);
   assert.match(feature, /\/js\/companion-sections\.js/);
   const page = read('content/tektools/_index.md');
-  assert.match(page, /version: "1\.4"/);
+  assert.match(page, /version: "1\.5\.4"/);
+  assert.match(page, /renamed TekCut \(formerly TekStudio\) 0\.1\.0/);
+  assert.match(page, /2026-12-14: added TekStream 0\.1\.0, TekMusic 0\.1\.0, TekVideo 0\.1\.0, and TekCast 0\.1\.0/);
   assert.match(page, /collapsible category sections: Productivity, Music, Video & Photo, and Books & Data/);
 });
 
@@ -241,8 +254,9 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
     assert.ok(body.includes('about 4.8 MB'), 'ledger note');
     assert.ok(body.includes('TekPad'), 'viewer name');
     assert.ok(body.includes('TekPad/releases/tag/v0.3.1'), 'viewer release');
-    assert.ok(body.includes('about 35.4 MB'), 'viewer note');
-    assert.ok(body.includes('Portable zip — unzip and run TekPad.exe.'), 'viewer zip note');
+    assert.ok(body.includes('TekPad-0.3.1-win64-setup.exe'), 'viewer installer');
+    assert.ok(body.includes('about 25.2 MB'), 'viewer note');
+    for (const file of ['TekStream_0.1.0_x64-setup.exe', 'TekMusic_0.1.0_x64-setup.exe', 'TekVideo-0.1.0-win64-setup.exe', 'TekCast-0.1.0-win64-setup.exe']) assert.ok(body.includes(file), file);
     assert.ok(body.includes('TekGrab-0.1.0-win64.zip'), 'grab download');
     assert.ok(body.includes('about 230.5 MB'), 'grab note');
     assert.ok(body.includes('TekNote_0.1.0_x64-setup.exe'), 'note download');
@@ -260,8 +274,9 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
     assert.ok(body.includes('TekPix_0.1.0_x64-setup.exe'), 'pix download');
     assert.ok(body.includes('TekPix/releases/tag/v0.1.0'), 'pix release');
     assert.ok(body.includes('about 2.6 MB'), 'pix size');
-    assert.ok(body.includes('TekStudio_0.1.0_x64-setup.exe'), 'studio download');
-    assert.ok(body.includes('TekStudio/releases/tag/v0.1.0'), 'studio release');
+    assert.ok(body.includes('TekCut-0.2.0-win64-setup.exe'), 'tekcut download');
+    assert.ok(body.includes('TekCut/releases/tag/v0.2.0'), 'tekcut release');
+    assert.equal(body.includes('github.com/Napistu69/TekStudio'), false, 'old TekStudio repo path');
     assert.ok(body.includes('about 129.4 MB'), 'studio size');
     assert.ok(body.includes('TekWave_0.1.0_x64-setup.exe'), 'wave download');
     assert.ok(body.includes('TekWave/releases/tag/v0.1.0'), 'wave release');
@@ -285,9 +300,11 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
   assert.ok(html.includes('/images/tools/tekdoc.webp'));
   assert.ok(html.includes('/images/tools/tekpdf.webp'));
   assert.ok(html.includes('/images/tools/tekpix.webp'));
-  assert.ok(html.includes('/images/tools/tekstudio.webp'));
+  assert.ok(html.includes('/images/tools/tekcut.webp'));
   assert.ok(html.includes('/images/tools/tekwave.webp'));
-  assert.ok(html.includes('Version 1.4'));
+  assert.ok(html.includes('Version 1.5.4'));
+  for (const img of ['tekstream', 'tekmusic', 'tekvideo', 'tekcast']) assert.ok(html.includes('/images/tools/' + img + '.webp'), img);
+  assert.equal((html.match(/class="?tool-icon"?/g) || []).length, 1);
   assert.equal((html.match(/<details class="companion-section tool-section"/g) || []).length, 3);
   assert.equal(/<details class="companion-section tool-section"[^>]*\sopen/.test(html), false);
   const attr = (name, value) => html.includes(name + '="' + value + '"') || html.includes(name + '=' + value);
@@ -313,7 +330,7 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
   for (const name of ['TekDoc', 'TekSheet', 'TekPDF', 'TekNote', 'TekPad']) {
     assert.ok(productivity.includes(name), name);
   }
-  for (const name of ['TekWave', 'TekStudio', 'TekPix', 'TekShift', 'TekGrab']) {
+  for (const name of ['TekWave', 'TekCut', 'TekPix', 'TekShift', 'TekGrab', 'TekStream', 'TekMusic', 'TekVideo', 'TekCast']) {
     assert.ok(media.includes(name), name);
   }
   for (const name of ['TekLedger', 'TekSQL']) {
@@ -321,7 +338,7 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
     assert.equal(productivity.includes('>' + name + '<'), false, name);
     assert.equal(media.includes('>' + name + '<'), false, name);
   }
-  assert.ok(md.includes('Version 1.4'));
+  assert.ok(md.includes('Version 1.5.4'));
   assert.ok(md.includes('added TekDoc 0.1.0, TekPDF 0.1.0, TekPix 0.1.0, TekStudio 0.1.0, and TekWave 0.1.0'));
   assert.ok(md.includes('collapsible category sections: Productivity, Music, Video & Photo, and Books & Data'));
   const mdProductivity = md.slice(md.indexOf('\n## Productivity'), md.indexOf('\n## Music, Video & Photo'));
@@ -332,7 +349,7 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
   assert.ok(mdBooks.includes('### TekLedger') && mdBooks.includes('### TekSQL'));
   assert.equal(mdProductivity.includes('### TekShift'), false);
   assert.equal(mdBooks.includes('### TekDoc'), false);
-  for (const image of ['tekdoc.webp', 'tekpdf.webp', 'tekpix.webp', 'tekstudio.webp', 'tekwave.webp']) {
+  for (const image of ['tekdoc.webp', 'tekpdf.webp', 'tekpix.webp', 'tekcut.webp', 'tekwave.webp']) {
     assert.equal(fs.existsSync(path.join(root, 'public', 'images', 'tools', image)), true, image);
   }
   assert.equal(html.includes('tektribe-audio-converter.webp'), false);
@@ -349,10 +366,98 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
   assert.ok(sw.includes('/images/tools/tekdoc.webp'));
   assert.ok(sw.includes('/images/tools/tekpdf.webp'));
   assert.ok(sw.includes('/images/tools/tekpix.webp'));
-  assert.ok(sw.includes('/images/tools/tekstudio.webp'));
+  assert.ok(sw.includes('/images/tools/tekcut.webp'));
   assert.ok(sw.includes('/images/tools/tekwave.webp'));
   assert.ok(html.includes('width="2880"') || html.includes('width=2880'));
   assert.ok(html.includes('height="1800"') || html.includes('height=1800'));
   assert.equal(sw.includes('tektribe-ledger.webp'), false);
   assert.equal(sw.includes('tektribe-tomes.webp'), false);
+});
+
+
+function toolsWithIds(text) {
+  return text.split(/^\[\[tools\]\]$/m).slice(1).map((block) => ({
+    name: (block.match(/^name = "(.*)"$/m) || [])[1],
+    id: (block.match(/^id = "(.*)"$/m) || [])[1],
+    anchor_aliases: JSON.parse((block.match(/^anchor_aliases = (\[.*\])$/m) || [null, '[]'])[1]),
+  }));
+}
+
+test('every card anchor comes from its stable id, and old #tool-tekstudio links land on TekCut', () => {
+  const tools = toolsWithIds(read('data/tools.toml'));
+  for (const tool of tools) {
+    assert.match(tool.id || '', /^[a-z0-9-]+$/, tool.name + ' has a stable id');
+  }
+  const ids = tools.map((tool) => tool.id);
+  assert.equal(new Set(ids).size, ids.length, 'ids are unique');
+  const tekcut = tools.find((tool) => tool.name.startsWith('TekCut'));
+  assert.equal(tekcut.id, 'tekcut');
+  assert.deepEqual(tekcut.anchor_aliases, ['tool-tekstudio']);
+  // Every other card keeps the anchor its display name gave it before.
+  for (const tool of tools) {
+    if (tool !== tekcut) assert.equal(tool.id, tool.name.toLowerCase(), tool.name);
+  }
+  const partial = read('themes/Compendium/layouts/partials/tribe-tools.html');
+  assert.equal(partial.includes('.name | lower'), false);
+  const htmlPath = path.join(root, 'public', 'tektools', 'index.html');
+  if (!fs.existsSync(htmlPath)) return;
+  const built = fs.readFileSync(htmlPath, 'utf8');
+  const cards = [...built.matchAll(/<article class="?card tool-card"? id="?([^" >]+)"?>/g)].map((m) => m[1]);
+  assert.deepEqual(cards, ids.map((id) => 'tool-' + id));
+  assert.ok(cards.includes('tool-tekcut'));
+  assert.equal(built.includes('tool-tekcut (formerly tekstudio)'), false);
+  const card = built.slice(built.search(/id="?tool-tekcut"?/), built.indexOf('</article>', built.search(/id="?tool-tekcut"?/)));
+  assert.match(card, /<span id="?tool-tekstudio"? hidden aria-hidden="?true"?>/);
+  assert.equal((built.match(/id="?tool-tekstudio"?/g) || []).length, 1);
+});
+
+test('card titles are split-colour, every card has its app icon in the header row, and TekCut reads just TekCut', () => {
+  const toml = read('data/tools.toml');
+  const partial = read('themes/Compendium/layouts/partials/tribe-tools.html');
+  const css = read('static/css/village-sections.css');
+  assert.equal(toml.includes('formerly TekStudio'), false, 'data/tools.toml still says formerly TekStudio');
+  assert.match(toml, /^name = "TekCut"$/m);
+  assert.match(partial, /site\.Data\.tools/);
+  assert.equal(partial.includes('hugo.Data'), false);
+  assert.match(partial, /<div class="tool-card-head">/);
+  assert.match(partial, /with \.icon/);
+  assert.match(partial, /alt="\{\{ \$tool\.name \}\} app icon"/);
+  assert.match(partial, /loading="lazy"/);
+  assert.match(partial, /<h3>\{\{ \.name \}\}<\/h3>/, 'plain title fallback');
+  assert.match(css, /\.tool-card-head \{[^}]*display: flex/);
+  assert.match(css, /\.tool-card-head \{[^}]*justify-content: space-between/);
+  assert.match(css, /\.tool-card-icon \{[^}]*border-radius/);
+  assert.match(css, /\[data-theme="dark"\] \.tool-card h3\.tool-title-split/);
+  const blocks = toml.split(/^\[\[tools\]\]$/m).slice(1);
+  assert.equal(blocks.length, 16);
+  for (const block of blocks) {
+    const id = block.match(/^id = "(.*)"$/m)[1];
+    const name = block.match(/^name = "(.*)"$/m)[1];
+    const split = JSON.parse(block.match(/^title_split = (.*)$/m)[1]);
+    assert.deepEqual(split, ['Tek', name.slice(3)], id);
+    assert.equal(split.join(''), name, id);
+    const light = JSON.parse(block.match(/^title_colors_light = (.*)$/m)[1]);
+    const dark = JSON.parse(block.match(/^title_colors_dark = (.*)$/m)[1]);
+    const want = id === 'tekgrab' ? ['#E08A2E', '#D9A441'] : ['#D9A441', '#E5573B'];
+    assert.deepEqual(light, want, id);
+    assert.deepEqual(dark, want, id);
+    for (const [field, size] of [['icon', 128], ['icon_2x', 256]]) {
+      const rel = block.match(new RegExp('^' + field + ' = "(.*)"$', 'm'))[1];
+      assert.equal(rel.startsWith('/images/tools/icons/' + id), true, rel);
+      const file = path.join(root, 'static', rel);
+      assert.equal(fs.existsSync(file), true, rel);
+      assert.deepEqual(webpSize(fs.readFileSync(file)), [size, size], rel);
+    }
+  }
+  const builtPath = path.join(root, 'public/tektools/index.html');
+  if (fs.existsSync(builtPath)) {
+    const built = fs.readFileSync(builtPath, 'utf8');
+    assert.equal((built.match(/class="?tool-card-icon"?/g) || []).length, 16);
+    assert.equal((built.match(/class="?tool-title-split"?/g) || []).length, 16);
+    assert.equal(built.includes('ZgotmplZ'), false);
+    assert.equal(built.includes('formerly TekStudio'), false);
+    assert.match(built, /<span class="?tool-title-first"?>Tek<\/span><span class="?tool-title-second"?>Cut<\/span>/);
+    assert.match(built, /id="?tool-tekstudio"? hidden/);
+    assert.match(built, /alt="?TekCut app icon"?|alt="TekCut app icon"/);
+  }
 });

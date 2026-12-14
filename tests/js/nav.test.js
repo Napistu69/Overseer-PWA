@@ -51,6 +51,7 @@ test('core tabs come first, then the compendium, and nothing follows it', () => 
   const core = [
     ['Village', '/'],
     ['Vision', '/about/'],
+    ['Roadmap', '/roadmap/'],
     ['Voices', '/voices/'],
     ['Companions', '/silicon-companions/'],
     ['TekTools', '/tektools/'],

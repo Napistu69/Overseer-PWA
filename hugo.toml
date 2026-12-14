@@ -1,6 +1,6 @@
 baseURL = 'https://overseer.ae'
 locale = 'en-us'
-title = 'TekTribe Chronicles'
+title = 'Compendium of the Collective'
 theme = 'Compendium'
 
 # An empty taxonomy table clears Hugo's default tags and categories.

@@ -109,7 +109,7 @@
       border-top: 2px solid #4A7C59;
     `;
     banner.innerHTML = `
-      <p style="margin: 0 0 8px 0; font-size: 0.95rem;">Install TekTribe Chronicles</p>
+      <p style="margin: 0 0 8px 0; font-size: 0.95rem;">Install Compendium of the Collective</p>
       <button id="pwa-install-btn" style="
         background: #4A7C59;
         color: white;

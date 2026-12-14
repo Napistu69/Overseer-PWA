@@ -26,6 +26,11 @@ url = "/about/"
 group = "core"
 
 [[items]]
+label = "Roadmap"
+url = "/roadmap/"
+group = "core"
+
+[[items]]
 # Short nav label. The page title stays Tribemember Voices.
 label = "Voices"
 url = "/voices/"
