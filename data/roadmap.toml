@@ -176,9 +176,9 @@ check_count = "tektools"
 
   [[tracks.milestones]]
   title = "TekCut (formerly TekStudio)"
-  version = "0.1.0"
-  date = "2026-12-12"
-  url = "https://github.com/Napistu69/TekCut/releases/tag/v0.1.0"
+  version = "0.2.0"
+  date = "2026-12-14"
+  url = "https://github.com/Napistu69/TekCut/releases/tag/v0.2.0"
   state = "shipped"
   public = true
 

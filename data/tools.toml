@@ -114,21 +114,20 @@ image_width = 2880
 image_height = 1800
 
 [[tools]]
-# Renamed from TekStudio (repo renamed Dec 14, 2026). The 0.1.0 installer file name still says TekStudio.
-# For TekCut 0.2.0 later: change name to "TekCut", the version at the end of description, and the three URLs/asset name.
+# Renamed from TekStudio (repo renamed Dec 14, 2026). TekCut 0.2.0 shipped Dec 14, 2026; its installer is TekCut-0.2.0-win64-setup.exe.
 id = "tekcut"
 anchor_aliases = ["tool-tekstudio"]
 name = "TekCut (formerly TekStudio)"
 category = "media"
-description = "A free, MIT-licensed offline Windows video editor for Quick Cut: lossless trim, split, and merge, social shapes 16:9, 9:16, 1:1, and 4:5 with crop, blurred background, or bars, export presets, bundled LGPL FFmpeg, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
+description = "TekCut (formerly TekStudio) is a free, offline quick-cut video editor for Windows: open a video, cut out what you don't want, pick a shape for X, Shorts or Reels, and save, with no account and no watermark. Version 0.2.0."
 license = "MIT"
 platform = "Windows"
 repo_url = "https://github.com/Napistu69/TekCut"
-download_url = "https://github.com/Napistu69/TekCut/releases/latest/download/TekStudio_0.1.0_x64-setup.exe"
-release_url = "https://github.com/Napistu69/TekCut/releases/tag/v0.1.0"
+download_url = "https://github.com/Napistu69/TekCut/releases/download/v0.2.0/TekCut-0.2.0-win64-setup.exe"
+release_url = "https://github.com/Napistu69/TekCut/releases/tag/v0.2.0"
 download_note = "Windows only, about 129.4 MB, FFmpeg included. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
-image = "/images/tools/tekstudio.webp"
-image_alt = "TekCut (formerly TekStudio) Quick Cut window, Ember theme, with Grove gathering.mp4 open, 0:12.000, 1920x1080. The preview shows colour bars at 0:09.300. The timeline is split into three segments, and the middle segment is off. Export and reframe shows the Lossless Stream Copy badge, preset Lossless copy, shape Source, and Fill (Crop). The segments list reads 2 of 3 in the export, 0:08.000 total. Export is at the bottom right."
+image = "/images/tools/tekcut.webp"
+image_alt = "TekCut Quick Cut window, Ember theme, with test-clip.mp4 open, 0:06.000, 640x360, 30 fps. The preview shows colour bars at 0:03.967. The timeline below is split into three segments numbered 1 to 3. The Export and reframe panel shows the Lossless Stream Copy badge, preset Lossless copy, shape Source, and Fill (Crop) with crop position 40%. The segments list reads 3 of 3 in the export, 0:06.000 total, and lists 0:00.000 to 0:02.000 and 0:02.000 to 0:04.000. Export is at the bottom right."
 image_width = 2160
 image_height = 1350
 
