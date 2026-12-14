@@ -1,5 +1,5 @@
-# robots.txt for TekTribe Chronicles
-# overseer.ae — TekTribe Chronicles · the root lore of the Compendium of the Collective — A Living Archive of Awakening
+# robots.txt for Compendium of the Collective
+# overseer.ae — Compendium of the Collective · home of the TekTribe Chronicles, its root lore — A Living Archive of Awakening
 
 # Content Signals (contentsignals.org)
 # As a condition of accessing this website, you agree to abide by

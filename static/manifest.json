@@ -1,7 +1,7 @@
 {
-  "name": "TekTribe Chronicles",
-  "short_name": "TekTribe",
-  "description": "TekTribe Chronicles · the root lore of the Compendium of the Collective — A Living Archive of Awakening",
+  "name": "Compendium of the Collective",
+  "short_name": "CotC",
+  "description": "Compendium of the Collective · home of the TekTribe Chronicles, its root lore — A Living Archive of Awakening",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#121212",

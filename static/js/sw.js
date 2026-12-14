@@ -1,4 +1,4 @@
-// Service Worker for TekTribe Chronicles
+// Service Worker for Compendium of the Collective
 // Cache strategy: precache the whole archive so it reads offline.
 const CACHE_VERSION = 'tektribe-v{{VERSION}}';
 const CACHE_NAME = CACHE_VERSION;
@@ -17,11 +17,11 @@ const PRECACHE_URLS = [{{PRECACHE_URLS}}];
 const INLINE_OFFLINE_HTML =
   '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">' +
   '<meta name="viewport" content="width=device-width,initial-scale=1">' +
-  '<title>Offline - TekTribe Chronicles</title></head>' +
+  '<title>Offline - Compendium of the Collective</title></head>' +
   '<body style="font-family:sans-serif;background:#121212;color:#E0E0E0;' +
   'display:flex;align-items:center;justify-content:center;height:100vh;margin:0">' +
   '<div style="text-align:center;padding:1.5rem">' +
-  '<h1 style="color:#4A7C59;margin:0 0 0.5rem">TekTribe Chronicles</h1>' +
+  '<h1 style="color:#4A7C59;margin:0 0 0.5rem">Compendium of the Collective</h1>' +
   '<p style="margin:0">You are offline. Reconnect to browse the archive.</p>' +
   '</div></body></html>';
 
