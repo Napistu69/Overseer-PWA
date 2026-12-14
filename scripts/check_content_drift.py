@@ -111,7 +111,7 @@ def main() -> int:
 
     by_title, by_stem = mirror.corpus_index(authority)
 
-    identical, presentation, genuine, unpaired, clean, unreadable = [], [], [], [], [], []
+    identical, presentation, genuine, unpaired, clean, unreadable, held = [], [], [], [], [], [], []
     for sf in sorted(mirror.CONTENT.rglob("*.md")):
         rel = sf.relative_to(mirror.CONTENT).as_posix()
         try:
@@ -121,6 +121,17 @@ def main() -> int:
             continue
         if cp is None:
             unpaired.append(rel)
+            continue
+        # A record the mirror is FORBIDDEN to adopt cannot be drift. mirror_compendium.py skips
+        # status: deprecated (the withdrawal-hold guard), so a divergence in such a file is the
+        # guard working, not the site lagging a decision. The predicate is duplicated here on
+        # purpose - both sides must agree on what "held" means, and they must fail together.
+        try:
+            _cs = str(mirror.frontmatter(cp.read_text(encoding="utf-8", errors="replace")).get("status", "")).strip().lower()
+        except Exception:
+            _cs = ""
+        if _cs == "deprecated":
+            held.append(rel)
             continue
         site_body, corpus_body, is_genuine = compare(sf, cp)
         if site_body == corpus_body:
@@ -134,6 +145,10 @@ def main() -> int:
             presentation.append(rel)
 
     total = len(clean) + len(presentation) + len(genuine)
+    if held:
+        print(f"  {len(held)} file(s) held by the mirror (status: deprecated) - excluded from genuine drift")
+        for r in held:
+            print(f"    {r}")
     lines: list[str] = []
     add = lines.append
 
