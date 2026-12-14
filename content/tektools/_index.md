@@ -3,9 +3,10 @@ aliases:
   - /tribe-tools/
   - /open-source-software/
 title: "TekTools"
-version: "1.4"
+version: "1.5"
 description: "Small programs from the Tribe, published under open licenses."
 changelog:
+  - "2026-12-14: added TekStream 0.1.0, TekMusic 0.1.0, TekVideo 0.1.0, and TekCast 0.1.0 to Music, Video & Photo, and updated the TekPad card to 0.3.1 with its new Windows installer. TekVideo and TekCast show Ember-theme screenshots; TekStream and TekMusic show their app icons until screenshots are published. Sixteen tools now sit in the three category sections. v1.4 -> v1.5."
   - "2026-12-12: added TekDoc 0.1.0, TekPDF 0.1.0, TekPix 0.1.0, TekStudio 0.1.0, and TekWave 0.1.0, with Ember-theme screenshots, Windows installers, and portable zips. The twelve tools sit in collapsible category sections: Productivity, Music, Video & Photo, and Books & Data."
   - "2026-12-12: added TekSheet 0.1.0, with the Ember window, the Windows installer, and the portable zip."
   - "2026-12-12: cards name TekShift 2.0.0, TekSQL 0.2.0, TekPad 0.3.0, and TekLedger 0.3.0, with the current screenshots and GitHub links. Added TekGrab 0.1.0 and TekNote 0.1.0."

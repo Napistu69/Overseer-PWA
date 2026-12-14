@@ -1,0 +1,52 @@
+{{- /* /roadmap/. Rows live in data/roadmap.toml; only public = true renders. The strip comes from partials/roadmap-counts.html, computed and never typed. */ -}}
+{{- $d := site.Data.roadmap -}}
+{{- $c := partial "roadmap-counts.html" . -}}
+<section id="roadmap" aria-label="{{ .Title }}">
+  {{ partial "page-header-tile.html" (dict
+    "title" .Title
+    "version" .Params.version
+    "paragraphs" (slice (strings.TrimSpace .Plain))
+  ) }}
+  <p class="roadmap-strip">{{ $c.strip }}</p>
+  {{- range $d.tracks }}
+  <details class="companion-section roadmap-track" id="{{ .id }}" open>
+    <summary class="companion-section-summary">
+      <h2 id="{{ .id }}-heading">{{ .name }}</h2>
+      <span class="roadmap-status">{{ .status }}</span>
+      <svg class="companion-section-chevron" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+        <path d="M3 6 L8 11 L13 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </summary>
+    <div class="roadmap-panel" id="{{ .id }}-panel">
+      {{- with .summary }}
+      <p class="roadmap-summary">{{ . }}</p>
+      {{- end }}
+      <ul class="roadmap-list">
+        {{- range where .milestones "public" true }}
+        <li class="roadmap-item roadmap-{{ .state }}">
+          {{- if .route }}<a href="{{ .route | relURL }}">{{ .title }}</a>
+          {{- else if .url }}<a href="{{ .url }}" rel="noopener noreferrer">{{ .title }}</a>
+          {{- else }}{{ .title }}{{ end }}
+          {{- if and .version (not .version_prefix) }} {{ .version }}{{ end }}
+          {{- if .version_prefix }} <span class="roadmap-when">— {{ .version_prefix }} {{ .version }}{{ with .date }}, {{ (time.AsTime .).Format "Jan 2, 2006" }}{{ end }}</span>
+          {{- else if .date }} <span class="roadmap-when">— {{ (time.AsTime .date).Format "Jan 2, 2006" }}</span>
+          {{- else if eq .state "coming-soon" }} <span class="roadmap-when">— Coming soon</span>
+          {{- else if and .url (eq .state "shipped") }} <span class="roadmap-when">— live at {{ (urls.Parse .url).Host }}</span>
+          {{- end }}
+        </li>
+        {{- end }}
+      </ul>
+    </div>
+  </details>
+  {{- end }}
+  {{- with where $d.next_up "public" true }}
+  <section class="roadmap-next" aria-labelledby="next-up-heading">
+    <h2 id="next-up-heading">Next up</h2>
+    <ul class="roadmap-list">
+      {{- range . }}
+      <li class="roadmap-item">{{ .title }}</li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+</section>

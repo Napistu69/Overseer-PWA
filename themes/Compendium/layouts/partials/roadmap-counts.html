@@ -1,0 +1,20 @@
+{{- /* Roadmap counts, computed and never typed: distinct shipped TekTools rows, data/homepage.toml
+   [[public_bots]], and live Part pages (drafts are not built). Fails the build when a row or
+   summary marked check_count in data/roadmap.toml no longer carries its computed number. */ -}}
+{{- $d := site.Data.roadmap -}}
+{{- $roman := slice "I" "II" "III" "IV" "V" "VI" "VII" "VIII" "IX" "X" -}}
+{{- $toolNames := slice -}}
+{{- range $d.tracks }}{{ if eq .id "tektools" }}{{ range .milestones }}{{ if and .public (eq .state "shipped") }}{{ $toolNames = $toolNames | append .title }}{{ end }}{{ end }}{{ end }}{{ end -}}
+{{- $threads := 0 -}}
+{{- $lastPart := -1 -}}
+{{- range $i, $r := $roman }}{{ with site.GetPage (printf "/part%d" (add $i 1)) }}{{ $n := len .RegularPages }}{{ $threads = add $threads $n }}{{ if gt $n 0 }}{{ $lastPart = $i }}{{ end }}{{ end }}{{ end -}}
+{{- $parts := "" -}}
+{{- if ge $lastPart 0 }}{{ $parts = printf "Parts I–%s live" (index $roman $lastPart) }}{{ end -}}
+{{- $counts := dict "tektools" (len (uniq $toolNames)) "companions" (len site.Data.homepage.public_bots) "threads" $threads -}}
+{{- range $d.tracks }}
+{{- if .check_count }}{{ if not (strings.Contains .summary (string (index $counts .check_count))) }}{{ errorf "roadmap: track %q summary %q does not carry the computed %s count %d" .id .summary .check_count (index $counts .check_count) }}{{ end }}{{ end }}
+{{- range .milestones }}{{ if .check_count }}{{ if not (strings.Contains .title (string (index $counts .check_count))) }}{{ errorf "roadmap: row %q does not carry the computed %s count %d" .title .check_count (index $counts .check_count) }}{{ end }}{{ end }}{{ end }}
+{{- end -}}
+{{- $strip := printf "%d TekTools shipped · %d Silicon Companions · %d Compendium Threads live" (index $counts "tektools") (index $counts "companions") $threads -}}
+{{- with $parts }}{{ $strip = printf "%s · %s" $strip . }}{{ end -}}
+{{- return (merge $counts (dict "strip" $strip)) -}}

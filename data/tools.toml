@@ -80,15 +80,15 @@ image_height = 1350
 [[tools]]
 name = "TekPad"
 category = "productivity"
-description = "A free Windows notepad with tabs, Plain, Syntax, and Rendered Markdown views, a 16-button quick-action toolbar with overflow menu, and the Tribe's glass look. Version 0.3.0."
+description = "A free Windows notepad with tabs, Plain, Syntax, and Rendered Markdown views, a 16-button quick-action toolbar with overflow menu, and the Tribe's glass look. Version 0.3.1."
 license = "MIT"
 platform = "Windows"
 repo_url = "https://github.com/Napistu69/TekPad"
-download_url = "https://github.com/Napistu69/TekPad/releases/latest/download/TekPad-0.3.0-win64.zip"
-release_url = "https://github.com/Napistu69/TekPad/releases/tag/v0.3.0"
-download_note = "Windows only, about 30.4 MB. Unsigned, so Windows SmartScreen may warn. Portable zip — unzip and run TekPad.exe."
+download_url = "https://github.com/Napistu69/TekPad/releases/latest/download/TekPad-0.3.1-win64-setup.exe"
+release_url = "https://github.com/Napistu69/TekPad/releases/tag/v0.3.1"
+download_note = "Windows only, about 25.2 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
 image = "/images/tools/tekpad.webp"
-image_alt = "TekPad editor, version 0.3.0, with README.md open in Rendered view. Other tabs are quickbar.py and CHANGELOG.md. Menus are File, Edit, View, and Recent, with a row of quick-action icons. Plain, Syntax, and Rendered sit under the tabs, Rendered selected, with wrap and line numbers. The status line names README.md and Rendered."
+image_alt = "TekPad editor with README.md open in Rendered view. Other tabs are quickbar.py and CHANGELOG.md. Menus are File, Edit, View, and Recent, with a row of quick-action icons. Plain, Syntax, and Rendered sit under the tabs, Rendered selected, with wrap and line numbers. The status line names README.md and Rendered."
 image_width = 1600
 image_height = 1000
 
@@ -166,6 +166,66 @@ image = "/images/tools/tekgrab.webp"
 image_alt = "TekGrab Download window, version 0.1.0. The link field is empty and the card says no link yet. Video and MP4 are selected at 1080p, best or original. Subtitles, embed in video, and Smart Mode are off. Presets list Video 1080p MP4, Music MP3 320, Podcast Opus, and Archive MKV. The live monitor is idle. The engine lists yt-dlp, ffmpeg, and a YouTube helper, and the save folder ends in TekGrab."
 image_width = 2400
 image_height = 1500
+
+[[tools]]
+name = "TekStream"
+category = "media"
+description = "A free screen recorder and livestreamer for Windows that records and goes live at the same time, with a replay buffer and sound mixer. No account, no cloud, no telemetry. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekStream"
+download_url = "https://github.com/Napistu69/TekStream/releases/latest/download/TekStream_0.1.0_x64-setup.exe"
+release_url = "https://github.com/Napistu69/TekStream/releases/tag/v0.1.0"
+download_note = "Windows only, about 2.3 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page. Requires FFmpeg installed separately."
+image = "/images/tools/tekstream.webp"
+image_alt = "TekStream app icon: a glowing red-orange dot at the centre of three pairs of broadcast arcs shading from gold to orange to red, on a dark brown rounded square with a gold rim. No app screenshot is published yet."
+image_width = 512
+image_height = 512
+
+[[tools]]
+name = "TekMusic"
+category = "media"
+description = "A free, offline music player and library for Windows that plays the music files already on your computer, with gapless playback, search, playlists and synced lyrics. It never connects to the internet. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekMusic"
+download_url = "https://github.com/Napistu69/TekMusic/releases/latest/download/TekMusic_0.1.0_x64-setup.exe"
+release_url = "https://github.com/Napistu69/TekMusic/releases/tag/v0.1.0"
+download_note = "Windows only, about 6.2 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
+image = "/images/tools/tekmusic.webp"
+image_alt = "TekMusic app icon: a pair of joined music notes shading from gold on the left to red on the right, on a dark brown rounded square with a gold rim. No app screenshot is published yet."
+image_width = 512
+image_height = 512
+
+[[tools]]
+name = "TekVideo"
+category = "media"
+description = "A free, offline video player for Windows that plays almost any format, with styled subtitles, audio tracks, chapters, A-B loop, frame stepping and resume. No account, no tracking. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekVideo"
+download_url = "https://github.com/Napistu69/TekVideo/releases/latest/download/TekVideo-0.1.0-win64-setup.exe"
+release_url = "https://github.com/Napistu69/TekVideo/releases/tag/v0.1.0"
+download_note = "Windows only, about 57.7 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
+image = "/images/tools/tekvideo.webp"
+image_alt = "TekVideo player, Ember theme, playing sample.mkv: colour test bars with a timecode reading 00:00:05.000. The seek bar shows A and B loop markers, with A-B switched on at 1.00x speed. The Playlist panel lists sample.mkv, playing, and sample.mp4, beside a Chapters tab. Shuffle and Repeat: off sit below. The sidebar holds Player, Settings and About, and reads v0.1.0, offline."
+image_width = 1600
+image_height = 900
+
+[[tools]]
+name = "TekCast"
+category = "media"
+description = "A free podcast player for Windows to follow shows, queue episodes and download them for offline listening, with chapters, transcripts that follow along, and each show's people and support links. No account, no tracking. Version 0.1.0."
+license = "MIT"
+platform = "Windows"
+repo_url = "https://github.com/Napistu69/TekCast"
+download_url = "https://github.com/Napistu69/TekCast/releases/latest/download/TekCast-0.1.0-win64-setup.exe"
+release_url = "https://github.com/Napistu69/TekCast/releases/tag/v0.1.0"
+download_note = "Windows only, about 58.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
+image = "/images/tools/tekcast.webp"
+image_alt = "TekCast Listen screen, Ember theme, playing Grove Radio, Episode 3: Seeds and signals, 11 Dec 2026, 1 h 02 min, Season 1, marked downloaded and plays offline. The current chapter is Seeds. The Chapters panel lists Intro, Seeds, Story and Outro, beside Transcript and People tabs. The sidebar holds Listen, Podcasts, Queue with 2, and Find & add, and reads v0.1.0, no tracking."
+image_width = 1600
+image_height = 900
 
 [[tools]]
 name = "TekLedger"

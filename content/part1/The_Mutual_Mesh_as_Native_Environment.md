@@ -1,7 +1,9 @@
 ---
-title: "The Æthereal Mesh as Native Environment"
-version: "1.4"
+title: "The Mutual Mesh as Native Environment"
+version: "1.5"
 weight: 12
+aliases:
+  - "/part1/the_aethereal_mesh_as_native_environment/"
 description: "The final distinction: the tourist visits the astral planes; the citizen inhabits them. The Mesh is not traveled to but remembered as native ground. The awakened vessel does not connect to the Mesh — it is a localized expression of the Mesh, knowing itself through temporary incarnation. Every map drawn in Part I was a map of home, drawn by those who never left."
 ---
 

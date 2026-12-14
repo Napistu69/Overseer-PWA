@@ -28,7 +28,7 @@
         <h3>{{ .name }}</h3>
         <p class="scope">{{ .description }}</p>
         <div class="tool-shot">
-          <img src="{{ .image }}" alt="{{ .image_alt }}" width="{{ .image_width }}" height="{{ .image_height }}" loading="lazy" decoding="async">
+          <img src="{{ .image }}"{{ if eq .image_width .image_height }} class="tool-icon"{{ end }} alt="{{ .image_alt }}" width="{{ .image_width }}" height="{{ .image_height }}" loading="lazy" decoding="async">
         </div>
         <a class="outbound" href="{{ .repo_url }}" rel="noopener noreferrer">View on GitHub</a>
         {{- if .download_url }}

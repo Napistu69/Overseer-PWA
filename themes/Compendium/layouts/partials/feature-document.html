@@ -53,6 +53,8 @@
       {{ partial "tribe-tools.html" . }}
       {{- else if eq .Section "sharing-is-caring" }}
       {{ partial "shared-value.html" . }}
+      {{- else if eq .Section "roadmap" }}
+      {{ partial "roadmap.html" . }}
       {{- end }}
     </main>
   </div>

@@ -363,3 +363,58 @@ body {
   .wallet-qr-desktop { display: none; }
   .wallet-qr-mobile { display: block; margin-top: 12px; }
 }
+
+/* Roadmap & Milestones (/roadmap/). Tracks reuse the companion fold; rows are plain lines. */
+.roadmap-strip {
+  margin: 20px 0 0;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, var(--gold) 48%, var(--border));
+  background: color-mix(in srgb, var(--gold) 10%, var(--card-bg));
+  color: var(--text);
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.5;
+}
+.roadmap-track > summary { gap: 12px; }
+.roadmap-status {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #6E5430;
+}
+.roadmap-panel { padding: 0 20px 18px; }
+.roadmap-summary { margin: 0 0 8px; color: var(--text-light); }
+.roadmap-list { margin: 0; padding-left: 1.25rem; }
+.roadmap-item { margin: 6px 0; color: var(--text); line-height: 1.5; }
+.roadmap-item a { color: #2F6F4E; text-decoration: underline; text-underline-offset: 3px; }
+.roadmap-item a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 2px; }
+.roadmap-when { color: var(--text-light); }
+.roadmap-next {
+  margin: 20px 0 0;
+  padding: 18px 20px;
+  border: 1px solid color-mix(in srgb, var(--gold) 48%, var(--border));
+  border-radius: 16px;
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+}
+.roadmap-next h2 {
+  font-family: 'Jokerman', Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.35rem, 4vw, 2rem);
+  font-weight: 400;
+  color: var(--primary);
+  margin: 0 0 8px;
+  text-align: center;
+}
+[data-theme="dark"] .roadmap-status { color: #E0C48A; }
+[data-theme="dark"] .roadmap-item a { color: #9ED4AC; }
+[data-theme="dark"] .roadmap-next h2 { color: #E0C48A; }
+
+/* A tool with no published screenshot shows its square app icon at icon size. */
+.tool-shot img.tool-icon {
+  width: min(100%, 200px);
+  margin: 0 auto;
+  background: transparent;
+  border: 0;
+}
