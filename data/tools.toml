@@ -84,11 +84,11 @@ description = "A free Windows notepad with tabs, Plain, Syntax, and Rendered Mar
 license = "MIT"
 platform = "Windows"
 repo_url = "https://github.com/Napistu69/TekPad"
-download_url = "https://github.com/Napistu69/TekPad/releases/latest/download/TekPad-0.3.0-win64.zip"
-release_url = "https://github.com/Napistu69/TekPad/releases/tag/v0.3.0"
-download_note = "Windows only, about 30.4 MB. Unsigned, so Windows SmartScreen may warn. Portable zip — unzip and run TekPad.exe."
+download_url = "https://github.com/Napistu69/TekPad/releases/latest/download/TekPad-0.3.1-win64-portable.zip"
+release_url = "https://github.com/Napistu69/TekPad/releases/tag/v0.3.1"
+download_note = "Windows only, about 35.4 MB. Unsigned, so Windows SmartScreen may warn. Portable zip — unzip and run TekPad.exe."
 image = "/images/tools/tekpad.webp"
-image_alt = "TekPad editor, version 0.3.0, with README.md open in Rendered view. Other tabs are quickbar.py and CHANGELOG.md. Menus are File, Edit, View, and Recent, with a row of quick-action icons. Plain, Syntax, and Rendered sit under the tabs, Rendered selected, with wrap and line numbers. The status line names README.md and Rendered."
+image_alt = "TekPad editor, version 0.3.1, with README.md open in Rendered view. Other tabs are quickbar.py and CHANGELOG.md. Menus are File, Edit, View, and Recent, with a row of quick-action icons. Plain, Syntax, and Rendered sit under the tabs, Rendered selected, with wrap and line numbers. The status line names README.md and Rendered."
 image_width = 1600
 image_height = 1000
 

@@ -133,9 +133,9 @@ test('TekLedger 0.3.0 and TekPad 0.3.0 keep the card shape', () => {
   assert.deepEqual([ledger.image_width, ledger.image_height], [1480, 900]);
   assert.match(ledger.image_alt, /Corner Market/);
   assert.equal(viewer.description, 'A free Windows notepad with tabs, Plain, Syntax, and Rendered Markdown views, a 16-button quick-action toolbar with overflow menu, and the Tribe\'s glass look. Version 0.3.0.');
-  assert.equal(viewer.download_url, 'https://github.com/Napistu69/TekPad/releases/latest/download/TekPad-0.3.0-win64.zip');
-  assert.equal(viewer.release_url, 'https://github.com/Napistu69/TekPad/releases/tag/v0.3.0');
-  assert.equal(viewer.download_note, 'Windows only, about 30.4 MB. Unsigned, so Windows SmartScreen may warn. Portable zip — unzip and run TekPad.exe.');
+  assert.equal(viewer.download_url, 'https://github.com/Napistu69/TekPad/releases/latest/download/TekPad-0.3.1-win64-portable.zip');
+  assert.equal(viewer.release_url, 'https://github.com/Napistu69/TekPad/releases/tag/v0.3.1');
+  assert.equal(viewer.download_note, 'Windows only, about 35.4 MB. Unsigned, so Windows SmartScreen may warn. Portable zip — unzip and run TekPad.exe.');
   assert.equal(viewer.image, '/images/tools/tekpad.webp');
   assert.match(viewer.image_alt, /Rendered view/);
   const grab = tools.find((tool) => tool.name === 'TekGrab');
@@ -240,8 +240,8 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
     assert.ok(body.includes('TekLedger/releases/tag/v0.3.0'), 'ledger release');
     assert.ok(body.includes('about 4.8 MB'), 'ledger note');
     assert.ok(body.includes('TekPad'), 'viewer name');
-    assert.ok(body.includes('TekPad/releases/tag/v0.3.0'), 'viewer release');
-    assert.ok(body.includes('about 30.4 MB'), 'viewer note');
+    assert.ok(body.includes('TekPad/releases/tag/v0.3.1'), 'viewer release');
+    assert.ok(body.includes('about 35.4 MB'), 'viewer note');
     assert.ok(body.includes('Portable zip — unzip and run TekPad.exe.'), 'viewer zip note');
     assert.ok(body.includes('TekGrab-0.1.0-win64.zip'), 'grab download');
     assert.ok(body.includes('about 230.5 MB'), 'grab note');
