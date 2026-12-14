@@ -28,7 +28,24 @@
         <span id="{{ . }}" hidden aria-hidden="true"></span>
         {{- end }}
         <p class="tool-kicker">{{ .license }} · {{ .platform }}</p>
-        <h3>{{ .name }}</h3>
+        {{- /* Header row: title on the left, optional app icon on the upper right. */ -}}
+        {{- $tool := . -}}
+        {{- $split := false -}}
+        {{- with .title_split }}{{ if eq (len .) 2 }}{{ $split = true }}{{ end }}{{ end -}}
+        <div class="tool-card-head">
+        {{- if $split }}
+          {{- $hex := "^#[0-9A-Fa-f]{6}$" -}}
+          {{- $style := "" -}}
+          {{- with .title_colors_light }}{{ if eq (len .) 2 }}{{ if and (findRE $hex (index . 0)) (findRE $hex (index . 1)) }}{{ $style = printf "%s--tool-title-first-light:%s;--tool-title-second-light:%s;" $style (index . 0) (index . 1) }}{{ end }}{{ end }}{{ end -}}
+          {{- with .title_colors_dark }}{{ if eq (len .) 2 }}{{ if and (findRE $hex (index . 0)) (findRE $hex (index . 1)) }}{{ $style = printf "%s--tool-title-first-dark:%s;--tool-title-second-dark:%s;" $style (index . 0) (index . 1) }}{{ end }}{{ end }}{{ end -}}
+          <h3 class="tool-title-split"{{ with $style }} style="{{ . | safeCSS }}"{{ end }}><span class="tool-title-first">{{ index $tool.title_split 0 }}</span><span class="tool-title-second">{{ index $tool.title_split 1 }}</span></h3>
+        {{- else }}
+          <h3>{{ .name }}</h3>
+        {{- end }}
+        {{- with .icon }}
+          <img class="tool-card-icon" src="{{ . }}"{{ with $tool.icon_2x }} srcset="{{ $tool.icon }} 1x, {{ $tool.icon_2x }} 2x"{{ end }} alt="{{ $tool.name }} app icon" width="44" height="44" loading="lazy" decoding="async">
+        {{- end }}
+        </div>
         <p class="scope">{{ .description }}</p>
         <div class="tool-shot">
           <img src="{{ .image }}"{{ if eq .image_width .image_height }} class="tool-icon"{{ end }} alt="{{ .image_alt }}" width="{{ .image_width }}" height="{{ .image_height }}" loading="lazy" decoding="async">

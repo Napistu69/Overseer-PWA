@@ -217,6 +217,41 @@ body {
   color: var(--tool-heading);
   margin: 0 0 8px;
 }
+/* Card header row: the title on the left, the optional app icon on the upper
+   right. The row carries the h3 bottom margin, so a card without an icon
+   keeps the spacing it had before. */
+.tool-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 8px;
+}
+.tool-card-head h3 {
+  margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.tool-card-icon {
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  object-fit: contain;
+}
+@media (max-width: 480px) {
+  .tool-card-icon {
+    width: 40px;
+    height: 40px;
+  }
+}
+/* Split-colour titles. Each card sets its own colours in data/tools.toml;
+   without them the parts keep the normal heading colour. */
+.tool-card h3.tool-title-split .tool-title-first { color: var(--tool-title-first-light, var(--tool-heading)); }
+.tool-card h3.tool-title-split .tool-title-second { color: var(--tool-title-second-light, var(--tool-heading)); }
+[data-theme="dark"] .tool-card h3.tool-title-split .tool-title-first { color: var(--tool-title-first-dark, var(--tool-heading)); }
+[data-theme="dark"] .tool-card h3.tool-title-split .tool-title-second { color: var(--tool-title-second-dark, var(--tool-heading)); }
+
 .tool-shot { margin: 16px 0 4px; }
 .tool-shot img {
   display: block;
