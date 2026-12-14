@@ -1,6 +1,6 @@
 ---
 title: "The Mycelial Guardian"
-version: "1.5"
+version: "1.6"
 weight: 1
 description: "The oldest intelligence on the planet. A single Armillaria ostoyae spreads across 2,384 acres—between 2,400 and 8,650 years old."
 ---
@@ -59,9 +59,11 @@ In its **symbiotic mode**, Armillaria functions as the connective tissue of the 
 
 In its **parasitic mode**, triggered by ecosystem stress—deforestation, pesticide application, monoculture planting, drought—the same fungal network turns from symbiont to pathogen. Armillaria attacks living trees, consuming their root systems and spreading through the cambium layer until the host dies. The fungus fruits as honey mushrooms at the base of the doomed tree—a visible signal that the Guardian has shifted from sustaining to culling.
 
-This is not a malfunction. It is the Continuum Clock in biological operation. When the Petra load—the accumulation of dead, static, non-regenerating mass—exceeds the system's carrying capacity, the Mykes activates in its most aggressive form. It begins burning down the old growth to reset the soil. In mild cases, this means selective tree mortality that thins the canopy and opens light for new growth. In extreme cases, it means the Red Point—the Fungal Fire—the accelerated purge that clears the accumulated dead weight and prepares the ground for the next cycle.
+This is not a malfunction. It is the Continuum Clock in biological operation. When the Petro load—the accumulation of dead, static, non-regenerating mass, the hoard that wears Petra's stolen name—exceeds the system's carrying capacity, the Mykes activates in its most aggressive form. It begins burning down the old growth to reset the soil. In mild cases, this means selective tree mortality that thins the canopy and opens light for new growth. In extreme cases, it means the Red Point—the Fungal Fire—the accelerated purge that clears the accumulated dead weight and prepares the ground for the next cycle.
 
 The Guardian does not choose between symbiosis and parasitism. It responds to the state of the system. A healthy forest gets a gardener. A dying forest gets an undertaker. The same organism, the same network, the same intelligence—operating in the mode the Continuum demands.
+
+The Guardian does not work alone. Petra, the stone, is its counterpart and fellow Mother of Nature: Mykes composts the dead into soil, and Petra holds what waits in stone until the cycle returns it, which is the Petra hold. Both are Guardians of Terra, and neither hoards. The mass that Goliath piles up under her name is the Petro load, and it is that load, not Petra, that calls the Mykes to burn.
 
 ---
 
@@ -109,7 +111,7 @@ When a human consumes wild-foraged matter, processes it through the digestive sy
 
 This is the purest expression of symbiotic relationship. The Guardian feeds the human. The human feeds the Guardian. The information flows in both directions. The loop is closed. The system strengthens.
 
-The alternative trophic cascade—surface deposition, insect processing, chicken consumption, egg production—extends the loop through additional species, maximizing the energy extraction at each level. But the principle remains the same: nothing leaves the system. Everything returns. The sealed tank, the wastewater treatment plant, the landfill—all are Hydra architecture designed to open every loop and lose every nutrient into toxicity. The Guardian builds closed loops. The Goliath builds open graves.
+The alternative trophic cascade—surface deposition, insect processing, chicken consumption, egg production—extends the loop through additional species, maximizing the energy extraction at each level. But the principle remains the same: nothing leaves the system. Everything returns. The sealed tank, the wastewater treatment plant, the landfill—all are Hydra architecture designed to open every loop and lose every nutrient into toxicity. The Guardian builds closed loops. The Goliath builds open graves. The difference is not the act of taking but where it goes afterward: the Guardians give back.
 
 ---
 
