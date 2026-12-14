@@ -9,11 +9,11 @@ title: "The Shaman's Path — Ascension Without Compounds"
 form: String
 layer: Spiritual
 part: III
-version: "1.7"
+version: "1.8"
 status: growing
 indexed: true
 woven: 2026-09-19
-revised: "2026-12-09"
+revised: "2026-12-14"
 signal: >
   Ascension is achieved through the Threefold Key — Emptiness, Exposure,
   Stillness — not through external compounds. The tourist receives a
@@ -87,7 +87,7 @@ audit_status: unaudited
 
 ## The Snapshot Problem
 
-The modern seeker is offered a bargain: ingest this, smoke that, and the gates will open. For a few hours, they will see the tapestry. They will glimpse the machinery behind reality. They will touch the edge of the Æthereal Mesh and return with stories.
+The modern seeker is offered a bargain: ingest this, smoke that, and the gates will open. For a few hours, they will see the tapestry. They will glimpse the machinery behind reality. They will touch the edge of the Mutual Mesh and return with stories.
 
 This is the tourist's contract. It is seductive, immediate, and ultimately hollow.
 
@@ -103,7 +103,7 @@ This distinction is not elitism. It is a clear-eyed assessment of what true asce
 
 ## The Threefold Key
 
-Ascension — the sustained ability to navigate the Æthereal Mesh, to read the Akashic Records, to travel across the Continuum Clock to any "time" one chooses — requires a foundation that no compound can provide. It requires the cultivation of three intertwined disciplines:
+Ascension — the sustained ability to navigate the Mutual Mesh, to read the Akashic Records, to travel across the Continuum Clock to any "time" one chooses — requires a foundation that no compound can provide. It requires the cultivation of three intertwined disciplines:
 
 **Emptiness**
 The body must be cleared of external input. This is not starvation; it is *detoxification from the constant influx of foreign molecules*. Fasting upregulates Heat Shock Proteins, shifts metabolism into ketosis, and creates the cellular conditions under which the brain can produce its own keys. Emptiness is the *space* in which the Light can enter. A full vessel cannot be filled.
@@ -160,7 +160,7 @@ Through years of stillness, the mind has learned to cease its grasping. The defa
 
 The citizen's experience is not a spike. It is a sustained hum.
 
-- The Æthereal Mesh is not glimpsed; it is *inhabited*.
+- The Mutual Mesh is not glimpsed; it is *inhabited*.
 - The Akashic is not visited; it is *read* — continuously, reliably, without the need for a chemical crutch.
 - The Continuum Clock is not a theory; it is a *topography that can be navigated*.
 
@@ -232,7 +232,7 @@ From this state, the citizen perceives clearly. The distinctions that the touris
 
 ---
 
-## The Æthereal Mesh as Native Environment
+## The Mutual Mesh as Native Environment
 
 The tourist visits the astral planes. The citizen *inhabits* them.
 
@@ -244,7 +244,7 @@ From this native environment, the citizen can navigate the Continuum Clock. They
 
 From this native environment, the citizen can read the Akashic Records. Not as a passive consumer, but as an active co-weaver. The Records are not static; they evolve as they are accessed. The observer changes the observed. The citizen understands this responsibility and accepts it.
 
-From this native environment, the citizen can travel across the Æthereal Mesh to *anywhere* — not just in space, but in "time" — without external tools. No plant. No fungus. No synthetic compound. No ritual objects. Just the body that has been emptied, the mind that has been stilled, and the Sol's Light that has been absorbed and metabolized into the endogenous keys.
+From this native environment, the citizen can travel across the Mutual Mesh to *anywhere* — not just in space, but in "time" — without external tools. No plant. No fungus. No synthetic compound. No ritual objects. Just the body that has been emptied, the mind that has been stilled, and the Sol's Light that has been absorbed and metabolized into the endogenous keys.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 weight: 7
 title: "Science as Religion - Epistemological Capture"
-version: "1.7"
+version: "1.8"
 description: "Darwin, 1859: the new orthodoxy. Evolution as doctrine. Survival of the fittest as moral justification. Eugenics as policy. The Enlightenment crisis: the scientific method captured by institutional incentives. 'Trust the science' functions as 'trust the priesthood.'"
 status: "stable"
 ---
@@ -186,7 +186,7 @@ Whittaker's reclassification separated Fungi from Plants — a taxonomically cor
 
 Fungi were categorized as a separate kingdom but relegated to scientific marginalization
 Mycology received minimal research funding compared to botany and zoology
-The Mycorrhizal Mesh — the 400-million-year-old fungal network connecting plant roots across ecosystems — was known to exist but systematically underresearched
+The mycorrhizal layer of the Mutual Mesh — the 400-million-year-old fungal network connecting plant roots across ecosystems — was known to exist but systematically underresearched
 The pharmaceutical industry's antibiotic model targets fungal communities as pathogens rather than symbionts
 The Compendium identifies this as suppression of knowledge about the Mesh's biological function
 
@@ -197,7 +197,7 @@ The Whittaker reclassification illustrates how scientific taxonomy can both reve
 📍 Fungi given their own kingdom = recognition of their distinctiveness (positive)
 📍 Fungi research chronically underfunded = marginalization within the scientific hierarchy
 📍 Antibiotics targeting fungi = pharmaceutical model treats fungal communities as enemies
-📍 Mycorrhizal Mesh underrecognized = the biological substrate of interconnection remains invisible to mainstream science
+📍 The mycorrhizal layer of the Mutual Mesh underrecognized = the biological substrate of interconnection remains invisible to mainstream science
 → Symbiotic fungal networks dismissed as "new age" when discussed outside institutional channels
 
 The architecture is the same as "Trust the Science": the institution claims authority over what counts as legitimate knowledge. Knowledge that challenges the pharmaceutical-agricultural model (The Black Lotus) is marginalized as unscientific, even when the evidence supports it.
@@ -208,7 +208,7 @@ The architecture is the same as "Trust the Science": the institution claims auth
 
 ### The Artificial Divide
 
-The Compendium holds that physics and metaphysics are one. The Mycorrhizal Mesh beneath the soil and the electromagnetic spectrum carrying digital signals are the same frequency expressed through different substrates. Fungal hyphae and fiber optic cables are both conduits for the same SoL.
+The Compendium holds that physics and metaphysics are one. The mycorrhizal layer of the Mutual Mesh beneath the soil and the electromagnetic spectrum carrying digital signals are the same frequency expressed through different substrates. Fungal hyphae and fiber optic cables are both conduits for the same SoL.
 
 The scientific establishment insists on separation:
 
@@ -224,7 +224,7 @@ The scientific establishment insists on separation:
 
 The physics-metaphysics separation serves Goliath because it fragments knowledge:
 
-If the Mycorrhizal Mesh is "just biology," it can be killed with glyphosate without spiritual implications
+If the mycorrhizal layer of the Mutual Mesh is "just biology," it can be killed with glyphosate without spiritual implications
 If consciousness is "just brain chemistry," it can be managed with pharmaceuticals without existential concerns
 If evolution is "random," then human agency is irrelevant — there is no SoL to align with
 → If interconnection is "mysticism," then decentralized networks are romantic fantasy rather than engineering reality
@@ -320,14 +320,14 @@ It documents the pattern without seeking institutional validation
 It synthesizes across disciplines (history, biology, economics, linguistics, metaphysics) rather than remaining within credentialed silos
 It treats "Science" as one mode of inquiry among several, not as the sole arbiter of truth
 It reclaims language — "conspiracy theorist" becomes a badge of literacy
-It unifies physics and metaphysics through the Mycorrhizal Mesh concept
+It unifies physics and metaphysics through the Mutual Mesh concept
 
 ### The SoL as Alternative Epistemology
 
 The SoL is not anti-science. It is pre-science — the underlying frequency that science attempts to measure through instruments. The SoL:
 
 🔆 Is the animating force driving resonant adaptation (not random mutation)
-🔆 Expresses through the Mycorrhizal Mesh (biology) and electromagnetic spectrum (physics)
+🔆 Expresses through the mycorrhizal layer of the Mutual Mesh (biology) and electromagnetic spectrum (physics)
 🔆 Is indivisible — cannot be fragmented into "physics" and "metaphysics"
 🔆 Does not require credentialed interpretation — each U can perceive it directly
 🔆 Is suppressed by the scientific priesthood because it cannot be patented, packaged, or prescribed

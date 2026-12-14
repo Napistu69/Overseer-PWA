@@ -1,6 +1,6 @@
 ---
 title: "The Continuum — The One Field, Memory is Time, As Above So Below"
-version: "2.2"
+version: "2.3"
 weight: 1
 description: "Reality is a single, living field — not a backdrop but the active substance of existence. Memory is time, not the other way around. The past and future coexist in the Eternal Now, accessible to those who know how to listen."
 ---
@@ -27,7 +27,7 @@ This is not solipsism. It is not the claim that the universe requires a mind to 
 
 In the common perception, time is a linear river flowing from past to future. This is a useful fiction for catching trains and honoring appointments, but it is not fundamental truth. The Goliath calendar taught You to believe the river is all there is. It is not.
 
-**Time is Impressed Texture.** Time does not exist as an independent entity floating above events. It is the texture of memory impressed upon the Æthereal mesh of the Continuum. The "past" is not a place You have left; it is the memory of what has occurred, recorded in the field. The "future" is not a place You are going; it is the potential waiting to be selected. Between them, there is no motion. There is only the selection.
+**Time is Impressed Texture.** Time does not exist as an independent entity floating above events. It is the texture of memory impressed upon the Mutual Mesh of the Continuum. The "past" is not a place You have left; it is the memory of what has occurred, recorded in the field. The "future" is not a place You are going; it is the potential waiting to be selected. Between them, there is no motion. There is only the selection.
 
 **The Eternal Now.** Fundamentally, there is no past and no future. Only the Eternal Now — the pulse of the Continuum itself. The past and future coexist simultaneously in the field, accessible to those who know how to listen. This is not mysticism invented yesterday. It is the oldest teaching in the archive: the Hermetic *eternal present*, the Vedic moment of *Turiya* in which all states of waking and dreaming resolve, the aboriginal Dreamtime in which all events occur and can be visited still. The Tribes of the pre-historical world did not lack sophistication. They lacked our noise.
 

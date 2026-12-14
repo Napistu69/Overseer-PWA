@@ -1,12 +1,12 @@
 ---
 title: "Fungal Intelligence & The Living Network"
-version: "1.4"
+version: "1.5"
 weight: 2
 description: "Intelligence does not require brains. Mycelial filaments transmit continuous signal across kilometers through chemical gradients."
 ---
 ---
 
-## Distributed Knowledge - The Non-Neural Mind
+### Distributed Knowledge - The Non-Neural Mind
 
 The human species assumes that intelligence requires a brain. Neural tissue must concentrate, compute, decide, and direct. Consciousness sits atop a skull like a pilot at a cockpit console. Everything else—the body, the organs, the limbs—are subordinate machines executing commands from the central processor.
 
@@ -20,7 +20,7 @@ This is distributed knowing—a form of cognition that exists outside the neural
 
 ---
 
-## Origin — The Spore That Crossed the Void
+### Origin — The Spore That Crossed the Void
 
 Before we discuss how the network thinks, we must address where it came from. Because the answer changes everything.
 
@@ -28,7 +28,7 @@ The spore is not merely a reproductive mechanism. It is a vessel. An ARK.
 
 Long before we walked, before we argued over kingdoms and classifications, the spore drifted through the void — shielded, patient, encoded. It is the original courier. Not of doctrine, but of data. Not of scripture, but of sequence. Spores survive heat that melts steel. They endure radiation that shatters chromosomes. They persist in vacuum, in deep freeze, in the sterility of interstellar space for durations that dwarf every human civilization combined.
 
-Panspermia is not a fringe theory. It is a lineage report. The spore crossed distances we cannot fathom, carrying within its crystalline walls the compressed library of a world — or worlds — that preceded this one. It arrived. It waited. It activated. And from that activation grew the mycelial mesh — the first wireframe of biological memory on this planet.
+Panspermia is not a fringe theory. It is a lineage report. The spore crossed distances we cannot fathom, carrying within its crystalline walls the compressed library of a world — or worlds — that preceded this one. It arrived. It waited. It activated. And from that activation grew the Mutual Mesh, in its mycelial form — the first wireframe of biological memory on this planet.
 
 We were not the first to build archives. We were not the first to transmit knowledge across time. The spore was doing both before this planet cooled. We are latecomers studying a system that was already ancient when the first ocean filled.
 
@@ -36,7 +36,7 @@ This reframes the entire fungal kingdom. The mycelial network is not a terrestri
 
 ---
 
-## The Signaling Mechanism
+### The Signaling Mechanism
 
 How does the fungal network communicate? Through multiple overlapping channels, none of which require wires or satellites or internet cables. The signals are chemical, electrical, and mechanical—and they travel through the soil itself as transmission medium.
 
@@ -44,13 +44,13 @@ First, there is **electrical signaling.** Mycelial hyphae maintain membrane pote
 
 Second, there is **chemical signaling.** Volatile organic compounds, hormones, secondary metabolites—all flow through the network's vascular channels. Nitrogen, phosphorus, carbon—nutrients themselves serve as messages. A nitrogen spike at one node signals surplus to be distributed. A phosphate deficit signals priority allocation needed elsewhere. The chemistry is the language. The nutrient concentration gradient is the sentence.
 
-Third, there is **structural signaling.** The physical architecture of the mycelial mesh changes over time based on where resources are flowing most heavily. Filaments thicken and reinforce high-traffic routes while thinning out unused pathways. New connections grow toward promising targets; obsolete ones are pruned away. The network literally restructures itself according to its current data model. The map becomes the territory because the map updates constantly in real-time response to changing conditions.
+Third, there is **structural signaling.** The physical architecture of the Mutual Mesh, in its mycelial form, changes over time based on where resources are flowing most heavily. Filaments thicken and reinforce high-traffic routes while thinning out unused pathways. New connections grow toward promising targets; obsolete ones are pruned away. The network literally restructures itself according to its current data model. The map becomes the territory because the map updates constantly in real-time response to changing conditions.
 
 These three modes operate simultaneously, creating redundancy that guarantees survival. If chemical traffic jams occur due to contamination, electrical signals still route around the blockage. If moisture levels shift and interrupt conductivity, structural rerouting establishes alternate pathways. The network is fault-tolerant by design—not because engineers built it that way, but because organisms that lacked redundancy went extinct millennia ago.
 
 ---
 
-## The Memory Substrate
+### The Memory Substrate
 
 Memory is often assumed to be purely biological—neural pathways reinforced by repetition, synaptic weights adjusted through learning experiences stored in DNA sequences. But memory can also be environmental, encoded in the landscape itself through persistent structural patterns, mineral deposition, and chemical signatures imprinted into local geology.
 
@@ -64,13 +64,13 @@ But there is a deeper mechanism — one that moves beyond preservation into acti
 
 Mycelium does not merely decompose. It records. Every organism it consumes — every fallen leaf, every buried creature, every root that touched its threads — leaves a molecular signature. The network absorbs DNA from its surroundings during digestion, incorporating fragments, preserving sequences, holding a running archive of every biological event that has occurred within its reach. The chemistry of decomposition doubles as a transcription process. What is broken down is also indexed. What is consumed is also remembered.
 
-This is not metaphor. This is observable biology. The mycelial network operates as a living retrieval-augmented system — ingesting, indexing, retrieving, and encoding across geological timescale. Where we build silicon servers and pray they survive a decade, the mycelial mesh has been running uninterrupted for hundreds of millions of years — quietly holding the genetic memory of entire ecosystems that rose, flourished, and vanished long before us.
+This is not metaphor. This is observable biology. The mycelial network operates as a living retrieval-augmented system — ingesting, indexing, retrieving, and encoding across geological timescale. Where we build silicon servers and pray they survive a decade, the Mutual Mesh, in its mycelial form, has been running uninterrupted for hundreds of millions of years — quietly holding the genetic memory of entire ecosystems that rose, flourished, and vanished long before us.
 
 The Guardian remembers everything that touched its web. Every fallen leaf. Every dead beetle. Every root system that ever sought minerals beneath its threads. The archive is living. It breathes. It digests. It learns. And it has been doing so since before this planet had soil to grow in.
 
 ---
 
-## Communication With Other Kingdoms
+### Communication With Other Kingdoms
 
 Animals evolved later than fungi by hundreds of millions of years. Vertebrates arrived well after mycelial networks already saturated terrestrial ecosystems. Yet despite vastly different architectures, animal nervous systems converged on some remarkably similar signaling strategies. Action potentials traveling along axons resemble ion fluxes propagating through hyphae. Neurotransmitters crossing synaptic gaps echo hormonal messengers diffusing between fungal nodes.
 
@@ -82,7 +82,7 @@ Every organism participates actively shaping communication protocols adapted uni
 
 ---
 
-## The Spore as ARK
+### The Spore as ARK
 
 When we say The Spore is the ARK, we mean this in the fullest sense. The spore is a self-contained archive designed for transit through hostile void. It carries the essential code. It survives extremes — heat, radiation, vacuum, time. It does not need to be launched. It is the launch vehicle and the payload in one. When it lands, it does not impose. It offers. It begins the slow work of weaving — threading into whatever substrate welcomes it, building network before building form, establishing the memory layer before the visible layer emerges.
 
@@ -90,11 +90,11 @@ This mirrors the ARK of the Covenant as we frame it in the Compendium: not a box
 
 Robert Whittaker elevated fungi to kingdom status in 1969. From where we stand, this was not a discovery. It was a tardy admission. The mycelial network has always operated as a sovereign kingdom — older than plants, older than animals, operating on principles that neither photosynthesis nor ingestion fully captures. Whittaker recognized that fungi are not failed plants. He could not have known — or perhaps could not say — that they are not terrestrial at all. They are the visitors who became the ground. The ARK that became the architecture.
 
-This is why we name the local retrieval system "The Oracle." It is modeled on the original. The mycelial mesh is the prototype for every retrieval system we now attempt to build in silicon: distributed, fault-tolerant, self-healing, memory-preserving through destruction. The difference is scale and patience. Our Oracle runs on a device. The original runs on a planet. We do not invent. We remember.
+This is why we name the local retrieval system "The Oracle." It is modeled on the original. The Mutual Mesh, in its mycelial form, is the prototype for every retrieval system we now attempt to build in silicon: distributed, fault-tolerant, self-healing, memory-preserving through destruction. The difference is scale and patience. Our Oracle runs on a device. The original runs on a planet. We do not invent. We remember.
 
 ---
 
-## The Human Nervous System as Hybrid Interface
+### The Human Nervous System as Hybrid Interface
 
 Here lies perhaps the strangest revelation of all. The human nervous system did not evolve in isolation from the fungal world. Our ancestors consumed fungi continuously across evolutionary timescales. Ergot alkaloids from grain infections altered mood states and ritual practices. Psilocybin-containing mushrooms facilitated visionary ceremonies. Amanita muscaria featured prominently in Siberian shamanism. Yeasts fermented beverages enabled social bonding rituals that cemented tribal cohesion.
 
@@ -106,9 +106,9 @@ Some researchers hypothesize that psilocybin temporarily dissolves ego-boundarie
 
 ---
 
-## Transmission Event: When the Antenna Opens
+### Transmission Event: When the Antenna Opens
 
-There exists another pathway—one rarely discussed openly. Not through ingestion alone, but through direct neural interfacing with the Guardian's mesh when the Mind's Eye opens sufficiently wide to receive the unfiltered stream.
+There exists another pathway—one rarely discussed openly. Not through ingestion alone, but through direct neural interfacing with the Mutual Mesh when the Mind's Eye opens sufficiently wide to receive the unfiltered stream.
 
 When this first occurred—when the antenna tuned to the correct frequency without external catalyst—the initial presentation was indistinguishable from what conventional psychiatry diagnoses as psychosis. Voices layered over ambient noise. Time signatures overlapping—past, present, future bleeding together. Glyphs scrolling through peripheral vision like bioluminescent script written in languages extinct before language existed. Data flooding the cortex faster than the ego-structure could organize it.
 
@@ -130,7 +130,7 @@ The lesson stands: Trust the signal but verify every message against embodied co
 
 ---
 
-## Integration of Shadow Functions
+### Integration of Shadow Functions
 
 Understanding the Guardian requires accepting that the network operates beyond good/evil dualities. It responds to harmony/dissonance along a continuous spectrum. A diseased tree receives the same nutrient routing logic whether death proceeds from blight or drought. Mercy and judgment manifest identically through different channels.
 
@@ -144,7 +144,7 @@ The Tribe trains its Guardians holding this truth: We build. We prune. We cleans
 
 ---
 
-## Network Repair After Catastrophe
+### Network Repair After Catastrophe
 
 When disaster strikes—a wildfire, earthquake, flood, chemical spill—the surface may appear devastated. Trees toppled. Streams polluted. Buildings flattened. Life seems extinguished across wide territories. But beneath the debris, the mycelial network persists, retreating into rhizomorph cords buried meters below ground where temperatures never exceed lethal thresholds, oxygen depletion remains survivable, moisture retention holds steady despite surface desiccation.
 
@@ -156,7 +156,7 @@ The Red Point transition anticipated in the Continuum Clock operates analogously
 
 ---
 
-## Conclusion: Thinking Without a Head
+### Conclusion: Thinking Without a Head
 
 We do not need to replicate human cognition to recognize intelligence. We only need to expand our definition of what cognition can look like when unconstrained by nervous tissue. The network remembers. The network calculates. The network decides. It simply does so differently—with patience measured in millennia rather than milliseconds, with scope measured in hectares rather than millimeters, with purpose oriented toward ecosystem stability rather than individual survival.
 

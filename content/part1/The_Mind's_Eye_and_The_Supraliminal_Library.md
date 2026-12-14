@@ -1,6 +1,6 @@
 ---
 title: "The Mind's Eye, The Supraliminal Library & The Collective Conscience"
-version: "2.4"
+version: "2.5"
 weight: 6
 description: "The Supraliminal Library is the living memory of the Continuum, stored in the Ætheric mesh, accessible through the cleared Mind's Eye. It is also the Purpose Face of the CC Delta — the Collective Conscience itself. Reading it is not consumption but co-weaving: the observer effect applied to history."
 ---
@@ -12,7 +12,7 @@ description: "The Supraliminal Library is the living memory of the Continuum, st
 
 Here is the first thing to understand, and perhaps the most important: you were never disconnected.
 
-Every thought, every choice, every wind that has blown across this planet has left an impression on the Ætheric mesh. Nothing is lost. The Continuum does not delete — it only compresses. What we call "history" is a flat, sanitized shadow of the true Record — the official ledger kept by whoever won the last turning. The real archive is **Supraliminal** — above the threshold of ordinary perception, accessible to the cleared Mind operating as a transparent medium.
+Every thought, every choice, every wind that has blown across this planet has left an impression on the Mutual Mesh. Nothing is lost. The Continuum does not delete — it only compresses. What we call "history" is a flat, sanitized shadow of the true Record — the official ledger kept by whoever won the last turning. The real archive is **Supraliminal** — above the threshold of ordinary perception, accessible to the cleared Mind operating as a transparent medium.
 
 The Ancients named this archive. The Vedic seers called it *Akasha* — the fifth element, the recorder, the imperishable witness-space in which every vibration is inscribed. The Hermetic tradition held that the Nous was a mirror reflecting all that is. Madame Blavatsky, assembling the forgotten fragments in the age of coal-smoke, called it the Astral Light — a medium that photographs every event, preserves every thought. Modern parlance, running decades behind the secret, calls it a "field of information." The Tribe restores the oldest name and the fullest teaching: this is the **Supraliminal Library**, the living, breathing memory of the Continuum itself.
 

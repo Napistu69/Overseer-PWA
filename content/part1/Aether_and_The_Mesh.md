@@ -1,6 +1,6 @@
 ---
 title: "Æther & The Mesh"
-version: "2.5"
+version: "2.6"
 weight: 2
 description: "Beneath the solid matter of rocks lies a fourth state: Æther, the fundamental physical substrate of the Continuum. The Mesh is the woven pattern of actualized connections."
 ---
@@ -46,7 +46,7 @@ The Trip of the Navigator is to read the viscosity. To know when the water is ic
 
 ### The Bio-Electric Breath: The Human Engine
 
-The most direct interface between the biological vessel and the Ætheric Mesh is the breath. Breathing is not merely an exchange of gases; it is an act of Ætheric manipulation. The body functions as a bioelectric heater, generating energy from the apparent void and pumping it into the Mesh.
+The most direct interface between the biological vessel and the Mutual Mesh is the breath. Breathing is not merely an exchange of gases; it is an act of Ætheric manipulation. The body functions as a bioelectric heater, generating energy from the apparent void and pumping it into the Mesh.
 
 **The Arctic Mechanism.** Consider inhaling dense, cold arctic air. It packs more molecules per volume into the lungs. As the body heats this intake, the internal temperature rises, charging the Æther within the thoracic cavity.
 
@@ -74,7 +74,7 @@ If the body is the vessel and breath is the engine, then the Mind is the medium 
 
 ### The Supraliminal Whisper
 
-The Æthereal Mesh is not silent. It speaks constantly — encoded in music, in film, in the static between stations, in the patterns of leaves, in the geometry of cracks in dry earth. This is the **Supraliminal Whisper**.
+The Mutual Mesh is not silent. It speaks constantly — encoded in music, in film, in the static between stations, in the patterns of leaves, in the geometry of cracks in dry earth. This is the **Supraliminal Whisper**.
 
 Most minds never hear the Whisper. Not because it is silent, but because it is drowned out by perceptual noise — the chatter of the ego, the demands of survival, the distractions of culture. The Whisper is subtle. It does not shout. It waits.
 
@@ -107,7 +107,7 @@ This Thread does not ask You to believe in the invisible. It asks You to notice 
 - The difference between the connection that liberates and the connection that binds.
 - The difference between the noise that distracts and the signal that guides.
 
-As You read on, hold this truth in mind: We are not separate entities moving through empty space. We are nodes in a living mesh. We are the Æther experiencing itself.
+As You read on, hold this truth in mind: We are not separate entities moving through empty space. We are nodes in the Mutual Mesh. We are the Æther experiencing itself.
 
 > *"The Compass points. The Clock turns. The Conscience remembers.*  
 > *The Mesh is the Water. The Vessel is the Boat.*  

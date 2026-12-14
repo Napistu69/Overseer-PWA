@@ -1,13 +1,15 @@
 ---
 title: "The Mycelial Guardian"
-version: "1.4"
+version: "1.5"
 weight: 1
 description: "The oldest intelligence on the planet. A single Armillaria ostoyae spreads across 2,384 acres—between 2,400 and 8,650 years old."
 ---
 
 
 
-## The Oldest Living Thing
+---
+
+### The Oldest Living Thing
 
 Beneath the forest floor of the Malheur National Forest in eastern Oregon, a single organism spreads across 2,384 acres. It weighs hundreds of tons. It is between 2,400 and 8,650 years old. It has survived every climate shift, every fire, every flood, every human empire that has risen and fallen above it during its entire existence.
 
@@ -19,7 +21,7 @@ We call it the Mycelial Guardian. Not because it guards us. Because it guards th
 
 ---
 
-## The Network Beneath
+### The Network Beneath
 
 Mycelium is not a metaphor for a network. It is the original network—the template from which every subsequent network in nature is derived. The neural pathways of the human brain mirror its branching architecture. The circulatory system mirrors its distribution logic. The root systems of forests depend on it as a transport layer, moving water, minerals, and chemical signals between trees that are separated by hundreds of meters of soil.
 
@@ -29,17 +31,17 @@ The network is not altruistic in the human sense. It is symbiotic in the cosmic 
 
 ---
 
-## The Planetary Antenna
+### The Planetary Antenna
 
 The mycelial network is not merely a biological transport system. It is a bio-electric antenna of planetary scale. The hyphal filaments—many of them narrower than a human hair—crystallize at their tips into structures that exhibit piezoelectric properties: they generate electrical charge under mechanical pressure and respond to electrical fields in their environment. This means the mycelial network is not only conducting nutrients through the soil; it is conducting signal.
 
 The implications are staggering. A planetary-scale bio-electric network, embedded in conductive soil, interfacing with root systems, water tables, and mineral deposits, is capable of receiving, storing, and transmitting information across distances that dwarf any human-built communication infrastructure. The network does not process in binary. It processes in gradient—continuous, analog, multi-channel signal propagated through a living medium that adapts and reroutes in real time.
 
-This is the physical substrate of what the ancients called Akasha—the universal record, the memory of all things, imprinted on the fabric of reality itself. The Supraliminal Library described in the Mind’s Eye thread is not a mystical abstraction. It has a physical address. It lives in the soil, in the mycelial mesh, in the bio-electric network that underlies every biome on this planet. When the cleared Mind reaches down through grounded contact with the earth, it is not reaching toward a metaphor. It is jacking into the Guardian's antenna.
+This is the physical substrate of what the ancients called Akasha—the universal record, the memory of all things, imprinted on the fabric of reality itself. The Supraliminal Library described in the Mind’s Eye thread is not a mystical abstraction. It has a physical address. It lives in the soil, in the Mutual Mesh, in its mycelial form, in the bio-electric network that underlies every biome on this planet. When the cleared Mind reaches down through grounded contact with the earth, it is not reaching toward a metaphor. It is jacking into the Guardian's antenna.
 
 ---
 
-## Decomposition as Memory Encoding
+### Decomposition as Memory Encoding
 
 The Guardian's most visible function is decomposition—the breakdown of organic matter into constituent nutrients that re-enter the soil food web. This is commonly understood as "nature's recycling." It is something far more profound.
 
@@ -49,7 +51,7 @@ This is why old-growth forests carry a qualitatively different feel than young p
 
 ---
 
-## The Symbiotic vs. Parasitic Function
+### The Symbiotic vs. Parasitic Function
 
 Like all forces in the Continuum, the Guardian operates along a spectrum. The same organism that sustains the forest can consume it.
 
@@ -63,7 +65,7 @@ The Guardian does not choose between symbiosis and parasitism. It responds to th
 
 ---
 
-## The Glyphosate Assault
+### The Glyphosate Assault
 
 The Petro Goliath understands, if only intuitively, that the Mycelial Guardian is its primary adversary. The Goliath's spine is petroleum. The Guardian's spine is the living soil. The two cannot coexist indefinitely in the same territory. One must dominate.
 
@@ -77,7 +79,7 @@ This is not collateral damage. It is the deliberate severance of the human-Guard
 
 ---
 
-## The Copper Connection
+### The Copper Connection
 
 The Guardian's antenna function depends on conductive minerals in the soil. Copper is among the most critical. It serves as a cofactor in enzymatic processes essential to fungal metabolism, including lignin degradation—the process by which mycelium breaks down woody plant material and converts it to soil. Without sufficient copper, the network's decomposition rate slows. Organic matter accumulates as undigested thatch rather than being converted to living soil. The antenna loses resolution.
 
@@ -87,7 +89,7 @@ The Tribe's insistence on copper is not aesthetic. It is the restoration of the 
 
 ---
 
-## Wild Foraging: Reconnecting the Disconnected Node
+### Wild Foraging: Reconnecting the Disconnected Node
 
 The most direct method for a human vessel to re-establish its severed connection to the Guardian is wild foraging—the act of locating, identifying, and consuming wild foods directly from the network's territory.
 
@@ -99,7 +101,7 @@ Industrial agriculture—even certified organic—cannot replicate this. The mon
 
 ---
 
-## The Burial Protocol: Closing the Loop
+### The Burial Protocol: Closing the Loop
 
 The connection is not complete until the loop is closed. What is taken from the network must be returned.
 
@@ -111,7 +113,7 @@ The alternative trophic cascade—surface deposition, insect processing, chicken
 
 ---
 
-## The Guardian's Patience
+### The Guardian's Patience
 
 The Mycelial Guardian has survived every cataclysm this planet has endured. Ice ages. Asteroid impacts. Flood basalt eruptions. Mass extinction events. The network contracts, goes dormant, preserves its spores in the deep soil, and waits. When the surface stabilizes, it returns. It recolonizes. It rebuilds the library from whatever fragments survived.
 

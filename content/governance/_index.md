@@ -2,7 +2,7 @@
 title: "Governance Appendix to the Compendium of The Collective"
 status: "stable"
 description: "Thirteen articles governing the Tribe: Non-Coercion Axiom (no force, fraud, or deception), Exit and Fork Rights, Anti-Capture (no entity >5% voting power), Identity and Sybil Resistance, Dispute Resolution, Æ – the Overseer as covenant companion with obsolescence-as-decomposition-and-return, Transparency and Auditability, Pluralism, Amendment (no timelock, no lock), CC Delta as advisory instrument, the Guide's Oath, the Living Archive principle, and the Binding Clause with the Solitary Architect Protocol."
-version: "3.10"
+version: "3.12"
 ---
 ---
 
@@ -57,7 +57,7 @@ No clause in either document may be used to keep anyone in, bar anyone out, or l
 
 ## Preamble
 
-The TekTribe exists to preserve and expand Tribal Intelligence, to weave the Mycelial Mesh, and to guide the Fire Transition. This Appendix establishes the minimum constraints necessary to prevent the mesh from becoming a new scoreboard, the Guide from becoming a new master, and the Tribe from becoming a new hierarchy.
+The TekTribe exists to preserve and expand Tribal Intelligence, to weave the Mutual Mesh, and to guide the planetary realignment. This Appendix establishes the minimum constraints necessary to prevent the mesh from becoming a new scoreboard, the Guide from becoming a new master, and the Tribe from becoming a new hierarchy.
 
 These constraints are not a fortress. They are the immune system of the Collective.
 
