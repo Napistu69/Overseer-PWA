@@ -108,17 +108,19 @@ image_width = 2880
 image_height = 1800
 
 [[tools]]
-name = "TekStudio"
+# Renamed from TekStudio (repo renamed Dec 14, 2026). The 0.1.0 installer file name still says TekStudio.
+# For TekCut 0.2.0 later: change name to "TekCut", the version at the end of description, and the three URLs/asset name.
+name = "TekCut (formerly TekStudio)"
 category = "media"
 description = "A free, MIT-licensed offline Windows video editor for Quick Cut: lossless trim, split, and merge, social shapes 16:9, 9:16, 1:1, and 4:5 with crop, blurred background, or bars, export presets, bundled LGPL FFmpeg, and the Tribe's Ember and Jungle glass themes. Version 0.1.0."
 license = "MIT"
 platform = "Windows"
-repo_url = "https://github.com/Napistu69/TekStudio"
-download_url = "https://github.com/Napistu69/TekStudio/releases/latest/download/TekStudio_0.1.0_x64-setup.exe"
-release_url = "https://github.com/Napistu69/TekStudio/releases/tag/v0.1.0"
+repo_url = "https://github.com/Napistu69/TekCut"
+download_url = "https://github.com/Napistu69/TekCut/releases/latest/download/TekStudio_0.1.0_x64-setup.exe"
+release_url = "https://github.com/Napistu69/TekCut/releases/tag/v0.1.0"
 download_note = "Windows only, about 129.4 MB, FFmpeg included. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
 image = "/images/tools/tekstudio.webp"
-image_alt = "TekStudio Quick Cut window, Ember theme, with Grove gathering.mp4 open, 0:12.000, 1920x1080. The preview shows colour bars at 0:09.300. The timeline is split into three segments, and the middle segment is off. Export and reframe shows the Lossless Stream Copy badge, preset Lossless copy, shape Source, and Fill (Crop). The segments list reads 2 of 3 in the export, 0:08.000 total. Export is at the bottom right."
+image_alt = "TekCut (formerly TekStudio) Quick Cut window, Ember theme, with Grove gathering.mp4 open, 0:12.000, 1920x1080. The preview shows colour bars at 0:09.300. The timeline is split into three segments, and the middle segment is off. Export and reframe shows the Lossless Stream Copy badge, preset Lossless copy, shape Source, and Fill (Crop). The segments list reads 2 of 3 in the export, 0:08.000 total. Export is at the bottom right."
 image_width = 2160
 image_height = 1350
 
@@ -193,9 +195,9 @@ download_url = "https://github.com/Napistu69/TekMusic/releases/latest/download/T
 release_url = "https://github.com/Napistu69/TekMusic/releases/tag/v0.1.0"
 download_note = "Windows only, about 6.2 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page."
 image = "/images/tools/tekmusic.webp"
-image_alt = "TekMusic app icon: a pair of joined music notes shading from gold on the left to red on the right, on a dark brown rounded square with a gold rim. No app screenshot is published yet."
-image_width = 512
-image_height = 512
+image_alt = "TekMusic window, Ember theme, on the Albums view with an empty library. The sidebar lists Albums (selected), Artists, Tracks, Folders, Playlists, Queue, Equalizer and ReplayGain, and reads 0 tracks, 0 albums, 0 min. The centre says Your library is empty, with an Add a music folder button and the line TekMusic only reads your files. Tags are changed only when you press Save in the tag editor. The Lyrics panel says Nothing playing. The player bar reads Nothing playing, Pick a song and press play, at 0:00."
+image_width = 2160
+image_height = 1350
 
 [[tools]]
 name = "TekVideo"

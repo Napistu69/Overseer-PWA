@@ -72,7 +72,7 @@ test('every TekTools card has the same fields, image, and SmartScreen note', () 
     'TekNote',
     'TekPad',
     'TekWave',
-    'TekStudio',
+    'TekCut (formerly TekStudio)',
     'TekPix',
     'TekShift',
     'TekGrab',
@@ -85,7 +85,7 @@ test('every TekTools card has the same fields, image, and SmartScreen note', () 
   ]);
   const sections = [
     ['productivity', 'Productivity', ['TekDoc', 'TekSheet', 'TekPDF', 'TekNote', 'TekPad']],
-    ['media', 'Music, Video & Photo', ['TekWave', 'TekStudio', 'TekPix', 'TekShift', 'TekGrab', 'TekStream', 'TekMusic', 'TekVideo', 'TekCast']],
+    ['media', 'Music, Video & Photo', ['TekWave', 'TekCut (formerly TekStudio)', 'TekPix', 'TekShift', 'TekGrab', 'TekStream', 'TekMusic', 'TekVideo', 'TekCast']],
     ['books-data', 'Books & Data', ['TekLedger', 'TekSQL']],
   ];
   const toml = read('data/tools.toml');
@@ -169,9 +169,9 @@ test('TekLedger 0.3.0 and TekPad 0.3.1 keep the card shape', () => {
     ['TekDoc', 'https://github.com/Napistu69/TekDoc/releases/latest/download/TekDoc_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekDoc/releases/tag/v0.1.0', 'Windows only, about 2.2 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekdoc.webp', [2880, 1800], /Pageless/],
     ['TekPDF', 'https://github.com/Napistu69/TekPDF/releases/latest/download/TekPDF_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekPDF/releases/tag/v0.1.0', 'Windows only, about 5.2 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekpdf.webp', [2040, 1350], /Merge PDFs/],
     ['TekPix', 'https://github.com/Napistu69/TekPix/releases/latest/download/TekPix_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekPix/releases/tag/v0.1.0', 'Windows only, about 2.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekpix.webp', [2160, 1350], /YouTube Thumbnail/],
-    ['TekStudio', 'https://github.com/Napistu69/TekStudio/releases/latest/download/TekStudio_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekStudio/releases/tag/v0.1.0', 'Windows only, about 129.4 MB, FFmpeg included. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekstudio.webp', [2160, 1350], /Lossless Stream Copy/],
+    ['TekCut (formerly TekStudio)', 'https://github.com/Napistu69/TekCut/releases/latest/download/TekStudio_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekCut/releases/tag/v0.1.0', 'Windows only, about 129.4 MB, FFmpeg included. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekstudio.webp', [2160, 1350], /Lossless Stream Copy/],
     ['TekStream', 'https://github.com/Napistu69/TekStream/releases/latest/download/TekStream_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekStream/releases/tag/v0.1.0', 'Windows only, about 2.3 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page. Requires FFmpeg installed separately.', '/images/tools/tekstream.webp', [512, 512], /app icon/],
-    ['TekMusic', 'https://github.com/Napistu69/TekMusic/releases/latest/download/TekMusic_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekMusic/releases/tag/v0.1.0', 'Windows only, about 6.2 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekmusic.webp', [512, 512], /app icon/],
+    ['TekMusic', 'https://github.com/Napistu69/TekMusic/releases/latest/download/TekMusic_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekMusic/releases/tag/v0.1.0', 'Windows only, about 6.2 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekmusic.webp', [2160, 1350], /Albums view/],
     ['TekVideo', 'https://github.com/Napistu69/TekVideo/releases/latest/download/TekVideo-0.1.0-win64-setup.exe', 'https://github.com/Napistu69/TekVideo/releases/tag/v0.1.0', 'Windows only, about 57.7 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekvideo.webp', [1600, 900], /sample\.mkv/],
     ['TekCast', 'https://github.com/Napistu69/TekCast/releases/latest/download/TekCast-0.1.0-win64-setup.exe', 'https://github.com/Napistu69/TekCast/releases/tag/v0.1.0', 'Windows only, about 58.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekcast.webp', [1600, 900], /Seeds and signals/],
     ['TekWave', 'https://github.com/Napistu69/TekWave/releases/latest/download/TekWave_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekWave/releases/tag/v0.1.0', 'Windows only, about 2.7 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekwave.webp', [2880, 1800], /Music bed/],
@@ -230,7 +230,8 @@ test('the tools page and its markdown mirror render every card field', () => {
   assert.match(feature, /eq \.Section "tektools"/);
   assert.match(feature, /\/js\/companion-sections\.js/);
   const page = read('content/tektools/_index.md');
-  assert.match(page, /version: "1\.5"/);
+  assert.match(page, /version: "1\.5\.1"/);
+  assert.match(page, /renamed TekCut \(formerly TekStudio\) 0\.1\.0/);
   assert.match(page, /2026-12-14: added TekStream 0\.1\.0, TekMusic 0\.1\.0, TekVideo 0\.1\.0, and TekCast 0\.1\.0/);
   assert.match(page, /collapsible category sections: Productivity, Music, Video & Photo, and Books & Data/);
 });
@@ -272,7 +273,8 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
     assert.ok(body.includes('TekPix/releases/tag/v0.1.0'), 'pix release');
     assert.ok(body.includes('about 2.6 MB'), 'pix size');
     assert.ok(body.includes('TekStudio_0.1.0_x64-setup.exe'), 'studio download');
-    assert.ok(body.includes('TekStudio/releases/tag/v0.1.0'), 'studio release');
+    assert.ok(body.includes('TekCut/releases/tag/v0.1.0'), 'tekcut release');
+    assert.equal(body.includes('github.com/Napistu69/TekStudio'), false, 'old TekStudio repo path');
     assert.ok(body.includes('about 129.4 MB'), 'studio size');
     assert.ok(body.includes('TekWave_0.1.0_x64-setup.exe'), 'wave download');
     assert.ok(body.includes('TekWave/releases/tag/v0.1.0'), 'wave release');
@@ -298,9 +300,9 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
   assert.ok(html.includes('/images/tools/tekpix.webp'));
   assert.ok(html.includes('/images/tools/tekstudio.webp'));
   assert.ok(html.includes('/images/tools/tekwave.webp'));
-  assert.ok(html.includes('Version 1.5'));
+  assert.ok(html.includes('Version 1.5.1'));
   for (const img of ['tekstream', 'tekmusic', 'tekvideo', 'tekcast']) assert.ok(html.includes('/images/tools/' + img + '.webp'), img);
-  assert.equal((html.match(/class="?tool-icon"?/g) || []).length, 2);
+  assert.equal((html.match(/class="?tool-icon"?/g) || []).length, 1);
   assert.equal((html.match(/<details class="companion-section tool-section"/g) || []).length, 3);
   assert.equal(/<details class="companion-section tool-section"[^>]*\sopen/.test(html), false);
   const attr = (name, value) => html.includes(name + '="' + value + '"') || html.includes(name + '=' + value);
@@ -326,7 +328,7 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
   for (const name of ['TekDoc', 'TekSheet', 'TekPDF', 'TekNote', 'TekPad']) {
     assert.ok(productivity.includes(name), name);
   }
-  for (const name of ['TekWave', 'TekStudio', 'TekPix', 'TekShift', 'TekGrab', 'TekStream', 'TekMusic', 'TekVideo', 'TekCast']) {
+  for (const name of ['TekWave', 'TekCut (formerly TekStudio)', 'TekPix', 'TekShift', 'TekGrab', 'TekStream', 'TekMusic', 'TekVideo', 'TekCast']) {
     assert.ok(media.includes(name), name);
   }
   for (const name of ['TekLedger', 'TekSQL']) {
@@ -334,7 +336,7 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
     assert.equal(productivity.includes('>' + name + '<'), false, name);
     assert.equal(media.includes('>' + name + '<'), false, name);
   }
-  assert.ok(md.includes('Version 1.5'));
+  assert.ok(md.includes('Version 1.5.1'));
   assert.ok(md.includes('added TekDoc 0.1.0, TekPDF 0.1.0, TekPix 0.1.0, TekStudio 0.1.0, and TekWave 0.1.0'));
   assert.ok(md.includes('collapsible category sections: Productivity, Music, Video & Photo, and Books & Data'));
   const mdProductivity = md.slice(md.indexOf('\n## Productivity'), md.indexOf('\n## Music, Video & Photo'));
