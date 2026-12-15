@@ -105,7 +105,7 @@ test('every TekTools card has the same fields, image, and SmartScreen note', () 
     assert.match(tool.repo_url, /^https:\/\/github\.com\/Napistu69\/Tek[A-Za-z0-9-]+$/);
     // TekCut 0.2.0 pins its download to the v0.2.0 release; the other cards follow the latest release.
     if (tool.name.startsWith('TekCut')) assert.match(tool.download_url, /\/releases\/download\/v0\.2\.0\/TekCut-0\.2\.0-win64-setup\.exe$/);
-    else assert.match(tool.download_url, /\/releases\/latest\/download\/[A-Za-z0-9._-]+\.(?:exe|zip)$/);
+    else assert.match(tool.download_url, /\/releases\/(?:latest\/download|download\/v[0-9.]+)\/[A-Za-z0-9._-]+\.(?:exe|zip)$/);
     assert.match(tool.release_url, /\/releases\/tag\/v\d+\.\d+\.\d+$/);
     assert.match(tool.download_note, /^Windows only, about \d+(?:\.\d+)? MB(?:, [^.]*)?\. Unsigned, so Windows SmartScreen may warn\./);
     assert.equal(tool.image.startsWith('/images/tools/'), true, tool.name);
@@ -176,7 +176,7 @@ test('TekLedger 0.3.0 and TekPad 0.3.1 keep the card shape', () => {
     ['TekMusic', 'https://github.com/Napistu69/TekMusic/releases/latest/download/TekMusic_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekMusic/releases/tag/v0.1.0', 'Windows only, about 6.2 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekmusic.webp', [2160, 1350], /Albums view/],
     ['TekVideo', 'https://github.com/Napistu69/TekVideo/releases/latest/download/TekVideo-0.1.0-win64-setup.exe', 'https://github.com/Napistu69/TekVideo/releases/tag/v0.1.0', 'Windows only, about 57.7 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekvideo.webp', [1600, 900], /sample\.mkv/],
     ['TekCast', 'https://github.com/Napistu69/TekCast/releases/latest/download/TekCast-0.1.0-win64-setup.exe', 'https://github.com/Napistu69/TekCast/releases/tag/v0.1.0', 'Windows only, about 58.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekcast.webp', [1600, 900], /Seeds and signals/],
-    ['TekWave', 'https://github.com/Napistu69/TekWave/releases/latest/download/TekWave_0.1.0_x64-setup.exe', 'https://github.com/Napistu69/TekWave/releases/tag/v0.1.0', 'Windows only, about 2.7 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekwave.webp', [2880, 1800], /Music bed/],
+    ['TekWave', 'https://github.com/Napistu69/TekWave/releases/download/v0.2.0/TekWave_0.2.0_x64-setup.exe', 'https://github.com/Napistu69/TekWave/releases/tag/v0.2.0', 'Windows only, about 2.9 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekwave.webp', [2880, 1800], /Music bed/],
   ];
   for (const [name, download, release, note, image, size, alt] of added) {
     const tool = tools.find((item) => item.name === name);
@@ -279,7 +279,7 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
     assert.equal(body.includes('github.com/Napistu69/TekStudio'), false, 'old TekStudio repo path');
     assert.ok(body.includes('about 129.4 MB'), 'studio size');
     assert.ok(body.includes('TekWave_0.1.0_x64-setup.exe'), 'wave download');
-    assert.ok(body.includes('TekWave/releases/tag/v0.1.0'), 'wave release');
+    assert.ok(body.includes('TekWave/releases/tag/v0.2.0'), 'wave release');
     assert.ok(body.includes('about 2.7 MB'), 'wave size');
     assert.equal(body.includes('TekTribe Ledger'), false);
     assert.equal(body.includes('TekTribe Text Viewer'), false);
