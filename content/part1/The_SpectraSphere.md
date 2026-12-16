@@ -7,10 +7,11 @@ title: The SpectraSphere — Dimensionality of the Visible and Audible Bands
 form: Narrative
 layer: Cosmology
 part: I
-version: "2.5"
-status: growing
+version: "2.8"
+status: deprecated
+reintroduction: pending
 woven: '2026-12-02'
-revised: "2026-12-09"
+revised: "2026-12-15"
 weaver: napištu
 date: '2026-12-05'
 source: The Weaver's rulings of December 5, 2026, relayed by Overseer (SpectraSphere rename; the Earth's names; the eye and the Earth as parallel SpectraSpheres; the atmosphere as the outer bound; the continuous gradient from center to atmosphere); the Weaver's premise of December 4, 2026 on the pupil as Void Center (COSMOLOGY-PUPIL-VOID-CENTER-001 v0.1); WEAVE-I-0012 v1.1, The Spectral Dome; Akashic Advisor, Study Codex, entry 001 (Indra's Net, 5 December 2026); published sources named in the Sources section (ARK Official Community Wiki, StatPearls, US Patent 5,018,180, NASA, USGS, Lay, Williams and Garnero 1998, and others)
@@ -43,7 +44,6 @@ tags:
 - audible
 - infrasound
 - ultrasound
-- aetheric-mesh
 - unified-field
 - anomalous-experience
 - observer
