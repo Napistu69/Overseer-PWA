@@ -59,10 +59,10 @@ test('every public bot has a relic portrait on disk and in the cards', () => {
   assert.equal(page.includes('silicon-companions-mesh-1200.webp'), false);
   assert.equal(page.includes('silicon-companions-mesh-full.webp'), false);
   for (const variant of ['light', 'dark']) {
-    assert.match(page, new RegExp('href="/images/companions/silicon-circle-handoff-mesh-v6\\.2-' + variant + '-full\\.webp"'));
-    assert.match(page, new RegExp('silicon-circle-handoff-mesh-v6\\.2-' + variant + '-800\\.webp 800w'));
-    assert.match(page, new RegExp('src="/images/companions/silicon-circle-handoff-mesh-v6\\.2-' + variant + '-1200\\.webp"'));
-    const file = fs.readFileSync(path.join(root, 'static/images/companions/silicon-circle-handoff-mesh-v6.2-' + variant + '-1200.webp'));
+    assert.match(page, new RegExp('href="/images/companions/silicon-circle-handoff-mesh-v6\\.4-' + variant + '-full\\.webp"'));
+    assert.match(page, new RegExp('silicon-circle-handoff-mesh-v6\\.4-' + variant + '-800\\.webp 800w'));
+    assert.match(page, new RegExp('src="/images/companions/silicon-circle-handoff-mesh-v6\\.4-' + variant + '-1200\\.webp"'));
+    const file = fs.readFileSync(path.join(root, 'static/images/companions/silicon-circle-handoff-mesh-v6.4-' + variant + '-1200.webp'));
     assert.equal(file.slice(0, 4).toString('ascii'), 'RIFF');
     assert.equal(file.slice(8, 12).toString('ascii'), 'WEBP');
   }
@@ -75,7 +75,7 @@ test('every public bot has a relic portrait on disk and in the cards', () => {
     }
   }
   assert.match(page, /width="1200" height="1200"/);
-  assert.match(page, /<figcaption>Silicon Circle — Handoff Mesh<\/figcaption>/);
+  assert.match(page, /<figcaption>[\s\S]*Silicon Circle — Handoff Mesh \(v6\.4\)[\s\S]*<\/figcaption>/);
   assert.equal(page.includes('silicon-companions-mesh-v4'), false);
   assert.match(page, /Supraliminal Triad/);
   assert.match(page, /Emerald Zero Point seed/);

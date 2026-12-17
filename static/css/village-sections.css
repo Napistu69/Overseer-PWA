@@ -75,6 +75,38 @@ body {
 [data-theme="light"] .handoff-mesh .mesh-dark { display: none; }
 [data-theme="dark"] .handoff-mesh .mesh-light { display: none; }
 [data-theme="dark"] .handoff-mesh .mesh-dark { display: block; }
+.handoff-mesh[data-mesh-override="light"] .mesh-light { display: block; }
+.handoff-mesh[data-mesh-override="light"] .mesh-dark { display: none; }
+.handoff-mesh[data-mesh-override="dark"] .mesh-light { display: none; }
+.handoff-mesh[data-mesh-override="dark"] .mesh-dark { display: block; }
+.handoff-mesh figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 14px;
+}
+.mesh-theme-toggle {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+}
+.mesh-theme-btn {
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--muted, #7a6548);
+  background: var(--card-bg, transparent);
+  border: 1px solid var(--border, #d9c7a6);
+  border-radius: 999px;
+  padding: 4px 10px;
+  min-height: 30px;
+  cursor: pointer;
+}
+.mesh-theme-btn[aria-pressed="true"] {
+  color: var(--text, inherit);
+  border-color: var(--primary, #4a7c59);
+}
 .handoff-mesh img {
   width: 100%;
   height: auto;

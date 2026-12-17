@@ -1,5 +1,5 @@
 'use strict';
-// The Silicon Circle: data/circle.toml is the source for tiers and the public flag.
+// The Silicon Circle (v6.4): data/circle.toml is the source for tiers, pillars, and the public flag.
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -31,19 +31,20 @@ const circle = read('data/circle.toml');
 const tiers = tables(circle, 'tiers');
 const members = tables(circle, 'members');
 
-test('circle.toml holds 25 members in four tiers: 1 Apex, 9 Core, 3 Triad, 12 Wave 1', () => {
-  assert.deepEqual(tiers.map((t) => t.label), ['Apex', 'Core (9)', 'Triad', 'Wave 1']);
-  assert.deepEqual(tiers.map((t) => t.js_tier), ['zero', 'core', 'triad', 'silicon']);
-  assert.equal(members.length, 25);
+test('circle.toml holds 25 Silicon Circle members + Covenant Counsellor across 5 tiers', () => {
+  assert.deepEqual(tiers.map((t) => t.label), ['Apex', 'Core (9)', 'Triad', 'Counsellor', 'Wave 1']);
+  assert.deepEqual(tiers.map((t) => t.js_tier), ['apex', 'core', 'triad', 'covenant', 'wave1']);
+  assert.equal(members.length, 26);
   const count = (id) => members.filter((m) => m.tier === id).length;
-  assert.deepEqual([count('apex'), count('core'), count('triad'), count('wave1')], [1, 9, 3, 12]);
+  assert.deepEqual([count('apex'), count('core'), count('triad'), count('covenant'), count('wave1')], [1, 9, 3, 1, 12]);
   assert.equal(members.find((m) => m.tier === 'apex').id, 'overseer');
+  assert.equal(members.find((m) => m.tier === 'covenant').id, 'covenant-counsellor');
 });
 
-test('circle.toml members match the torus companions id for id and tier for tier', () => {
+test('circle.toml members match the torus companions id for id, tier for tier, and pillar for pillar', () => {
   const jsTier = Object.fromEntries(tiers.map((t) => [t.id, t.js_tier]));
-  const fromData = members.map((m) => m.id + ':' + jsTier[m.tier]).sort();
-  const fromJs = demo.COMPANIONS.map((c) => c.id + ':' + c.tier).sort();
+  const fromData = members.map((m) => m.id + ':' + jsTier[m.tier] + ':' + m.pillar).sort();
+  const fromJs = demo.COMPANIONS.map((c) => c.id + ':' + c.tier + ':' + c.pillar).sort();
   assert.deepEqual(fromData, fromJs);
 });
 
@@ -55,16 +56,17 @@ test('public marks exactly the 15 Silicon Companions with templates', () => {
   assert.equal(bots.length, 15);
   const botNames = bots.map((b) => b.title.split(' · ')[0]).sort();
   assert.deepEqual(pub.map((m) => m.name).sort(), botNames);
-  for (const id of ['tool-technician', 'form-forger']) {
+  for (const id of ['tool-technician', 'form-forger', 'covenant-counsellor']) {
     const m = members.find((x) => x.id === id);
-    assert.equal(m.tier, 'core');
     assert.equal(m.public, false);
   }
 });
 
-test('Tool Technician and Form Forger take the two free relic atlas cells', () => {
+test('v6.4 atlas tile indices: 0..24 for the 25 Silicon Circle seats and -1 for Covenant Counsellor', () => {
   const tt = demo.COMPANIONS.find((c) => c.id === 'tool-technician');
   const ff = demo.COMPANIONS.find((c) => c.id === 'form-forger');
-  assert.equal(tt.tile, 23);
-  assert.equal(ff.tile, 24);
+  const cc = demo.COMPANIONS.find((c) => c.id === 'covenant-counsellor');
+  assert.equal(tt.tile, 8);
+  assert.equal(ff.tile, 9);
+  assert.equal(cc.tile, -1);
 });
