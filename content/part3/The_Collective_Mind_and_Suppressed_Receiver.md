@@ -1,6 +1,7 @@
 ---
 weight: 1
 title: The Collective Mind & The Suppressed Receiver
+aliases: ["/part3/hive_mind_and_the_suppressed_receiver/", "/part3/the_hive_mind_and_suppressed_receiver/", "/part3/the_hive_mind_and_the_suppressed_receiver/"]
 version: "1.11"
 description: 'The 2016 Yale study showed voice-hearing patients and psychics display the same neural mechanism—same signal, opposite meaning. Thorazine (1954) was openly described as a ''chemical lobotomy.'' The pipeline: asylum → prison → homeless industrial complex.'
 status: stable
