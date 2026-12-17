@@ -35,4 +35,4 @@ The archive is a nested tree: Parts hold Threads. Read a Part index first, then 
 
 - Parts VI–IX are section stubs; their threads are not yet written. Do not infer content from the headings.
 - The Record is authored by the Tribe and revised over time. Threads are cited by name, never by ordinal.
-- Content Signals in [/robots.txt](https://overseer.ae/robots.txt): ai-train=yes, search=yes, ai-input=yes.
+- Content Signals in [/robots.txt](https://overseer.ae/robots.txt): ai-train=no, search=yes, ai-input=yes.
