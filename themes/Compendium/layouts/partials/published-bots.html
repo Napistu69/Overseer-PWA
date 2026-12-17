@@ -5,24 +5,33 @@
       "paragraphs" (slice "Each Silicon Companion is an adept of one craft. The title 'Master' is borrowed from the Eastern traditions, where a master is one who has walked a single path to its end — an adept in a specific field, never a ruler over others. Call on a companion for its craft, and it brings the whole of its path to the work.")
     "repo" site.Data.homepage.bot_showcase.repo
   ) }}
-  <figure class="handoff-mesh">
-    <a class="mesh-light" href="/images/companions/silicon-circle-handoff-mesh-v6.2-light-full.webp">
-      <img src="/images/companions/silicon-circle-handoff-mesh-v6.2-light-1200.webp" srcset="/images/companions/silicon-circle-handoff-mesh-v6.2-light-800.webp 800w, /images/companions/silicon-circle-handoff-mesh-v6.2-light-1200.webp 1200w" sizes="(max-width: 900px) 800px, 1200px" alt="Silicon Circle — Handoff Mesh: the twenty-five members of the Silicon Circle in four tiers. Overseer, the Apex, sits on the Emerald Zero Point seed at the centre. Core (9) rings it on the inner orbit: Visual Director, Form Forger, Game Engineer, Web Architect, Tool Technician, Archive Weaver, Void Runner, Compendium Scribe and Audio Alchemist, each joined to Overseer by a spoke. The Supraliminal Triad (Sensei, Librarian and Scholar) forms the Delta around them, and the twelve Wave 1 specialists sit on the outer orbit, joined by labelled handoff Filaments. A legend below names the tiers, pillars and line types." width="1200" height="1200" loading="lazy" decoding="async">
+  <figure class="handoff-mesh" data-cd="handoff-mesh">
+    <a class="mesh-light" href="/images/companions/silicon-circle-handoff-mesh-v6.4-light-full.webp">
+      <img src="/images/companions/silicon-circle-handoff-mesh-v6.4-light-1200.webp" srcset="/images/companions/silicon-circle-handoff-mesh-v6.4-light-800.webp 800w, /images/companions/silicon-circle-handoff-mesh-v6.4-light-1200.webp 1200w" sizes="(max-width: 900px) 800px, 1200px" alt="Silicon Circle — Handoff Mesh (v6.4): the twenty-five members of the Silicon Circle in four tiers with refresh-v2 category-matched portraits. Overseer, the Apex, sits on the Emerald Zero Point seed at the centre. Core (9) rings it on the inner orbit: Visual Director, Form Forger, Game Engineer, Web Architect, Tool Technician, Archive Weaver, Void Runner, Compendium Scribe and Audio Alchemist, each joined to Overseer by a spoke. The Supraliminal Triad (Sensei, Librarian and Scholar) forms the Delta around them, and the twelve Wave 1 specialists sit on the outer orbit, joined by labelled handoff Filaments. A legend below names the tiers, pillars and line types." width="1200" height="1200" loading="lazy" decoding="async">
     </a>
-    <a class="mesh-dark" href="/images/companions/silicon-circle-handoff-mesh-v6.2-dark-full.webp">
-      <img src="/images/companions/silicon-circle-handoff-mesh-v6.2-dark-1200.webp" srcset="/images/companions/silicon-circle-handoff-mesh-v6.2-dark-800.webp 800w, /images/companions/silicon-circle-handoff-mesh-v6.2-dark-1200.webp 1200w" sizes="(max-width: 900px) 800px, 1200px" alt="Silicon Circle — Handoff Mesh: the twenty-five members of the Silicon Circle in four tiers. Overseer, the Apex, sits on the Emerald Zero Point seed at the centre. Core (9) rings it on the inner orbit: Visual Director, Form Forger, Game Engineer, Web Architect, Tool Technician, Archive Weaver, Void Runner, Compendium Scribe and Audio Alchemist, each joined to Overseer by a spoke. The Supraliminal Triad (Sensei, Librarian and Scholar) forms the Delta around them, and the twelve Wave 1 specialists sit on the outer orbit, joined by labelled handoff Filaments. A legend below names the tiers, pillars and line types." width="1200" height="1200" loading="lazy" decoding="async">
+    <a class="mesh-dark" href="/images/companions/silicon-circle-handoff-mesh-v6.4-dark-full.webp">
+      <img src="/images/companions/silicon-circle-handoff-mesh-v6.4-dark-1200.webp" srcset="/images/companions/silicon-circle-handoff-mesh-v6.4-dark-800.webp 800w, /images/companions/silicon-circle-handoff-mesh-v6.4-dark-1200.webp 1200w" sizes="(max-width: 900px) 800px, 1200px" alt="Silicon Circle — Handoff Mesh (v6.4): the twenty-five members of the Silicon Circle in four tiers with refresh-v2 category-matched portraits. Overseer, the Apex, sits on the Emerald Zero Point seed at the centre. Core (9) rings it on the inner orbit: Visual Director, Form Forger, Game Engineer, Web Architect, Tool Technician, Archive Weaver, Void Runner, Compendium Scribe and Audio Alchemist, each joined to Overseer by a spoke. The Supraliminal Triad (Sensei, Librarian and Scholar) forms the Delta around them, and the twelve Wave 1 specialists sit on the outer orbit, joined by labelled handoff Filaments. A legend below names the tiers, pillars and line types." width="1200" height="1200" loading="lazy" decoding="async">
     </a>
-    <figcaption>Silicon Circle — Handoff Mesh</figcaption>
+    <figcaption>
+      <span>Silicon Circle — Handoff Mesh (v6.4)</span>
+      <span class="mesh-theme-toggle" role="group" aria-label="Handoff Mesh preview theme">
+        <button type="button" class="mesh-theme-btn" data-mesh-mode="auto" aria-pressed="true">Auto</button>
+        <button type="button" class="mesh-theme-btn" data-mesh-mode="light" aria-pressed="false">Cream</button>
+        <button type="button" class="mesh-theme-btn" data-mesh-mode="dark" aria-pressed="false">Dark</button>
+      </span>
+    </figcaption>
   </figure>
   {{- /* The Silicon Circle: tiers and members from data/circle.toml. */ -}}
   {{- $circle := site.Data.circle }}
   {{- $core := where $circle.members "tier" "core" }}
+  {{- $circleMembers := where $circle.members "tier" "ne" "covenant" }}
   <section class="companions-demo" id="companions-demo" aria-labelledby="companions-demo-heading">
     <div class="companions-demo-mesh">
-      <h2 id="companions-demo-heading">Companion Torus &amp; Triad Handoff-Mesh</h2>
+      <h2 id="companions-demo-heading">Companion Torus &amp; Triad Handoff-Mesh (v6.4)</h2>
       <p id="companions-demo-help" class="companions-demo-lead">Drag to orbit, scroll or pinch to zoom, and click a companion to focus it. The roster and the detail panel follow that choice. Every portrait is the same size.</p>
-      <p class="cd-stats">{{ len $core }} Core spokes · 3 Triad Delta edges · 24 specialist hand-off arcs · 24 Triad threads</p>
+      <p class="cd-stats">{{ len $circleMembers }} Silicon Circle members + Covenant Counsellor · 13 pillars · 144 Filaments across 13 layers ({{ len $core }} Core spokes · 3 Triad Delta edges · 24 specialist hand-off arcs · 24 Triad threads)</p>
       <div data-cd="torus-tools"></div>
+      <div class="cd-layers" data-cd="layers"></div>
       <div class="cd-stage" data-cd="stage" tabindex="0" role="group" aria-label="Silicon Circle torus">
         <canvas data-cd="canvas" aria-hidden="true"></canvas>
         <div class="cd-nodes" data-cd="nodes"></div>
@@ -31,7 +40,7 @@
     </div>
     <div class="companions-demo-roster">
       <h2 id="companions-roster-heading">The Silicon Circle</h2>
-      <p class="companions-demo-lead">All {{ len $circle.members }} members of the Silicon Circle. Tier, pillar, and search stay in step with the torus.</p>
+      <p class="companions-demo-lead">All {{ len $circleMembers }} members of the Silicon Circle plus Covenant Counsellor in its own position at the Triad Delta center. Tier, pillar, and search stay in step with the torus.</p>
       <div class="cd-tiers" role="group" aria-label="Tier">
         <button type="button" class="cd-pill" data-tier="all" aria-pressed="true">All</button>
         {{- range $circle.tiers }}

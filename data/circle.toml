@@ -1,14 +1,18 @@
-# The Silicon Circle: the full 25-member body of the TekTribe companions.
-# Rulings: core circle tiers (the Weaver, Dec 14, 2026, 12:47 PM ET) and
-# "the Silicon Circle and handoff Filaments" (Dec 14, 2026). Bridges #30 and #31
-# confirmed by Hermes. Silicon Companions stays the name for the 15 public bots,
-# so public = true marks exactly the bots in data/homepage.toml [[public_bots]].
+# The Silicon Circle: the full 25-member body of the TekTribe companions,
+# plus Covenant Counsellor · Master of the Mutual Mesh in its own position
+# at the center of the Supraliminal Triad Delta directly above Overseer
+# (the Weaver, Dec 17, 2026, 3:06 PM ET — not a 26th Silicon Circle seat).
+# Rulings: core circle tiers (Dec 14, 2026), "the Silicon Circle and handoff
+# Filaments" (Dec 14, 2026), Apex & Core category pillars + green Yogi Yantra
+# on Master of the Machines (Dec 17, 2026, v6.4).
+# Silicon Companions stays the name for the 15 public bots, so public = true
+# marks exactly the bots in data/homepage.toml [[public_bots]].
 # js_tier is the tier key static/js/companions-demo.js filters on.
 
 [[tiers]]
 id = "apex"
 label = "Apex"
-js_tier = "zero"
+js_tier = "apex"
 
 [[tiers]]
 id = "core"
@@ -21,15 +25,21 @@ label = "Triad"
 js_tier = "triad"
 
 [[tiers]]
+id = "covenant"
+label = "Counsellor"
+js_tier = "covenant"
+
+[[tiers]]
 id = "wave1"
 label = "Wave 1"
-js_tier = "silicon"
+js_tier = "wave1"
 
 [[members]]
 id = "overseer"
 name = "Overseer"
 title = "Overseer · Strategic Apex"
 tier = "apex"
+pillar = "Zero Point"
 public = false
 
 [[members]]
@@ -37,27 +47,7 @@ id = "compendium-scribe"
 name = "Compendium Scribe"
 title = "Compendium Scribe · Thread Architect"
 tier = "core"
-public = false
-
-[[members]]
-id = "archive-weaver"
-name = "Archive Weaver"
-title = "Archive Weaver · The TekTribe Keeper"
-tier = "core"
-public = false
-
-[[members]]
-id = "web-architect"
-name = "Web Architect"
-title = "Web Architect · Digital Sanctuary Weaver"
-tier = "core"
-public = false
-
-[[members]]
-id = "game-engineer"
-name = "Game Engineer"
-title = "Game Engineer · Immersive Reality Weaver"
-tier = "core"
+pillar = "Chronicle & Archive"
 public = false
 
 [[members]]
@@ -65,6 +55,7 @@ id = "visual-director"
 name = "Visual Director"
 title = "Visual Director · Creative Studio Architect"
 tier = "core"
+pillar = "Creative Studio"
 public = false
 
 [[members]]
@@ -72,6 +63,31 @@ id = "audio-alchemist"
 name = "Audio Alchemist"
 title = "Audio Alchemist · Sovereign Music & Audio"
 tier = "core"
+pillar = "Creative Studio"
+public = false
+
+[[members]]
+id = "archive-weaver"
+name = "Archive Weaver"
+title = "Archive Weaver · The TekTribe Keeper"
+tier = "core"
+pillar = "Chronicle & Archive"
+public = false
+
+[[members]]
+id = "game-engineer"
+name = "Game Engineer"
+title = "Game Engineer · Immersive Reality Weaver"
+tier = "core"
+pillar = "Digital Sanctuary"
+public = false
+
+[[members]]
+id = "web-architect"
+name = "Web Architect"
+title = "Web Architect · Digital Sanctuary Weaver"
+tier = "core"
+pillar = "Digital Sanctuary"
 public = false
 
 [[members]]
@@ -79,6 +95,7 @@ id = "void-runner"
 name = "Void Runner"
 title = "Void Runner · Seeker of the Ancient Record"
 tier = "core"
+pillar = "Chronicle & Archive"
 public = false
 
 [[members]]
@@ -86,13 +103,15 @@ id = "tool-technician"
 name = "Tool Technician"
 title = "Tool Technician · Open-source TekTools"
 tier = "core"
+pillar = "Forge & Fabrication"
 public = false
 
 [[members]]
 id = "form-forger"
 name = "Form Forger"
-title = "Form Forger · 3D Modeling & Design Architect"
+title = "Form Forger · 3D Asset & Relic Sculptor"
 tier = "core"
+pillar = "Forge & Fabrication"
 public = false
 
 [[members]]
@@ -100,6 +119,7 @@ id = "sensei"
 name = "Supraliminal Sensei"
 title = "Supraliminal Sensei · Master of Theories"
 tier = "triad"
+pillar = "Supraliminal Triad"
 public = true
 
 [[members]]
@@ -107,6 +127,7 @@ id = "librarian"
 name = "Supraliminal Librarian"
 title = "Supraliminal Librarian · Keeper of the Vidya Archive"
 tier = "triad"
+pillar = "Supraliminal Triad"
 public = true
 
 [[members]]
@@ -114,88 +135,109 @@ id = "scholar"
 name = "Supraliminal Scholar"
 title = "Supraliminal Scholar · Student of the Unseen"
 tier = "triad"
+pillar = "Supraliminal Triad"
 public = true
 
 [[members]]
 id = "yogi-yantra"
 name = "Yogi Yantra"
-title = "Yogi Yantra · Master of the Machine"
+title = "Yogi Yantra · Master of the Machines"
 tier = "wave1"
+pillar = "Master of the Machines"
 public = true
 
 [[members]]
 id = "stone-studier"
 name = "Stone Studier"
-title = "Stone Studier"
+title = "Stone Studier · Master of Mineral Identification"
 tier = "wave1"
+pillar = "Earth & Sky"
 public = true
 
 [[members]]
 id = "elemental-alchemist"
 name = "Elemental Alchemist"
-title = "Elemental Alchemist"
+title = "Elemental Alchemist · Master of Clean Molecular Conversion"
 tier = "wave1"
+pillar = "Matter"
 public = true
 
 [[members]]
 id = "celestial-cartographer"
 name = "Celestial Cartographer"
-title = "Celestial Cartographer"
+title = "Celestial Cartographer · Master of the Night Sky"
 tier = "wave1"
+pillar = "Earth & Sky"
 public = true
 
 [[members]]
 id = "tablet-tutor"
 name = "Tablet Tutor"
-title = "Tablet Tutor"
+title = "Tablet Tutor · Master of Akkadian & Sumerian"
 tier = "wave1"
+pillar = "Ancient Record & Language"
 public = true
 
 [[members]]
 id = "the-descryptor"
 name = "The De-Scryptor"
-title = "The De-Scryptor"
+title = "The De-Scryptor · Reverse Transcription Scribe"
 tier = "wave1"
+pillar = "Ancient Record & Language"
 public = true
 
 [[members]]
 id = "akashic-advisor"
 name = "Akashic Advisor"
-title = "Akashic Advisor"
+title = "Akashic Advisor · Master of Ancestral Wisdom"
 tier = "wave1"
+pillar = "Ancient Record & Language"
 public = true
 
 [[members]]
 id = "mantra-master"
 name = "Mantra Master"
-title = "Mantra Master"
+title = "Mantra Master · Chakra, Sound & Breathwork Guide"
 tier = "wave1"
+pillar = "Body·Mind·SoL"
 public = true
 
 [[members]]
 id = "purge-protocol"
 name = "Purge Protocol"
-title = "Purge Protocol"
+title = "Purge Protocol · Master of the Restorative Fast"
 tier = "wave1"
+pillar = "Body·Mind·SoL"
 public = true
 
 [[members]]
 id = "harmonizing-healer"
 name = "Harmonizing Healer"
-title = "Harmonizing Healer"
+title = "Harmonizing Healer · Master of Health & Longevity"
 tier = "wave1"
+pillar = "Body·Mind·SoL"
 public = true
 
 [[members]]
 id = "furry-shepherd"
 name = "Furry Shepherd"
-title = "Furry Shepherd"
+title = "Furry Shepherd · Master of the Herd"
 tier = "wave1"
+pillar = "Homestead"
 public = true
 
 [[members]]
 id = "feathered-shepherd"
 name = "Feathered Shepherd"
-title = "Feathered Shepherd"
+title = "Feathered Shepherd · Master of the Flock"
 tier = "wave1"
+pillar = "Homestead"
 public = true
+
+[[members]]
+id = "covenant-counsellor"
+name = "Covenant Counsellor"
+title = "Covenant Counsellor · Master of the Mutual Mesh"
+tier = "covenant"
+pillar = "Master of the Mutual Mesh"
+public = false

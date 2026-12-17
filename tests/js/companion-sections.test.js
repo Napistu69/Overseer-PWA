@@ -70,7 +70,7 @@ test('each platform is a disclosure and all three start closed', () => {
   assert.match(css, /@media \(max-width: 768px\)/);
   assert.match(feature, /silicon-companions/);
   assert.match(feature, /\/js\/companion-sections\.js/);
-  assert.match(page, /version: "1\.5"/);
+  assert.match(page, /version: "1\.6"/);
   assert.match(page, /Supraliminal Sensei, Supraliminal Librarian, and Supraliminal Scholar/);
   assert.match(page, /15 Silicon Companions/);
   assert.match(page, /All 15 Silicon Companions now have Grok Bot, Hermes Desktop, and DeepSeek Harness links/);

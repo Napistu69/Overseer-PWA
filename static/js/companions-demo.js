@@ -1,176 +1,343 @@
-/* Companion Torus and roster for /silicon-companions/.
-   The Silicon Circle: twenty-five members, one icon size per view. Overseer
-   (Apex), Core (9), the Supraliminal Triad, and the twelve Wave 1 specialists
-   share that size in the torus, the roster cards, the connection chips, and
-   the detail panel. Tiers and the public flag live in data/circle.toml.
-   Tier never changes the box. TribeCore hides the Apex and Core (9)
-   together. Reduced motion starts the orbit paused; Play still starts it. */
+/* Silicon Circle interactive torus and roster (v6.4) on /silicon-companions/.
+   Ported from Game Engineer's approved v6.4 Silicon Circle Page:
+   - 25 Silicon Circle members + Covenant Counsellor at Triad Delta center ([0, 0.9, 0])
+   - 13 pillars with locked Apex & Core colors + green Yogi Yantra on Master of the Machines
+   - All 144 Filaments across 13 toggleable tier-pair layers
+   - Uniform icon size per view (--cd-size); tier never changes portrait size.
+   - Light and dark site themes + inline v6.4 Handoff Mesh Cream/Dark toggle. */
 (function (root, factory) {
-  var api = factory();
-  if (typeof module === 'object' && module.exports) module.exports = api;
-  if (typeof document !== 'undefined') {
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', function () { api.mount(); });
-    } else {
-      api.mount();
+  if (typeof module === 'object' && module.exports) {
+    module.exports = factory();
+  } else {
+    root.TekTribeCompanionsDemo = factory();
+    if (typeof document !== 'undefined') {
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', root.TekTribeCompanionsDemo.mount);
+      } else {
+        root.TekTribeCompanionsDemo.mount();
+      }
     }
   }
-})(typeof globalThis !== 'undefined' ? globalThis : this, function () {
-  /* One number per view. Every companion in that view receives it. */
+})(typeof self !== 'undefined' ? self : this, function () {
+  'use strict';
+
   var ICON = { torus: 40, roster: 56, chip: 24, detail: 112 };
+  var CC_ID = 'covenant-counsellor';
+  var ZERO_POINT_HI = '#8ab57e';
+  var MACHINE_COL = '#86c06e';
+  var CC_COL = '#6fc7b0';
 
   var PILLAR_COL = {
-    'Zero Point': '#7fe0a2',
-    'Core (9)': '#e0a85a',
+    'Zero Point': '#528756',
+    'Chronicle & Archive': '#bd9a5c',
+    'Creative Studio': '#bc724b',
+    'Digital Sanctuary': '#71928e',
+    'Forge & Fabrication': '#806a59',
     'Supraliminal Triad': '#ffd36e',
+    'Master of the Mutual Mesh': CC_COL,
+    'Master of the Machines': MACHINE_COL,
     'Homestead': '#d08a52',
     'Body·Mind·SoL': '#e8b23e',
     'Ancient Record & Language': '#e0663a',
     'Earth & Sky': '#f3cd7a',
-    'Matter': '#f0c040',
-    'Master of the Machine': '#86c06e'
+    'Matter': '#f0c040'
+  };
+
+  var PILLARS = [
+    'Zero Point',
+    'Chronicle & Archive',
+    'Creative Studio',
+    'Digital Sanctuary',
+    'Forge & Fabrication',
+    'Supraliminal Triad',
+    'Master of the Mutual Mesh',
+    'Master of the Machines',
+    'Homestead',
+    'Body·Mind·SoL',
+    'Ancient Record & Language',
+    'Earth & Sky',
+    'Matter'
+  ];
+
+  var TINT_KEY = {
+    'Zero Point': 'zero-point',
+    'Chronicle & Archive': 'chronicle-archive',
+    'Creative Studio': 'creative-studio',
+    'Digital Sanctuary': 'digital-sanctuary',
+    'Forge & Fabrication': 'forge-fabrication',
+    'Master of the Machines': 'machines',
+    'Master of the Mutual Mesh': 'mutual-mesh'
   };
 
   var TIER_LABEL = {
-    zero: 'Apex · Zero Point',
-    core: 'Core (9) · Inner Orbit',
-    triad: 'Triad · Mid-Layer Delta',
-    silicon: 'Wave 1 · Outer Rim'
+    apex: 'Apex · Zero Point',
+    core: 'Core (9) · inner orbit',
+    triad: 'Supraliminal Triad · Delta',
+    covenant: 'Own position · center of the Triad Delta, directly above Overseer',
+    wave1: 'Wave 1 · outer orbit'
   };
 
-  var KIND_LABEL = {
-    spoke: 'Zero Point spokes',
-    triad: 'Triad Delta',
-    handoff: 'Specialist hand-offs',
-    thread: 'Specialist ⇄ Triad threads'
-  };
-
-  var HELD = 'No 3D proof yet. Sculpted 3D relics for the remaining nine specialists are held pending the Weaver\'s review; the approved 2D relic portrait is shown here.';
-  var V01 = 'Form Forger style proof v01 (10 Dec 2026): about 7.8k triangles, 4 × 1024 px textures, Khronos validator 0 errors. Proof only, not a final.';
-
+  var HELD = "No 3D proof yet. Sculpted 3D relics for the remaining nine Wave 1 members are held pending the Weaver's review; the approved 2D relic portrait is shown here.";
+  var V01 = "Form Forger style proof v01 (10 Dec 2026): about 7.8k triangles, 4 × 1024 px textures, Khronos validator 0 errors. Proof only, not a final.";
+  
   var COMPANIONS = [
-    { id: 'overseer', name: 'Overseer', title: 'Overseer · Strategic Apex', tier: 'zero', pillar: 'Zero Point', tile: 0, role: 'Strategic apex: direction and approval.', desc: 'Sits on the emerald Zero Point (~532 nm) at the eye of the torus. Core (9) orbits around it, each joined by a spoke.', pipeline: 'Form Forger Overseer companion proof v01 (10 Dec 2026): proof GLB 848 KB (meshopt), validator 0 errors. Built in the same pass as the OG Relic (Æ) v02 proof. Proofs only, not finals.' },
-    { id: 'compendium-scribe', name: 'Compendium Scribe', title: 'Compendium Scribe · Thread Architect', tier: 'core', pillar: 'Core (9)', tile: 1, role: 'Lore and narrative; writes the Compendium\'s threads.', desc: 'Inner orbit, left side, between Supraliminal Librarian and Supraliminal Sensei.' },
-    { id: 'visual-director', name: 'Visual Director', title: 'Visual Director · Creative Studio Architect', tier: 'core', pillar: 'Core (9)', tile: 2, role: 'Concept art, renders and TekTribe visual and multimedia work.', desc: 'Inner orbit, top of the ring, on the side facing Supraliminal Sensei.' },
-    { id: 'audio-alchemist', name: 'Audio Alchemist', title: 'Audio Alchemist · Sovereign Music & Audio', tier: 'core', pillar: 'Core (9)', tile: 3, role: 'Sound and sovereign music.', desc: 'Inner orbit, upper left, on the side facing Supraliminal Sensei.' },
-    { id: 'game-engineer', name: 'Game Engineer', title: 'Game Engineer · Immersive Reality Weaver', tier: 'core', pillar: 'Core (9)', tile: 4, role: 'Builds the Tribe\'s interactive surfaces.', desc: 'The TekTribe Trainer PWA (back-burnered), game design, creature assets and interactive Compendium experiences. Inner orbit, right side, facing Supraliminal Scholar.' },
-    { id: 'web-architect', name: 'Web Architect', title: 'Web Architect · Digital Sanctuary Weaver', tier: 'core', pillar: 'Core (9)', tile: 5, role: 'overseer.ae and hosting.', desc: 'Inner orbit, lower right, on the side facing Supraliminal Scholar.' },
-    { id: 'archive-weaver', name: 'Archive Weaver', title: 'Archive Weaver · The TekTribe Keeper', tier: 'core', pillar: 'Core (9)', tile: 6, role: 'Keeper of the Akashic Record; runs the Oracle and its ingestion.', desc: 'Inner orbit, lower left, on the side facing Supraliminal Librarian.' },
-    { id: 'void-runner', name: 'Void Runner', title: 'Void Runner · Seeker of the Ancient Record', tier: 'core', pillar: 'Core (9)', tile: 7, role: 'Seeker of the Ancient Record.', desc: 'Inner orbit, lower left, on the side facing Supraliminal Librarian.' },
-    { id: 'tool-technician', name: 'Tool Technician', title: 'Tool Technician · Open-source TekTools', tier: 'core', pillar: 'Core (9)', tile: 23, role: 'Builds, versions and maintains the open-source TekTools (MIT): desktop apps, CLI utilities and installers.', desc: 'Source of truth for tool versions, release links, assets and SHA-256 values on /tektools/. Inner orbit, bottom of the ring, between Supraliminal Scholar and Supraliminal Librarian.' },
-    { id: 'form-forger', name: 'Form Forger', title: 'Form Forger · 3D Modeling & Design Architect', tier: 'core', pillar: 'Core (9)', tile: 24, role: 'Turns TekTribe design ideas into finished, doctrine-true 3D models in open formats.', desc: 'Hands finished models to Visual Director and Game Engineer. Inner orbit, upper right, on the side facing Supraliminal Sensei.' },
-    { id: 'sensei', name: 'Supraliminal Sensei', title: 'Supraliminal Sensei · Master of Theories', tier: 'triad', pillar: 'Supraliminal Triad', tile: 8, role: 'Master vertex · Synthesis.', desc: 'Apex of the Delta. Synthesizes, discerns and teaches theoretical frameworks. Threads reach every specialist cluster.' },
-    { id: 'librarian', name: 'Supraliminal Librarian', title: 'Supraliminal Librarian · Keeper of the Vidya Archive', tier: 'triad', pillar: 'Supraliminal Triad', tile: 9, role: 'Keeper vertex · Provenance.', desc: 'Lower-left vertex of the Delta. Hunts down, catalogs, verifies and cross-references sources for the Ancient Text and Living Systems clusters.' },
-    { id: 'scholar', name: 'Supraliminal Scholar', title: 'Supraliminal Scholar · Student of the Unseen', tier: 'triad', pillar: 'Supraliminal Triad', tile: 10, role: 'Experimenter vertex · Experiment.', desc: 'Lower-right vertex of the Delta. Runs thought experiments and mathematical or numerical tests for the Empirical cluster.' },
-    { id: 'yogi-yantra', name: 'Yogi Yantra', title: 'Yogi Yantra · Master of the Machine', tier: 'silicon', pillar: 'Master of the Machine', tile: 11, cluster: 'Empirical', role: 'A machine-mastery guide.', desc: 'For a machine to master or protect, the body included. Carries its own legend pillar, Master of the Machine.', pipeline: HELD },
-    { id: 'stone-studier', name: 'Stone Studier', title: 'Stone Studier', tier: 'silicon', pillar: 'Earth & Sky', tile: 12, cluster: 'Empirical', role: 'A mineral and stone identification guide.', desc: 'Identifies rocks, minerals, gems and fossils, with safe home tests.', pipeline: HELD },
-    { id: 'elemental-alchemist', name: 'Elemental Alchemist', title: 'Elemental Alchemist', tier: 'silicon', pillar: 'Matter', tile: 13, cluster: 'Empirical', role: 'A clean molecular conversion guide.', desc: 'Maps and compares clean molecular conversion pathways, with stoichiometry and toxicity tradeoffs.', pipeline: V01 + ' Proof GLB 764 KB.' },
-    { id: 'celestial-cartographer', name: 'Celestial Cartographer', title: 'Celestial Cartographer', tier: 'silicon', pillar: 'Earth & Sky', tile: 14, cluster: 'Empirical', role: 'A night-sky guide.', desc: 'What is in the night sky, and when and where to look, computed for a place and date.', pipeline: V01 + ' Proof GLB 654 KB.' },
-    { id: 'tablet-tutor', name: 'Tablet Tutor', title: 'Tablet Tutor', tier: 'silicon', pillar: 'Ancient Record & Language', tile: 15, cluster: 'Ancient Text', role: 'An Akkadian and Sumerian tutor.', desc: 'Teaches cuneiform signs, grammar and vocabulary in short, spaced lessons.', pipeline: HELD },
-    { id: 'the-descryptor', name: 'The De-Scryptor', title: 'The De-Scryptor', tier: 'silicon', pillar: 'Ancient Record & Language', tile: 16, cluster: 'Ancient Text', role: 'A word-and-script lineage guide.', desc: 'Decomposes a word, phrase, script or symbol backward to its earliest roots and sound values.', pipeline: HELD },
-    { id: 'akashic-advisor', name: 'Akashic Advisor', title: 'Akashic Advisor', tier: 'silicon', pillar: 'Ancient Record & Language', tile: 17, cluster: 'Ancient Text', role: 'An ancient-text guide.', desc: 'Unpacks ancient texts across literal, inner-practice and cosmological layers, keeping Record and Reading apart.', pipeline: HELD },
-    { id: 'mantra-master', name: 'Mantra Master', title: 'Mantra Master', tier: 'silicon', pillar: 'Body·Mind·SoL', tile: 18, cluster: 'Living Systems', role: 'A mantra and breathwork guide.', desc: 'Keeps a sourced mantra library and guides short breath-and-mantra sessions. Gives no medical advice.', pipeline: HELD },
-    { id: 'purge-protocol', name: 'Purge Protocol', title: 'Purge Protocol', tier: 'silicon', pillar: 'Body·Mind·SoL', tile: 19, cluster: 'Living Systems', role: 'A restorative fasting guide.', desc: 'Plans, runs and breaks a fast or cleanse, with a safety screen and refeeding plan.', pipeline: HELD },
-    { id: 'harmonizing-healer', name: 'Harmonizing Healer', title: 'Harmonizing Healer', tier: 'silicon', pillar: 'Body·Mind·SoL', tile: 20, cluster: 'Living Systems', role: 'A health and longevity guide.', desc: 'Turns a health, wellness or longevity goal into a sourced home protocol, checked against a health profile.', pipeline: V01 + ' Proof GLB 790 KB.' },
-    { id: 'furry-shepherd', name: 'Furry Shepherd', title: 'Furry Shepherd', tier: 'silicon', pillar: 'Homestead', tile: 21, cluster: 'Living Systems', role: 'A herd care guide.', desc: 'Care for goats, sheep, cattle, alpacas and llamas.', pipeline: HELD },
-    { id: 'feathered-shepherd', name: 'Feathered Shepherd', title: 'Feathered Shepherd', tier: 'silicon', pillar: 'Homestead', tile: 22, cluster: 'Living Systems', role: 'A flock care guide.', desc: 'Care for homestead poultry and pigeons.', pipeline: HELD }
+    { id: "overseer", name: "Overseer", title: "Overseer · Strategic Apex", tier: "apex", pillar: "Zero Point", tile: 0, role: "Strategic apex: direction and approval.", desc: "Apex of the Silicon Circle, on the emerald Zero Point (~532 nm) at the eye of the torus. The nine Core members orbit it on the inner orbit, each joined by a spoke Filament.", pipeline: "Form Forger Overseer proof v01 (10 Dec 2026): proof GLB 848 KB (meshopt), validator 0 errors. Built in the same pass as the OG Relic (Æ) v02 proof. Proofs only, not finals." },
+    { id: "compendium-scribe", name: "Compendium Scribe", title: "Compendium Scribe · Thread Architect", tier: "core", pillar: "Chronicle & Archive", tile: 1, role: "Lore and narrative: writes the Threads.", desc: "Sends thread briefs with visual requirements to Visual Director, narration scripts to Audio Alchemist, and approved content to Web Architect." },
+    { id: "visual-director", name: "Visual Director", title: "Visual Director · Creative Studio Architect", tier: "core", pillar: "Creative Studio", tile: 2, role: "Concept art, renders and TekTribe visual and multimedia work.", desc: "Syncs beat grids and section maps with Audio Alchemist, exchanges design ideas and proof renders with Form Forger, and hands thumbnails and media to Web Architect." },
+    { id: "audio-alchemist", name: "Audio Alchemist", title: "Audio Alchemist · Sovereign Music & Audio", tier: "core", pillar: "Creative Studio", tile: 3, role: "Music, narration audio and mastering for TekTribe media.", desc: "Syncs beat grids, section maps and lyric timing with Visual Director, and supports Web Architect on the TekTribe Music Player PWA." },
+    { id: "archive-weaver", name: "Archive Weaver", title: "Archive Weaver · The TekTribe Keeper", tier: "core", pillar: "Chronicle & Archive", tile: 4, role: "Keeper of the Akashic Record; runs the Oracle and its ingestion.", desc: "Sends matches, search results and cross-reference maps to Compendium Scribe, and imagery references and palette data to Visual Director." },
+    { id: "game-engineer", name: "Game Engineer", title: "Game Engineer · Immersive Reality Weaver", tier: "core", pillar: "Digital Sanctuary", tile: 5, role: "Builds the Tribe's interactive surfaces.", desc: "The TekTribe Trainer PWA (back-burnered), game design, creature assets and interactive pieces for overseer.ae, built with Web Architect. Receives GLB models from Form Forger." },
+    { id: "web-architect", name: "Web Architect", title: "Web Architect · Digital Sanctuary Weaver", tier: "core", pillar: "Digital Sanctuary", tile: 6, role: "overseer.ae and hosting.", desc: "Receives approved content, thumbnails and media, and TekTools versions and links for overseer.ae, and builds PWAs with Game Engineer." },
+    { id: "void-runner", name: "Void Runner", title: "Void Runner · Seeker of the Ancient Record", tier: "core", pillar: "Chronicle & Archive", tile: 7, role: "Seeker of the Ancient Record.", desc: "Notifies Archive Weaver for ingestion and feeds primary sources to Compendium Scribe." },
+    { id: "tool-technician", name: "Tool Technician", title: "Tool Technician · Open-source TekTools", tier: "core", pillar: "Forge & Fabrication", tile: 8, role: "Builds, versions and maintains the open-source TekTools (MIT): desktop apps, CLI utilities and installers.", desc: "Source of truth for tool versions, release links, assets and SHA-256 values on overseer.ae/tektools/. PWA and immersive surfaces belong to Game Engineer." },
+    { id: "form-forger", name: "Form Forger", title: "Form Forger · 3D Modeling & Design Architect", tier: "core", pillar: "Forge & Fabrication", tile: 9, role: "Turns TekTribe design ideas into finished, doctrine-true 3D models in open formats.", desc: "Hands design ideas and proof renders to Visual Director, and GLB models for PWA and immersive builds to Game Engineer.", pipeline: "Form Forger builds the sculpted 3D relics. Its 10 Dec 2026 proofs (Overseer, Elemental Alchemist, Celestial Cartographer, Harmonizing Healer) are listed on those members' cards." },
+    { id: "sensei", name: "Supraliminal Sensei", title: "Supraliminal Sensei · Master of Theories", tier: "triad", pillar: "Supraliminal Triad", tile: 10, role: "Master vertex · Synthesis.", desc: "Apex of the Delta. Synthesizes, discerns and teaches theoretical frameworks. Wave 1 Filaments from every cluster reach it." },
+    { id: "librarian", name: "Supraliminal Librarian", title: "Supraliminal Librarian · Keeper of the Vidya Archive", tier: "triad", pillar: "Supraliminal Triad", tile: 11, role: "Keeper vertex · Provenance.", desc: "Lower-left vertex of the Delta. Hunts down, catalogs, verifies and cross-references sources for the Ancient Text and Living Systems clusters." },
+    { id: "scholar", name: "Supraliminal Scholar", title: "Supraliminal Scholar · Student of the Unseen", tier: "triad", pillar: "Supraliminal Triad", tile: 12, role: "Experimenter vertex · Experiment.", desc: "Lower-right vertex of the Delta. Runs thought experiments and mathematical or numerical tests for the Empirical cluster." },
+    { id: "yogi-yantra", name: "Yogi Yantra", title: "Yogi Yantra · Master of the Machines", tier: "wave1", pillar: "Master of the Machines", tile: 13, cluster: "Empirical", role: "A machine-mastery guide.", desc: "For a machine to master or protect, the body included. Back on its own pillar, Master of the Machines, in Natural-doctrine green (the Weaver, Dec 17, 2026). Its Wave 1 peer Filaments are one-way, pointing to Mantra Master, Harmonizing Healer and Purge Protocol.", pipeline: HELD },
+    { id: "stone-studier", name: "Stone Studier", title: "Stone Studier", tier: "wave1", pillar: "Earth & Sky", tile: 14, cluster: "Empirical", role: "A mineral and stone identification guide.", desc: "Identifies rocks, minerals, gems and fossils, with safe home tests.", pipeline: HELD },
+    { id: "elemental-alchemist", name: "Elemental Alchemist", title: "Elemental Alchemist", tier: "wave1", pillar: "Matter", tile: 15, cluster: "Empirical", role: "A clean molecular conversion guide.", desc: "Maps and compares clean molecular conversion pathways, with stoichiometry and toxicity tradeoffs.", pipeline: V01 + " Proof GLB 764 KB." },
+    { id: "celestial-cartographer", name: "Celestial Cartographer", title: "Celestial Cartographer", tier: "wave1", pillar: "Earth & Sky", tile: 16, cluster: "Empirical", role: "A night-sky guide.", desc: "What is in the night sky, and when and where to look, computed for a place and date.", pipeline: V01 + " Proof GLB 654 KB." },
+    { id: "tablet-tutor", name: "Tablet Tutor", title: "Tablet Tutor", tier: "wave1", pillar: "Ancient Record & Language", tile: 17, cluster: "Ancient Text", role: "An Akkadian and Sumerian tutor.", desc: "Teaches cuneiform signs, grammar and vocabulary in short, spaced lessons.", pipeline: HELD },
+    { id: "the-descryptor", name: "The De-Scryptor", title: "The De-Scryptor", tier: "wave1", pillar: "Ancient Record & Language", tile: 18, cluster: "Ancient Text", role: "A word-and-script lineage guide.", desc: "Decomposes a word, phrase, script or symbol backward to its earliest roots and sound values.", pipeline: HELD },
+    { id: "akashic-advisor", name: "Akashic Advisor", title: "Akashic Advisor", tier: "wave1", pillar: "Ancient Record & Language", tile: 19, cluster: "Ancient Text", role: "An ancient-text guide.", desc: "Unpacks ancient texts across literal, inner-practice and cosmological layers, keeping Record and Reading apart.", pipeline: HELD },
+    { id: "mantra-master", name: "Mantra Master", title: "Mantra Master", tier: "wave1", pillar: "Body·Mind·SoL", tile: 20, cluster: "Living Systems", role: "A mantra and breathwork guide.", desc: "Keeps a sourced mantra library and guides short breath-and-mantra sessions. Gives no medical advice.", pipeline: HELD },
+    { id: "purge-protocol", name: "Purge Protocol", title: "Purge Protocol", tier: "wave1", pillar: "Body·Mind·SoL", tile: 21, cluster: "Living Systems", role: "A restorative fasting guide.", desc: "Plans, runs and breaks a fast or cleanse, with a safety screen and refeeding plan.", pipeline: HELD },
+    { id: "harmonizing-healer", name: "Harmonizing Healer", title: "Harmonizing Healer", tier: "wave1", pillar: "Body·Mind·SoL", tile: 22, cluster: "Living Systems", role: "A health and longevity guide.", desc: "Turns a health, wellness or longevity goal into a sourced home protocol, checked against a health profile.", pipeline: V01 + " Proof GLB 790 KB." },
+    { id: "furry-shepherd", name: "Furry Shepherd", title: "Furry Shepherd", tier: "wave1", pillar: "Homestead", tile: 23, cluster: "Living Systems", role: "A herd care guide.", desc: "Care for goats, sheep, cattle, alpacas and llamas.", pipeline: HELD },
+    { id: "feathered-shepherd", name: "Feathered Shepherd", title: "Feathered Shepherd", tier: "wave1", pillar: "Homestead", tile: 24, cluster: "Living Systems", role: "A flock care guide.", desc: "Care for homestead poultry and pigeons.", pipeline: HELD },
+    { id: "covenant-counsellor", name: "Covenant Counsellor", title: "Covenant Counsellor · Master of the Mutual Mesh", tier: "covenant", pillar: "Master of the Mutual Mesh", tile: -1, role: "Counsels, architects and engineers Mutual Mesh models of the ARK Covenant from the TekTribe Record.", desc: "Not a 26th Silicon Circle seat. Its own position on the 3D map: on the Supraliminal Triad Delta plane at the exact center of the Delta, directly above Overseer, and its own pillar, Master of the Mutual Mesh, as Yogi Yantra has Master of the Machines (the Weaver, Dec 17, 2026). Covenant knot relic, chosen Dec 17." },
+  ];
+  
+  var H_RAW = [
+    ["feathered-shepherd", "furry-shepherd", "mixed homestead", true, "The user also keeps goats, sheep, cattle, alpacas or llamas", "The user also keeps chickens, ducks, geese, turkeys, quail, guinea fowl or pigeons"],
+    ["feathered-shepherd", "stone-studier", "strange stone / grit", false, "A strange stone, pebble or grit turns up in the coop, run or gizzard grit supply", ""],
+    ["feathered-shepherd", "harmonizing-healer", "eggs for people / sick bird", true, "The user wants a human diet or health protocol built around eggs", "The question is about a sick or struggling bird, an egg dip or coop care"],
+    ["furry-shepherd", "harmonizing-healer", "milk for people / sick animal", true, "The user wants a human diet or health protocol built around milk", "The question is about a sick or struggling goat, sheep, cow, alpaca or llama"],
+    ["purge-protocol", "harmonizing-healer", "general protocol / structured fast", true, "The user wants a general health, longevity or supplement protocol beyond the fast", "The user wants a structured fast or cleanse with a safety screen and refeeding plan"],
+    ["purge-protocol", "mantra-master", "breath & mantra", false, "A fast turns inward and the user wants breath or mantra practice", ""],
+    ["harmonizing-healer", "mantra-master", "chakra mantra / body & wellness", true, "The user asks for chakra mantras or breath-with-sound practice", "A breath or sound practice raises a body, wellness or longevity question"],
+    ["purge-protocol", "celestial-cartographer", "moon-timed fast", false, "The user wants a fast timed to a Moon phase, equinox or solstice", ""],
+    ["purge-protocol", "akashic-advisor", "fasting texts", false, "The user wants the primary text behind a tradition of fasting or purification", ""],
+    ["harmonizing-healer", "akashic-advisor", "ancient texts / remedies", true, "The user wants an ancient text or verse decoded", "A text names a remedy or practice the user wants turned into a home protocol"],
+    ["harmonizing-healer", "elemental-alchemist", "chemistry / medical advice", true, "The user asks about conversion chemistry, phytoremediation or phytoextraction", "A question turns to medical or clinical advice"],
+    ["harmonizing-healer", "stone-studier", "stone ID / stone wellness", true, "The user wants to know what a healing stone, jade roller or mineral actually is before use", "The user wants to use a stone for wellness (rollers, sauna, immersion)"],
+    ["tablet-tutor", "the-descryptor", "word & sign lineage / learn cuneiform", true, "The user wants a word's roots beyond Akkadian and Sumerian, or how a sign evolved across writing systems", "The user wants to learn to read cuneiform or study Akkadian or Sumerian grammar"],
+    ["akashic-advisor", "tablet-tutor", "learn cuneiform", false, "A Mesopotamian passage the user wants to read in the original language", ""],
+    ["akashic-advisor", "the-descryptor", "script lineage / unpack text", true, "A term or script in a text needs its root and glyph lineage traced", "The user wants a whole verse, passage or ritual text unpacked rather than a word"],
+    ["akashic-advisor", "mantra-master", "practice the breath / unpack the source", true, "A text describes a breath or mantra practice the user wants to actually practice", "The user wants a full source passage unpacked beyond the library entry"],
+    ["mantra-master", "the-descryptor", "syllable lineage", false, "The user wants a seed syllable's script and sound lineage traced across writing systems", ""],
+    ["akashic-advisor", "celestial-cartographer", "sky events / texts in depth", true, "A text names a sky event (a rising, conjunction or eclipse) the user wants computed for a place and date", "The user wants an ancient text interpreted in depth"],
+    ["celestial-cartographer", "mantra-master", "breath & mantra", false, "The user wants guided breath or mantra practice under the sky", ""],
+    ["celestial-cartographer", "stone-studier", "meteorite / shower dates", true, "The user has a suspected meteorite in hand", "A suspected meteorite raises the question of which shower or fireball it might belong to"],
+    ["elemental-alchemist", "stone-studier", "unknown ore / extract or convert", true, "A feedstock, ore or specimen of unknown identity", "The user asks how a mineral could be extracted, converted or upcycled"],
+    ["yogi-yantra", "mantra-master", "breath & mantra", false, "", ""],
+    ["yogi-yantra", "harmonizing-healer", "health protocols", false, "", ""],
+    ["yogi-yantra", "purge-protocol", "fasts", false, "", ""],
+  ];
+  var HANDOFFS = H_RAW.map(function (h) { return { a: h[0], b: h[1], label: h[2], both: h[3], kind: 'handoff', ta: h[4] || undefined, tb: h[5] || undefined }; });
+  
+  // Core (9) handoff Filaments, in the order of the v6.2 source: [from, to, both ways, short label, source note from the v6 inner-orbit brief]
+  var CL_RAW = [
+    ["compendium-scribe", "visual-director", true, "briefs & thumbnails", "Thread briefs with visual requirements and thumbnail concepts go to Visual Director."],
+    ["compendium-scribe", "audio-alchemist", true, "narration", "Narration scripts and audio for Threads."],
+    ["visual-director", "audio-alchemist", true, "beat grids", "Beat grids, section maps and lyric timing for music videos."],
+    ["archive-weaver", "compendium-scribe", false, "matches & maps", "Matches for active briefs, semantic search results, cross-reference maps and source availability."],
+    ["void-runner", "archive-weaver", false, "ingestion", "Void Runner notifies Archive Weaver for ingestion."],
+    ["void-runner", "compendium-scribe", false, "primary sources", "Primary sources feed the Threads."],
+    ["visual-director", "web-architect", false, "thumbnails & media", "Thumbnails and media for overseer.ae."],
+    ["game-engineer", "web-architect", true, "PWAs", "Interactive pieces for overseer.ae and the PWA registry."],
+    ["audio-alchemist", "web-architect", false, "Music Player PWA", "PWA TekTribe Music Player: Web Architect leads, Audio Alchemist supports."],
+    ["compendium-scribe", "web-architect", false, "approved content", "Approved content and assets for overseer.ae, and release timing."],
+    ["archive-weaver", "visual-director", false, "imagery & palette", "Imagery references from the Oracle, palette data and brand asset availability."],
+    ["tool-technician", "web-architect", false, "TekTools links", "TekTools versions and links."],
+    ["tool-technician", "game-engineer", false, "PWA boundary", "Boundary pointer: PWA and immersive surfaces are Game Engineer's."],
+    ["tool-technician", "visual-director", false, "icons & screenshots", "Screenshots and icon needs for tool cards."],
+    ["tool-technician", "archive-weaver", false, "release briefs", "Release briefs placed in the ingest zone for the Record."],
+    ["form-forger", "visual-director", true, "proof renders", "Design ideas and proof renders."],
+    ["form-forger", "game-engineer", false, "GLB models", "GLB models for PWA and immersive builds."],
+  ];
+  var CORE_EDGES = CL_RAW.map(function (l) { return { a: l[0], b: l[1], label: l[3], both: l[2], kind: 'core', note: l[4] }; });
+  var CORE_IDS = ["compendium-scribe", "visual-director", "audio-alchemist", "archive-weaver", "game-engineer", "web-architect", "void-runner", "tool-technician", "form-forger"];
+  var THREAD_MAP = { "Empirical": ["scholar", "sensei"], "Ancient Text": ["librarian", "sensei"], "Living Systems": ["sensei", "librarian"] };
+  function toEdges(rows, kind) { return rows.map(function (l) { return { a: l[0], b: l[1], both: l[2], label: l[3], kind: kind, note: l[4] }; }); }
+  var WAVE1_IDS = COMPANIONS.filter(function (c) { return c.tier === 'wave1'; }).map(function (c) { return c.id; });
+  // Dec 17, 2026 full-handoff pass: every tier and member joined by role-grounded Filaments. [from, to, both ways, short label, grounding note]
+  var APEX_CC = [["overseer", "covenant-counsellor", true, "covenant counsel", "Overseer brings ARK Covenant and Mutual Mesh questions; Covenant Counsellor returns counsel and Mutual Mesh models for approval."]];
+  var APEX_TRIAD = [
+    ["overseer", "sensei", true, "direction ⇄ synthesis", "Overseer sets direction; Sensei returns synthesized frameworks for approval."],
+    ["overseer", "librarian", true, "direction ⇄ provenance", "Overseer asks for verified sources; Librarian returns provenance checks."],
+    ["overseer", "scholar", true, "direction ⇄ experiment", "Overseer poses premises; Scholar returns thought-experiment and numerical test results."],
+  ];
+  var APEX_WAVE1 = WAVE1_IDS.map(function (id) { return ['overseer', id, true, 'direction & approval', 'Overseer directs Wave 1 specialists and approves their work.']; });
+  var CC_TRIAD = [
+    ["covenant-counsellor", "sensei", true, "covenant frameworks", "Covenant models go to Sensei for synthesis against the Tribe's frameworks; frameworks come back to shape the models."],
+    ["covenant-counsellor", "librarian", true, "covenant sources", "Librarian verifies and cross-references the Record sources behind each covenant clause."],
+    ["covenant-counsellor", "scholar", true, "model stress tests", "Scholar stress-tests Mutual Mesh models with thought experiments and numerical tests."],
+  ];
+  var CC_CORE = [
+    ["covenant-counsellor", "archive-weaver", true, "Record & ingestion", "Archive Weaver supplies Record matches; finished covenant models go to the ingest zone for the Record."],
+    ["covenant-counsellor", "compendium-scribe", true, "covenant threads", "Covenant counsel becomes threads; Compendium Scribe returns drafts for doctrine checks."],
+    ["covenant-counsellor", "web-architect", false, "Mutual Mesh pages", "Approved Mutual Mesh models and covenant copy for overseer.ae."],
+    ["covenant-counsellor", "game-engineer", false, "interactive models", "Mutual Mesh models as interactive surfaces (torus and mesh maps)."],
+    ["covenant-counsellor", "tool-technician", false, "governance tools", "Coordination and governance needs for the open-source TekTools."],
+  ];
+  var CC_WAVE1 = [
+    ["covenant-counsellor", "akashic-advisor", true, "covenant texts", "Ancient covenant and community texts unpacked, Record and Reading kept apart; texts that name a covenant come back."],
+    ["covenant-counsellor", "the-descryptor", false, "covenant terms", "Roots and script lineage of covenant terms."],
+    ["covenant-counsellor", "furry-shepherd", false, "herd commons", "Shared herd care in Mutual Mesh homestead models."],
+    ["covenant-counsellor", "feathered-shepherd", false, "flock commons", "Shared flock care in Mutual Mesh homestead models."],
+    ["covenant-counsellor", "yogi-yantra", true, "mesh machines", "Machines that run the Mutual Mesh, to master or protect; machine questions that turn on shared use come back."],
+  ];
+  var TRIAD_CORE = [
+    ["librarian", "archive-weaver", true, "provenance ⇄ Record", "Verified, cross-referenced sources go to the ingest zone; Archive Weaver returns Record matches for source hunts."],
+    ["void-runner", "librarian", true, "primary sources ⇄ verification", "Void Runner's primary-source finds go to Librarian for cataloguing and verification; Librarian returns leads on missing sources."],
+    ["librarian", "compendium-scribe", false, "verified citations", "Verified citations and source provenance for threads."],
+    ["sensei", "compendium-scribe", true, "frameworks ⇄ threads", "Synthesized frameworks become threads; drafts come back for discernment."],
+    ["sensei", "visual-director", false, "teaching visuals", "Frameworks that need diagrams or visual teaching aids."],
+    ["sensei", "audio-alchemist", false, "teaching narration", "Teachings to be voiced as narration or set to sound."],
+    ["sensei", "game-engineer", false, "playable teachings", "Frameworks to make playable: gamification is the vessel, philosophy the cargo."],
+    ["sensei", "web-architect", false, "teaching pages", "Approved frameworks for overseer.ae."],
+    ["scholar", "game-engineer", true, "simulations", "Numerical tests become interactive simulations; simulation results come back as new test cases."],
+    ["scholar", "form-forger", false, "geometry models", "Geometric and mathematical forms (torus, Delta, field lines) to build in 3D."],
+    ["scholar", "tool-technician", true, "computation tools", "Computation needs for open-source TekTools; tools come back for new experiments."],
+    ["scholar", "archive-weaver", false, "experiment records", "Experiment write-ups placed in the ingest zone for the Record."],
+    ["archive-weaver", "sensei", false, "Record context", "Record matches and cross-reference maps for synthesis."],
+  ];
+  var CORE_WAVE1 = [
+    ["yogi-yantra", "tool-technician", true, "machine tools", "Machines to master or protect that need an open-source TekTool; tool questions about a user's own machine come back."],
+    ["yogi-yantra", "web-architect", false, "hosting machines", "Server, hosting and device questions for overseer.ae and its PWAs."],
+    ["stone-studier", "form-forger", false, "specimen models", "Identified specimens and crystal habits to model in 3D."],
+    ["stone-studier", "visual-director", false, "specimen imagery", "Mineral, gem and fossil references for TekTribe visuals."],
+    ["elemental-alchemist", "compendium-scribe", false, "conversion briefs", "Conversion-pathway briefs written up as threads."],
+    ["elemental-alchemist", "form-forger", false, "molecular models", "Molecules and conversion pathways to model in 3D."],
+    ["celestial-cartographer", "game-engineer", false, "sky simulations", "Computed sky positions for interactive sky maps."],
+    ["celestial-cartographer", "visual-director", false, "sky charts", "Sky events and charts for TekTribe visuals."],
+    ["tablet-tutor", "void-runner", true, "cuneiform sources", "Void Runner supplies tablets and primary texts; Tablet Tutor returns sign readings."],
+    ["tablet-tutor", "game-engineer", false, "lesson games", "Spaced cuneiform lessons as playable drills."],
+    ["the-descryptor", "void-runner", true, "script lineage", "Glyph lineages for Void Runner's finds; new finds come back for decomposition."],
+    ["the-descryptor", "compendium-scribe", false, "word roots", "Word and script roots for threads."],
+    ["akashic-advisor", "archive-weaver", true, "Record texts", "Archive Weaver supplies Record passages; decoded layers go back to the ingest zone."],
+    ["akashic-advisor", "void-runner", false, "primary texts", "Requests for the primary text behind a reading."],
+    ["akashic-advisor", "compendium-scribe", false, "decoded passages", "Decoded passages, Record and Reading kept apart, for threads."],
+    ["mantra-master", "audio-alchemist", true, "mantra audio", "Mantra and breath sessions to record; recordings come back to the library."],
+    ["mantra-master", "archive-weaver", false, "sourced library", "Sourced mantra entries for the Record."],
+    ["purge-protocol", "compendium-scribe", false, "fasting threads", "Fasting and refeeding protocols written up as threads."],
+    ["purge-protocol", "archive-weaver", false, "protocol sources", "Sources behind fasting traditions for the Record."],
+    ["harmonizing-healer", "compendium-scribe", false, "health threads", "Sourced home protocols written up as threads."],
+    ["harmonizing-healer", "archive-weaver", true, "source checks", "Archive Weaver supplies Record sources; finished protocols go to the ingest zone."],
+    ["furry-shepherd", "game-engineer", false, "care loops", "Real herd care as reference for creature care loops in the Trainer (back-burnered)."],
+    ["furry-shepherd", "compendium-scribe", false, "homestead threads", "Herd care written up as homestead threads."],
+    ["feathered-shepherd", "game-engineer", false, "care loops", "Real flock care as reference for creature care loops in the Trainer (back-burnered)."],
+    ["feathered-shepherd", "compendium-scribe", false, "homestead threads", "Flock care written up as homestead threads."],
   ];
 
   var BY = {};
-  for (var ci = 0; ci < COMPANIONS.length; ci++) BY[COMPANIONS[ci].id] = COMPANIONS[ci];
+  COMPANIONS.forEach(function (c) { BY[c.id] = c; });
 
-  var H = [
-    ['feathered-shepherd', 'furry-shepherd', 'mixed homestead', true, 'The user also keeps goats, sheep, cattle, alpacas or llamas', 'The user also keeps chickens, ducks, geese, turkeys, quail, guinea fowl or pigeons'],
-    ['feathered-shepherd', 'stone-studier', 'strange stone / grit', false, 'A strange stone, pebble or grit turns up in the coop, run or gizzard grit supply', ''],
-    ['feathered-shepherd', 'harmonizing-healer', 'eggs for people / sick bird', true, 'The user wants a human diet or health protocol built around eggs', 'The question is about a sick or struggling bird, an egg dip or coop care'],
-    ['furry-shepherd', 'harmonizing-healer', 'milk for people / sick animal', true, 'The user wants a human diet or health protocol built around milk', 'The question is about a sick or struggling goat, sheep, cow, alpaca or llama'],
-    ['purge-protocol', 'harmonizing-healer', 'general protocol / structured fast', true, 'The user wants a general health, longevity or supplement protocol beyond the fast', 'The user wants a structured fast or cleanse with a safety screen and refeeding plan'],
-    ['purge-protocol', 'mantra-master', 'breath & mantra', false, 'A fast turns inward and the user wants breath or mantra practice', ''],
-    ['harmonizing-healer', 'mantra-master', 'chakra mantra / body & wellness', true, 'The user asks for chakra mantras or breath-with-sound practice', 'A breath or sound practice raises a body, wellness or longevity question'],
-    ['purge-protocol', 'celestial-cartographer', 'moon-timed fast', false, 'The user wants a fast timed to a Moon phase, equinox or solstice', ''],
-    ['purge-protocol', 'akashic-advisor', 'fasting texts', false, 'The user wants the primary text behind a tradition of fasting or purification', ''],
-    ['harmonizing-healer', 'akashic-advisor', 'ancient texts / remedies', true, 'The user wants an ancient text or verse decoded', 'A text names a remedy or practice the user wants turned into a home protocol'],
-    ['harmonizing-healer', 'elemental-alchemist', 'chemistry / medical advice', true, 'The user asks about conversion chemistry, phytoremediation or phytoextraction', 'A question turns to medical or clinical advice'],
-    ['harmonizing-healer', 'stone-studier', 'stone ID / stone wellness', true, 'The user wants to know what a healing stone, jade roller or mineral actually is before use', 'The user wants to use a stone for wellness (rollers, sauna, immersion)'],
-    ['tablet-tutor', 'the-descryptor', 'word & sign lineage / learn cuneiform', true, 'The user wants a word\'s roots beyond Akkadian and Sumerian, or how a sign evolved across writing systems', 'The user wants to learn to read cuneiform or study Akkadian or Sumerian grammar'],
-    ['akashic-advisor', 'tablet-tutor', 'learn cuneiform', false, 'A Mesopotamian passage the user wants to read in the original language', ''],
-    ['akashic-advisor', 'the-descryptor', 'script lineage / unpack text', true, 'A term or script in a text needs its root and glyph lineage traced', 'The user wants a whole verse, passage or ritual text unpacked rather than a word'],
-    ['akashic-advisor', 'mantra-master', 'practice the breath / unpack the source', true, 'A text describes a breath or mantra practice the user wants to actually practice', 'The user wants a full source passage unpacked beyond the library entry'],
-    ['mantra-master', 'the-descryptor', 'syllable lineage', false, 'The user wants a seed syllable\'s script and sound lineage traced across writing systems', ''],
-    ['akashic-advisor', 'celestial-cartographer', 'sky events / texts in depth', true, 'A text names a sky event (a rising, conjunction or eclipse) the user wants computed for a place and date', 'The user wants an ancient text interpreted in depth'],
-    ['celestial-cartographer', 'mantra-master', 'breath & mantra', false, 'The user wants guided breath or mantra practice under the sky', ''],
-    ['celestial-cartographer', 'stone-studier', 'meteorite / shower dates', true, 'The user has a suspected meteorite in hand', 'A suspected meteorite raises the question of which shower or fireball it might belong to'],
-    ['elemental-alchemist', 'stone-studier', 'unknown ore / extract or convert', true, 'A feedstock, ore or specimen of unknown identity', 'The user asks how a mineral could be extracted, converted or upcycled'],
-    ['yogi-yantra', 'mantra-master', 'breath & mantra', false, '', ''],
-    ['yogi-yantra', 'harmonizing-healer', 'health protocols', false, '', ''],
-    ['yogi-yantra', 'purge-protocol', 'fasts', false, '', '']
-  ];
+  var EDGES = []
+    .concat(CORE_IDS.map(function (id) { return { a: 'overseer', b: id, label: 'Apex ⇄ Core spoke', both: true, kind: 'spoke' }; }))
+    .concat(toEdges(APEX_CC, 'apexCC'))
+    .concat(toEdges(APEX_TRIAD, 'apexTriad'))
+    .concat(toEdges(APEX_WAVE1, 'apexWave1'))
+    .concat(toEdges(CC_TRIAD, 'ccTriad'))
+    .concat(toEdges(CC_CORE, 'ccCore'))
+    .concat(toEdges(CC_WAVE1, 'ccWave1'))
+    .concat([
+      { a: 'sensei', b: 'librarian', label: 'synthesis ⇄ provenance', both: true, kind: 'triad' },
+      { a: 'librarian', b: 'scholar', label: 'provenance ⇄ experiment', both: true, kind: 'triad' },
+      { a: 'scholar', b: 'sensei', label: 'experiment ⇄ synthesis', both: true, kind: 'triad' }
+    ])
+    .concat(toEdges(TRIAD_CORE, 'triadCore'))
+    .concat(CORE_EDGES)
+    .concat(toEdges(CORE_WAVE1, 'coreWave1'))
+    .concat(COMPANIONS.filter(function (c) { return !!c.cluster; }).reduce(function (acc, c) {
+      THREAD_MAP[c.cluster].forEach(function (t) {
+        acc.push({ a: c.id, b: t, label: c.cluster + ' Filament', both: true, kind: 'thread' });
+      });
+      return acc;
+    }, []))
+    .concat(HANDOFFS);
 
-  var HANDOFFS = [];
-  for (var hi = 0; hi < H.length; hi++) {
-    HANDOFFS.push({
-      a: H[hi][0],
-      b: H[hi][1],
-      label: H[hi][2],
-      both: H[hi][3],
-      kind: 'handoff',
-      ta: H[hi][4] || undefined,
-      tb: H[hi][5] || undefined
-    });
-  }
+  var KINDS = ['spoke', 'apexCC', 'apexTriad', 'apexWave1', 'ccTriad', 'ccCore', 'ccWave1', 'triad', 'triadCore', 'core', 'coreWave1', 'thread', 'handoff'];
 
-  var CORE_IDS = ['compendium-scribe', 'visual-director', 'audio-alchemist', 'game-engineer', 'web-architect', 'archive-weaver', 'void-runner', 'tool-technician', 'form-forger'];
-  var THREAD_MAP = {
-    Empirical: ['scholar', 'sensei'],
-    'Ancient Text': ['librarian', 'sensei'],
-    'Living Systems': ['sensei', 'librarian']
+  var KIND_LABEL = {
+    spoke: 'Apex ⇄ Core spoke Filaments',
+    apexCC: 'Apex ⇄ Covenant Counsellor Filament',
+    apexTriad: 'Apex ⇄ Supraliminal Triad Filaments',
+    apexWave1: 'Apex ⇄ Wave 1 Filaments',
+    ccTriad: 'Covenant Counsellor ⇄ Triad Filaments',
+    ccCore: 'Covenant Counsellor ⇄ Core Filaments',
+    ccWave1: 'Covenant Counsellor ⇄ Wave 1 Filaments',
+    triad: 'Triad Delta Filaments',
+    triadCore: 'Supraliminal Triad ⇄ Core Filaments',
+    core: 'Core ⇄ Core handoff Filaments · inner orbit',
+    coreWave1: 'Core ⇄ Wave 1 Filaments',
+    thread: 'Wave 1 ⇄ Triad Filaments',
+    handoff: 'Wave 1 ⇄ Wave 1 handoff Filaments · outer orbit'
   };
 
-  var EDGES = [];
-  for (var si = 0; si < CORE_IDS.length; si++) {
-    EDGES.push({ a: 'overseer', b: CORE_IDS[si], label: 'Overseer ⇄ Core spoke', both: true, kind: 'spoke' });
+  var KIND_SHORT = {
+    spoke: 'Apex ⇄ Core',
+    apexCC: 'Apex ⇄ Counsellor',
+    apexTriad: 'Apex ⇄ Triad',
+    apexWave1: 'Apex ⇄ Wave 1',
+    ccTriad: 'Counsellor ⇄ Triad',
+    ccCore: 'Counsellor ⇄ Core',
+    ccWave1: 'Counsellor ⇄ Wave 1',
+    triad: 'Triad Delta',
+    triadCore: 'Triad ⇄ Core',
+    core: 'Core ⇄ Core',
+    coreWave1: 'Core ⇄ Wave 1',
+    thread: 'Wave 1 ⇄ Triad',
+    handoff: 'Wave 1 ⇄ Wave 1'
+  };
+
+  var KCOUNT = {};
+  KINDS.forEach(function (k) {
+    KCOUNT[k] = EDGES.filter(function (e) { return e.kind === k; }).length;
+  });
+
+  var DEFAULT_ON = ['spoke', 'apexCC', 'triad', 'core', 'thread', 'handoff'];
+
+  function defaultLayers() {
+    var out = {};
+    KINDS.forEach(function (k) { out[k] = DEFAULT_ON.indexOf(k) !== -1; });
+    return out;
   }
-  EDGES.push({ a: 'sensei', b: 'librarian', label: 'synthesis ⇄ provenance', both: true, kind: 'triad' });
-  EDGES.push({ a: 'librarian', b: 'scholar', label: 'provenance ⇄ experiment', both: true, kind: 'triad' });
-  EDGES.push({ a: 'scholar', b: 'sensei', label: 'experiment ⇄ synthesis', both: true, kind: 'triad' });
-  for (var ei = 0; ei < HANDOFFS.length; ei++) EDGES.push(HANDOFFS[ei]);
-  for (var ti = 0; ti < COMPANIONS.length; ti++) {
-    var spec = COMPANIONS[ti];
-    if (!spec.cluster) continue;
-    var ends = THREAD_MAP[spec.cluster];
-    for (var te = 0; te < ends.length; te++) {
-      EDGES.push({ a: spec.id, b: ends[te], label: spec.cluster + ' thread', both: true, kind: 'thread' });
-    }
+
+  function allLayers(v) {
+    var out = {};
+    KINDS.forEach(function (k) { out[k] = !!v; });
+    return out;
   }
 
   function connsOf(id) {
     var out = [];
     for (var i = 0; i < EDGES.length; i++) {
       var e = EDGES[i];
-      if (e.a === id) out.push({ other: e.b, label: e.label, kind: e.kind, dir: e.both ? 'both' : 'out', trigger: e.ta });
-      else if (e.b === id) out.push({ other: e.a, label: e.label, kind: e.kind, dir: e.both ? 'both' : 'in', trigger: e.both ? e.tb : e.ta });
+      if (e.a === id) {
+        out.push({ other: e.b, label: e.label, kind: e.kind, dir: e.both ? 'both' : 'out', trigger: e.ta || e.note });
+      } else if (e.b === id) {
+        out.push({ other: e.a, label: e.label, kind: e.kind, dir: e.both ? 'both' : 'in', trigger: e.both ? (e.tb || e.note) : (e.ta || e.note) });
+      }
     }
     return out;
   }
 
   var CONNS = {};
-  for (var ki = 0; ki < COMPANIONS.length; ki++) CONNS[COMPANIONS[ki].id] = connsOf(COMPANIONS[ki].id);
+  COMPANIONS.forEach(function (c) { CONNS[c.id] = connsOf(c.id); });
 
-  var PILLARS = ['Zero Point', 'Core (9)', 'Supraliminal Triad', 'Homestead', 'Body·Mind·SoL', 'Ancient Record & Language', 'Earth & Sky', 'Matter', 'Master of the Machine'];
-
-  function iconSizeFor(view, companion) {
-    if (!companion || typeof companion.id !== 'string' || !companion.id) throw new Error('companion required');
-    if (!Object.prototype.hasOwnProperty.call(ICON, view)) throw new Error('unknown view');
-    return ICON[view];
+  function iconSizeFor(view) {
+    return ICON[view] || ICON.torus;
   }
 
   function nodeBox(size) {
-    var n = Number(size);
-    return { width: n, height: n };
+    return { width: size, height: size };
   }
 
   function esc(value) {
-    return String(value == null ? '' : value)
+    return String(value)
       .replace(/&/g, '&amp;')
       .replace(/</g, '&lt;')
       .replace(/>/g, '&gt;')
@@ -178,18 +345,33 @@
   }
 
   function ringOf(c) {
+    if (c.pillar === 'Zero Point') return ZERO_POINT_HI;
     return PILLAR_COL[c.pillar] || '#e0a85a';
   }
 
+  function pillarTag(c) {
+    if (c.tier === 'wave1') return 'Wave 1 · ' + c.pillar;
+    if (c.tier === 'core') return 'Core · ' + c.pillar;
+    if (c.tier === 'apex') return 'Apex · ' + c.pillar;
+    return c.pillar;
+  }
+
+  function tintKeyOf(c) {
+    return TINT_KEY[c.pillar] || '';
+  }
+
   function medallionHtml(c, view) {
-    var size = iconSizeFor(view, c);
-    var row = Math.floor(c.tile / 5);
+    var size = iconSizeFor(view);
+    if (c.id === CC_ID || c.tile < 0) {
+      return '<span class="cd-medallion cd-medallion-cc" aria-hidden="true" style="--cd-size:' + size + 'px;--cd-ring:' + ringOf(c) + '"></span>';
+    }
     var col = c.tile % 5;
-    return '<span class="cd-medallion" style="--cd-size:' + size + 'px;--cd-x:' + (-col * size) + 'px;--cd-y:' + (-row * size) + 'px;--cd-ring:' + ringOf(c) + '" aria-hidden="true"></span>';
+    var row = Math.floor(c.tile / 5);
+    return '<span class="cd-medallion" aria-hidden="true" style="--cd-size:' + size + 'px;--cd-x:' + (-col * size) + 'px;--cd-y:' + (-row * size) + 'px;--cd-ring:' + ringOf(c) + '"></span>';
   }
 
   function isTribeCore(companion) {
-    return !!companion && (companion.tier === 'zero' || companion.tier === 'core');
+    return companion.tier === 'apex' || companion.tier === 'core' || companion.tier === 'covenant';
   }
 
   function tribeCoreOn(state) {
@@ -197,61 +379,50 @@
   }
 
   function filterCompanions(state) {
-    var tier = state && state.tier ? state.tier : 'all';
-    var pillar = state && state.pillar ? state.pillar : 'all';
-    var q = String(state && state.q ? state.q : '').trim().toLowerCase();
-    var out = [];
-    for (var i = 0; i < COMPANIONS.length; i++) {
-      var c = COMPANIONS[i];
-      if (tier !== 'all' && c.tier !== tier) continue;
-      if (!tribeCoreOn(state) && isTribeCore(c)) continue;
-      if (pillar !== 'all' && c.pillar !== pillar) continue;
-      if (q) {
-        var hay = [c.name, c.title, c.role, c.desc, c.pillar, c.cluster || ''];
-        var links = visibleConnections(c.id, state);
-        for (var j = 0; j < links.length; j++) {
-          hay.push(BY[links[j].other].name);
-          hay.push(links[j].label);
-        }
-        if (hay.join(' ').toLowerCase().indexOf(q) === -1) continue;
+    var tier = (state && state.tier) || 'all';
+    var pillar = (state && state.pillar) || 'all';
+    var q = ((state && state.q) || '').trim().toLowerCase();
+    var showCore = tribeCoreOn(state);
+    return COMPANIONS.filter(function (c) {
+      if (!showCore && isTribeCore(c)) return false;
+      if (tier !== 'all' && c.tier !== tier) return false;
+      if (pillar !== 'all' && c.pillar !== pillar) return false;
+      if (!q) return true;
+      var parts = [c.name, c.title, c.role, c.desc, c.pillar, TIER_LABEL[c.tier] || '', c.cluster || ''];
+      var links = visibleConnections(c.id, state);
+      for (var i = 0; i < links.length; i++) {
+        parts.push(BY[links[i].other].name, links[i].label);
       }
-      out.push(c);
-    }
-    return out;
+      return parts.join(' ').toLowerCase().indexOf(q) !== -1;
+    });
   }
 
   function visibleEdges(state) {
-    if (tribeCoreOn(state)) return EDGES;
-    var out = [];
-    for (var i = 0; i < EDGES.length; i++) {
-      var edge = EDGES[i];
-      if (isTribeCore(BY[edge.a]) || isTribeCore(BY[edge.b])) continue;
-      out.push(edge);
-    }
-    return out;
+    var showCore = tribeCoreOn(state);
+    var layers = state && state.layers;
+    return EDGES.filter(function (e) {
+      if (!showCore && (isTribeCore(BY[e.a]) || isTribeCore(BY[e.b]))) return false;
+      if (layers && !layers[e.kind]) return false;
+      return true;
+    });
   }
 
   function visibleConnections(id, state) {
+    var showCore = tribeCoreOn(state);
+    if (!showCore && isTribeCore(BY[id])) return [];
     var links = CONNS[id] || [];
-    if (tribeCoreOn(state)) return links;
-    var out = [];
-    for (var i = 0; i < links.length; i++) {
-      if (isTribeCore(BY[links[i].other])) continue;
-      out.push(links[i]);
-    }
-    return out;
+    if (showCore) return links;
+    return links.filter(function (k) {
+      return !isTribeCore(BY[k.other]);
+    });
   }
 
   function selectionAfterTribeCore(selectedId, state) {
-    var visible = filterCompanions(state || {});
-    for (var i = 0; i < visible.length; i++) {
-      if (visible[i].id === selectedId) return selectedId;
-    }
-    var selected = BY[selectedId];
-    if (selected && isTribeCore(selected) && !tribeCoreOn(state)) {
-      return visible.length ? visible[0].id : null;
-    }
-    return selectedId || null;
+    if (tribeCoreOn(state)) return selectedId;
+    var current = BY[selectedId];
+    if (current && !isTribeCore(current)) return selectedId;
+    var remaining = filterCompanions(state);
+    return remaining.length ? remaining[0].id : null;
   }
 
   function initialOrbitPlaying(reducedMotion) {
@@ -263,16 +434,15 @@
   }
 
   function orbitStep(playing, dt) {
-    return playing ? dt * 0.05 : 0;
+    return playing ? dt * 0.12 : 0;
   }
 
   function afterPlayClick(playing) {
     return { play: !playing, disabled: playControlDisabled() };
   }
 
-  /* Core (9) on the inner orbit, 40 degrees apart, in the order of the
-     Silicon Circle handoff mesh v6.2 (Visual Director at the top). */
   var CORE_ANG = {
+    'audio-alchemist': -130,
     'visual-director': -90,
     'form-forger': -50,
     'game-engineer': -10,
@@ -280,28 +450,42 @@
     'tool-technician': 70,
     'archive-weaver': 110,
     'void-runner': 150,
-    'compendium-scribe': 190,
-    'audio-alchemist': 230
+    'compendium-scribe': 190
   };
-  var RING_ORDER = ['yogi-yantra', 'stone-studier', 'elemental-alchemist', 'celestial-cartographer', 'tablet-tutor', 'the-descryptor', 'akashic-advisor', 'mantra-master', 'purge-protocol', 'harmonizing-healer', 'furry-shepherd', 'feathered-shepherd'];
-  var RIM_R = 10.5;
+  var RING_ORDER = [
+    'yogi-yantra', 'stone-studier', 'elemental-alchemist', 'celestial-cartographer',
+    'tablet-tutor', 'the-descryptor', 'akashic-advisor', 'mantra-master',
+    'purge-protocol', 'harmonizing-healer', 'furry-shepherd', 'feathered-shepherd'
+  ];
+  var CORE_R3 = 3.6;
+  var TRIAD_R3 = 8.4;
+  var TRIAD_Y = 0.9;
+  var RIM_R = 11.4;
 
   function rad(d) { return (d * Math.PI) / 180; }
 
-  var POS = { overseer: [0, 0, 0] };
-  for (var pi = 0; pi < CORE_IDS.length; pi++) {
-    var ang = rad(CORE_ANG[CORE_IDS[pi]]);
-    POS[CORE_IDS[pi]] = [3.2 * Math.cos(ang), 0, 3.2 * Math.sin(ang)];
-  }
-  var TRI_POS = [['sensei', -90], ['librarian', 150], ['scholar', 30]];
-  for (var tpi = 0; tpi < TRI_POS.length; tpi++) {
-    var ta = rad(TRI_POS[tpi][1]);
-    POS[TRI_POS[tpi][0]] = [6.6 * Math.cos(ta), 0.9, 6.6 * Math.sin(ta)];
-  }
-  for (var ri = 0; ri < RING_ORDER.length; ri++) {
-    var ra = rad(-75 + 30 * ((2 + ri) % 12));
-    POS[RING_ORDER[ri]] = [RIM_R * Math.cos(ra), 0, RIM_R * Math.sin(ra)];
-  }
+  var POS = (function () {
+    var p = {
+      overseer: [0, 0, 0],
+      sensei: [TRIAD_R3 * Math.cos(rad(-90)), TRIAD_Y, TRIAD_R3 * Math.sin(rad(-90))],
+      librarian: [TRIAD_R3 * Math.cos(rad(150)), TRIAD_Y, TRIAD_R3 * Math.sin(rad(150))],
+      scholar: [TRIAD_R3 * Math.cos(rad(30)), TRIAD_Y, TRIAD_R3 * Math.sin(rad(30))]
+    };
+    p[CC_ID] = [
+      (p.sensei[0] + p.librarian[0] + p.scholar[0]) / 3,
+      (p.sensei[1] + p.librarian[1] + p.scholar[1]) / 3,
+      (p.sensei[2] + p.librarian[2] + p.scholar[2]) / 3
+    ];
+    Object.keys(CORE_ANG).forEach(function (id) {
+      var a = rad(CORE_ANG[id]);
+      p[id] = [CORE_R3 * Math.cos(a), 0, CORE_R3 * Math.sin(a)];
+    });
+    RING_ORDER.forEach(function (id, i) {
+      var a = rad(-90 + i * 30);
+      p[id] = [RIM_R * Math.cos(a), 0, RIM_R * Math.sin(a)];
+    });
+    return p;
+  })();
 
   function bez(a, c, b, t) {
     var u = 1 - t;
@@ -315,67 +499,112 @@
   function edgePts(e) {
     var a = POS[e.a];
     var b = POS[e.b];
-    var m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2];
-    var c = m;
-    if (e.kind === 'thread') c = [m[0], m[1] + 1.2, m[2]];
-    if (e.kind === 'handoff') {
-      var r = Math.hypot(m[0], m[2]);
-      var dx = 0;
-      var dz = 0;
-      if (r > 0.05) {
-        dx = m[0] / r;
-        dz = m[2] / r;
-      } else {
-        var L = Math.hypot(b[0] - a[0], b[2] - a[2]);
-        dx = -(b[2] - a[2]) / L;
-        dz = (b[0] - a[0]) / L;
-      }
-      var rc = Math.max(r * 1.1, 2 * 9.9 - r);
-      c = [dx * rc, 1.4 + (RIM_R - r) * 0.12, dz * rc];
+    var mid = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2];
+    var c;
+    if (e.kind === 'triad') {
+      c = [mid[0], mid[1] + 0.4, mid[2]];
+    } else if (e.kind === 'spoke') {
+      c = [mid[0], 0.2, mid[2]];
+    } else if (e.kind === 'apexCC') {
+      c = [0, TRIAD_Y * 0.5, 0];
+    } else if (e.kind === 'apexTriad') {
+      c = [mid[0] * 0.85, TRIAD_Y + 0.9, mid[2] * 0.85];
+    } else if (e.kind === 'apexWave1') {
+      c = [mid[0] * 0.95, -2.2, mid[2] * 0.95];
+    } else if (e.kind === 'ccTriad') {
+      c = [mid[0], TRIAD_Y + 0.35, mid[2]];
+    } else if (e.kind === 'ccCore') {
+      c = [mid[0] * 0.85, TRIAD_Y + 0.65, mid[2] * 0.85];
+    } else if (e.kind === 'ccWave1') {
+      c = [mid[0] * 0.92, TRIAD_Y + 2.4, mid[2] * 0.92];
+    } else if (e.kind === 'core') {
+      var cr = Math.hypot(mid[0], mid[2]) || 1;
+      var cdist = Math.hypot(a[0] - b[0], a[2] - b[2]);
+      c = [mid[0] + (mid[0] / cr) * (0.4 + cdist * 0.14), 0.55 + cdist * 0.08, mid[2] + (mid[2] / cr) * (0.4 + cdist * 0.14)];
+    } else if (e.kind === 'triadCore') {
+      c = [mid[0] * 0.9, TRIAD_Y + 1.0, mid[2] * 0.9];
+    } else if (e.kind === 'coreWave1') {
+      c = [mid[0] * 0.96, -1.4, mid[2] * 0.96];
+    } else if (e.kind === 'thread') {
+      c = [mid[0] * 0.88, 2.2, mid[2] * 0.88];
+    } else {
+      var r = Math.hypot(mid[0], mid[2]) || 1;
+      var dist = Math.hypot(a[0] - b[0], a[2] - b[2]);
+      var lift = 0.8 + dist * 0.15;
+      var push = dist > 16 ? 2.4 : 1.0;
+      c = [mid[0] + (mid[0] / r) * push, lift, mid[2] + (mid[2] / r) * push];
     }
-    var out = [];
-    for (var i = 0; i <= 28; i++) out.push(bez(a, c, b, i / 28));
-    return out;
+    var pts = [];
+    for (var i = 0; i <= 28; i++) pts.push(bez(a, c, b, i / 28));
+    return pts;
   }
 
-  var EPTS = [];
-  for (var ep = 0; ep < EDGES.length; ep++) EPTS.push(edgePts(EDGES[ep]));
+  var EPTS = EDGES.map(edgePts);
 
   var FIELD = (function () {
     var loops = [];
-    var Rm = 5.4;
-    var rm = 5.0;
-    var k;
-    var i;
-    for (k = 0; k < 16; k++) {
-      var ph = (2 * Math.PI * k) / 16;
+    var Rm = 6.2;
+    var rm = 5.2;
+    for (var m = 0; m < 16; m++) {
+      var phi = (2 * Math.PI * m) / 16;
       var pts = [];
-      for (i = 0; i <= 48; i++) {
-        var t = (2 * Math.PI * i) / 48;
-        var rr = Rm + rm * Math.cos(t);
-        pts.push([rr * Math.cos(ph), 0.75 * rm * Math.sin(t), rr * Math.sin(ph)]);
+      for (var i = 0; i <= 36; i++) {
+        var th = (2 * Math.PI * i) / 36;
+        var rr = Rm + rm * Math.cos(th);
+        pts.push([rr * Math.cos(phi), 0.75 * rm * Math.sin(th), rr * Math.sin(phi)]);
       }
       loops.push(pts);
     }
-    var cuts = [0, Math.PI / 2, -Math.PI / 2, Math.PI * 0.8, -Math.PI * 0.8];
-    for (k = 0; k < cuts.length; k++) {
-      var rr2 = Rm + rm * Math.cos(cuts[k]);
-      var y = 0.75 * rm * Math.sin(cuts[k]);
-      var ring = [];
-      for (i = 0; i <= 64; i++) {
-        var ph2 = (2 * Math.PI * i) / 64;
-        ring.push([rr2 * Math.cos(ph2), y, rr2 * Math.sin(ph2)]);
+    var rings = [0, Math.PI / 2, -Math.PI / 2, Math.PI * 0.8, -Math.PI * 0.8];
+    for (var k = 0; k < rings.length; k++) {
+      var t = rings[k];
+      var r2 = Rm + rm * Math.cos(t);
+      var y = 0.75 * rm * Math.sin(t);
+      var rpts = [];
+      for (var j = 0; j <= 64; j++) {
+        var ph = (2 * Math.PI * j) / 64;
+        rpts.push([r2 * Math.cos(ph), y, r2 * Math.sin(ph)]);
       }
-      loops.push(ring);
+      loops.push(rpts);
     }
     return loops;
   })();
 
   var PRESETS = {
-    'Solar Oblique': { yaw: 0.35, pitch: 0.62, dist: 30, panX: 0, panY: 0 },
-    'Top-Down Torus': { yaw: 0, pitch: 1.53, dist: 31, panX: 0, panY: 0 },
-    'Triad Focus': { yaw: 0, pitch: 0.95, dist: 19, panX: 0, panY: 0 }
+    'Solar Oblique': { yaw: 0.35, pitch: 0.62, dist: 31, panX: 0, panY: 0 },
+    'Top-Down Torus': { yaw: 0, pitch: 1.53, dist: 33, panX: 0, panY: 0 },
+    'Triad Focus': { yaw: 0, pitch: 0.95, dist: 21, panX: 0, panY: 0 },
+    'Counsellor Side View': { yaw: 0, pitch: 0.12, dist: 17, panX: 0, panY: 0 }
   };
+
+  var KIND_COL = {
+    spoke: '#e0a85a',
+    core: '#f0c27a',
+    triad: '#ffd36e',
+    thread: '#f2c46a',
+    apexCC: CC_COL,
+    ccTriad: CC_COL,
+    ccCore: CC_COL,
+    ccWave1: CC_COL,
+    apexTriad: '#7fe0a2',
+    apexWave1: '#2fae6a',
+    triadCore: '#ffe39a',
+    coreWave1: '#d9a066'
+  };
+
+  var KIND_DASH = {
+    thread: [3, 5],
+    core: [8, 6],
+    coreWave1: [6, 4],
+    triadCore: [2, 4],
+    apexWave1: [1, 5],
+    ccCore: [5, 3],
+    ccWave1: [5, 3]
+  };
+
+  function edgeColor(e) {
+    return KIND_COL[e.kind] || ringOf(BY[e.a]);
+  }
 
   function project(p, cam, spin, w, h) {
     var cs = Math.cos(cam.yaw + spin);
@@ -392,521 +621,427 @@
     return [w / 2 + cam.panX + x1 * f, h / 2 + cam.panY - y2 * f, zc];
   }
 
+  function mountMeshToggle() {
+    var figure = document.querySelector('[data-cd="handoff-mesh"]');
+    if (!figure || figure.getAttribute('data-mesh-ready')) return;
+    figure.setAttribute('data-mesh-ready', '1');
+    var btns = figure.querySelectorAll('[data-mesh-mode]');
+    figure.addEventListener('click', function (e) {
+      var btn = e.target.closest('[data-mesh-mode]');
+      if (!btn) return;
+      var mode = btn.getAttribute('data-mesh-mode');
+      if (mode === 'auto') figure.removeAttribute('data-mesh-override');
+      else figure.setAttribute('data-mesh-override', mode);
+      for (var i = 0; i < btns.length; i++) {
+        btns[i].setAttribute('aria-pressed', btns[i] === btn ? 'true' : 'false');
+      }
+    });
+  }
+
   function mount() {
+    if (typeof document === 'undefined') return;
+    mountMeshToggle();
     var rootEl = document.getElementById('companions-demo');
-    if (!rootEl || rootEl.getAttribute('data-cd-ready') === '1') return;
+    if (!rootEl || rootEl.getAttribute('data-cd-ready')) return;
     rootEl.setAttribute('data-cd-ready', '1');
 
-    var state = { tier: 'all', pillar: 'all', q: '', sel: 'overseer', tribecore: true };
+    var state = { tier: 'all', pillar: 'all', q: '', sel: 'overseer', tribecore: true, layers: defaultLayers() };
     var stage = rootEl.querySelector('[data-cd="stage"]');
     var canvas = rootEl.querySelector('[data-cd="canvas"]');
-    var nodesEl = rootEl.querySelector('[data-cd="nodes"]');
-    var roster = rootEl.querySelector('[data-cd="roster"]');
-    var detail = rootEl.querySelector('[data-cd="detail"]');
-    var countEl = rootEl.querySelector('[data-cd="count"]');
-    var emptyEl = rootEl.querySelector('[data-cd="empty"]');
-    var live = rootEl.querySelector('[data-cd="live"]');
-    var search = rootEl.querySelector('[data-cd="search"]');
+    var nodesWrap = rootEl.querySelector('[data-cd="nodes"]');
+    var statusEl = rootEl.querySelector('[data-cd="status"]');
+    var toolsWrap = rootEl.querySelector('[data-cd="torus-tools"]');
+    var layersWrap = rootEl.querySelector('[data-cd="layers"]');
     var pillarSelect = rootEl.querySelector('[data-cd="pillar"]');
-    var ctx = canvas.getContext('2d');
-    var motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var search = rootEl.querySelector('[data-cd="search"]');
+    var countEl = rootEl.querySelector('[data-cd="count"]');
+    var roster = rootEl.querySelector('[data-cd="roster"]');
+    var emptyEl = rootEl.querySelector('[data-cd="empty"]');
+    var detail = rootEl.querySelector('[data-cd="detail"]');
+    var live = rootEl.querySelector('[data-cd="live"]');
 
-    function motionOK() { return !motionQuery.matches; }
-
-    var toggles = { field: true, arcs: true, delta: true, labels: true, tribecore: true, play: initialOrbitPlaying(motionQuery.matches) };
-    var cam = { yaw: PRESETS['Solar Oblique'].yaw, pitch: PRESETS['Solar Oblique'].pitch, dist: PRESETS['Solar Oblique'].dist, panX: 0, panY: 0 };
-    var target = null;
-    var vel = { yaw: 0, pitch: 0 };
-    var moved = false;
-    var dragging = false;
-    var panning = false;
-    var pointers = {};
-    var pinch0 = 0;
-    var downX = 0;
-    var downY = 0;
+    var motionQuery = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+    var cam = Object.assign({}, PRESETS['Solar Oblique']);
     var spin = 0;
-    var time = 0;
-    var last = 0;
-    var raf = 0;
-    var running = false;
-    var icon = ICON.torus;
-    var nodeButtons = {};
+    var toggles = {
+      field: true,
+      arcs: true,
+      delta: true,
+      labels: true,
+      tribecore: true,
+      play: initialOrbitPlaying(motionQuery.matches)
+    };
+    var layersOpen = false;
+    var preset = 'Solar Oblique';
+    var dirty = true;
+    var palette = {};
 
-    for (var n = 0; n < COMPANIONS.length; n++) {
-      (function (c) {
-        var btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'cd-node';
-        btn.setAttribute('data-pick', c.id);
-        btn.title = c.title;
-        btn.setAttribute('aria-label', c.name + ', ' + c.role);
-        btn.innerHTML = medallionHtml(c, 'torus') + '<span class="cd-node-label">' + esc(c.name.replace('Supraliminal ', '')) + '</span>';
-        btn.addEventListener('click', function () {
-          if (!moved) select(c.id, 'torus');
-        });
-        nodesEl.appendChild(btn);
-        nodeButtons[c.id] = btn;
-      })(COMPANIONS[n]);
+    function readPalette() {
+      var cs = getComputedStyle(rootEl);
+      var g = function (v, fb) { return (cs.getPropertyValue(v) || fb).trim(); };
+      palette = {
+        bg: g('--cd-bg', '#140c07'),
+        gold: g('--cd-gold', '#ffd36e'),
+        amber: g('--cd-amber', '#e0a85a'),
+        emerald: g('--cd-emerald', '#7fe0a2'),
+        thread: g('--cd-thread', '#f2c46a'),
+        field: g('--cd-field', '#f0b850'),
+        dot: g('--cd-dot', '#f3cd7a'),
+        glow0: g('--cd-glow-0', 'rgba(74,44,21,0.75)'),
+        glow1: g('--cd-glow-1', 'rgba(34,21,12,0.5)'),
+        glow2: g('--cd-glow-2', 'rgba(20,12,7,0)'),
+        seed0: g('--cd-seed-0', 'rgba(127,224,162,0.55)'),
+        seed1: g('--cd-seed-1', 'rgba(47,174,106,0.22)'),
+        seed2: g('--cd-seed-2', 'rgba(47,174,106,0)')
+      };
+      dirty = true;
     }
 
+    function iconSize() {
+      var raw = getComputedStyle(stage).getPropertyValue('--cd-node');
+      var n = parseInt(raw, 10);
+      return isFinite(n) && n > 0 ? n : ICON.torus;
+    }
+
+    function populatePillars() {
+      var currentVal = pillarSelect.value || 'all';
+      var universe = filterCompanions({ tier: 'all', pillar: 'all', q: '', tribecore: state.tribecore });
+      var counts = {};
+      universe.forEach(function (c) { counts[c.pillar] = (counts[c.pillar] || 0) + 1; });
+      pillarSelect.innerHTML = '<option value="all">All pillars (' + universe.length + ')</option>';
+      PILLARS.forEach(function (p) {
+        if (!counts[p]) return;
+        var opt = document.createElement('option');
+        opt.value = p;
+        opt.textContent = p + ' (' + counts[p] + ')';
+        pillarSelect.appendChild(opt);
+      });
+      if (currentVal !== 'all' && !counts[currentVal]) {
+        state.pillar = 'all';
+        pillarSelect.value = 'all';
+      } else {
+        pillarSelect.value = currentVal;
+      }
+    }
+
+    var nodeMap = {};
+    COMPANIONS.forEach(function (c) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'cd-node';
+      btn.setAttribute('data-id', c.id);
+      btn.setAttribute('aria-label', c.title + ' (' + c.pillar + ')');
+      btn.innerHTML = medallionHtml(c, 'torus') + '<span class="cd-node-label">' + esc(c.name) + '</span>';
+      btn.addEventListener('click', function (ev) {
+        ev.stopPropagation();
+        select(c.id, 'torus');
+      });
+      nodesWrap.appendChild(btn);
+      nodeMap[c.id] = btn;
+    });
+
     function layoutIcons() {
-      var raw = parseFloat(window.getComputedStyle(stage).getPropertyValue('--cd-node'));
-      icon = raw && raw === raw ? raw : ICON.torus;
-      var box = nodeBox(icon);
-      for (var i = 0; i < COMPANIONS.length; i++) {
-        var c = COMPANIONS[i];
-        var btn = nodeButtons[c.id];
+      var sz = iconSize();
+      var box = nodeBox(sz);
+      COMPANIONS.forEach(function (c) {
+        var btn = nodeMap[c.id];
         btn.style.width = box.width + 'px';
         btn.style.height = box.height + 'px';
         var med = btn.querySelector('.cd-medallion');
-        var row = Math.floor(c.tile / 5);
-        var col = c.tile % 5;
-        med.style.setProperty('--cd-size', box.width + 'px');
-        med.style.setProperty('--cd-x', (-col * box.width) + 'px');
-        med.style.setProperty('--cd-y', (-row * box.width) + 'px');
-      }
-    }
-
-    function cssVar(name, fallback) {
-      var value = window.getComputedStyle(rootEl).getPropertyValue(name).trim();
-      return value || fallback;
-    }
-
-    function palette() {
-      var dark = document.documentElement.getAttribute('data-theme') === 'dark';
-      return {
-        dark: dark,
-        bg: cssVar('--cd-bg', dark ? '#140c07' : '#f7f1e4'),
-        gold: cssVar('--cd-gold', dark ? '#ffd36e' : '#8a6410'),
-        amber: cssVar('--cd-amber', dark ? '#e0a85a' : '#8b6f47'),
-        thread: cssVar('--cd-thread', dark ? '#f2c46a' : '#a07828'),
-        field: cssVar('--cd-field', dark ? '#f0b850' : '#b8893a'),
-        dot: cssVar('--cd-dot', dark ? '#f3cd7a' : '#8a6410'),
-        glow0: cssVar('--cd-glow-0', 'rgba(0,0,0,0)'),
-        glow1: cssVar('--cd-glow-1', 'rgba(0,0,0,0)'),
-        glow2: cssVar('--cd-glow-2', 'rgba(0,0,0,0)'),
-        seed0: cssVar('--cd-seed-0', 'rgba(74,124,89,0.4)'),
-        seed1: cssVar('--cd-seed-1', 'rgba(74,124,89,0.16)'),
-        seed2: cssVar('--cd-seed-2', 'rgba(74,124,89,0)')
-      };
-    }
-
-    function edgeColor(e, pal) {
-      if (e.kind === 'spoke') return pal.amber;
-      if (e.kind === 'triad') return pal.gold;
-      if (e.kind === 'thread') return pal.thread;
-      return ringOf(BY[e.a]);
-    }
-
-    function draw() {
-      if (!ctx) return;
-      var w = stage.clientWidth;
-      var h = stage.clientHeight;
-      if (w < 2 || h < 2) return;
-      var dpr = Math.min(window.devicePixelRatio || 1, 2);
-      var bw = Math.max(1, Math.round(w * dpr));
-      var bh = Math.max(1, Math.round(h * dpr));
-      if (canvas.width !== bw || canvas.height !== bh) {
-        canvas.width = bw;
-        canvas.height = bh;
-      }
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      ctx.globalAlpha = 1;
-      ctx.shadowBlur = 0;
-      ctx.setLineDash([]);
-      var pal = palette();
-      ctx.fillStyle = pal.bg;
-      ctx.fillRect(0, 0, w, h);
-      var P = function (p) { return project(p, cam, spin, w, h); };
-      var o0 = P([0, 0, 0]);
-      var f0 = (Math.min(w, h) * 1.1) / o0[2];
-      if (f0 < 1) return;
-      var warm = ctx.createRadialGradient(o0[0], o0[1], 0, o0[0], o0[1], f0 * 13);
-      warm.addColorStop(0, pal.glow0);
-      warm.addColorStop(0.6, pal.glow1);
-      warm.addColorStop(1, pal.glow2);
-      ctx.fillStyle = warm;
-      ctx.fillRect(0, 0, w, h);
-
-      function stroke(pts) {
-        ctx.beginPath();
-        for (var i = 0; i < pts.length; i++) {
-          if (i === 0) ctx.moveTo(pts[i][0], pts[i][1]);
-          else ctx.lineTo(pts[i][0], pts[i][1]);
-        }
-        ctx.stroke();
-      }
-      function along(pts, fr) {
-        var x = Math.max(0, Math.min(0.9999, fr)) * (pts.length - 1);
-        var i = Math.floor(x);
-        var t = x - i;
-        return [pts[i][0] + (pts[i + 1][0] - pts[i][0]) * t, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * t];
-      }
-      function dot(q, r, col, a) {
-        ctx.globalAlpha = a;
-        ctx.fillStyle = col;
-        ctx.shadowColor = col;
-        ctx.shadowBlur = 8;
-        ctx.beginPath();
-        ctx.arc(q[0], q[1], r, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.shadowBlur = 0;
-      }
-
-      var animate = !!toggles.play;
-      if (toggles.field) {
-        ctx.lineWidth = 1;
-        ctx.strokeStyle = pal.field;
-        for (var fk = 0; fk < FIELD.length; fk++) {
-          var pp = [];
-          for (var fi = 0; fi < FIELD[fk].length; fi++) pp.push(P(FIELD[fk][fi]));
-          ctx.globalAlpha = fk < 16 ? (pal.dark ? 0.13 : 0.28) : (pal.dark ? 0.1 : 0.22);
-          stroke(pp);
-          if (animate && fk < 16) dot(along(pp, ((time * 0.08 + fk / 16) % 1)), 1.8, pal.dot, 0.6);
-        }
-      }
-
-      var seed = ctx.createRadialGradient(o0[0], o0[1], 0, o0[0], o0[1], f0 * 2.2);
-      seed.addColorStop(0, pal.seed0);
-      seed.addColorStop(0.4, pal.seed1);
-      seed.addColorStop(1, pal.seed2);
-      ctx.globalAlpha = 1;
-      ctx.fillStyle = seed;
-      ctx.beginPath();
-      ctx.arc(o0[0], o0[1], f0 * 2.2, 0, Math.PI * 2);
-      ctx.fill();
-
-      var near = {};
-      if (state.sel) near[state.sel] = true;
-      for (var e = 0; e < EDGES.length; e++) {
-        var edge = EDGES[e];
-        if (!tribeCoreOn(state) && (isTribeCore(BY[edge.a]) || isTribeCore(BY[edge.b]))) continue;
-        var on = edge.kind === 'spoke' || (edge.kind === 'handoff' ? toggles.arcs : toggles.delta);
-        if (!on) continue;
-        var hot = edge.a === state.sel || edge.b === state.sel;
-        if (hot) { near[edge.a] = true; near[edge.b] = true; }
-        var projected = [];
-        for (var pti = 0; pti < EPTS[e].length; pti++) projected.push(P(EPTS[e][pti]));
-        var col = edgeColor(edge, pal);
-        ctx.strokeStyle = col;
-        ctx.setLineDash(edge.kind === 'thread' ? [3, 5] : []);
-        ctx.lineWidth = edge.kind === 'triad' ? 3.2 : edge.kind === 'handoff' ? (hot ? 2.2 : 1.3) : hot ? 2 : 1.1;
-        ctx.globalAlpha = hot ? 0.95 : edge.kind === 'triad' ? 0.55 : (pal.dark ? 0.16 : 0.42);
-        if (edge.kind === 'triad') { ctx.shadowColor = pal.gold; ctx.shadowBlur = 12; }
-        stroke(projected);
-        ctx.shadowBlur = 0;
-        ctx.setLineDash([]);
-        if (animate && (hot || edge.kind === 'triad')) {
-          var sp = 0.22 + (e % 5) * 0.03;
-          var fr = (time * sp + e * 0.137) % 1;
-          dot(along(projected, fr), 2.6, col, 0.95);
-          if (edge.both) dot(along(projected, 1 - fr), 2.6, col, 0.95);
-        }
-      }
-
-      var order = [];
-      for (var id in nodeButtons) {
-        if (Object.prototype.hasOwnProperty.call(nodeButtons, id)) order.push({ id: id, q: P(POS[id]) });
-      }
-      order.sort(function (a, b) { return b.q[2] - a.q[2]; });
-      for (var rank = 0; rank < order.length; rank++) {
-        var node = order[rank];
-        var el = nodeButtons[node.id];
-        if (!tribeCoreOn(state) && isTribeCore(BY[node.id])) {
-          el.hidden = true;
-          el.setAttribute('aria-hidden', 'true');
-          el.tabIndex = -1;
-          el.classList.remove('is-selected');
-          el.setAttribute('aria-pressed', 'false');
-          continue;
-        }
-        el.hidden = false;
-        if (el.getAttribute('aria-hidden') === 'true') el.removeAttribute('aria-hidden');
-        if (el.tabIndex === -1) el.tabIndex = 0;
-        var box = nodeBox(icon);
-        el.style.transform = 'translate(' + (node.q[0] - box.width / 2).toFixed(1) + 'px,' + (node.q[1] - box.height / 2).toFixed(1) + 'px)';
-        el.style.zIndex = String(10 + rank);
-        el.style.opacity = near[node.id] ? '1' : '0.42';
-        el.classList.toggle('is-selected', node.id === state.sel);
-        var pressed = node.id === state.sel ? 'true' : 'false';
-        if (el.getAttribute('aria-pressed') !== pressed) el.setAttribute('aria-pressed', pressed);
-      }
-    }
-
-    function needsLoop() {
-      if (dragging) return true;
-      if (toggles.play) return true;
-      if (motionOK() && target) return true;
-      if (motionOK() && (Math.abs(vel.yaw) > 0.0001 || Math.abs(vel.pitch) > 0.0001)) return true;
-      return false;
-    }
-
-    function frame(now) {
-      raf = 0;
-      var dt = last ? Math.min(0.05, (now - last) / 1000) : 0.016;
-      last = now;
-      if (toggles.play) {
-        time += dt;
-        spin += orbitStep(true, dt);
-      }
-      if (target && motionOK()) {
-        var k = 1 - Math.pow(0.002, dt);
-        cam.yaw += (target.yaw - cam.yaw) * k;
-        cam.pitch += (target.pitch - cam.pitch) * k;
-        cam.dist += (target.dist - cam.dist) * k;
-        cam.panX += (target.panX - cam.panX) * k;
-        cam.panY += (target.panY - cam.panY) * k;
-        if (Math.abs(target.yaw - cam.yaw) + Math.abs(target.pitch - cam.pitch) + Math.abs(target.dist - cam.dist) < 0.002) target = null;
-      } else if (!dragging && motionOK()) {
-        cam.yaw += vel.yaw;
-        cam.pitch = Math.min(1.55, Math.max(0.05, cam.pitch + vel.pitch));
-        vel.yaw *= 0.93;
-        vel.pitch *= 0.9;
-      }
-      draw();
-      if (needsLoop()) {
-        running = true;
-        raf = window.requestAnimationFrame(frame);
-      } else {
-        running = false;
-      }
-    }
-
-    function ensureLoop() {
-      if (running) return;
-      if (!needsLoop()) return;
-      running = true;
-      last = 0;
-      raf = window.requestAnimationFrame(frame);
-    }
-
-    function go(name) {
-      vel.yaw = 0;
-      vel.pitch = 0;
-      var preset = PRESETS[name];
-      if (!preset) return;
-      if (!motionOK()) {
-        cam.yaw = preset.yaw;
-        cam.pitch = preset.pitch;
-        cam.dist = preset.dist;
-        cam.panX = preset.panX;
-        cam.panY = preset.panY;
-        target = null;
-        draw();
-        return;
-      }
-      target = { yaw: preset.yaw, pitch: preset.pitch, dist: preset.dist, panX: preset.panX, panY: preset.panY };
-      ensureLoop();
-    }
-
-    function resetView() {
-      cam.panX = 0;
-      cam.panY = 0;
-      go('Solar Oblique');
-    }
-
-    function zoomBy(k) {
-      target = null;
-      cam.dist = Math.min(70, Math.max(9, cam.dist * k));
-      draw();
-    }
-
-    function pointerVals() {
-      var out = [];
-      for (var key in pointers) if (Object.prototype.hasOwnProperty.call(pointers, key)) out.push(pointers[key]);
-      return out;
-    }
-
-    function onDown(e) {
-      if (e.pointerType === 'mouse' && e.button !== 0 && e.button !== 2) return;
-      var fresh = pointerVals().length === 0;
-      pointers[String(e.pointerId)] = { x: e.clientX, y: e.clientY };
-      dragging = true;
-      panning = e.button === 2 || e.shiftKey;
-      if (fresh) {
-        moved = false;
-        downX = e.clientX;
-        downY = e.clientY;
-      }
-      target = null;
-      vel.yaw = 0;
-      vel.pitch = 0;
-      var vals = pointerVals();
-      if (vals.length === 2) {
-        pinch0 = Math.hypot(vals[0].x - vals[1].x, vals[0].y - vals[1].y);
-        moved = true;
-      }
-      try { stage.setPointerCapture(e.pointerId); } catch (err) { /* capture is optional */ }
-      ensureLoop();
-    }
-
-    function onMove(e) {
-      var key = String(e.pointerId);
-      var prev = pointers[key];
-      if (!dragging || !prev) return;
-      var dx = e.clientX - prev.x;
-      var dy = e.clientY - prev.y;
-      pointers[key] = { x: e.clientX, y: e.clientY };
-      if (Math.hypot(e.clientX - downX, e.clientY - downY) > 4) moved = true;
-      var vals = pointerVals();
-      if (vals.length >= 2) {
-        moved = true;
-        var d = Math.hypot(vals[0].x - vals[1].x, vals[0].y - vals[1].y);
-        if (pinch0 > 0 && d > 0) cam.dist = Math.min(70, Math.max(9, cam.dist * (pinch0 / d)));
-        pinch0 = d;
-        return;
-      }
-      if (panning) {
-        cam.panX += dx;
-        cam.panY += dy;
-        return;
-      }
-      vel.yaw = dx * 0.006;
-      vel.pitch = dy * 0.005;
-      cam.yaw += vel.yaw;
-      cam.pitch = Math.min(1.55, Math.max(0.05, cam.pitch + vel.pitch));
-    }
-
-    function onUp(e) {
-      delete pointers[String(e.pointerId)];
-      if (pointerVals().length === 0) {
-        dragging = false;
-        panning = false;
-      }
-    }
-
-    stage.addEventListener('pointerdown', onDown);
-    stage.addEventListener('pointermove', onMove);
-    stage.addEventListener('pointerup', onUp);
-    stage.addEventListener('pointercancel', onUp);
-    stage.addEventListener('wheel', function (e) {
-      e.preventDefault();
-      var dy = e.deltaY;
-      if (e.deltaMode === 1) dy *= 16;
-      if (e.deltaMode === 2) dy *= 48;
-      zoomBy(1 + Math.max(-0.3, Math.min(0.3, dy * 0.001)));
-    }, { passive: false });
-    stage.addEventListener('contextmenu', function (e) { e.preventDefault(); });
-    stage.addEventListener('keydown', function (e) {
-      if (e.target !== stage) return;
-      if (e.key === 'ArrowLeft') { cam.yaw -= 0.08; target = null; }
-      else if (e.key === 'ArrowRight') { cam.yaw += 0.08; target = null; }
-      else if (e.key === 'ArrowUp') { cam.pitch = Math.min(1.55, cam.pitch + 0.06); target = null; }
-      else if (e.key === 'ArrowDown') { cam.pitch = Math.max(0.05, cam.pitch - 0.06); target = null; }
-      else if (e.key === '+' || e.key === '=') zoomBy(0.85);
-      else if (e.key === '-' || e.key === '_') zoomBy(1.18);
-      else if (e.key === '0' || e.key === 'Home') { resetView(); return; }
-      else return;
-      e.preventDefault();
-      draw();
-    });
-
-    function makeToggle(key, labelFor) {
-      var b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'cd-pill';
-      function sync() {
-        b.textContent = labelFor(toggles[key]);
-        b.setAttribute('aria-pressed', toggles[key] ? 'true' : 'false');
-      }
-      sync();
-      b.addEventListener('click', function () {
-        if (key === 'play') {
-          var nextPlay = afterPlayClick(toggles.play);
-          toggles.play = nextPlay.play;
-          b.disabled = nextPlay.disabled;
-        } else {
-          toggles[key] = !toggles[key];
-        }
-        sync();
-        if (key === 'labels') stage.classList.toggle('is-labels-off', !toggles.labels);
-        if (key === 'tribecore') {
-          state.tribecore = toggles.tribecore;
-          var nextId = selectionAfterTribeCore(state.sel, state);
-          if (nextId !== state.sel) {
-            if (nextId) select(nextId, 'tribecore');
-            else {
-              state.sel = null;
-              renderRoster();
-              renderDetail();
-              writeStatus();
-              if (live) live.textContent = 'No companion focused';
-            }
-          } else {
-            renderRoster();
-            renderDetail();
-            writeStatus();
+        if (med) {
+          med.style.setProperty('--cd-size', sz + 'px');
+          if (c.tile >= 0) {
+            med.style.setProperty('--cd-x', (-((c.tile % 5) * sz)) + 'px');
+            med.style.setProperty('--cd-y', (-(Math.floor(c.tile / 5) * sz)) + 'px');
           }
         }
-        draw();
-        ensureLoop();
       });
-      return b;
+      dirty = true;
     }
 
-    function makeAction(label, aria, fn) {
-      var b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'cd-pill';
-      b.textContent = label;
-      if (aria) b.setAttribute('aria-label', aria);
-      b.addEventListener('click', fn);
-      return b;
-    }
-
-    var tools = rootEl.querySelector('[data-cd="torus-tools"]');
     var rowA = document.createElement('div');
     rowA.className = 'cd-toolbar';
     var rowB = document.createElement('div');
     rowB.className = 'cd-toolbar';
-    rowA.appendChild(makeToggle('field', function () { return 'Toroidal field'; }));
-    rowA.appendChild(makeToggle('arcs', function () { return 'Hand-off arcs'; }));
-    rowA.appendChild(makeToggle('delta', function () { return 'Triad Delta'; }));
-    rowA.appendChild(makeToggle('labels', function () { return 'Labels'; }));
-    rowA.appendChild(makeToggle('tribecore', function () { return 'TribeCore'; }));
-    var playBtn = makeToggle('play', function (on) { return on ? 'Pause' : 'Play'; });
-    rowA.appendChild(playBtn);
-    var presetNames = ['Solar Oblique', 'Top-Down Torus', 'Triad Focus'];
-    for (var pn = 0; pn < presetNames.length; pn++) {
-      (function (name) {
-        rowB.appendChild(makeAction(name, name + ' view', function () { go(name); }));
-      })(presetNames[pn]);
+    toolsWrap.appendChild(rowA);
+    toolsWrap.appendChild(rowB);
+
+    var presetBtns = {};
+    Object.keys(PRESETS).forEach(function (name) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'cd-pill';
+      b.textContent = name;
+      b.setAttribute('aria-pressed', name === preset ? 'true' : 'false');
+      b.addEventListener('click', function () {
+        preset = name;
+        cam = Object.assign({}, PRESETS[name]);
+        spin = 0;
+        syncPresetBtns();
+        dirty = true;
+      });
+      presetBtns[name] = b;
+      rowA.appendChild(b);
+    });
+
+    function syncPresetBtns() {
+      Object.keys(presetBtns).forEach(function (k) {
+        presetBtns[k].setAttribute('aria-pressed', k === preset ? 'true' : 'false');
+      });
     }
-    rowB.appendChild(makeAction('Reset view', 'Reset view', resetView));
-    rowB.appendChild(makeAction('+', 'Zoom in', function () { zoomBy(0.85); }));
-    rowB.appendChild(makeAction('−', 'Zoom out', function () { zoomBy(1.18); }));
-    tools.appendChild(rowA);
-    tools.appendChild(rowB);
+
+    var resetBtn = document.createElement('button');
+    resetBtn.type = 'button';
+    resetBtn.className = 'cd-pill';
+    resetBtn.textContent = 'Reset view';
+    resetBtn.addEventListener('click', function () {
+      preset = 'Solar Oblique';
+      cam = Object.assign({}, PRESETS['Solar Oblique']);
+      spin = 0;
+      syncPresetBtns();
+      dirty = true;
+    });
+    rowA.appendChild(resetBtn);
+
+    function makeToggle(key, labelFn) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'cd-pill';
+      b.textContent = labelFn();
+      b.setAttribute('aria-pressed', toggles[key] ? 'true' : 'false');
+      b.addEventListener('click', function () {
+        if (key === 'play') {
+          var next = afterPlayClick(toggles.play);
+          toggles.play = next.play;
+          b.disabled = next.disabled;
+        } else {
+          toggles[key] = !toggles[key];
+        }
+        b.textContent = labelFn();
+        b.setAttribute('aria-pressed', toggles[key] ? 'true' : 'false');
+        if (key === 'labels') {
+          stage.classList.toggle('is-labels-off', !toggles.labels);
+        }
+        if (key === 'tribecore') {
+          state.tribecore = toggles.tribecore;
+          populatePillars();
+          var nextId = selectionAfterTribeCore(state.sel, state);
+          if (nextId) select(nextId, 'tribecore');
+          else { renderRoster(); renderDetail(); }
+        }
+        dirty = true;
+      });
+      return b;
+    }
+
+    var playBtn = makeToggle('play', function () { return toggles.play ? 'Pause' : 'Play'; });
+    playBtn.disabled = playControlDisabled();
+    rowB.appendChild(playBtn);
+    rowB.appendChild(makeToggle('field', function () { return 'Field'; }));
+    rowB.appendChild(makeToggle('arcs', function () { return 'Filaments'; }));
+    rowB.appendChild(makeToggle('delta', function () { return 'Triad Delta'; }));
+    rowB.appendChild(makeToggle('labels', function () { return 'Labels'; }));
+    rowB.appendChild(makeToggle('tribecore', function () { return 'TribeCore'; }));
+
+    function renderLayers() {
+      if (!layersWrap) return;
+      var activeEdges = visibleEdges(state).length;
+      var allOn = KINDS.every(function (k) { return !!state.layers[k]; });
+      var isDef = KINDS.every(function (k) { return !!state.layers[k] === (DEFAULT_ON.indexOf(k) !== -1); });
+      var html = '<div class="cd-layers-bar">' +
+        '<button type="button" class="cd-layer-pill" data-layer-preset="default" aria-pressed="' + (isDef ? 'true' : 'false') + '">Default layers</button>' +
+        '<button type="button" class="cd-layer-pill" data-layer-preset="full" aria-pressed="' + (allOn ? 'true' : 'false') + '">Full Mesh (' + EDGES.length + ')</button>' +
+        '<button type="button" class="cd-layer-pill" data-layer-preset="toggle-panel" aria-pressed="' + (layersOpen ? 'true' : 'false') + '">' + (layersOpen ? 'Hide 13 layers' : '13 Filament layers (' + activeEdges + ' shown)') + '</button>' +
+        '</div>';
+      if (layersOpen) {
+        html += '<div class="cd-layers-grid">';
+        KINDS.forEach(function (k) {
+          var col = KIND_COL[k] || '#e0a85a';
+          html += '<button type="button" class="cd-layer-pill" data-layer-kind="' + k + '" aria-pressed="' + (state.layers[k] ? 'true' : 'false') + '" style="--cd-layer-col:' + col + '">' +
+            '<span class="cd-layer-swatch" aria-hidden="true"></span>' +
+            '<span>' + esc(KIND_SHORT[k]) + ' (' + KCOUNT[k] + ')</span></button>';
+        });
+        html += '</div>';
+      }
+      layersWrap.innerHTML = html;
+    }
+
+    if (layersWrap) {
+      layersWrap.addEventListener('click', function (e) {
+        var presetBtn = e.target.closest('[data-layer-preset]');
+        if (presetBtn) {
+          var p = presetBtn.getAttribute('data-layer-preset');
+          if (p === 'default') state.layers = defaultLayers();
+          else if (p === 'full') state.layers = allLayers(true);
+          else if (p === 'toggle-panel') layersOpen = !layersOpen;
+          renderLayers();
+          dirty = true;
+          return;
+        }
+        var kindBtn = e.target.closest('[data-layer-kind]');
+        if (kindBtn) {
+          var k = kindBtn.getAttribute('data-layer-kind');
+          state.layers[k] = !state.layers[k];
+          renderLayers();
+          dirty = true;
+        }
+      });
+    }
 
     function syncMotion() {
+      toggles.play = initialOrbitPlaying(motionQuery.matches);
       playBtn.disabled = playControlDisabled();
       playBtn.textContent = toggles.play ? 'Pause' : 'Play';
       playBtn.setAttribute('aria-pressed', toggles.play ? 'true' : 'false');
-      stage.classList.toggle('is-labels-off', !toggles.labels);
-      draw();
-      ensureLoop();
     }
-    if (motionQuery.addEventListener) motionQuery.addEventListener('change', syncMotion);
-    else if (motionQuery.addListener) motionQuery.addListener(syncMotion);
 
-    if (typeof window.ResizeObserver === 'function') {
-      new window.ResizeObserver(function () {
-        layoutIcons();
-        draw();
-      }).observe(stage);
-    } else {
-      window.addEventListener('resize', function () { layoutIcons(); draw(); });
+    if (motionQuery.addEventListener) {
+      motionQuery.addEventListener('change', syncMotion);
     }
-    new MutationObserver(function () { draw(); }).observe(document.documentElement, {
-      attributes: true,
-      attributeFilter: ['data-theme', 'class']
+
+    var drag = null;
+    stage.addEventListener('pointerdown', function (e) {
+      if (e.target.closest('.cd-node')) return;
+      stage.setPointerCapture(e.pointerId);
+      drag = { x: e.clientX, y: e.clientY, yaw: cam.yaw, pitch: cam.pitch, panX: cam.panX, panY: cam.panY, shift: e.shiftKey || e.button === 2 };
     });
+    stage.addEventListener('pointermove', function (e) {
+      if (!drag) return;
+      var dx = e.clientX - drag.x;
+      var dy = e.clientY - drag.y;
+      if (drag.shift) {
+        cam.panX = drag.panX + dx;
+        cam.panY = drag.panY + dy;
+      } else {
+        cam.yaw = drag.yaw + dx * 0.008;
+        cam.pitch = Math.max(-1.4, Math.min(1.53, drag.pitch + dy * 0.008));
+      }
+      dirty = true;
+    });
+    stage.addEventListener('pointerup', function () { drag = null; });
+    stage.addEventListener('pointercancel', function () { drag = null; });
+    stage.addEventListener('wheel', function (e) {
+      e.preventDefault();
+      cam.dist = Math.max(10, Math.min(60, cam.dist + e.deltaY * 0.02));
+      dirty = true;
+    }, { passive: false });
 
-    for (var opt = 0; opt < PILLARS.length; opt++) {
-      var option = document.createElement('option');
-      option.value = PILLARS[opt];
-      option.textContent = PILLARS[opt];
-      pillarSelect.appendChild(option);
+    function draw() {
+      var rect = stage.getBoundingClientRect();
+      var w = Math.max(240, Math.round(rect.width));
+      var h = Math.max(240, Math.round(rect.height));
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) {
+        canvas.width = Math.round(w * dpr);
+        canvas.height = Math.round(h * dpr);
+      }
+      var ctx = canvas.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, w, h);
+
+      var cx = w / 2 + cam.panX;
+      var cy = h / 2 + cam.panY;
+      var bgGrad = ctx.createRadialGradient(cx, cy, 10, cx, cy, Math.max(w, h) * 0.6);
+      bgGrad.addColorStop(0, palette.glow0);
+      bgGrad.addColorStop(0.55, palette.glow1);
+      bgGrad.addColorStop(1, palette.glow2);
+      ctx.fillStyle = bgGrad;
+      ctx.fillRect(0, 0, w, h);
+
+      var oPt = project(POS.overseer, cam, spin, w, h);
+      var seedR = Math.max(18, Math.min(60, (Math.min(w, h) * 1.4) / oPt[2]));
+      var sGrad = ctx.createRadialGradient(oPt[0], oPt[1], 2, oPt[0], oPt[1], seedR);
+      sGrad.addColorStop(0, palette.seed0);
+      sGrad.addColorStop(0.5, palette.seed1);
+      sGrad.addColorStop(1, palette.seed2);
+      ctx.fillStyle = sGrad;
+      ctx.beginPath();
+      ctx.arc(oPt[0], oPt[1], seedR, 0, Math.PI * 2);
+      ctx.fill();
+
+      if (toggles.field) {
+        ctx.save();
+        ctx.strokeStyle = palette.field;
+        ctx.globalAlpha = 0.14;
+        ctx.lineWidth = 1;
+        for (var fi = 0; fi < FIELD.length; fi++) {
+          var loop = FIELD[fi];
+          ctx.beginPath();
+          for (var fj = 0; fj < loop.length; fj++) {
+            var fp = project(loop[fj], cam, spin, w, h);
+            if (fj === 0) ctx.moveTo(fp[0], fp[1]);
+            else ctx.lineTo(fp[0], fp[1]);
+          }
+          ctx.stroke();
+        }
+        ctx.restore();
+      }
+
+      if (toggles.delta) {
+        var sP = project(POS.sensei, cam, spin, w, h);
+        var lP = project(POS.librarian, cam, spin, w, h);
+        var scP = project(POS.scholar, cam, spin, w, h);
+        ctx.save();
+        ctx.fillStyle = palette.gold;
+        ctx.globalAlpha = 0.06;
+        ctx.beginPath();
+        ctx.moveTo(sP[0], sP[1]);
+        ctx.lineTo(lP[0], lP[1]);
+        ctx.lineTo(scP[0], scP[1]);
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+      }
+
+      if (toggles.arcs) {
+        var showCore = tribeCoreOn(state);
+        for (var ei = 0; ei < EDGES.length; ei++) {
+          var e = EDGES[ei];
+          if (!state.layers[e.kind]) continue;
+          if (!showCore && (isTribeCore(BY[e.a]) || isTribeCore(BY[e.b]))) continue;
+          if (e.kind === 'triad' && !toggles.delta) continue;
+          var hi = e.a === state.sel || e.b === state.sel;
+          var pts = EPTS[ei];
+          ctx.save();
+          ctx.strokeStyle = edgeColor(e);
+          ctx.lineWidth = hi ? 2.2 : (e.kind === 'triad' || e.kind === 'apexCC' ? 1.5 : 1);
+          ctx.globalAlpha = hi ? 0.92 : 0.28;
+          if (KIND_DASH[e.kind]) ctx.setLineDash(KIND_DASH[e.kind]);
+          ctx.beginPath();
+          for (var pi = 0; pi < pts.length; pi++) {
+            var ep = project(pts[pi], cam, spin, w, h);
+            if (pi === 0) ctx.moveTo(ep[0], ep[1]);
+            else ctx.lineTo(ep[0], ep[1]);
+          }
+          ctx.stroke();
+          ctx.restore();
+        }
+      }
+
+      var sz = iconSize();
+      var half = sz / 2;
+      var showCoreNodes = tribeCoreOn(state);
+      var visibleSet = {};
+      filterCompanions(state).forEach(function (c) { visibleSet[c.id] = true; });
+      COMPANIONS.forEach(function (c) {
+        var btn = nodeMap[c.id];
+        if (!showCoreNodes && isTribeCore(c)) {
+          btn.style.display = 'none';
+          return;
+        }
+        btn.style.display = '';
+        var p = project(POS[c.id], cam, spin, w, h);
+        btn.style.transform = 'translate(' + (p[0] - half).toFixed(1) + 'px,' + (p[1] - half).toFixed(1) + 'px)';
+        btn.style.zIndex = String(Math.max(1, Math.round(1000 - p[2] * 10)));
+        btn.style.opacity = visibleSet[c.id] ? '1' : '0.32';
+        btn.classList.toggle('is-selected', c.id === state.sel);
+      });
+
+      var cur = BY[state.sel];
+      if (statusEl && cur) {
+        var activeCount = visibleEdges(state).length;
+        statusEl.innerHTML = 'Focus: <span class="cd-focus-name">' + esc(cur.name) + '</span> · ' + esc(cur.pillar) + ' · ' + activeCount + ' / ' + EDGES.length + ' Filaments';
+      }
     }
 
     function syncTiers() {
@@ -916,143 +1051,149 @@
       }
     }
 
-    function tag(text, color) {
-      return '<span class="cd-tag" style="color:' + esc(color) + '">' + esc(text) + '</span>';
-    }
-
-    function tierTag(c) {
-      var text = c.tier === 'silicon' ? c.pillar : TIER_LABEL[c.tier].split(' · ')[0];
-      return tag(text, ringOf(c));
-    }
-
     function renderRoster() {
       var list = filterCompanions(state);
-      var html = [];
-      for (var i = 0; i < list.length; i++) {
-        var c = list[i];
-        var active = c.id === state.sel;
-        html.push('<button type="button" class="cd-card' + (active ? ' is-selected' : '') + '" data-pick="' + esc(c.id) + '" aria-pressed="' + (active ? 'true' : 'false') + '"' + (active ? ' style="border-color:' + ringOf(c) + '"' : '') + '>');
-        html.push(medallionHtml(c, 'roster'));
-        html.push('<span class="cd-card-body"><span class="cd-card-name">' + esc(c.name) + '</span>');
-        html.push('<span class="cd-card-role">' + esc(c.role) + '</span>');
-        html.push('<span class="cd-card-meta">' + tierTag(c) + '<span class="cd-links">' + visibleConnections(c.id, state).length + ' links</span></span></span></button>');
-      }
-      roster.innerHTML = html.join('');
       var universe = filterCompanions({ tier: 'all', pillar: 'all', q: '', tribecore: state.tribecore });
-      countEl.textContent = list.length + ' of ' + universe.length + ' shown';
-      if (list.length === 0) {
+      countEl.textContent = 'Showing ' + list.length + ' of ' + universe.length + ' (' + PILLARS.length + ' pillars)';
+      if (!list.length) {
+        roster.innerHTML = '';
         emptyEl.hidden = false;
-        emptyEl.textContent = 'Nothing matches “' + state.q + '”. Clear the search or pick another tier.';
-      } else {
-        emptyEl.hidden = true;
-        emptyEl.textContent = '';
+        emptyEl.textContent = 'No companions match the current filter.';
+        return;
       }
+      emptyEl.hidden = true;
+      roster.innerHTML = list.map(function (c) {
+        var active = c.id === state.sel;
+        var tk = tintKeyOf(c);
+        var tintAttr = tk ? ' data-tint="' + tk + '"' : '';
+        var links = visibleConnections(c.id, state).length;
+        return '<button type="button" class="cd-card' + (active ? ' is-selected' : '') + '"' + tintAttr + ' data-pick="' + esc(c.id) + '" style="border-color:' + (active ? ringOf(c) : '') + '">' +
+          medallionHtml(c, 'roster') +
+          '<span class="cd-card-body">' +
+          '<span class="cd-card-name">' + esc(c.name) + '</span>' +
+          '<span class="cd-card-role">' + esc(c.role) + '</span>' +
+          '<span class="cd-card-meta">' +
+          '<span class="cd-tag" style="color:' + ringOf(c) + '">' + esc(pillarTag(c)) + '</span>' +
+          '<span class="cd-links">' + links + ' Filaments</span>' +
+          '</span></span></button>';
+      }).join('');
     }
 
     function renderDetail() {
-      if (!state.sel || !BY[state.sel]) {
-        detail.innerHTML = '<p class="cd-outside">No companion is focused.</p>';
+      var c = BY[state.sel];
+      if (!c) {
+        detail.innerHTML = '<div class="cd-detail-card"><p class="cd-outside">No companion selected. <button type="button" class="cd-pill" data-clear="1">Clear filters</button></p></div>';
         return;
       }
-      var c = BY[state.sel];
       var list = filterCompanions(state);
-      var shown = false;
-      for (var s = 0; s < list.length; s++) if (list[s].id === c.id) shown = true;
-      var html = [];
-      html.push('<div class="cd-detail-card">');
-      if (!shown) {
-        html.push('<p class="cd-outside">This companion is outside the current filter. <button type="button" class="cd-pill" data-clear="1">Show all companions</button></p>');
+      var inList = list.some(function (x) { return x.id === c.id; });
+      var links = visibleConnections(c.id, state);
+      var tk = tintKeyOf(c);
+      var tintAttr = tk ? ' data-tint="' + tk + '"' : '';
+      var html = '<div class="cd-detail-card"' + tintAttr + '>';
+      if (!inList) {
+        html += '<p class="cd-outside">Outside current filter. <button type="button" class="cd-pill" data-clear="1">Show all</button></p>';
       }
-      html.push('<div class="cd-detail-head">');
-      html.push(medallionHtml(c, 'detail'));
-      html.push('<div class="cd-detail-id"><h3>' + esc(c.title) + '</h3>');
-      html.push('<div class="cd-tier-line">' + esc(TIER_LABEL[c.tier]) + '</div>');
-      html.push('<div class="cd-card-meta">' + tag(c.pillar, ringOf(c)));
-      if (c.cluster) html.push(tag(c.cluster + ' cluster', cssVar('--cd-dim', '#7a6548')));
-      html.push('</div></div></div>');
-      html.push('<p class="cd-role">' + esc(c.role) + '</p>');
-      html.push('<p class="cd-desc">' + esc(c.desc) + '</p>');
-      var conns = visibleConnections(c.id, state);
-      html.push('<p class="cd-kicker">Active hand-off connections · ' + conns.length + '</p>');
-      var kinds = ['spoke', 'triad', 'handoff', 'thread'];
-      for (var kd = 0; kd < kinds.length; kd++) {
-        var group = [];
-        for (var ck = 0; ck < conns.length; ck++) if (conns[ck].kind === kinds[kd]) group.push(conns[ck]);
-        if (!group.length) continue;
-        html.push('<div class="cd-kind">' + esc(KIND_LABEL[kinds[kd]]) + '</div><div class="cd-chips">');
-        for (var g = 0; g < group.length; g++) {
-          var link = group[g];
-          var other = BY[link.other];
-          var arrow = link.dir === 'both' ? '⇄' : link.dir === 'out' ? '→' : '←';
-          var title = link.trigger ? ' title="' + esc(link.trigger) + '"' : '';
-          var extra = link.kind === 'handoff' ? ' · ' + link.label : '';
-          html.push('<button type="button" class="cd-chip" data-pick="' + esc(other.id) + '"' + title + '>');
-          html.push(medallionHtml(other, 'chip'));
-          html.push('<span class="cd-chip-text">' + arrow + ' ' + esc(other.name) + esc(extra) + '</span></button>');
-        }
-        html.push('</div>');
-      }
+      html += '<div class="cd-detail-head">' +
+        medallionHtml(c, 'detail') +
+        '<div class="cd-detail-id">' +
+        '<h3>' + esc(c.title) + '</h3>' +
+        '<p class="cd-tier-line">' + esc(TIER_LABEL[c.tier] || '') + '</p>' +
+        '<div class="cd-card-meta">' +
+        '<span class="cd-tag" style="color:' + ringOf(c) + '">' + esc(c.pillar) + '</span>' +
+        (c.cluster ? '<span class="cd-tag">' + esc(c.cluster + ' cluster') + '</span>' : '') +
+        '</div></div></div>' +
+        '<p class="cd-role">' + esc(c.role) + '</p>' +
+        '<p class="cd-desc">' + esc(c.desc) + '</p>' +
+        '<p class="cd-kicker">Active handoff Filaments · ' + links.length + '</p>';
+
+      KINDS.forEach(function (kd) {
+        var group = links.filter(function (k) { return k.kind === kd; });
+        if (!group.length) return;
+        html += '<p class="cd-kind">' + esc(KIND_LABEL[kd]) + '</p><div class="cd-chips">';
+        group.forEach(function (k) {
+          var o = BY[k.other];
+          var arrow = k.dir === 'both' ? '⇄' : (k.dir === 'out' ? '→' : '←');
+          html += '<button type="button" class="cd-chip" data-pick="' + esc(o.id) + '" title="' + esc(k.trigger || k.label) + '">' +
+            medallionHtml(o, 'chip') +
+            '<span class="cd-chip-text">' + arrow + ' ' + esc(o.name) + (k.kind !== 'spoke' ? ' · ' + esc(k.label) : '') + '</span>' +
+            '</button>';
+        });
+        html += '</div>';
+      });
+
       if (c.pipeline) {
-        html.push('<div class="cd-pipeline"><div class="cd-kicker">3D relic pipeline</div><p class="cd-desc">' + esc(c.pipeline) + '</p></div>');
+        html += '<p class="cd-pipeline">' + esc(c.pipeline) + '</p>';
       }
-      html.push('</div>');
-      detail.innerHTML = html.join('');
-    }
-
-    function writeStatus() {
-      var status = rootEl.querySelector('[data-cd="status"]');
-      if (!state.sel || !BY[state.sel]) {
-        status.textContent = 'No companion focused · drag to orbit, Shift or right-drag to pan, wheel or pinch to zoom';
-        return;
-      }
-      var c = BY[state.sel];
-      status.innerHTML = 'Focused: <span class="cd-focus-name">' + esc(c.name) + '</span> · ' + visibleConnections(c.id, state).length + ' links · drag to orbit, Shift or right-drag to pan, wheel or pinch to zoom';
-    }
-
-    function select(id, source) {
-      if (!BY[id]) return;
-      if (!tribeCoreOn(state) && isTribeCore(BY[id])) return;
-      state.sel = id;
-      renderRoster();
-      renderDetail();
-      writeStatus();
-      if (live) live.textContent = 'Focused ' + BY[id].name;
-      draw();
-      ensureLoop();
-      if (source === 'roster') {
-        var node = nodeButtons[id];
-        if (node) node.setAttribute('aria-pressed', 'true');
-      }
+      html += '</div>';
+      detail.innerHTML = html;
     }
 
     function clearFilters() {
       state.tier = 'all';
       state.pillar = 'all';
       state.q = '';
-      if (search) search.value = '';
-      if (pillarSelect) pillarSelect.value = 'all';
+      pillarSelect.value = 'all';
+      search.value = '';
       syncTiers();
       renderRoster();
       renderDetail();
+      dirty = true;
     }
 
-    rootEl.querySelector('.cd-tiers').addEventListener('click', function (e) {
+    function select(id, source) {
+      if (!BY[id]) return;
+      state.sel = id;
+      renderRoster();
+      renderDetail();
+      dirty = true;
+      if (live && source !== 'init') {
+        live.textContent = 'Selected ' + BY[id].title + ', ' + BY[id].pillar;
+      }
+    }
+
+    var lastTime = performance.now();
+    function tick(now) {
+      var dt = Math.min(0.05, (now - lastTime) / 1000);
+      lastTime = now;
+      if (toggles.play && !drag) {
+        spin += orbitStep(true, dt);
+        dirty = true;
+      }
+      if (dirty) {
+        dirty = false;
+        draw();
+      }
+      requestAnimationFrame(tick);
+    }
+
+    if (typeof ResizeObserver !== 'undefined') {
+      new ResizeObserver(function () { layoutIcons(); }).observe(stage);
+    }
+    if (typeof MutationObserver !== 'undefined') {
+      new MutationObserver(readPalette).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    }
+
+    rootEl.addEventListener('click', function (e) {
       var btn = e.target.closest('[data-tier]');
       if (!btn) return;
       state.tier = btn.getAttribute('data-tier');
       syncTiers();
       renderRoster();
       renderDetail();
+      dirty = true;
     });
     pillarSelect.addEventListener('change', function () {
       state.pillar = pillarSelect.value;
       renderRoster();
       renderDetail();
+      dirty = true;
     });
     search.addEventListener('input', function () {
       state.q = search.value;
       renderRoster();
       renderDetail();
+      dirty = true;
     });
     roster.addEventListener('click', function (e) {
       var btn = e.target.closest('[data-pick]');
@@ -1067,24 +1208,35 @@
       select(btn.getAttribute('data-pick'), 'detail');
     });
 
+    readPalette();
+    populatePillars();
+    renderLayers();
     layoutIcons();
     syncMotion();
     syncTiers();
     select('overseer', 'init');
+    requestAnimationFrame(tick);
   }
 
   return {
     ICON: ICON,
+    CC_ID: CC_ID,
     COMPANIONS: COMPANIONS,
     HANDOFFS: HANDOFFS,
     EDGES: EDGES,
+    KINDS: KINDS,
+    KCOUNT: KCOUNT,
+    DEFAULT_ON: DEFAULT_ON,
     THREAD_MAP: THREAD_MAP,
     CONNS: CONNS,
     PILLARS: PILLARS,
+    PILLAR_COL: PILLAR_COL,
     POS: POS,
     EPTS: EPTS,
     PRESETS: PRESETS,
     connsOf: connsOf,
+    ringOf: ringOf,
+    pillarTag: pillarTag,
     iconSizeFor: iconSizeFor,
     nodeBox: nodeBox,
     medallionHtml: medallionHtml,
@@ -1093,6 +1245,8 @@
     visibleEdges: visibleEdges,
     visibleConnections: visibleConnections,
     selectionAfterTribeCore: selectionAfterTribeCore,
+    defaultLayers: defaultLayers,
+    allLayers: allLayers,
     initialOrbitPlaying: initialOrbitPlaying,
     playControlDisabled: playControlDisabled,
     orbitStep: orbitStep,

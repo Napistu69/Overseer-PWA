@@ -429,3 +429,102 @@
   .cd-card,
   .cd-chip { transition: none; }
 }
+
+.cd-medallion-cc {
+  background-image: url("/images/companions/covenant-counsellor-relic-384.webp");
+  background-size: cover;
+  background-position: center;
+}
+
+.cd-layers {
+  margin: 0 0 10px;
+}
+
+.cd-layers-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.cd-layers-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 6px;
+}
+
+.cd-layer-pill {
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--cd-dim);
+  background: var(--cd-card);
+  border: 1px solid var(--cd-line);
+  border-radius: 999px;
+  padding: 5px 10px;
+  min-height: 32px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cd-layer-pill[aria-pressed="true"] {
+  color: var(--cd-text);
+  background: var(--cd-card-hi);
+  border-color: var(--cd-layer-col, var(--cd-gold));
+}
+
+.cd-layer-swatch {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--cd-layer-col, var(--cd-gold));
+  flex: 0 0 auto;
+}
+
+.cd-card[data-tint] {
+  background: var(--cd-tint-card, var(--cd-card));
+  border-color: var(--cd-tint-line, var(--cd-line));
+}
+
+.cd-card[data-tint]:hover,
+.cd-card[data-tint].is-selected {
+  background: var(--cd-tint-card-hi, var(--cd-card-hi));
+}
+
+.cd-detail-card[data-tint] {
+  background: var(--cd-tint-panel, var(--cd-panel));
+  border-color: var(--cd-tint-line, var(--cd-line));
+}
+
+[data-theme="dark"] .cd-card[data-tint="zero-point"],
+[data-theme="dark"] .cd-detail-card[data-tint="zero-point"] {
+  --cd-tint-card: #16251a; --cd-tint-card-hi: #203724; --cd-tint-panel: #111d14; --cd-tint-line: #528756;
+}
+[data-theme="dark"] .cd-card[data-tint="chronicle-archive"],
+[data-theme="dark"] .cd-detail-card[data-tint="chronicle-archive"] {
+  --cd-tint-card: #28210f; --cd-tint-card-hi: #382e16; --cd-tint-panel: #1d180b; --cd-tint-line: #6f5a33;
+}
+[data-theme="dark"] .cd-card[data-tint="creative-studio"],
+[data-theme="dark"] .cd-detail-card[data-tint="creative-studio"] {
+  --cd-tint-card: #2a1a11; --cd-tint-card-hi: #3b2518; --cd-tint-panel: #1f130c; --cd-tint-line: #6e442d;
+}
+[data-theme="dark"] .cd-card[data-tint="digital-sanctuary"],
+[data-theme="dark"] .cd-detail-card[data-tint="digital-sanctuary"] {
+  --cd-tint-card: #172322; --cd-tint-card-hi: #20302f; --cd-tint-panel: #111a19; --cd-tint-line: #42605c;
+}
+[data-theme="dark"] .cd-card[data-tint="forge-fabrication"],
+[data-theme="dark"] .cd-detail-card[data-tint="forge-fabrication"] {
+  --cd-tint-card: #211b16; --cd-tint-card-hi: #2e2620; --cd-tint-panel: #181410; --cd-tint-line: #4f4238;
+}
+[data-theme="dark"] .cd-card[data-tint="machines"],
+[data-theme="dark"] .cd-detail-card[data-tint="machines"] {
+  --cd-tint-card: #16230f; --cd-tint-card-hi: #213519; --cd-tint-panel: #111c0b; --cd-tint-line: #3f6a33;
+}
+[data-theme="dark"] .cd-card[data-tint="mutual-mesh"],
+[data-theme="dark"] .cd-detail-card[data-tint="mutual-mesh"] {
+  --cd-tint-card: #122420; --cd-tint-card-hi: #1b342e; --cd-tint-panel: #0e1c19; --cd-tint-line: #3e7c6d;
+}
