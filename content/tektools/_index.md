@@ -3,9 +3,10 @@ aliases:
   - /tribe-tools/
   - /open-source-software/
 title: "TekTools"
-version: "1.5.4"
+version: "1.5.5"
 description: "Small programs from the Tribe, published under open licenses."
 changelog:
+  - "2026-12-17: each of the sixteen card descriptions now names the release its download already links to: TekCast 0.1.1, TekCut 0.2.1, TekDoc 0.1.1, TekGrab 0.2.0, TekLedger 0.4.0, TekMusic 0.1.1, TekNote 0.1.1, TekPad 0.3.2, TekPDF 0.1.1, TekPix 0.1.1, TekSQL 0.3.0, TekSheet 0.1.1, TekShift 2.1.0, TekStream 0.1.1, TekVideo 0.1.1, and TekWave 0.2.1. The download links pinned to each release tag are unchanged. Added the TekBrowser 0.1.0 card at the end of Productivity, with its app icon, its split-colour title, the Windows installer TekBrowser_0.1.0_x64-setup.exe pinned to the v0.1.0 release, and its release notes. TekBrowser shows its app icon until a screenshot is published. Seventeen tools now sit in the three category sections. v1.5.4 -> v1.5.5."
   - "2026-12-14: the TekCut card title reads just TekCut, and the former-name suffix is gone from the card description too. Every tool card gets an optional app-icon slot in the upper right, opposite the title, and all sixteen cards show their own app icon. Card titles use each app's split-colour title, Tek in one colour and the rest in another. The card anchor stays #tool-tekcut, and old #tool-tekstudio links still land on it. v1.5.3 -> v1.5.4."
   - "2026-12-14: the TekCut (formerly TekStudio) card moves to 0.2.0, with the new description, the TekCut 0.2.0 installer TekCut-0.2.0-win64-setup.exe, the v0.2.0 release notes, and the Ember-theme 0.2.0 screenshot. The card anchor stays #tool-tekcut, and old #tool-tekstudio links still land on it. v1.5.2 -> v1.5.3."
   - "2026-12-14: card anchors come from a stable id field instead of the display name, so the TekCut card is #tool-tekcut; the old #tool-tekstudio link still lands on the TekCut card and opens its section. v1.5.1 -> v1.5.2."
