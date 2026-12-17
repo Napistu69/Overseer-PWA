@@ -25,6 +25,13 @@ echo "━━━━━━━━━━━━━━━━━━━━━━━━�
 rm -rf public
 echo "  wiped public/"
 
+# Step 0a: generated output must go too. static/api/ and static/compendium-index.json are gitignored
+# build artifacts, so a dev box that has built before still holds the PREVIOUS rename's text. The
+# retired-terminology gate scans them and fails on terms that no longer exist anywhere in source -
+# which is exactly the false red that cost the 2026-12-15 audit 105 violations and a rebuild.
+rm -rf static/api static/compendium-index.json
+echo "  wiped generated static/api + compendium-index.json"
+
 # Step 0: Retired-terminology gate (fail fast, before anything is generated)
 echo ""
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
