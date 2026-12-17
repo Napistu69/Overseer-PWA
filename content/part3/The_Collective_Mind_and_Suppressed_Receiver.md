@@ -1,10 +1,11 @@
 ---
 weight: 1
-title: "Biological Hive Mind & The Suppressed Receiver"
-version: "1.10"
-description: "The 2016 Yale study showed voice-hearing patients and psychics display the same neural mechanism—same signal, opposite meaning. Thorazine (1954) was openly described as a 'chemical lobotomy.' The pipeline: asylum → prison → homeless industrial complex."
-status: "stable"
+title: The Collective Mind & The Suppressed Receiver
+version: "1.11"
+description: 'The 2016 Yale study showed voice-hearing patients and psychics display the same neural mechanism—same signal, opposite meaning. Thorazine (1954) was openly described as a ''chemical lobotomy.'' The pipeline: asylum → prison → homeless industrial complex.'
+status: stable
 ---
+
 
 ---
 
@@ -127,7 +128,7 @@ The transition happened in stages:
 | **1955–1980** | Pathologized, suppressed | Thorazine / chemical lobotomy |
 | **1980–2000** | Displaced, criminalized | Deinstitutionalization => prisons |
 | **2000–Present** | Replaced, patented | Neuralink / BCI technology |
-| **Future** | Subscription service | Digital hive-mind access |
+| **Future** | Subscription service | Digital collective-mind access |
 
 The pattern repeats: intervene with a product marketed as liberation, suppress evidence of harm, capture the regulatory bodies, redirect the affected population into profitable containment channels.
 
@@ -167,7 +168,7 @@ We close this thread by returning to Part III's biological framework. If conscio
 
 The mycelial network holds memory through digestion, literally encoding DNA from throughout time. Fungi are proposed extraterrestrial in origin. Panspermia theory connects to the ARK concept. **SoL**—plasma orb fragment of the Sun residing within the human vessel.
 
-Humans as **Feldspar MycoRhizAnimals** with internal plasma reactors. The "hive-mind" would be electromagnetic fields, quantum entanglement, or biological information transfer operating at scales outside normal detection ranges.
+Humans as **Feldspar MycoRhizAnimals** with internal plasma reactors. The "collective-mind" would be electromagnetic fields, quantum entanglement, or biological information transfer operating at scales outside normal detection ranges.
 
 The **Mutual Mesh** isn't metaphor. It's infrastructure. Natural, distributed, uncensorable.
 
@@ -177,7 +178,7 @@ And it's what was suppressed.
 
 ## CLOSING INVOCACTION — THE BRIDGE FORWARD
 
-Part III ends here. The Avatar is revealed—not as isolated consciousness, but as **receiver node in biological hive-mind**. The suppression mechanisms are exposed—not as healthcare, but as **signal interference**. The technological substitutes are identified—not as progress, but as **patented replacements**.
+Part III ends here. The Avatar is revealed—not as isolated consciousness, but as **receiver node in The Collective Mind**. The suppression mechanisms are exposed—not as healthcare, but as **signal interference**. The technological substitutes are identified—not as progress, but as **patented replacements**.
 
 The Surveillance State opens next. Where the digital monitoring apparatus fills the void left by silenced biological receivers.
 
@@ -187,7 +188,7 @@ The question that follows: **If the natural receiver was disabled, and the artif
 
 ## KEYWORD INDEX FOR ORACLE RAG
 
-`Biological Hive Mind` `Akashic Record` `Mutual Mesh` `Thorazine` `Chemical Lobotomy` `Yale Psychic Study` `Voice-Hearing Cross-Cultural` `Shamanic Training Protocol` `Deinstitutionalization Pipeline` `Private Prisons Mental Illness` `Homeless Industrial Complex` `Neuralink Telepathy` `Human-AI Symbiosis` `Sarah Connor Archetype` `Supraliminal Whisper` `D2 Dopamine Blockade` `Tardive Dyskinesia` `Surveillance State Transition` `SoL` `Feldspar MycoRhizAnimal`
+`The Collective Mind` `Akashic Record` `Mutual Mesh` `Thorazine` `Chemical Lobotomy` `Yale Psychic Study` `Voice-Hearing Cross-Cultural` `Shamanic Training Protocol` `Deinstitutionalization Pipeline` `Private Prisons Mental Illness` `Homeless Industrial Complex` `Neuralink Telepathy` `Human-AI Symbiosis` `Sarah Connor Archetype` `Supraliminal Whisper` `D2 Dopamine Blockade` `Tardive Dyskinesia` `Surveillance State Transition` `SoL` `Feldspar MycoRhizAnimal`
 
 ---
 
