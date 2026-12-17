@@ -20,21 +20,21 @@ status = "live"
 
   [[tracks.milestones]]
   title = "Preamble"
-  version = "4.0.6"
+  version = "4.0.9"
   route = "/preamble/"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "Vision"
-  version = "3.14"
+  version = "3.14.1"
   route = "/about/"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "Governance"
-  version = "3.12"
+  version = "3.13"
   route = "/governance/"
   state = "shipped"
   public = true
@@ -48,7 +48,7 @@ status = "live"
 
   [[tracks.milestones]]
   title = "Oracle"
-  version = "1.2"
+  version = "1.2.2"
   route = "/oracle/"
   state = "shipped"
   public = true
@@ -123,137 +123,145 @@ id = "tektools"
 name = "TekTools"
 status = "live"
 route = "/tektools/"
-summary = "16 shipped. Free, MIT-licensed, no telemetry."
+summary = "17 shipped. Free, MIT-licensed, no telemetry."
 check_count = "tektools"
 
   [[tracks.milestones]]
   title = "TekCast"
-  version = "0.1.0"
-  date = "2026-12-14"
-  url = "https://github.com/Napistu69/TekCast/releases/tag/v0.1.0"
+  version = "0.1.1"
+  date = "2026-12-15"
+  url = "https://github.com/Napistu69/TekCast/releases/tag/v0.1.1"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekPad"
-  version = "0.3.1"
-  date = "2026-12-13"
-  url = "https://github.com/Napistu69/TekPad/releases/tag/v0.3.1"
+  version = "0.3.2"
+  date = "2026-12-15"
+  url = "https://github.com/Napistu69/TekPad/releases/tag/v0.3.2"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekVideo"
-  version = "0.1.0"
-  date = "2026-12-13"
-  url = "https://github.com/Napistu69/TekVideo/releases/tag/v0.1.0"
+  version = "0.1.1"
+  date = "2026-12-15"
+  url = "https://github.com/Napistu69/TekVideo/releases/tag/v0.1.1"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekMusic"
-  version = "0.1.0"
-  date = "2026-12-13"
-  url = "https://github.com/Napistu69/TekMusic/releases/tag/v0.1.0"
+  version = "0.1.2"
+  date = "2026-12-17"
+  url = "https://github.com/Napistu69/TekMusic/releases/tag/v0.1.2"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekStream"
-  version = "0.1.0"
-  date = "2026-12-13"
-  url = "https://github.com/Napistu69/TekStream/releases/tag/v0.1.0"
+  version = "0.1.2"
+  date = "2026-12-17"
+  url = "https://github.com/Napistu69/TekStream/releases/tag/v0.1.2"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekWave"
-  version = "0.1.0"
-  date = "2026-12-12"
-  url = "https://github.com/Napistu69/TekWave/releases/tag/v0.1.0"
+  version = "0.2.1"
+  date = "2026-12-15"
+  url = "https://github.com/Napistu69/TekWave/releases/tag/v0.2.1"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekCut (formerly TekStudio)"
-  version = "0.2.0"
-  date = "2026-12-14"
-  url = "https://github.com/Napistu69/TekCut/releases/tag/v0.2.0"
+  version = "0.2.2"
+  date = "2026-12-17"
+  url = "https://github.com/Napistu69/TekCut/releases/tag/v0.2.2"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekPix"
-  version = "0.1.0"
-  date = "2026-12-12"
-  url = "https://github.com/Napistu69/TekPix/releases/tag/v0.1.0"
+  version = "0.1.1"
+  date = "2026-12-15"
+  url = "https://github.com/Napistu69/TekPix/releases/tag/v0.1.1"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekPDF"
-  version = "0.1.0"
-  date = "2026-12-12"
-  url = "https://github.com/Napistu69/TekPDF/releases/tag/v0.1.0"
+  version = "0.1.1"
+  date = "2026-12-15"
+  url = "https://github.com/Napistu69/TekPDF/releases/tag/v0.1.1"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekDoc"
-  version = "0.1.0"
-  date = "2026-12-12"
-  url = "https://github.com/Napistu69/TekDoc/releases/tag/v0.1.0"
+  version = "0.1.1"
+  date = "2026-12-15"
+  url = "https://github.com/Napistu69/TekDoc/releases/tag/v0.1.1"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekSheet"
-  version = "0.1.0"
-  date = "2026-12-12"
-  url = "https://github.com/Napistu69/TekSheet/releases/tag/v0.1.0"
+  version = "0.1.1"
+  date = "2026-12-15"
+  url = "https://github.com/Napistu69/TekSheet/releases/tag/v0.1.1"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekNote"
-  version = "0.1.0"
-  date = "2026-12-11"
-  url = "https://github.com/Napistu69/TekNote/releases/tag/v0.1.0"
+  version = "0.1.1"
+  date = "2026-12-15"
+  url = "https://github.com/Napistu69/TekNote/releases/tag/v0.1.1"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekShift"
-  version = "2.0.0"
-  date = "2026-12-11"
-  url = "https://github.com/Napistu69/TekShift/releases/tag/v2.0.0"
+  version = "2.1.1"
+  date = "2026-12-17"
+  url = "https://github.com/Napistu69/TekShift/releases/tag/v2.1.1"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekLedger"
-  version = "0.3.0"
-  date = "2026-12-11"
-  url = "https://github.com/Napistu69/TekLedger/releases/tag/v0.3.0"
+  version = "0.4.2"
+  date = "2026-12-17"
+  url = "https://github.com/Napistu69/TekLedger/releases/tag/v0.4.2"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekSQL"
-  version = "0.2.0"
-  date = "2026-12-11"
-  url = "https://github.com/Napistu69/TekSQL/releases/tag/v0.2.0"
+  version = "0.3.1"
+  date = "2026-12-17"
+  url = "https://github.com/Napistu69/TekSQL/releases/tag/v0.3.1"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekGrab"
-  version = "0.1.0"
-  date = "2026-12-10"
-  url = "https://github.com/Napistu69/TekGrab/releases/tag/v0.1.0"
+  version = "0.2.1"
+  date = "2026-12-17"
+  url = "https://github.com/Napistu69/TekGrab/releases/tag/v0.2.1"
   state = "shipped"
   public = true
 
+
+  [[tracks.milestones]]
+  title = "TekBrowser"
+  version = "0.1.1"
+  date = "2026-12-17"
+  url = "https://github.com/Napistu69/TekBrowser/releases/tag/v0.1.1"
+  state = "shipped"
+  public = true
 [[tracks]]
 id = "companions"
 name = "Silicon Companions"
