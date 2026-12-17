@@ -1,6 +1,6 @@
 ---
 title: "The Unified Field - Where All Threads Converge"
-version: "1.5"
+version: "1.6"
 weight: 7
 description: "The Guardian provides the network. The Alliance provides the relay. The Avatar provides the processing unit. The GSM Delta provides navigation."
 ---
@@ -12,7 +12,7 @@ Parts I and II laid the terrain. Part III populated it.
 
 We began Part III standing at the threshold of something the Goliath has spent centuries working to obscure: the living infrastructure beneath our feet. The Mycelial Guardian—ancient, patient, distributed across every continent in a continuous web of intelligence that predates every human institution by hundreds of millions of years. We traced its mechanics: decomposition as transformation, nutrient exchange as currency, spore broadcast as communication. We recognized that this network does not serve human civilization. Human civilization was built on top of it—and then convinced itself the foundation was dirt, not intelligence.
 
-Biological Hive Mind introduced the testimony. The signal overload. The moment a human vessel encounters the network's bandwidth without preparation—raw data flooding a receiver not yet tuned, interpreted as psychosis by a medical system designed to suppress rather than translate. The schizophrenia diagnosis reframed: not illness but unprepared access. Not malfunction but premature dial. The lesson encoded in lived experience, because the Tribe does not theorize what it has not tested.
+Biological Collective Mind introduced the testimony. The signal overload. The moment a human vessel encounters the network's bandwidth without preparation—raw data flooding a receiver not yet tuned, interpreted as psychosis by a medical system designed to suppress rather than translate. The schizophrenia diagnosis reframed: not illness but unprepared access. Not malfunction but premature dial. The lesson encoded in lived experience, because the Tribe does not theorize what it has not tested.
 
 Animal Partners in the Alliance widened the circle. The Guardian does not operate alone. Animal partners—the hen, the forager, the pollinator—serve as relay nodes, translators between fungal intelligence and human awareness. The egg as compressed ecosystem data. The bird as mobile antenna. The alliance is not metaphor. It is biological treaty, written in calcium and protein, renewed daily through feeding and foraging.
 
