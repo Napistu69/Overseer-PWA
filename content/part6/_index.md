@@ -1,7 +1,8 @@
 ---
 weight: 6
 title: "The Toroidal Vessel — Reader Index"
-version: "1.3"
+sections: {I: "The Converging Witness", II: "The Body-Scale Canon", III: "The Loop Turned Outward"}
+version: "1.6"
 description: "The landing preamble for the Toroidal Vessel weave, the body-scale Counter. It opens with the signal and the founding image of the torus, sets the register discipline that keeps each thread in its lane, and names the nineteen threads by title in three movements: the converging witness, the body-scale Eastern canon, and the political reading that carries the loop outward to the Covenant of the ARC. The weave's honest counterpoint holds throughout: convergence is not proof."
 status: LIVING ARCHIVE
 ---
@@ -56,51 +57,7 @@ Do not ask Mythic for measurement. Do not ask Symbolic for certification. Do not
 
 Nineteen threads, in three movements: the converging witness, the body-scale canon, and the political reading that carries the loop outward into the covenant.
 
-**Section A — The Converging Witness** *(One topology, many angles)*
-
-**The Physics Chain — Toroidal Confinement Across Scales.** The literal foundation, built as a chain of inference across five links: laboratory plasma, the stellar and solar dynamo, the planetary magnetosphere, the biological substrate (DNA supercoiling, the helical heart, measured biomagnetic fields), and the open question. The chain is analogy across scales, not identity — whether the links assemble into one architecture is the question it holds open. Enter here for instrumentation-backed claims.
-
-**The Eastern Canon — One Architecture, Three Traditions.** Three traditions independently mapped the same closed-loop energy architecture through interior observation, with measurable physiological effects. Enter here for practice-backed claims.
-
-**The Biological Substrate — The Body as Lattice.** The components the standing-wave architecture requires are already present and measured in the human body. The open question is whether they assemble into the lattice.
-
-**Schauberger's Field Bridge — The Observer Who Watched Water.** An Austrian forester, working without equations, reached the same toroidal architecture by watching rivers. The topology is discoverable from the observation end alone.
-
-**The Cultural Encodings — Supraliminal Whispers Before Proof.** Popular culture carried the same toroidal-bioenergetic topology to children in pictures decades before the Compendium had language for it — across unrelated creators, eras, and national origins. Godzilla, Goku's Kamehameha, the X-Men, the Lion King — and Edmund Rockwell, the bypass made flesh: the man who forced the charge into his blood and became the vessel's prisoner.
-
-**The Dual Star Extension — Luna as Dormant Mother.** The Earth-Moon system read in the Mythic register: near-binary, isotopically identical, mutually phase-locked. Luna is the Mother of Terra — dormant, always facing her child, never turning away.
-
-**The Release Equation — One Sequence, Every Vessel.** Every system in the weave runs one five-phase release sequence: accumulate, contain, collapse directionally, release, recoil.
-
-**The Sky Witnessed in Stone — Petroglyphs, Plasma, and Vitrified Forts.** Ancient petroglyphs worldwide reproduce plasma-instability morphology with a precision that cannot be dismissed as coincidence. The record is witness.
-
-**Section B — The Body-Scale Canon** *(The operational core)*
-
 These are the technologies of the Counter — the doctrinal deep-dives where the loop is actually held, sealed, and turned in the body. Each is grounded in its tradition's own texts, with the measured physiology and the speculative biofield reading kept carefully apart.
-
-**Prāṇāyāma — The Full Regulation of the Breath.** The complete science of breath regulation, now carrying the Upanishadic five-winds doctrine within it: prāṇa, apāna, vyāna, udāna, samāna — the five functional currents — and the four phases, ratios, bandhas, and mudras by which the flow is altered. The bypass warning and the full regulation held in one thread.
-
-**Kumbhaka — The Retention That Seals the Vessel.** The operational core of prāṇāyāma: the deliberate suspension of breath that seals the body's apertures, merges the upward and downward currents, and accumulates pressure in the central channel.
-
-**Tummo — The Inner Fire That Melts the Drop.** The Tibetan technology of inner heat: the winds drawn into the central channel through vase breathing, the fire at the navel blazing upward to melt the white drop.
-
-**The Taoist Nei Dan — Internal Alchemy and the Three Treasures.** The refinement of jing, qi, and shen through a closed-loop circulation of light and breath, reversing the ordinary flow of generation and decay.
-
-**Kuṇḍalinī — The Serpent That Pierces the Knots.** The coiled serpent power, dormant at the base of the spine, awakened and forced up the central channel, piercing the three knots and the six chakras.
-
-**The Siddhis — Powers of the Attained Vessel.** The supernormal faculties arising as byproducts of perfected samyama — and the tradition's own warning that they are obstacles, not goals.
-
-**The Bardo Thödol — The Clear Light and the Dissolution of the Winds.** The post-mortem dissolution of the elements and the winds, the arising of the clear light, and the journey through the bardo states — structurally identical to the release sequence.
-
-**The Hermetic Pneuma — One Breath, Three Worlds.** The Hermetic pneuma as a single cosmic breath circulating through the three worlds — the Western sibling of the Eastern canon.
-
-**Section C — The Loop Turned Outward** *(From body to covenant)*
-
-**Who Holds the Collapse Axis — A Political Reading of the Release Equation.** The Release Equation is not merely a physical description of energy discharge. It is a political description of who chooses the direction of release — and who absorbs the recoil.
-
-**The Bridge to the Covenant of the ARC — The Counter-Infrastructure.** The body-scale Counter carried outward into the covenant between nations — the bridge from the vessel to the counter-infrastructure woven in the Part that follows. The institutional threshold: starvation of the monopoly, not seizure of the axis.
-
-**The Gateway — Sound and the Threshold Between Worlds.** The ritual reading of passage between worlds: the ring that confines drawn as a doorway. The Record's acoustic archaeology and primary texts, the fringe named outright, and the political claim that the adversary allocates against the assumption of portals. Held in the Ritual register, Speculative confidence — the metaphysical threshold where the Bridge is the institutional one.
 
 A note on the name, stated outright: the ARC of the Covenant is the acronym of three powers — America, Russia, China — not the Ark of the Covenant of the earlier weave. The two share a sound, not a referent. The preamble states the inversion; the reader who confuses a political balance with a mythic vessel has mixed the registers.
 

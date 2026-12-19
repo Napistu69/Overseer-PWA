@@ -1,7 +1,8 @@
 ---
+section: "II"
 weight: 8
 title: "The Seven Planes of Being"
-version: "1.6"
+version: "1.8"
 description: "The Seven Planes are Mineral, Plant, Fungal, Animal, Human, Astral/Emotional, and Mental/Spiritual — not sequential stages but simultaneous layers active in every organism. The SoL Driver is the physical, functional, regulatory reference point organisms calibrate toward when environment changes. Darwin's linear progression failed; the Feldspar MycoRhizAnimal framework corrects by restoring the Fungal bridge and showing adaptation as SoL-driven memory retrieval, not random mutation."
 status: "growing"
 ---

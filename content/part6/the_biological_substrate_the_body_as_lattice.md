@@ -1,7 +1,8 @@
 ---
+section: "I"
 weight: 3
 title: "The Biological Substrate — The Body as Lattice"
-version: "0.10"
+version: "0.12"
 description: "The body holds a crystalline lattice (bone apatite), a piezoelectric mesh (collagen), a conductive plasma in a closed toroidal loop (blood), an electrical oscillator (the heart), and a network optimizer (the mycobiome) — each textbook physiology. The Feldspar MycoRhizAnimal reading, that together they form a self-organizing lattice and biology IS the lattice, is the thread's speculative vertex, labeled as such throughout."
 status: "growing"
 ---

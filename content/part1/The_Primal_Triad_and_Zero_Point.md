@@ -1,7 +1,8 @@
 ---
+section: "II"
 weight: 1
 title: "The Primal Triad & The Zero Point"
-version: "1.11"
+version: "1.13"
 description: "The True Nature of the Continuum is triadic — positive (Mykēs, decay and rebirth), negative (Petra, preservation and structure), and neutral (the Zero, the third presence through which flow becomes possible). Without the Zero we oscillate in binary loops; with it we spiral through integration. The Goliath co-opted Petra's preservation into extraction. The One Law of Natural Order stands: you either know, or you don't."
 status: "growing"
 ---

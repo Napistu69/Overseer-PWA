@@ -153,9 +153,19 @@
       {{ .Content }}
     </div>
 
-    <h2 class="threads-title">Threads</h2>
-    <div class="thread-list">
-      {{- range .Pages.ByWeight }}
+    {{- $secNames := .Params.sections }}
+    {{- $grouped := .Pages.ByWeight.GroupByParam "section" }}
+    {{- range $grouped }}
+      {{- $key := .Key }}
+      {{- $name := "" }}
+      {{- if and $secNames $key }}{{ $name = index $secNames $key }}{{ end }}
+      {{- if $key }}
+      <h2 class="threads-title">Section {{ $key }}{{ with $name }} — {{ . }}{{ end }}</h2>
+      {{- else }}
+      <h2 class="threads-title">Threads</h2>
+      {{- end }}
+      <div class="thread-list">
+      {{- range .Pages }}
         <a href="{{ .Permalink }}" class="thread-link">
           <article class="thread-card">
                       <h3>{{ .Title }}</h3>
@@ -168,7 +178,9 @@
                     </article>
         </a>
       {{- end }}
-    </div>
+      </div>
+    {{- end }}
+
   </div>
 
   {{ partial "site-footer.html" . }}
