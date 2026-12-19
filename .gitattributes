@@ -1,0 +1,9 @@
+# LF on Windows checkouts for these paths only.
+# The roadmap/tools tests compare strings read straight out of data/*.toml; a CRLF tail fails
+# assertions that pass on the Linux deploy box, which is the 3-test "CRLF trio" in every audit.
+data/** text eol=lf
+tests/js/** text eol=lf
+
+# NOT a blanket rule, deliberately: content/ is a mixed-EOL tree on purpose. The mirror scripts
+# detect and re-apply each file's own ending, so `* text=auto eol=lf` would renormalise the corpus
+# and silently break that invariant.
