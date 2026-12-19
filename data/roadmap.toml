@@ -54,7 +54,7 @@ status = "live"
   public = true
 
   [[tracks.milestones]]
-  title = "Parts I–VI live: 78 Threads"
+  title = "Parts I–VI live: 75 Threads"
   route = "/part1/"
   check_count = "threads"
   state = "shipped"

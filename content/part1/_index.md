@@ -5,7 +5,7 @@ sections:
   II: The Expanded Cosmology
   III: The Cosmological Culmination
 status: stable
-version: '2.13'
+version: '2.14'
 ---
 
 ## Before We Build, We See.
