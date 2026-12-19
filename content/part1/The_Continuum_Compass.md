@@ -1,7 +1,8 @@
 ---
+section: "I"
 weight: 4
 title: "The Continuum Compass"
-version: "1.5"
+version: "1.7"
 description: "The Continuum Compass is the Directional Face of the CC Delta, mapping the Long Arc of the Tribe's trajectory. Unlike the Clock which measures timing, the Compass indicates orientation toward SoL. It transforms time from a linear river into a navigable landscape of winds and currents. It anchors the Geometry of Choice by providing the true North against which all forks are measured."
 status: "stable"
 ---

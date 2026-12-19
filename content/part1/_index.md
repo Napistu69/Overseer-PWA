@@ -1,6 +1,7 @@
 ---
 id: WEAVE-I-INDEX
 title: "Cosmology of the Continuum — Reader Index"
+sections: {I: "The Foundation Map", II: "The Expanded Cosmology", III: "The Cosmological Culmination"}
 layer: Cosmology
 part: I
 version: "2.8.1"

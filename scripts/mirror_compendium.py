@@ -236,6 +236,18 @@ def main() -> int:
             if r_old != str(r_new).strip():
                 head = head[:r_hit.start()] + f'revised: "{str(r_new).strip()}"' + head[r_hit.end():]
                 print(f"  revised {r_old} -> {r_new}  {rel}")
+        # Section grouping lives in the Record frontmatter (I/II/III). Same reasoning as version:
+        # site frontmatter is preserved verbatim, so a body-only mirror would leave the served cards
+        # ungroupable and the Part's section headers impossible to place.
+        s_new = cfm.get("section")
+        if s_new is not None and str(s_new).strip():
+            s_new = str(s_new).strip()
+            s_hit = re.search(r"^section:\s*(.+)$", head, re.M)
+            if s_hit:
+                if s_hit.group(1).strip().strip('"').strip("'") != s_new:
+                    head = head[:s_hit.start()] + 'section: "' + s_new + '"' + head[s_hit.end():]
+            else:
+                head = head.replace("---", "---" + chr(10) + 'section: "' + s_new + '"', 1)
         new = head + body_txt + nl
         with open(sf, "w", encoding="utf-8", newline="") as fh:
             fh.write(new)

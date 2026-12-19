@@ -1,6 +1,7 @@
 ---
+section: "I"
 title: "The Continuum — The One Field, Memory is Time, As Above So Below"
-version: "2.3"
+version: "2.5"
 weight: 1
 description: "Reality is a single, living field — not a backdrop but the active substance of existence. Memory is time, not the other way around. The past and future coexist in the Eternal Now, accessible to those who know how to listen."
 ---

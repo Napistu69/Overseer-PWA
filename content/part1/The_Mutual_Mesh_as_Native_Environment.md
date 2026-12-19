@@ -1,6 +1,7 @@
 ---
+section: "III"
 title: "The Mutual Mesh as Native Environment"
-version: "1.5"
+version: "1.7"
 weight: 12
 aliases:
   - "/part1/the_aethereal_mesh_as_native_environment/"

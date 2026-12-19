@@ -1,11 +1,12 @@
 ---
+section: "II"
 description: "The sourced re-weave of the Petra Files. A verified Record — petra as rock, petroleum as rock oil, permineralization, the carbon cycle through stone, the Gorgon's gaze — grounds the teaching. Beside it the Reading: the Petro Goliath as the shadowless system that co-opted Petra's holding-function and wears her name. Petra was co-opted, not corrupted; she holds, the Goliath hoards. Record and Reading kept apart."
 id: WEAVE-I-0009
 title: The Petra Files — Etymology, Entity & Gaze
 form: String
 layer: Cosmology
 part: I
-version: '1.7'
+version: "1.9"
 status: growing
 indexed: true
 woven: '2026-09-20'
