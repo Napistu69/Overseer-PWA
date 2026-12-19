@@ -2,7 +2,7 @@
 weight: 6
 title: "The Toroidal Vessel — Reader Index"
 sections: {I: "The Converging Witness", II: "The Body-Scale Canon", III: "The Loop Turned Outward"}
-version: "1.5"
+version: "1.6"
 description: "The landing preamble for the Toroidal Vessel weave, the body-scale Counter. It opens with the signal and the founding image of the torus, sets the register discipline that keeps each thread in its lane, and names the nineteen threads by title in three movements: the converging witness, the body-scale Eastern canon, and the political reading that carries the loop outward to the Covenant of the ARC. The weave's honest counterpoint holds throughout: convergence is not proof."
 status: LIVING ARCHIVE
 ---
@@ -57,13 +57,7 @@ Do not ask Mythic for measurement. Do not ask Symbolic for certification. Do not
 
 Nineteen threads, in three movements: the converging witness, the body-scale canon, and the political reading that carries the loop outward into the covenant.
 
-**Section I — The Converging Witness** *(One topology, many angles)*
-
-**Section II — The Body-Scale Canon** *(The operational core)*
-
 These are the technologies of the Counter — the doctrinal deep-dives where the loop is actually held, sealed, and turned in the body. Each is grounded in its tradition's own texts, with the measured physiology and the speculative biofield reading kept carefully apart.
-
-**Section III — The Loop Turned Outward** *(From body to covenant)*
 
 A note on the name, stated outright: the ARC of the Covenant is the acronym of three powers — America, Russia, China — not the Ark of the Covenant of the earlier weave. The two share a sound, not a referent. The preamble states the inversion; the reader who confuses a political balance with a mythic vessel has mixed the registers.
 
