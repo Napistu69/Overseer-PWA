@@ -58,8 +58,6 @@ Separately, they are useful. Together, they are the navigational instrument of t
 
 Eleven live Threads (one held), organized in three sections, descending from the architecture of the field itself into the intimate recognition that the field was never anything but home.
 
-**The SpectraSphere** *(withdrawn for further work; re-introduction pending)* — A dimensional reading of the two narrow windows the human vessel perceives, visible light (740 to 380 nm) and audible sound (20 Hz to 20 kHz), recast in v2.0 from the Spectral Dome to the SpectraSphere. The force fields of ARK: Extinction are full bubbles, the flux membrane passes through every kind of matter. The Earth is one SpectraSphere held in the void, seen through six lenses in a chain: membrane, Plasma Orb, EVO / Resonant ARC Vortex (Speculative Tek), cosmic dust mote, the Spore, the ARK. The eye is carried forward as a full globe and as a parallel SpectraSphere, as above, so below. The Earth's outer boundary is the atmosphere. The flow from the center out to that atmosphere is a continuous gradient (Speculative Reading). Indra's Net is cited only for facing mirrors, for mutual reflection as Huayan commentary, and for the world held in a mote. Record and Reading are kept apart in Sections XI to XIII.
-
 ---
 
 ## What This Part Does Not Contain
