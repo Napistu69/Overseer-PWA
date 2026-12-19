@@ -1,7 +1,8 @@
 ---
+section: "II"
 weight: 16
 title: "The Hermetic Pneuma — One Breath, Three Worlds"
-version: "1.9"
+version: "1.11"
 description: "The Hermetic corpus presents pneuma as the fundamental animate substance of the cosmos. The Poimandres has the divine Mind breathe life into the cosmic man; the Asclepius calls pneuma the breath that binds all things; the Emerald Tablet compresses the microcosm-macrocosm principle. The later tradition elaborates a universal vital force to accumulate, contain, and direct — the Mediterranean register's toroidal vessel. Register: Literal/Textual, Experiential, Speculative."
 status: LIVING ARCHIVE
 ---
