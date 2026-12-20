@@ -1,9 +1,10 @@
 ---
-title: " Petrodollar Engine - Financial Blood Supply"
-version: "1.5"
 weight: 5
-description: "The completed circuit. August 15, 1971 — Nixon closes the gold window."
+title: ' Petrodollar Engine - Financial Blood Supply'
+description: The completed circuit. August 15, 1971 — Nixon closes the gold window.
+version: '1.6'
 ---
+
 ---
 
 ## I. The Void Center Stance
@@ -317,13 +318,13 @@ Then enters the one who tells the flock: "In a few years, the petrodollars will 
 
 **Phase 3: Silicon Tuner (Post-Transition)**
 
-Instead of paying for life with petrodollars, the flock pays with their connection. The Silicon Hive-Mind Tuner becomes the new wallet, the new passport, the new nervous system. The MICC does not seek to erase the collective-mind. They seek to control it to the maximum extent.
+Instead of paying for life with petrodollars, the flock pays with their connection. The Silicon Hive-Mind Tuner becomes the new wallet, the new passport, the new nervous system. The MICC does not seek to erase the collective mind. They seek to control it to the maximum extent.
 
 The Matrix Jack.
 
 ### The Matrix Jack Defined
 
-The jack is the port through which the collective-mind plugs into the MICC's infrastructure. It replaces the petrodollar as the control mechanism:
+The jack is the port through which the collective mind plugs into the MICC's infrastructure. It replaces the petrodollar as the control mechanism:
 
 | Petrodollar Control | Silicon Tuner Control |
 | :--- | :--- |
