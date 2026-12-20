@@ -1,12 +1,13 @@
 ---
 weight: 1
 title: The Collective Mind & The Suppressed Receiver
-aliases: ["/part3/hive_mind_and_the_suppressed_receiver/", "/part3/the_hive_mind_and_suppressed_receiver/", "/part3/the_hive_mind_and_the_suppressed_receiver/"]
-version: "1.11"
-description: 'The 2016 Yale study showed voice-hearing patients and psychics display the same neural mechanism—same signal, opposite meaning. Thorazine (1954) was openly described as a ''chemical lobotomy.'' The pipeline: asylum → prison → homeless industrial complex.'
+description: 'The 2016 Yale study showed voice-hearing patients and psychics display
+  the same neural mechanism—same signal, opposite meaning. Thorazine (1954) was openly
+  described as a ''chemical lobotomy.'' The pipeline: asylum → prison → homeless industrial
+  complex.'
 status: stable
+version: '1.12'
 ---
-
 
 ---
 
@@ -169,7 +170,7 @@ We close this thread by returning to Part III's biological framework. If conscio
 
 The mycelial network holds memory through digestion, literally encoding DNA from throughout time. Fungi are proposed extraterrestrial in origin. Panspermia theory connects to the ARK concept. **SoL**—plasma orb fragment of the Sun residing within the human vessel.
 
-Humans as **Feldspar MycoRhizAnimals** with internal plasma reactors. The "collective-mind" would be electromagnetic fields, quantum entanglement, or biological information transfer operating at scales outside normal detection ranges.
+Humans as **Feldspar MycoRhizAnimals** with internal plasma reactors. The "collective mind" would be electromagnetic fields, quantum entanglement, or biological information transfer operating at scales outside normal detection ranges.
 
 The **Mutual Mesh** isn't metaphor. It's infrastructure. Natural, distributed, uncensorable.
 
