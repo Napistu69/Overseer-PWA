@@ -81,12 +81,13 @@ test('every TekTools card has the same fields, image, and SmartScreen note', () 
     'TekMusic',
     'TekVideo',
     'TekCast',
+    'TekSpeak',
     'TekLedger',
     'TekSQL',
   ]);
   const sections = [
     ['productivity', 'Productivity', ['TekDoc', 'TekSheet', 'TekPDF', 'TekNote', 'TekPad', 'TekBrowser']],
-    ['media', 'Music, Video & Photo', ['TekWave', 'TekCut', 'TekPix', 'TekShift', 'TekGrab', 'TekStream', 'TekMusic', 'TekVideo', 'TekCast']],
+    ['media', 'Music, Video & Photo', ['TekWave', 'TekCut', 'TekPix', 'TekShift', 'TekGrab', 'TekStream', 'TekMusic', 'TekVideo', 'TekCast', 'TekSpeak']],
     ['books-data', 'Books & Data', ['TekLedger', 'TekSQL']],
   ];
   const toml = read('data/tools.toml');
@@ -125,13 +126,13 @@ test('TekLedger 0.3.0 and TekPad 0.3.1 keep the card shape', () => {
   const sql = tools.find((tool) => tool.name === 'TekSQL');
   const ledger = tools.find((tool) => tool.name === 'TekLedger');
   const viewer = tools.find((tool) => tool.name === 'TekPad');
-  assert.match(shift.description, /Version 2\.1\.1\.$/);
+  assert.match(shift.description, /Version 2\.1\.2\.$/);
   assert.match(shift.download_url, /\/releases\/download\/v[0-9.]+\/[A-Za-z0-9._-]+\.(?:exe|zip)$/);
   assert.match(shift.release_url, /\/releases\/tag\/v[0-9.]+$/);
   assert.match(shift.download_note, /^Windows only, about \d+(?:\.\d+)? MB\. Unsigned, so Windows SmartScreen may warn\./);
-  assert.match(sql.description, /Version 0\.3\.1\.$/);
+  assert.match(sql.description, /Version 0\.3\.2\.$/);
   assert.match(sql.download_note, /^Windows only, about \d+(?:\.\d+)? MB\. Unsigned, so Windows SmartScreen may warn\./);
-  assert.equal(ledger.description, 'A free, local-first Windows app for a small shop\'s books — money in and out, customer tabs, invoices, bills, PDF invoices, reports, and single-file .tekledger backups in the Tribe\'s Ember glass UI. Version 0.4.2.');
+  assert.equal(ledger.description, 'A free, local-first Windows app for a small shop\'s books — money in and out, customer tabs, invoices, bills, PDF invoices, reports, and single-file .tekledger backups in the Tribe\'s Ember glass UI. Version 0.4.3.');
   assert.equal(ledger.repo_url, 'https://github.com/Napistu69/TekLedger');
   assert.match(ledger.download_url, /\/releases\/download\/v[0-9.]+\/[A-Za-z0-9._-]+\.(?:exe|zip)$/);
   assert.match(ledger.release_url, /\/releases\/tag\/v[0-9.]+$/);
@@ -139,7 +140,7 @@ test('TekLedger 0.3.0 and TekPad 0.3.1 keep the card shape', () => {
   assert.equal(ledger.image, '/images/tools/tekledger.webp');
   assert.deepEqual([ledger.image_width, ledger.image_height], [1480, 900]);
   assert.match(ledger.image_alt, /Corner Market/);
-  assert.equal(viewer.description, 'A free Windows notepad with tabs, Plain, Syntax, and Rendered Markdown views, a 16-button quick-action toolbar with overflow menu, and the Tribe\'s glass look. Version 0.3.2.');
+  assert.equal(viewer.description, 'A free Windows notepad with tabs, Plain, Syntax, and Rendered Markdown views, a 16-button quick-action toolbar with overflow menu, and the Tribe\'s glass look. Version 0.3.3.');
   assert.match(viewer.download_url, /\/releases\/download\/v[0-9.]+\/[A-Za-z0-9._-]+\.(?:exe|zip)$/);
   assert.match(viewer.release_url, /\/releases\/tag\/v[0-9.]+$/);
   assert.match(viewer.download_note, /^Windows only, about \d+(?:\.\d+)? MB\. Unsigned, so Windows SmartScreen may warn\./);
@@ -148,13 +149,13 @@ test('TekLedger 0.3.0 and TekPad 0.3.1 keep the card shape', () => {
   assert.match(viewer.image_alt, /Rendered view/);
   const grab = tools.find((tool) => tool.name === 'TekGrab');
   const note = tools.find((tool) => tool.name === 'TekNote');
-  assert.match(grab.description, /Version 0\.2\.1\.$/);
+  assert.match(grab.description, /Version 0\.2\.2\.$/);
   assert.match(grab.download_url, /\/releases\/download\/v[0-9.]+\/[A-Za-z0-9._-]+\.(?:exe|zip)$/);
   assert.match(grab.release_url, /\/releases\/tag\/v[0-9.]+$/);
   assert.match(grab.download_note, /^Windows only, about \d+(?:\.\d+)? MB\. Unsigned, so Windows SmartScreen may warn\./);
   assert.equal(grab.image, '/images/tools/tekgrab.webp');
   assert.deepEqual([grab.image_width, grab.image_height], [2400, 1500]);
-  assert.match(note.description, /Version 0\.1\.1\.$/);
+  assert.match(note.description, /Version 0\.1\.2\.$/);
   assert.match(note.download_url, /\/releases\/download\/v[0-9.]+\/[A-Za-z0-9._-]+\.(?:exe|zip)$/);
   assert.match(note.release_url, /\/releases\/tag\/v[0-9.]+$/);
   assert.match(note.download_note, /^Windows only, about \d+(?:\.\d+)? MB\. Unsigned, so Windows SmartScreen may warn\./);
@@ -175,14 +176,15 @@ test('TekLedger 0.3.0 and TekPad 0.3.1 keep the card shape', () => {
     ['TekCut', 'https://github.com/Napistu69/TekCut/releases/download/v0.2.3/TekCut-0.2.3-win64-setup.exe', 'https://github.com/Napistu69/TekCut/releases/tag/v0.2.3', "Windows only, about 129.6 MB, FFmpeg included. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.", '/images/tools/tekcut.webp', [2160, 1350], /Lossless Stream Copy/],
     ['TekStream', 'https://github.com/Napistu69/TekStream/releases/download/v0.1.2/TekStream_0.1.2_x64-setup.exe', 'https://github.com/Napistu69/TekStream/releases/tag/v0.1.2', "Windows only, about 2.4 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page. Requires FFmpeg installed separately.", '/images/tools/tekstream.webp', [512, 512], /app icon/],
     ['TekMusic', 'https://github.com/Napistu69/TekMusic/releases/download/v0.1.2/TekMusic_0.1.2_x64-setup.exe', 'https://github.com/Napistu69/TekMusic/releases/tag/v0.1.2', "Windows only, about 6.3 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.", '/images/tools/tekmusic.webp', [2160, 1350], /Albums view/],
-    ['TekVideo', 'https://github.com/Napistu69/TekVideo/releases/download/v0.1.1/TekVideo-0.1.1-win64-setup.exe', 'https://github.com/Napistu69/TekVideo/releases/tag/v0.1.1', "Windows only, about 57.7 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.", '/images/tools/tekvideo.webp', [1600, 900], /sample\.mkv/],
-    ['TekCast', 'https://github.com/Napistu69/TekCast/releases/download/v0.1.1/TekCast-0.1.1-win64-setup.exe', 'https://github.com/Napistu69/TekCast/releases/tag/v0.1.1', "Windows only, about 58.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.", '/images/tools/tekcast.webp', [1600, 900], /Seeds and signals/],
+    ['TekVideo', 'https://github.com/Napistu69/TekVideo/releases/download/v0.1.2/TekVideo-0.1.2-win64-setup.exe', 'https://github.com/Napistu69/TekVideo/releases/tag/v0.1.2', "Windows only, about 57.7 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.", '/images/tools/tekvideo.webp', [1600, 900], /sample\.mkv/],
+    ['TekCast', 'https://github.com/Napistu69/TekCast/releases/download/v0.1.2/TekCast-0.1.2-win64-setup.exe', 'https://github.com/Napistu69/TekCast/releases/tag/v0.1.2', "Windows only, about 58.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.", '/images/tools/tekcast.webp', [1600, 900], /Seeds and signals/],
+    ['TekSpeak', 'https://github.com/Napistu69/TekSpeak/releases/download/v0.1.1/TekSpeak-0.1.1-win64-setup.exe', 'https://github.com/Napistu69/TekSpeak/releases/tag/v0.1.1', "Windows only, about 48.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.", '/images/tools/tekspeak.webp', [1400, 860], /Reader window/],
     ['TekWave', 'https://github.com/Napistu69/TekWave/releases/download/v0.2.1/TekWave_0.2.1_x64-setup.exe', 'https://github.com/Napistu69/TekWave/releases/tag/v0.2.1', "Windows only, about 2.9 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.", '/images/tools/tekwave.webp', [2880, 1800], /Music bed/],
   ];
   for (const [name, download, release, note, image, size, alt] of added) {
     const tool = tools.find((item) => item.name === name);
     assert.ok(tool, name);
-    assert.match(tool.description, name.startsWith('TekCut') ? /Version \d+\.\d+\.\d+\.$/ : name.startsWith('TekWave') ? /Version 0\.2\.1\.$/ : (name === 'TekStream' || name === 'TekMusic') ? /Version 0\.1\.2\.$/ : /Version 0\.1\.1\.$/, name);
+    assert.match(tool.description, name === 'TekCut' ? /Version 0\.2\.3\.$/ : name === 'TekVideo' || name === 'TekCast' ? /Version 0\.1\.2\.$/ : name.startsWith('TekWave') ? /Version 0\.2\.1\.$/ : (name === 'TekStream' || name === 'TekMusic') ? /Version 0\.1\.2\.$/ : /Version 0\.1\.1\.$/, name);
     assert.equal(tool.download_url, download);
     assert.equal(tool.release_url, release);
     assert.equal(tool.download_note, note);
@@ -233,7 +235,7 @@ test('the tools page and its markdown mirror render every card field', () => {
   assert.match(feature, /eq \.Section "tektools"/);
   assert.match(feature, /\/js\/companion-sections\.js/);
   const page = read('content/tektools/_index.md');
-  assert.match(page, /version: "1\.5\.6"/);
+  assert.match(page, /version: "1\.5\.7"/);
   assert.match(page, /renamed TekCut \(formerly TekStudio\) 0\.1\.0/);
   assert.match(page, /2026-12-14: added TekStream 0\.1\.0, TekMusic 0\.1\.0, TekVideo 0\.1\.0, and TekCast 0\.1\.0/);
   assert.match(page, /collapsible category sections: Productivity, Music, Video & Photo, and Books & Data/);
@@ -271,7 +273,7 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
   assert.ok(html.includes('/images/tools/tekpix.webp'));
   assert.ok(html.includes('/images/tools/tekcut.webp'));
   assert.ok(html.includes('/images/tools/tekwave.webp'));
-  assert.ok(html.includes('Version 1.5.6'));
+  assert.ok(html.includes('Version 1.5.7'));
   for (const img of ['tekstream', 'tekmusic', 'tekvideo', 'tekcast']) assert.ok(html.includes('/images/tools/' + img + '.webp'), img);
   assert.equal((html.match(/class="?tool-icon"?/g) || []).length, 2);
   assert.equal((html.match(/<details class="companion-section tool-section"/g) || []).length, 3);
@@ -307,7 +309,7 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
     assert.equal(productivity.includes('>' + name + '<'), false, name);
     assert.equal(media.includes('>' + name + '<'), false, name);
   }
-  assert.ok(md.includes('Version 1.5.6'));
+  assert.ok(md.includes('Version 1.5.7'));
   assert.ok(md.includes('added TekDoc 0.1.0, TekPDF 0.1.0, TekPix 0.1.0, TekStudio 0.1.0, and TekWave 0.1.0'));
   assert.ok(md.includes('collapsible category sections: Productivity, Music, Video & Photo, and Books & Data'));
   const mdProductivity = md.slice(md.indexOf('\n## Productivity'), md.indexOf('\n## Music, Video & Photo'));
@@ -398,7 +400,7 @@ test('card titles are split-colour, every card has its app icon in the header ro
   assert.match(css, /\.tool-card-icon \{[^}]*border-radius/);
   assert.match(css, /\[data-theme="dark"\] \.tool-card h3\.tool-title-split/);
   const blocks = toml.split(/^\[\[tools\]\]$/m).slice(1);
-  assert.equal(blocks.length, 17);
+  assert.equal(blocks.length, 18);
   for (const block of blocks) {
     const id = block.match(/^id = "(.*)"$/m)[1];
     const name = block.match(/^name = "(.*)"$/m)[1];
@@ -421,8 +423,8 @@ test('card titles are split-colour, every card has its app icon in the header ro
   const builtPath = path.join(root, 'public/tektools/index.html');
   if (fs.existsSync(builtPath)) {
     const built = fs.readFileSync(builtPath, 'utf8');
-    assert.equal((built.match(/class="?tool-card-icon"?/g) || []).length, 17);
-    assert.equal((built.match(/class="?tool-title-split"?/g) || []).length, 17);
+    assert.equal((built.match(/class="?tool-card-icon"?/g) || []).length, 18);
+    assert.equal((built.match(/class="?tool-title-split"?/g) || []).length, 18);
     assert.equal(built.includes('ZgotmplZ'), false);
     assert.equal(built.includes('formerly TekStudio'), false);
     assert.match(built, /<span class="?tool-title-first"?>Tek<\/span><span class="?tool-title-second"?>Cut<\/span>/);

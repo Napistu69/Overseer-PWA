@@ -123,30 +123,30 @@ id = "tektools"
 name = "TekTools"
 status = "live"
 route = "/tektools/"
-summary = "17 shipped. Free, MIT-licensed, no telemetry."
+summary = "18 shipped. Free, MIT-licensed, no telemetry."
 check_count = "tektools"
 
   [[tracks.milestones]]
   title = "TekCast"
-  version = "0.1.1"
-  date = "2026-12-15"
-  url = "https://github.com/Napistu69/TekCast/releases/tag/v0.1.1"
+  version = "0.1.2"
+  date = "2026-12-24"
+  url = "https://github.com/Napistu69/TekCast/releases/tag/v0.1.2"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekPad"
-  version = "0.3.2"
-  date = "2026-12-15"
-  url = "https://github.com/Napistu69/TekPad/releases/tag/v0.3.2"
+  version = "0.3.3"
+  date = "2026-12-24"
+  url = "https://github.com/Napistu69/TekPad/releases/tag/v0.3.3"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekVideo"
-  version = "0.1.1"
-  date = "2026-12-15"
-  url = "https://github.com/Napistu69/TekVideo/releases/tag/v0.1.1"
+  version = "0.1.2"
+  date = "2026-12-24"
+  url = "https://github.com/Napistu69/TekVideo/releases/tag/v0.1.2"
   state = "shipped"
   public = true
 
@@ -176,9 +176,9 @@ check_count = "tektools"
 
   [[tracks.milestones]]
   title = "TekCut (formerly TekStudio)"
-  version = "0.2.2"
-  date = "2026-12-17"
-  url = "https://github.com/Napistu69/TekCut/releases/tag/v0.2.2"
+  version = "0.2.3"
+  date = "2026-12-24"
+  url = "https://github.com/Napistu69/TekCut/releases/tag/v0.2.3"
   state = "shipped"
   public = true
 
@@ -216,41 +216,41 @@ check_count = "tektools"
 
   [[tracks.milestones]]
   title = "TekNote"
-  version = "0.1.1"
-  date = "2026-12-15"
-  url = "https://github.com/Napistu69/TekNote/releases/tag/v0.1.1"
+  version = "0.1.2"
+  date = "2026-12-24"
+  url = "https://github.com/Napistu69/TekNote/releases/tag/v0.1.2"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekShift"
-  version = "2.1.1"
-  date = "2026-12-17"
-  url = "https://github.com/Napistu69/TekShift/releases/tag/v2.1.1"
+  version = "2.1.2"
+  date = "2026-12-24"
+  url = "https://github.com/Napistu69/TekShift/releases/tag/v2.1.2"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekLedger"
-  version = "0.4.2"
-  date = "2026-12-17"
-  url = "https://github.com/Napistu69/TekLedger/releases/tag/v0.4.2"
+  version = "0.4.3"
+  date = "2026-12-24"
+  url = "https://github.com/Napistu69/TekLedger/releases/tag/v0.4.3"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekSQL"
-  version = "0.3.1"
-  date = "2026-12-17"
-  url = "https://github.com/Napistu69/TekSQL/releases/tag/v0.3.1"
+  version = "0.3.2"
+  date = "2026-12-24"
+  url = "https://github.com/Napistu69/TekSQL/releases/tag/v0.3.2"
   state = "shipped"
   public = true
 
   [[tracks.milestones]]
   title = "TekGrab"
-  version = "0.2.1"
-  date = "2026-12-17"
-  url = "https://github.com/Napistu69/TekGrab/releases/tag/v0.2.1"
+  version = "0.2.2"
+  date = "2026-12-24"
+  url = "https://github.com/Napistu69/TekGrab/releases/tag/v0.2.2"
   state = "shipped"
   public = true
 
@@ -262,6 +262,15 @@ check_count = "tektools"
   url = "https://github.com/Napistu69/TekBrowser/releases/tag/v0.1.1"
   state = "shipped"
   public = true
+
+  [[tracks.milestones]]
+  title = "TekSpeak"
+  version = "0.1.1"
+  date = "2026-12-24"
+  url = "https://github.com/Napistu69/TekSpeak/releases/tag/v0.1.1"
+  state = "shipped"
+  public = true
+
 [[tracks]]
 id = "companions"
 name = "Silicon Companions"
