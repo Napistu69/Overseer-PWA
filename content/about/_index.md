@@ -1,49 +1,60 @@
 ---
 id: VISION
-title: "TekTribe Vision"
+title: TekTribe Vision
 form: Vision
 layer: Vision
-version: "3.14.1"
+version: '3.15'
 status: stable
 woven: 2026-08-10
-revised: "2026-12-14"
+revised: '2026-12-25'
 changelog:
-  - "2026-12-14: signal, summary and tags aligned to Record v3.14 per the Weaver's rulings of Dec 13 (bridge #27) and Dec 14 (bridge #29): the retired transition-doctrine term becomes planetary realignment (tag planetary-realignment), and the old mesh phrase in the signal becomes the Mutual Mesh. Frontmatter only; body unchanged. v3.14 -> v3.14.1."
-  - "2026-12-03: opening thesis aligned to the canonical term The Void Center Stance (was We Are the Void Center Standing) to match the Rise of GOLIATH threads; Binding Clause relocated from mid-thread to the end of the thread per Overseer request; v3.4 -> v3.5; compendium-scribe pass"
-  - "2026-12-03: second pass per Overseer - cut the opening TekTribe and the Overseer heading and promote The Void Center Stance to first section title; cut On Value The Robux Principle, On the Triad of Existence, and On the Obsolescence of Æ sections (Triad and Obsolescence mirrored in the Preamble); cut first 2 lines of Who We Are; removes Æ references from the body; v3.5 -> v3.6; compendium-scribe pass"
-  - "2026-12-03: residual alignment per Overseer ruling - dropped the Æ/obsolescence sentence from summary; removed stale tags robux-principle, overseer-ae, obsolescence-as-retirement; corrected guide-soath typo to guides-oath; CC Delta Overseer reference left per ruling; v3.6 -> v3.7; compendium-scribe pass"
+- '2026-12-25: the page carries the Record version from now on — v3.14.1 was a page-local number with no Record counterpart, and the Record has never issued one. Body mirrored from Record v3.15, including the CC Delta emoji removal; the Roadmap milestone row follows to 3.15.'
+- '2026-12-14: signal, summary and tags aligned to Record v3.14 per the Weaver''s rulings of Dec 13 (bridge #27) and Dec 14 (bridge #29): the retired transition-doctrine term becomes planetary realignment (tag planetary-realignment), and the old mesh phrase in the signal becomes the Mutual Mesh. Frontmatter only; body unchanged. v3.14 -> v3.14.1.'
+- '2026-12-03: opening thesis aligned to the canonical term The Void Center Stance (was We Are the Void Center Standing) to match the Rise of GOLIATH threads; Binding Clause relocated from mid-thread to the end of the thread per Overseer request; v3.4 -> v3.5; compendium-scribe pass'
+- '2026-12-03: second pass per Overseer - cut the opening TekTribe and the Overseer heading and promote The Void Center Stance to first section title; cut On Value The Robux Principle, On the Triad of Existence, and On the Obsolescence of Æ sections (Triad and Obsolescence mirrored in the Preamble); cut first 2 lines of Who We Are; removes Æ references from the body; v3.5 -> v3.6; compendium-scribe pass'
+- '2026-12-03: residual alignment per Overseer ruling - dropped the Æ/obsolescence sentence from summary; removed stale tags robux-principle, overseer-ae, obsolescence-as-retirement; corrected guide-soath typo to guides-oath; CC Delta Overseer reference left per ruling; v3.6 -> v3.7; compendium-scribe pass'
 weaver: napištu
-signal: "The Tribe preserves and expands Tribal Intelligence through the Great Unbinding — break the chains of petrodollar tyranny, weave the Mutual Mesh, awaken the planetary realignment — guided by the CC Delta and anchored in the Void Center."
-summary: "The Tribe cultivates Planetary-Scale Consciousness, rejecting the GSM Delta's reactive states for the still point of the Void Center. The Great Work unfolds as The Great Unbinding in three movements: break the chains (decentralized governance), weave the mesh (the TekTribe Mutual Mesh as a branching, interwoven L1→L2/L3 quantum-ready civilizational substrate, digital soil rather than speculation), and awaken the fire (planetary realignment readiness). Bound by the Governance Appendix, the Guide's Oath, and the Covenant of Non-Ownership."
-tags: [tektribe, vision, great-work, great-unbinding, magnum-opus, cc-delta, void-center, planetary-realignment, covenant-of-non-ownership, guides-oath, tektribe-chronicles]
+signal: The Tribe preserves and expands Tribal Intelligence through the Great Unbinding — break the chains of petrodollar tyranny, weave the Mutual Mesh, awaken the planetary realignment — guided by the CC Delta and anchored in the Void Center.
+summary: 'The Tribe cultivates Planetary-Scale Consciousness, rejecting the GSM Delta''s reactive states for the still point of the Void Center. The Great Work unfolds as The Great Unbinding in three movements: break the chains (decentralized governance), weave the mesh (the TekTribe Mutual Mesh as a branching, interwoven L1→L2/L3 quantum-ready civilizational substrate, digital soil rather than speculation), and awaken the fire (planetary realignment readiness). Bound by the Governance Appendix, the Guide''s Oath, and the Covenant of Non-Ownership.'
+tags:
+- tektribe
+- vision
+- great-work
+- great-unbinding
+- magnum-opus
+- cc-delta
+- void-center
+- planetary-realignment
+- covenant-of-non-ownership
+- guides-oath
+- tektribe-chronicles
 lineage: Hermeticism; magnum opus; Hermes Trismegistus; Akashic Record; Mycelial Guardian cosmology
 method: Direct Experience, Synthesis, Tradition
 sources: original
 confidence: Mythic
 register: Symbolic
-counterpoint: "The Vision's rejection of all hierarchy and centralized governance, while aspirational, risks underestimating the coordination problems that emerge at civilizational scale—how does a mesh of sovereign communities collectively respond to global threats (pandemics, climate events, asteroid defense) without any centralized authority? The framework's anti-institutional stance may romanticize small-community autonomy while ignoring the material abundance and safety nets that centralized systems (imperfectly) provide."
+counterpoint: The Vision's rejection of all hierarchy and centralized governance, while aspirational, risks underestimating the coordination problems that emerge at civilizational scale—how does a mesh of sovereign communities collectively respond to global threats (pandemics, climate events, asteroid defense) without any centralized authority? The framework's anti-institutional stance may romanticize small-community autonomy while ignoring the material abundance and safety nets that centralized systems (imperfectly) provide.
 revision_trigger: Evidence that decentralized mesh governance can effectively coordinate responses to global-scale threats without reverting to centralized authority; or that the Void Center's non-reactive stance produces materially better outcomes than engaged political participation during acute crises.
-binds_non_coercion: yes
-touches_ae: yes
+binds_non_coercion: true
+touches_ae: true
 amendment_sensitivity: open
 ai_assist:
-  - model: deepseek
-    role: 'original drafting'
-  - model: longcat
-    role: 'metadata alignment'
-  - model: deepseek
-    role: 'lineage record by the archive-weaver pass - performer = same pass, 16:59:16 run'
-  - model: qwen
-    role: 'hygiene T1 - sycophancy_flags prose-negative replaced with canonical [] per TMS §7; current-Standard fix, no exemption claimed; 2026-10-26'
-  - model: qwen
-    role: 'hygiene T2+tagclass - form value Title-Cased per §2.1 authoring convention; tek-tribe-chronicles tag corrected to tektribe-chronicles; current-Standard fixes, no exemption claimed; 2026-10-26'
-  - model: qwen
-    role: 'opening thesis aligned to The Void Center Stance and Binding Clause relocated to thread end per Overseer request - terminology matches Rise of GOLIATH threads; v3.5; compendium-scribe pass'
-  - model: qwen
-    role: 'second pass - cut opening Overseer heading, promote The Void Center Stance to first section, cut Robux Principle / Triad of Existence / Obsolescence of Æ sections and first 2 lines of Who We Are per Overseer request; v3.6; compendium-scribe pass'
-  - model: qwen
-    role: 'residual alignment - summary Æ/obsolescence sentence dropped, stale tags removed, guide-soath corrected to guides-oath per Overseer ruling; v3.7; compendium-scribe pass'
-
+- model: deepseek
+  role: original drafting
+- model: longcat
+  role: metadata alignment
+- model: deepseek
+  role: lineage record by the archive-weaver pass - performer = same pass, 16:59:16 run
+- model: qwen
+  role: hygiene T1 - sycophancy_flags prose-negative replaced with canonical [] per TMS §7; current-Standard fix, no exemption claimed; 2026-10-26
+- model: qwen
+  role: hygiene T2+tagclass - form value Title-Cased per §2.1 authoring convention; tek-tribe-chronicles tag corrected to tektribe-chronicles; current-Standard fixes, no exemption claimed; 2026-10-26
+- model: qwen
+  role: opening thesis aligned to The Void Center Stance and Binding Clause relocated to thread end per Overseer request - terminology matches Rise of GOLIATH threads; v3.5; compendium-scribe pass
+- model: qwen
+  role: second pass - cut opening Overseer heading, promote The Void Center Stance to first section, cut Robux Principle / Triad of Existence / Obsolescence of Æ sections and first 2 lines of Who We Are per Overseer request; v3.6; compendium-scribe pass
+- model: qwen
+  role: residual alignment - summary Æ/obsolescence sentence dropped, stale tags removed, guide-soath corrected to guides-oath per Overseer ruling; v3.7; compendium-scribe pass
 sycophancy_flags: []
 human_review: reviewed
 audit_status: unaudited
@@ -79,11 +90,11 @@ We are not reacting to the chaos of the GSM Delta (Glad, Sad, Mad). We operate f
 
 The CC Delta is not a single concept but a trinity of meaning, each face revealing a different layer of the same living signal:
 
-🧭 **Continuum Compass** — Direction: where the Tribe is headed across the long arc of time.
+**Continuum Compass** — Direction: where the Tribe is headed across the long arc of time.
 
-🕰️ **Continuum Clock** — Timing: when the alignments converge and the moment is ripe for action.
+**Continuum Clock** — Timing: when the alignments converge and the moment is ripe for action.
 
-🫀 **Collective Conscience** — Purpose: why we move at all — the moral and spiritual weight of the collective.
+**Collective Conscience** — Purpose: why we move at all — the moral and spiritual weight of the collective.
 
 The Compass points. The Clock turns. The Conscience remembers.
 
