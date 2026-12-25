@@ -9,7 +9,7 @@ const read = (rel) => fs.readFileSync(path.join(root, rel), 'utf8');
 test('the roadmap page is a versioned Site Page driven by site.Data.roadmap', () => {
   const page = read('content/roadmap/_index.md');
   assert.match(page, /title: "Roadmap & Milestones"/);
-  assert.match(page, /version: "1\.0\.4"/);
+  assert.match(page, /version: "1\.0\.5"/);
   assert.match(page, /changelog:\n  - "\d{4}-\d{2}-\d{2}: /);
   assert.match(page, /- \/milestones\//);
   for (const rel of ['themes/Compendium/layouts/partials/roadmap.html', 'themes/Compendium/layouts/roadmap/list.markdown.md', 'themes/Compendium/layouts/partials/roadmap-counts.html']) {
