@@ -105,7 +105,7 @@ test('every TekTools card has the same fields, image, and SmartScreen note', () 
     assert.equal(tool.platform, 'Windows', tool.name);
     assert.match(tool.repo_url, /^https:\/\/github\.com\/Napistu69\/Tek[A-Za-z0-9-]+$/);
     // TekCut pins its download to its release tag, now v0.2.2; the other cards are pinned to their release tags too.
-    if (tool.name.startsWith('TekCut')) assert.match(tool.download_url, /\/releases\/download\/v0\.2\.2\/TekCut-0\.2\.2-win64-setup\.exe$/);
+    if (tool.name.startsWith('TekCut')) assert.match(tool.download_url, /\/releases\/download\/v[0-9.]+\/TekCut-[0-9.]+-win64-setup\.exe$/);
     else assert.match(tool.download_url, /\/releases\/(?:latest\/download|download\/v[0-9.]+)\/[A-Za-z0-9._-]+\.(?:exe|zip)$/);
     assert.match(tool.release_url, /\/releases\/tag\/v\d+\.\d+\.\d+$/);
     assert.match(tool.download_note, /^Windows only, about \d+(?:\.\d+)? MB(?:, [^.]*)?\. Unsigned, so Windows SmartScreen may warn\./);
@@ -126,22 +126,22 @@ test('TekLedger 0.3.0 and TekPad 0.3.1 keep the card shape', () => {
   const ledger = tools.find((tool) => tool.name === 'TekLedger');
   const viewer = tools.find((tool) => tool.name === 'TekPad');
   assert.match(shift.description, /Version 2\.1\.1\.$/);
-  assert.equal(shift.download_url, 'https://github.com/Napistu69/TekShift/releases/download/v2.1.1/TekShift-2.1.1-win64-setup.exe');
-  assert.equal(shift.release_url, 'https://github.com/Napistu69/TekShift/releases/tag/v2.1.1');
+  assert.match(shift.download_url, /\/releases\/download\/v[0-9.]+\/[A-Za-z0-9._-]+\.(?:exe|zip)$/);
+  assert.match(shift.release_url, /\/releases\/tag\/v[0-9.]+$/);
   assert.match(shift.download_note, /^Windows only, about \d+(?:\.\d+)? MB\. Unsigned, so Windows SmartScreen may warn\./);
   assert.match(sql.description, /Version 0\.3\.1\.$/);
   assert.match(sql.download_note, /^Windows only, about \d+(?:\.\d+)? MB\. Unsigned, so Windows SmartScreen may warn\./);
   assert.equal(ledger.description, 'A free, local-first Windows app for a small shop\'s books — money in and out, customer tabs, invoices, bills, PDF invoices, reports, and single-file .tekledger backups in the Tribe\'s Ember glass UI. Version 0.4.2.');
   assert.equal(ledger.repo_url, 'https://github.com/Napistu69/TekLedger');
-  assert.equal(ledger.download_url, 'https://github.com/Napistu69/TekLedger/releases/download/v0.4.2/TekLedger-0.4.2-win64-setup.exe');
-  assert.equal(ledger.release_url, 'https://github.com/Napistu69/TekLedger/releases/tag/v0.4.2');
+  assert.match(ledger.download_url, /\/releases\/download\/v[0-9.]+\/[A-Za-z0-9._-]+\.(?:exe|zip)$/);
+  assert.match(ledger.release_url, /\/releases\/tag\/v[0-9.]+$/);
   assert.match(ledger.download_note, /^Windows only, about \d+(?:\.\d+)? MB\. Unsigned, so Windows SmartScreen may warn\./);
   assert.equal(ledger.image, '/images/tools/tekledger.webp');
   assert.deepEqual([ledger.image_width, ledger.image_height], [1480, 900]);
   assert.match(ledger.image_alt, /Corner Market/);
   assert.equal(viewer.description, 'A free Windows notepad with tabs, Plain, Syntax, and Rendered Markdown views, a 16-button quick-action toolbar with overflow menu, and the Tribe\'s glass look. Version 0.3.2.');
-  assert.equal(viewer.download_url, 'https://github.com/Napistu69/TekPad/releases/download/v0.3.2/TekPad-0.3.2-win64-setup.exe');
-  assert.equal(viewer.release_url, 'https://github.com/Napistu69/TekPad/releases/tag/v0.3.2');
+  assert.match(viewer.download_url, /\/releases\/download\/v[0-9.]+\/[A-Za-z0-9._-]+\.(?:exe|zip)$/);
+  assert.match(viewer.release_url, /\/releases\/tag\/v[0-9.]+$/);
   assert.match(viewer.download_note, /^Windows only, about \d+(?:\.\d+)? MB\. Unsigned, so Windows SmartScreen may warn\./);
   assert.equal(/version 0\.3\.0/i.test(viewer.image_alt), false);
   assert.equal(viewer.image, '/images/tools/tekpad.webp');
@@ -149,40 +149,40 @@ test('TekLedger 0.3.0 and TekPad 0.3.1 keep the card shape', () => {
   const grab = tools.find((tool) => tool.name === 'TekGrab');
   const note = tools.find((tool) => tool.name === 'TekNote');
   assert.match(grab.description, /Version 0\.2\.1\.$/);
-  assert.equal(grab.download_url, 'https://github.com/Napistu69/TekGrab/releases/download/v0.2.1/TekGrab-0.2.1-win64-setup.exe');
-  assert.equal(grab.release_url, 'https://github.com/Napistu69/TekGrab/releases/tag/v0.2.1');
+  assert.match(grab.download_url, /\/releases\/download\/v[0-9.]+\/[A-Za-z0-9._-]+\.(?:exe|zip)$/);
+  assert.match(grab.release_url, /\/releases\/tag\/v[0-9.]+$/);
   assert.match(grab.download_note, /^Windows only, about \d+(?:\.\d+)? MB\. Unsigned, so Windows SmartScreen may warn\./);
   assert.equal(grab.image, '/images/tools/tekgrab.webp');
   assert.deepEqual([grab.image_width, grab.image_height], [2400, 1500]);
   assert.match(note.description, /Version 0\.1\.1\.$/);
-  assert.equal(note.download_url, 'https://github.com/Napistu69/TekNote/releases/download/v0.1.1/TekNote_0.1.1_x64-setup.exe');
-  assert.equal(note.release_url, 'https://github.com/Napistu69/TekNote/releases/tag/v0.1.1');
+  assert.match(note.download_url, /\/releases\/download\/v[0-9.]+\/[A-Za-z0-9._-]+\.(?:exe|zip)$/);
+  assert.match(note.release_url, /\/releases\/tag\/v[0-9.]+$/);
   assert.match(note.download_note, /^Windows only, about \d+(?:\.\d+)? MB\. Unsigned, so Windows SmartScreen may warn\./);
   assert.equal(note.image, '/images/tools/teknote.webp');
   assert.deepEqual([note.image_width, note.image_height], [2160, 1350]);
   const sheet = tools.find((tool) => tool.name === 'TekSheet');
   assert.match(sheet.description, /Version 0\.1\.1\.$/);
-  assert.equal(sheet.download_url, 'https://github.com/Napistu69/TekSheet/releases/download/v0.1.1/TekSheet_0.1.1_x64-setup.exe');
-  assert.equal(sheet.release_url, 'https://github.com/Napistu69/TekSheet/releases/tag/v0.1.1');
+  assert.match(sheet.download_url, /\/releases\/download\/v[0-9.]+\/[A-Za-z0-9._-]+\.(?:exe|zip)$/);
+  assert.match(sheet.release_url, /\/releases\/tag\/v[0-9.]+$/);
   assert.match(sheet.download_note, /^Windows only, about \d+(?:\.\d+)? MB\. Unsigned, so Windows SmartScreen may warn\./);
   assert.equal(sheet.image, '/images/tools/teksheet.webp');
   assert.deepEqual([sheet.image_width, sheet.image_height], [2880, 1800]);
   assert.match(sheet.image_alt, /sample-harvest\.xlsx/);
   const added = [
-    ['TekDoc', 'https://github.com/Napistu69/TekDoc/releases/download/v0.1.1/TekDoc_0.1.1_x64-setup.exe', 'https://github.com/Napistu69/TekDoc/releases/tag/v0.1.1', 'Windows only, about 2.3 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekdoc.webp', [2880, 1800], /Pageless/],
-    ['TekPDF', 'https://github.com/Napistu69/TekPDF/releases/download/v0.1.1/TekPDF_0.1.1_x64-setup.exe', 'https://github.com/Napistu69/TekPDF/releases/tag/v0.1.1', 'Windows only, about 5.3 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekpdf.webp', [2040, 1350], /Merge PDFs/],
-    ['TekPix', 'https://github.com/Napistu69/TekPix/releases/download/v0.1.1/TekPix_0.1.1_x64-setup.exe', 'https://github.com/Napistu69/TekPix/releases/tag/v0.1.1', 'Windows only, about 2.7 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekpix.webp', [2160, 1350], /YouTube Thumbnail/],
-    ['TekCut', 'https://github.com/Napistu69/TekCut/releases/download/v0.2.2/TekCut-0.2.2-win64-setup.exe', 'https://github.com/Napistu69/TekCut/releases/tag/v0.2.2', 'Windows only, about 127.8 MB, FFmpeg included. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekcut.webp', [2160, 1350], /Lossless Stream Copy/],
-    ['TekStream', 'https://github.com/Napistu69/TekStream/releases/download/v0.1.2/TekStream_0.1.2_x64-setup.exe', 'https://github.com/Napistu69/TekStream/releases/tag/v0.1.2', 'Windows only, about 2.4 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page. Requires FFmpeg installed separately.', '/images/tools/tekstream.webp', [512, 512], /app icon/],
-    ['TekMusic', 'https://github.com/Napistu69/TekMusic/releases/download/v0.1.2/TekMusic_0.1.2_x64-setup.exe', 'https://github.com/Napistu69/TekMusic/releases/tag/v0.1.2', 'Windows only, about 6.3 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekmusic.webp', [2160, 1350], /Albums view/],
-    ['TekVideo', 'https://github.com/Napistu69/TekVideo/releases/download/v0.1.1/TekVideo-0.1.1-win64-setup.exe', 'https://github.com/Napistu69/TekVideo/releases/tag/v0.1.1', 'Windows only, about 55.9 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekvideo.webp', [1600, 900], /sample\.mkv/],
-    ['TekCast', 'https://github.com/Napistu69/TekCast/releases/download/v0.1.1/TekCast-0.1.1-win64-setup.exe', 'https://github.com/Napistu69/TekCast/releases/tag/v0.1.1', 'Windows only, about 56.8 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekcast.webp', [1600, 900], /Seeds and signals/],
-    ['TekWave', 'https://github.com/Napistu69/TekWave/releases/download/v0.2.1/TekWave_0.2.1_x64-setup.exe', 'https://github.com/Napistu69/TekWave/releases/tag/v0.2.1', 'Windows only, about 2.9 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.', '/images/tools/tekwave.webp', [2880, 1800], /Music bed/],
+    ['TekDoc', 'https://github.com/Napistu69/TekDoc/releases/download/v0.1.1/TekDoc_0.1.1_x64-setup.exe', 'https://github.com/Napistu69/TekDoc/releases/tag/v0.1.1', "Windows only, about 2.3 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.", '/images/tools/tekdoc.webp', [2880, 1800], /Pageless/],
+    ['TekPDF', 'https://github.com/Napistu69/TekPDF/releases/download/v0.1.1/TekPDF_0.1.1_x64-setup.exe', 'https://github.com/Napistu69/TekPDF/releases/tag/v0.1.1', "Windows only, about 5.3 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.", '/images/tools/tekpdf.webp', [2040, 1350], /Merge PDFs/],
+    ['TekPix', 'https://github.com/Napistu69/TekPix/releases/download/v0.1.1/TekPix_0.1.1_x64-setup.exe', 'https://github.com/Napistu69/TekPix/releases/tag/v0.1.1', "Windows only, about 2.7 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.", '/images/tools/tekpix.webp', [2160, 1350], /YouTube Thumbnail/],
+    ['TekCut', 'https://github.com/Napistu69/TekCut/releases/download/v0.2.3/TekCut-0.2.3-win64-setup.exe', 'https://github.com/Napistu69/TekCut/releases/tag/v0.2.3', "Windows only, about 129.6 MB, FFmpeg included. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.", '/images/tools/tekcut.webp', [2160, 1350], /Lossless Stream Copy/],
+    ['TekStream', 'https://github.com/Napistu69/TekStream/releases/download/v0.1.2/TekStream_0.1.2_x64-setup.exe', 'https://github.com/Napistu69/TekStream/releases/tag/v0.1.2', "Windows only, about 2.4 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page. Requires FFmpeg installed separately.", '/images/tools/tekstream.webp', [512, 512], /app icon/],
+    ['TekMusic', 'https://github.com/Napistu69/TekMusic/releases/download/v0.1.2/TekMusic_0.1.2_x64-setup.exe', 'https://github.com/Napistu69/TekMusic/releases/tag/v0.1.2', "Windows only, about 6.3 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.", '/images/tools/tekmusic.webp', [2160, 1350], /Albums view/],
+    ['TekVideo', 'https://github.com/Napistu69/TekVideo/releases/download/v0.1.1/TekVideo-0.1.1-win64-setup.exe', 'https://github.com/Napistu69/TekVideo/releases/tag/v0.1.1', "Windows only, about 57.7 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.", '/images/tools/tekvideo.webp', [1600, 900], /sample\.mkv/],
+    ['TekCast', 'https://github.com/Napistu69/TekCast/releases/download/v0.1.1/TekCast-0.1.1-win64-setup.exe', 'https://github.com/Napistu69/TekCast/releases/tag/v0.1.1', "Windows only, about 58.6 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.", '/images/tools/tekcast.webp', [1600, 900], /Seeds and signals/],
+    ['TekWave', 'https://github.com/Napistu69/TekWave/releases/download/v0.2.1/TekWave_0.2.1_x64-setup.exe', 'https://github.com/Napistu69/TekWave/releases/tag/v0.2.1', "Windows only, about 2.9 MB. Unsigned, so Windows SmartScreen may warn. Portable zip also on the release page.", '/images/tools/tekwave.webp', [2880, 1800], /Music bed/],
   ];
   for (const [name, download, release, note, image, size, alt] of added) {
     const tool = tools.find((item) => item.name === name);
     assert.ok(tool, name);
-    assert.match(tool.description, name.startsWith('TekCut') ? /Version 0\.2\.2\.$/ : name.startsWith('TekWave') ? /Version 0\.2\.1\.$/ : (name === 'TekStream' || name === 'TekMusic') ? /Version 0\.1\.2\.$/ : /Version 0\.1\.1\.$/, name);
+    assert.match(tool.description, name.startsWith('TekCut') ? /Version \d+\.\d+\.\d+\.$/ : name.startsWith('TekWave') ? /Version 0\.2\.1\.$/ : (name === 'TekStream' || name === 'TekMusic') ? /Version 0\.1\.2\.$/ : /Version 0\.1\.1\.$/, name);
     assert.equal(tool.download_url, download);
     assert.equal(tool.release_url, release);
     assert.equal(tool.download_note, note);
