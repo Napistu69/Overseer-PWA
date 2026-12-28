@@ -11,7 +11,7 @@ page_route = "/roadmap/"
 
 [strip]
 # Computed by the template from the rows below:
-#   "16 TekTools shipped · 15 Silicon Companions · 78 Chronicles Threads live · Parts I–VI live"
+#   "16 TekTools shipped · 15 Tek Companions · 78 Chronicles Threads live · Parts I–VI live"
 
 [[tracks]]
 id = "compendium"
@@ -99,9 +99,9 @@ route = "/"
   public = true
 
   [[tracks.milestones]]
-  title = "Silicon Companions page"
+  title = "Tek Companions page"
   version = "1.5"
-  route = "/silicon-companions/"
+  route = "/companions/"
   state = "shipped"
   date = "2026-12-14"
   public = true
@@ -273,14 +273,14 @@ check_count = "tektools"
 
 [[tracks]]
 id = "companions"
-name = "Silicon Companions"
+name = "Tek Companions"
 status = "live"
-route = "/silicon-companions/"
+route = "/companions/"
 summary = "15 published."
 check_count = "companions"
 
   [[tracks.milestones]]
-  title = "All 15 Silicon Companions published"
+  title = "All 15 Tek Companions published"
   version = "1.4"
   version_prefix = "page"
   check_count = "companions"

@@ -37,9 +37,9 @@ url = "/voices/"
 group = "core"
 
 [[items]]
-# Short nav label. The page title stays Silicon Companions.
+# Short nav label. The page title is Tek Companions (canon 2026-12-28).
 label = "Companions"
-url = "/silicon-companions/"
+url = "/companions/"
 group = "core"
 
 [[items]]
