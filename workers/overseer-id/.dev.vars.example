@@ -1,0 +1,5 @@
+# Copy to .dev.vars for local wrangler dev (never commit .dev.vars)
+# Generate an ES256 (P-256) private JWK and 32-byte hex session secret:
+JWT_PRIVATE_JWK={"kty":"EC","crv":"P-256","x":"...","y":"...","d":"...","kid":"overseer-id-es256-1"}
+SESSION_SECRET=replace-with-64-hex-chars
+DEV_ORIGIN=http://localhost:8787
