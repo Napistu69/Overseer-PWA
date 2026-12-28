@@ -29,14 +29,20 @@ export const OAUTH_CLIENTS = Object.freeze({
   },
 });
 
+function stripTrailingSlashes(str) {
+  let end = str.length;
+  while (end > 0 && str.charCodeAt(end - 1) === 47) end--;
+  return str.slice(0, end);
+}
+
 export function getIssuer(env) {
-  return (env.ISSUER || 'https://id.overseer.ae').replace(/\/+$/, '');
+  return stripTrailingSlashes(env.ISSUER || 'https://id.overseer.ae');
 }
 
 export function getAllowedOrigins(env) {
   const origins = [getIssuer(env)];
   if (env.DEV_ORIGIN && env.DEV_ORIGIN.trim()) {
-    origins.push(env.DEV_ORIGIN.trim().replace(/\/+$/, ''));
+    origins.push(stripTrailingSlashes(env.DEV_ORIGIN.trim()));
   }
   return origins;
 }
@@ -129,7 +135,7 @@ export function validateLogoutRedirect(redirectUri, env) {
   }
   const allowedOrigins = new Set([getIssuer(env)]);
   if (env.DEV_ORIGIN && env.DEV_ORIGIN.trim()) {
-    allowedOrigins.add(env.DEV_ORIGIN.trim().replace(/\/+$/, ''));
+    allowedOrigins.add(stripTrailingSlashes(env.DEV_ORIGIN.trim()));
   }
   for (const client of Object.values(OAUTH_CLIENTS)) {
     for (const origin of client.logoutOrigins) {
