@@ -7,9 +7,9 @@ binding = "DB"
 database_name = "overseer-id-db"
 database_id = "ed2618bf-bfcf-49fc-989e-80caa27e7ec2"
 
-# Enable once overseer.ae is onboarded to Cloudflare Email Service (Email Sending):
-# [[send_email]]
-# name = "EMAIL"
+# overseer.ae onboarded to Cloudflare Email Service (Email Sending) on 2026-12-28.
+[[send_email]]
+name = "EMAIL"
 
 [vars]
 ISSUER = "https://id.overseer.ae"
