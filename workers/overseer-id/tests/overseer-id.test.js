@@ -519,7 +519,7 @@ describe('Client UI <script> syntax (regression)', () => {
     };
 
     for (const [name, html] of Object.entries(pages)) {
-      const blocks = [...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+      const blocks = [...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi)].map((m) => m[1]);
       assert.ok(blocks.length >= 1, `${name}: expected at least one <script> block`);
       for (const [i, scriptText] of blocks.entries()) {
         // Parses the emitted browser JS exactly as a browser would; any SyntaxError fails here.
