@@ -495,3 +495,61 @@ describe('Security negative tests', () => {
     assert.equal(badPkceRes.status, 400);
   });
 });
+
+describe('Client UI <script> syntax (regression)', () => {
+  it('emits browser-parseable <script> blocks on /authorize (with and without oauth) and /me', async () => {
+    const { renderAuthPage, renderMePage } = await import('../src/ui.js');
+    const passkeys = [
+      { label: 'Workstation Windows Hello', created_at: '2026-12-28T12:00:00Z', pubkey_p256: 'A'.repeat(87), credential_id: 'cred-1' },
+      { label: 'Phone Face ID', created_at: '2026-12-28T13:00:00Z', pubkey_p256: 'B'.repeat(87), credential_id: 'cred-2' },
+    ];
+    const pages = {
+      'renderAuthPage (no oauth)': renderAuthPage({ oauth: null, clientName: '' }),
+      'renderAuthPage (oauth)': renderAuthPage({
+        oauth: {
+          client_id: 'tektribe-trainer',
+          redirect_uri: 'https://www.napisnest.com/callback',
+          state: 'xyz',
+          code_challenge: 'C'.repeat(43),
+          code_challenge_method: 'S256',
+        },
+        clientName: 'TekTribe Trainer',
+      }),
+      'renderMePage': renderMePage({ account: { id: 'tt_sample', display_name: 'Seeker' }, passkeys }),
+    };
+
+    for (const [name, html] of Object.entries(pages)) {
+      // Plain string scanning (no tag-filter regex) to extract inline <script> bodies.
+      const blocks = [];
+      const lower = html.toLowerCase();
+      let cursor = 0;
+      while (true) {
+        const open = lower.indexOf('<script', cursor);
+        if (open === -1) break;
+        const openEnd = lower.indexOf('>', open);
+        if (openEnd === -1) break;
+        const close = lower.indexOf('</script', openEnd);
+        if (close === -1) break;
+        blocks.push(html.slice(openEnd + 1, close));
+        cursor = close + '</script'.length;
+      }
+      assert.ok(blocks.length >= 1, `${name}: expected at least one <script> block`);
+      for (const [i, scriptText] of blocks.entries()) {
+        // Parses the emitted browser JS exactly as a browser would; any SyntaxError fails here.
+        assert.doesNotThrow(
+          () => new Function(scriptText),
+          `${name}: <script> block #${i + 1} has a syntax error`,
+        );
+        // The base64url encoder must survive template-literal escaping intact.
+        assert.match(scriptText, /function bufToB64u\(/, `${name}: missing bufToB64u`);
+        assert.doesNotMatch(scriptText, /replace\(\/\+\/g|replace\(\/\/\/g/, `${name}: broken regex literal emitted`);
+      }
+      // Round-trip check: the emitted bufToB64u must encode bytes as unpadded base64url.
+      const encoder = blocks.map((b) => b.match(/function bufToB64u\(buf\) \{[\s\S]*?\n\}/)).find(Boolean);
+      assert.ok(encoder, `${name}: could not extract bufToB64u`);
+      const bufToB64u = new Function(`${encoder[0]}; return bufToB64u;`)();
+      const bytes = new Uint8Array([0xfb, 0xff, 0xfe, 0x00, 0x3e, 0x3f]);
+      assert.equal(bufToB64u(bytes.buffer), Buffer.from(bytes).toString('base64url'));
+    }
+  });
+});
