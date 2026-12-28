@@ -3,17 +3,22 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const migrationPath = path.join(
+const migrationsDir = path.join(
   path.dirname(fileURLToPath(import.meta.url)),
   '..',
   'migrations',
-  '0001_init.sql',
 );
 
 export async function createTestEnv(overrides = {}) {
   const db = new DatabaseSync(':memory:');
   db.exec('PRAGMA foreign_keys = ON;');
-  db.exec(fs.readFileSync(migrationPath, 'utf8'));
+  const migrationFiles = fs
+    .readdirSync(migrationsDir)
+    .filter((f) => f.endsWith('.sql'))
+    .sort();
+  for (const file of migrationFiles) {
+    db.exec(fs.readFileSync(path.join(migrationsDir, file), 'utf8'));
+  }
 
   const signingPair = await crypto.subtle.generateKey(
     { name: 'ECDSA', namedCurve: 'P-256' },
@@ -32,6 +37,8 @@ export async function createTestEnv(overrides = {}) {
     JWT_KID: 'overseer-id-test-1',
     JWT_PRIVATE_JWK: JSON.stringify(privateJwk),
     SESSION_SECRET: '0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef',
+    EMAIL_FROM: 'id@overseer.ae',
+    EMAIL_FROM_NAME: 'the Tribe · Overseer ID',
     DEV_ORIGIN: '',
     NOW: Date.UTC(2026, 11, 28, 18, 0, 0),
     ...overrides,

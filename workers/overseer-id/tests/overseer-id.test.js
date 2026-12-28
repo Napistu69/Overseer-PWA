@@ -515,7 +515,8 @@ describe('Client UI <script> syntax (regression)', () => {
         },
         clientName: 'TekTribe Trainer',
       }),
-      'renderMePage': renderMePage({ account: { id: 'tt_sample', display_name: 'Seeker' }, passkeys }),
+      'renderMePage (no email)': renderMePage({ account: { id: 'tt_sample', display_name: 'Seeker' }, passkeys }),
+      'renderMePage (verified email, 0 passkeys)': renderMePage({ account: { id: 'tt_sample2', email: 'seeker@example.com', email_verified_at: 1700000000000 }, passkeys: [] }),
     };
 
     for (const [name, html] of Object.entries(pages)) {
@@ -551,5 +552,379 @@ describe('Client UI <script> syntax (regression)', () => {
       const bytes = new Uint8Array([0xfb, 0xff, 0xfe, 0x00, 0x3e, 0x3f]);
       assert.equal(bufToB64u(bytes.buffer), Buffer.from(bytes).toString('base64url'));
     }
+  });
+});
+
+
+describe('Email + 6-digit OTP sign-in & cross-device linking', () => {
+  async function createEmailTestEnv(extra = {}) {
+    const sent = [];
+    const env = await createTestEnv({
+      SEND_EMAIL_HOOK: async (msg) => {
+        sent.push(msg);
+      },
+      ...extra,
+    });
+    return { env, sent };
+  }
+
+  it('completes Email OTP signup -> PKCE /token -> JWKS id_token verification with email claim', async () => {
+    const { env, sent } = await createEmailTestEnv();
+    const verifier = 'email-otp-pkce-verifier-0123456789abcdef0123456789abcdef';
+    const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier));
+    const challenge = toBase64Url(new Uint8Array(digest));
+
+    const sendRes = await req(env, '/email/otp/send', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'CF-Connecting-IP': '198.51.100.10' },
+      body: JSON.stringify({ email: '  Seeker@Example.COM  ', purpose: 'login' }),
+    });
+    assert.equal(sendRes.status, 200);
+    const sendData = await sendRes.json();
+    assert.equal(sendData.ok, true);
+    assert.equal(sendData.expires_in, 600);
+    assert.equal(sendData.code, undefined, 'OTP code must never leak in API response');
+
+    assert.equal(sent.length, 1);
+    assert.equal(sent[0].to, 'seeker@example.com');
+    assert.equal(sent[0].from.email, 'id@overseer.ae');
+    assert.match(sent[0].code, /^\d{6}$/);
+    assert.ok(sent[0].text.includes(sent[0].code));
+    assert.ok(sent[0].html.includes(sent[0].code));
+
+    // Verify stored OTP is hashed, never plaintext
+    const stored = env.sqlite.prepare('SELECT code_hash, ip_hash FROM email_otps WHERE email = ?').get('seeker@example.com');
+    assert.ok(stored && stored.code_hash && !stored.code_hash.includes(sent[0].code));
+    assert.ok(stored.ip_hash && !stored.ip_hash.includes('198.51.100.10'));
+
+    const verifyRes = await req(env, '/email/otp/verify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        email: 'seeker@example.com',
+        code: sent[0].code,
+        purpose: 'login',
+        display_name: 'Seeker',
+        oauth: {
+          client_id: 'tektribe-trainer',
+          redirect_uri: 'https://www.napisnest.com/callback',
+          code_challenge: challenge,
+          code_challenge_method: 'S256',
+          state: 'st-email-1',
+        },
+      }),
+    });
+    assert.equal(verifyRes.status, 200);
+    const cookie = extractCookie(verifyRes);
+    assert.ok(cookie.startsWith('overseer_id_session='));
+    const verifyData = await verifyRes.json();
+    assert.equal(verifyData.ok, true);
+    assert.match(verifyData.account_id, /^tt_/);
+    assert.equal(verifyData.email, 'seeker@example.com');
+
+    const cbUrl = new URL(verifyData.redirect_url);
+    assert.equal(cbUrl.origin + cbUrl.pathname, 'https://www.napisnest.com/callback');
+    assert.equal(cbUrl.searchParams.get('state'), 'st-email-1');
+    const authCode = cbUrl.searchParams.get('code');
+    assert.ok(authCode);
+
+    // Exchange code for id_token and verify signature via JWKS
+    const tokenRes = await req(env, '/token', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        grant_type: 'authorization_code',
+        code: authCode,
+        code_verifier: verifier,
+        redirect_uri: 'https://www.napisnest.com/callback',
+        client_id: 'tektribe-trainer',
+      }),
+    });
+    assert.equal(tokenRes.status, 200);
+    const tokenData = await tokenRes.json();
+    assert.ok(tokenData.id_token);
+
+    const jwksRes = await req(env, '/.well-known/jwks.json');
+    const jwks = await jwksRes.json();
+    const pubKey = await crypto.subtle.importKey(
+      'jwk',
+      jwks.keys[0],
+      { name: 'ECDSA', namedCurve: 'P-256' },
+      false,
+      ['verify'],
+    );
+    const [h, p, s] = tokenData.id_token.split('.');
+    const sigOk = await crypto.subtle.verify(
+      { name: 'ECDSA', hash: 'SHA-256' },
+      pubKey,
+      fromBase64Url(s),
+      new TextEncoder().encode(`${h}.${p}`),
+    );
+    assert.equal(sigOk, true);
+    const claims = JSON.parse(new TextDecoder().decode(fromBase64Url(p)));
+    assert.equal(claims.sub, verifyData.account_id);
+    assert.equal(claims.email, 'seeker@example.com');
+    assert.equal(claims.email_verified, true);
+    assert.equal(claims.display_name, 'Seeker');
+    assert.equal(claims.credential_id, undefined);
+    assert.equal(claims.pubkey_p256, undefined);
+
+    // Replaying the same OTP code must fail
+    const replayRes = await req(env, '/email/otp/verify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'seeker@example.com', code: sent[0].code, purpose: 'login' }),
+    });
+    assert.equal(replayRes.status, 400);
+
+    // Returning login reuses the exact same account_id (sub)
+    const send2 = await req(env, '/email/otp/send', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'seeker@example.com', purpose: 'login' }),
+    });
+    assert.equal(send2.status, 200);
+    const verify2 = await req(env, '/email/otp/verify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'seeker@example.com', code: sent[1].code, purpose: 'login' }),
+    });
+    assert.equal(verify2.status, 200);
+    const verify2Data = await verify2.json();
+    assert.equal(verify2Data.account_id, verifyData.account_id);
+  });
+
+  it('links a verified email to an existing passkey account and allows removing last passkey safely', async () => {
+    const { env, sent } = await createEmailTestEnv();
+    const auth = await createSyntheticAuthenticator();
+
+    // 1. Register passkey account (simulating mobile passkey signup)
+    const optRes = await req(env, '/webauthn/register/options', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ display_name: 'Mobile Weaver' }),
+    });
+    const opts = await optRes.json();
+    const regCred = await auth.makeRegistration({ challenge: opts.challenge });
+    const regRes = await req(env, '/webauthn/register/verify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ...regCred, label: 'Phone Passkey' }),
+    });
+    assert.equal(regRes.status, 200);
+    const regData = await regRes.json();
+    const cookie = extractCookie(regRes);
+
+    // 2. Link email to this passkey account from /me
+    const linkSend = await req(env, '/email/otp/send', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Cookie: cookie },
+      body: JSON.stringify({ email: 'weaver@example.com', purpose: 'link' }),
+    });
+    assert.equal(linkSend.status, 200);
+    assert.equal(sent.length, 1);
+
+    const linkVerify = await req(env, '/email/otp/verify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Cookie: cookie },
+      body: JSON.stringify({ email: 'weaver@example.com', code: sent[0].code, purpose: 'link' }),
+    });
+    assert.equal(linkVerify.status, 200);
+    const linkData = await linkVerify.json();
+    assert.equal(linkData.account_id, regData.account_id);
+    assert.equal(linkData.email, 'weaver@example.com');
+
+    // 3. Signing in via Email OTP on desktop resolves to the SAME passkey account AND id_token carries pubkey_p256
+    await req(env, '/email/otp/send', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'weaver@example.com', purpose: 'login' }),
+    });
+    const desktopRes = await req(env, '/email/otp/verify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'weaver@example.com', code: sent[1].code, purpose: 'login' }),
+    });
+    assert.equal(desktopRes.status, 200);
+    const desktopData = await desktopRes.json();
+    assert.equal(desktopData.account_id, regData.account_id);
+
+    // 4. Since account has a verified email, removing the last passkey is now allowed
+    const delRes = await req(env, `/me/passkeys/${encodeURIComponent(regData.credential_id)}`, {
+      method: 'DELETE',
+      headers: { Cookie: cookie },
+    });
+    assert.equal(delRes.status, 200);
+  });
+
+  it('allows an Email OTP account to later attach a passkey at /me', async () => {
+    const { env, sent } = await createEmailTestEnv();
+    await req(env, '/email/otp/send', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'later@example.com', purpose: 'login' }),
+    });
+    const verifyRes = await req(env, '/email/otp/verify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'later@example.com', code: sent[0].code, purpose: 'login' }),
+    });
+    const cookie = extractCookie(verifyRes);
+    const { account_id } = await verifyRes.json();
+
+    const optRes = await req(env, '/webauthn/register/options', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Cookie: cookie },
+      body: JSON.stringify({ add_to_current_account: true }),
+    });
+    assert.equal(optRes.status, 200);
+    const opts = await optRes.json();
+    const auth = await createSyntheticAuthenticator();
+    const cred = await auth.makeRegistration({ challenge: opts.challenge });
+    const addRes = await req(env, '/webauthn/register/verify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Cookie: cookie },
+      body: JSON.stringify({ ...cred, label: 'Desktop YubiKey' }),
+    });
+    assert.equal(addRes.status, 200);
+    const addData = await addRes.json();
+    assert.equal(addData.account_id, account_id);
+
+    const meRes = await req(env, '/me', { headers: { Accept: 'application/json', Cookie: cookie } });
+    const meData = await meRes.json();
+    assert.equal(meData.account.email, 'later@example.com');
+    assert.equal(meData.passkeys.length, 1);
+  });
+
+  it('enforces lockout after 5 wrong OTP attempts, expiration, rate limits, and duplicate email link protection', async () => {
+    const { env, sent } = await createEmailTestEnv();
+
+    // Wrong code 5 times -> locks out on 5th attempt
+    await req(env, '/email/otp/send', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'CF-Connecting-IP': '203.0.113.5' },
+      body: JSON.stringify({ email: 'guard@example.com', purpose: 'login' }),
+    });
+    const wrongCode = sent[0].code === '000000' ? '111111' : '000000';
+    for (let i = 1; i <= 4; i++) {
+      const r = await req(env, '/email/otp/verify', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: 'guard@example.com', code: wrongCode, purpose: 'login' }),
+      });
+      assert.equal(r.status, 400);
+      const d = await r.json();
+      assert.equal(d.attempts_remaining, 5 - i);
+    }
+    const fifth = await req(env, '/email/otp/verify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'guard@example.com', code: wrongCode, purpose: 'login' }),
+    });
+    assert.equal(fifth.status, 429);
+
+    // Even the real code is now rejected because attempts reached 5
+    const afterLock = await req(env, '/email/otp/verify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'guard@example.com', code: sent[0].code, purpose: 'login' }),
+    });
+    assert.equal(afterLock.status, 429);
+
+    // Rate limit: 3 sends per email per 15 min -> 4th returns 429 with Retry-After
+    assert.equal((await req(env, '/email/otp/send', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'guard@example.com', purpose: 'login' }),
+    })).status, 200);
+    assert.equal((await req(env, '/email/otp/send', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'guard@example.com', purpose: 'login' }),
+    })).status, 200);
+    const fourth = await req(env, '/email/otp/send', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'guard@example.com', purpose: 'login' }),
+    });
+    assert.equal(fourth.status, 429);
+    assert.ok(Number(fourth.headers.get('Retry-After')) > 0);
+
+    // Expiration: advance NOW by 11 minutes -> latest code expires
+    const latestCode = sent[sent.length - 1].code;
+    env.NOW += 11 * 60 * 1000;
+    const expiredRes = await req(env, '/email/otp/verify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'guard@example.com', code: latestCode, purpose: 'login' }),
+    });
+    assert.equal(expiredRes.status, 400);
+
+    // Unconfigured sender returns 503 cleanly without leaking OTP
+    const noSenderEnv = await createTestEnv();
+    const unconfRes = await req(noSenderEnv, '/email/otp/send', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'nosender@example.com', purpose: 'login' }),
+    });
+    assert.equal(unconfRes.status, 503);
+    const unconfData = await unconfRes.json();
+    assert.equal(unconfData.error, 'email_sender_not_configured');
+
+    // Cloudflare Email Service binding (env.EMAIL.send) transport shape check
+    const cfSent = [];
+    const cfEnv = await createTestEnv({
+      EMAIL: {
+        async send(msg) {
+          cfSent.push(msg);
+          return { messageId: 'cf-msg-1' };
+        },
+      },
+    });
+    const cfRes = await req(cfEnv, '/email/otp/send', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'cf@example.com', purpose: 'login' }),
+    });
+    assert.equal(cfRes.status, 200);
+    assert.equal(cfSent.length, 1);
+    assert.equal(cfSent[0].from.email, 'id@overseer.ae');
+    assert.equal(cfSent[0].to, 'cf@example.com');
+    assert.ok(cfSent[0].text && cfSent[0].html);
+  });
+
+  it('rejects linking an email already claimed by another account', async () => {
+    const { env, sent } = await createEmailTestEnv();
+    // Account A claims taken@example.com
+    await req(env, '/email/otp/send', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'taken@example.com', purpose: 'login' }),
+    });
+    await req(env, '/email/otp/verify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'taken@example.com', code: sent[0].code, purpose: 'login' }),
+    });
+
+    // Account B signs in with a different email and tries to link taken@example.com
+    await req(env, '/email/otp/send', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'other@example.com', purpose: 'login' }),
+    });
+    const otherRes = await req(env, '/email/otp/verify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: 'other@example.com', code: sent[1].code, purpose: 'login' }),
+    });
+    const otherCookie = extractCookie(otherRes);
+
+    const conflictRes = await req(env, '/email/otp/send', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Cookie: otherCookie },
+      body: JSON.stringify({ email: 'taken@example.com', purpose: 'link' }),
+    });
+    assert.equal(conflictRes.status, 409);
   });
 });

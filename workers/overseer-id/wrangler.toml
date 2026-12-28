@@ -7,10 +7,16 @@ binding = "DB"
 database_name = "overseer-id-db"
 database_id = "ed2618bf-bfcf-49fc-989e-80caa27e7ec2"
 
+# Enable once overseer.ae is onboarded to Cloudflare Email Service (Email Sending):
+# [[send_email]]
+# name = "EMAIL"
+
 [vars]
 ISSUER = "https://id.overseer.ae"
 RP_ID = "overseer.ae"
 RP_NAME = "the Tribe · Overseer ID"
 JWT_KID = "overseer-id-es256-1"
+EMAIL_FROM = "id@overseer.ae"
+EMAIL_FROM_NAME = "the Tribe · Overseer ID"
 # Optional local dev origin (never set in production, never a wildcard)
 DEV_ORIGIN = ""
