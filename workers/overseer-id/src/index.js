@@ -1,4 +1,4 @@
-// Sovereign WebAuthn Passkey Identity Service — https://id.overseer.ae
+// Sovereign WebAuthn Passkey + Email OTP Identity Service — https://id.overseer.ae
 // Cloudflare Worker + D1. Zero external dependencies, zero private-key custody.
 
 import {
@@ -10,6 +10,21 @@ import {
   toBase64Url,
   utf8ToBytes,
 } from './crypto.js';
+import {
+  OTP_MAX_ATTEMPTS,
+  OTP_MAX_PER_EMAIL,
+  OTP_MAX_PER_IP,
+  OTP_RATE_WINDOW_MS,
+  OTP_TTL_MS,
+  constantTimeEqual,
+  generateSixDigitOtp,
+  hashClientIp,
+  hashOtpCode,
+  isEmailSenderConfigured,
+  normalizeEmail,
+  normalizeOtpCode,
+  sendOtpEmail,
+} from './email.js';
 import {
   buildCallbackUrl,
   getAllowedOrigins,
@@ -121,7 +136,7 @@ async function createSession(env, accountId, credentialId) {
   await env.DB.prepare(
     'INSERT INTO sessions (token_hash, account_id, credential_id, expires_at, created_at) VALUES (?, ?, ?, ?, ?)',
   )
-    .bind(tokenHash, accountId, credentialId, expiresAt, now)
+    .bind(tokenHash, accountId, credentialId || '', expiresAt, now)
     .run();
   return { rawToken, cookie: buildSessionCookie(rawToken, Math.floor(SESSION_TTL_MS / 1000)) };
 }
@@ -135,7 +150,7 @@ async function issueAuthCode(env, { accountId, credentialId, oauth }) {
       (code, account_id, credential_id, client_id, redirect_uri, code_challenge, code_challenge_method, expires_at, created_at)
      VALUES (?, ?, ?, ?, ?, ?, 'S256', ?, ?)`,
   )
-    .bind(code, accountId, credentialId, oauth.client_id, oauth.redirect_uri, oauth.code_challenge, expiresAt, now)
+    .bind(code, accountId, credentialId || '', oauth.client_id, oauth.redirect_uri, oauth.code_challenge, expiresAt, now)
     .run();
   return buildCallbackUrl(oauth.redirect_uri, code, oauth.state);
 }
@@ -218,6 +233,257 @@ async function handleAuthorize(request, env, url) {
   return htmlResponse(renderAuthPage({ oauth: check.oauth, clientName: check.client.name }), 200);
 }
 
+async function handleEmailOtpSend(request, env) {
+  const body = await readJsonBody(request);
+  if (!body || typeof body !== 'object') {
+    return jsonResponse({ error: 'invalid_request' }, 400);
+  }
+
+  const purpose = body.purpose === 'link' ? 'link' : body.purpose === undefined || body.purpose === 'login' ? 'login' : null;
+  if (!purpose) {
+    return jsonResponse({ error: 'invalid_purpose' }, 400);
+  }
+
+  const email = normalizeEmail(body.email);
+  if (!email) {
+    return jsonResponse({ error: 'invalid_email' }, 400);
+  }
+
+  let accountId = null;
+  if (purpose === 'link') {
+    const session = await getActiveSession(request, env);
+    if (!session) {
+      return jsonResponse({ error: 'unauthorized' }, 401);
+    }
+    const taken = await env.DB.prepare('SELECT id FROM accounts WHERE email = ?')
+      .bind(email)
+      .first();
+    if (taken && taken.id !== session.account_id) {
+      return jsonResponse({ error: 'email_already_in_use' }, 409);
+    }
+    accountId = session.account_id;
+  }
+
+  if (!isEmailSenderConfigured(env)) {
+    return jsonResponse({ error: 'email_sender_not_configured' }, 503);
+  }
+
+  const now = nowMs(env);
+  const windowStart = now - OTP_RATE_WINDOW_MS;
+  const retryAfterSec = Math.ceil(OTP_RATE_WINDOW_MS / 1000);
+
+  const emailCount = await env.DB.prepare(
+    'SELECT COUNT(*) AS cnt FROM email_otps WHERE email = ? AND created_at > ?',
+  )
+    .bind(email, windowStart)
+    .first();
+  if (emailCount && Number(emailCount.cnt) >= OTP_MAX_PER_EMAIL) {
+    return jsonResponse(
+      { error: 'rate_limited', retry_after: retryAfterSec },
+      429,
+      { 'Retry-After': String(retryAfterSec) },
+    );
+  }
+
+  const ipHash = await hashClientIp(env, request);
+  if (ipHash) {
+    const ipCount = await env.DB.prepare(
+      'SELECT COUNT(*) AS cnt FROM email_otps WHERE ip_hash = ? AND created_at > ?',
+    )
+      .bind(ipHash, windowStart)
+      .first();
+    if (ipCount && Number(ipCount.cnt) >= OTP_MAX_PER_IP) {
+      return jsonResponse(
+        { error: 'rate_limited', retry_after: retryAfterSec },
+        429,
+        { 'Retry-After': String(retryAfterSec) },
+      );
+    }
+  }
+
+  const otpId = randomBase64Url(16);
+  const code = generateSixDigitOtp();
+  const codeHash = await hashOtpCode(env, email, code);
+  const expiresAt = now + OTP_TTL_MS;
+
+  await env.DB.prepare(
+    `INSERT INTO email_otps
+      (id, email, code_hash, purpose, account_id, attempts, ip_hash, created_at, expires_at, consumed_at)
+     VALUES (?, ?, ?, ?, ?, 0, ?, ?, ?, NULL)`,
+  )
+    .bind(otpId, email, codeHash, purpose, accountId, ipHash, now, expiresAt)
+    .run();
+
+  try {
+    const sendRes = await sendOtpEmail(env, {
+      to: email,
+      code,
+      ttlMinutes: Math.round(OTP_TTL_MS / 60000),
+      purpose,
+    });
+    if (!sendRes.ok) {
+      await env.DB.prepare('DELETE FROM email_otps WHERE id = ?').bind(otpId).run();
+      return jsonResponse({ error: sendRes.error || 'email_sender_not_configured' }, 503);
+    }
+  } catch {
+    await env.DB.prepare('DELETE FROM email_otps WHERE id = ?').bind(otpId).run();
+    return jsonResponse({ error: 'email_send_failed' }, 502);
+  }
+
+  return jsonResponse({
+    ok: true,
+    expires_in: Math.floor(OTP_TTL_MS / 1000),
+  });
+}
+
+async function handleEmailOtpVerify(request, env) {
+  const body = await readJsonBody(request);
+  if (!body || typeof body !== 'object') {
+    return jsonResponse({ error: 'invalid_request' }, 400);
+  }
+
+  const purpose = body.purpose === 'link' ? 'link' : body.purpose === undefined || body.purpose === 'login' ? 'login' : null;
+  if (!purpose) {
+    return jsonResponse({ error: 'invalid_purpose' }, 400);
+  }
+
+  const email = normalizeEmail(body.email);
+  if (!email) {
+    return jsonResponse({ error: 'invalid_email' }, 400);
+  }
+
+  const code = normalizeOtpCode(body.code);
+  if (!code) {
+    return jsonResponse({ error: 'invalid_code' }, 400);
+  }
+
+  let session = null;
+  if (purpose === 'link') {
+    session = await getActiveSession(request, env);
+    if (!session) {
+      return jsonResponse({ error: 'unauthorized' }, 401);
+    }
+  }
+
+  const now = nowMs(env);
+  const row = await env.DB.prepare(
+    `SELECT id, email, code_hash, purpose, account_id, attempts, expires_at
+     FROM email_otps
+     WHERE email = ? AND purpose = ? AND consumed_at IS NULL
+     ORDER BY created_at DESC LIMIT 1`,
+  )
+    .bind(email, purpose)
+    .first();
+
+  if (!row || row.expires_at <= now) {
+    return jsonResponse({ error: 'invalid_or_expired_code' }, 400);
+  }
+
+  if (purpose === 'link' && row.account_id !== session.account_id) {
+    return jsonResponse({ error: 'unauthorized' }, 401);
+  }
+
+  if (Number(row.attempts) >= OTP_MAX_ATTEMPTS) {
+    return jsonResponse({ error: 'too_many_attempts' }, 429);
+  }
+
+  const expectedHash = await hashOtpCode(env, email, code);
+  if (!constantTimeEqual(expectedHash, row.code_hash)) {
+    await env.DB.prepare('UPDATE email_otps SET attempts = attempts + 1 WHERE id = ?')
+      .bind(row.id)
+      .run();
+    const nextAttempts = Number(row.attempts) + 1;
+    if (nextAttempts >= OTP_MAX_ATTEMPTS) {
+      return jsonResponse({ error: 'too_many_attempts' }, 429);
+    }
+    return jsonResponse(
+      { error: 'invalid_code', attempts_remaining: OTP_MAX_ATTEMPTS - nextAttempts },
+      400,
+    );
+  }
+
+  const consumeRes = await env.DB.prepare(
+    'UPDATE email_otps SET consumed_at = ? WHERE id = ? AND consumed_at IS NULL AND expires_at > ? AND attempts < ?',
+  )
+    .bind(now, row.id, now, OTP_MAX_ATTEMPTS)
+    .run();
+  if (!consumeRes.meta || consumeRes.meta.changes !== 1) {
+    return jsonResponse({ error: 'code_already_used' }, 400);
+  }
+
+  if (purpose === 'link') {
+    const taken = await env.DB.prepare('SELECT id FROM accounts WHERE email = ?')
+      .bind(email)
+      .first();
+    if (taken && taken.id !== session.account_id) {
+      return jsonResponse({ error: 'email_already_in_use' }, 409);
+    }
+    await env.DB.prepare(
+      'UPDATE accounts SET email = ?, email_verified_at = ?, updated_at = ? WHERE id = ?',
+    )
+      .bind(email, now, now, session.account_id)
+      .run();
+    return jsonResponse({
+      ok: true,
+      account_id: session.account_id,
+      email,
+      redirect_url: '/me',
+    });
+  }
+
+  // purpose === 'login'
+  let account = await env.DB.prepare(
+    'SELECT id, display_name, email, email_verified_at FROM accounts WHERE email = ?',
+  )
+    .bind(email)
+    .first();
+
+  let accountId;
+  if (!account) {
+    accountId = generateTribeAccountId(now);
+    const displayName = sanitizeLabel(body.display_name);
+    await env.DB.prepare(
+      'INSERT INTO accounts (id, display_name, email, email_verified_at, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?)',
+    )
+      .bind(accountId, displayName, email, now, now, now)
+      .run();
+  } else {
+    accountId = account.id;
+    if (!account.email_verified_at) {
+      await env.DB.prepare('UPDATE accounts SET email_verified_at = ?, updated_at = ? WHERE id = ?')
+        .bind(now, now, accountId)
+        .run();
+    }
+  }
+
+  const sess = await createSession(env, accountId, '');
+  const headers = { 'Set-Cookie': sess.cookie };
+
+  let redirectUrl = '/me';
+  if (body.oauth) {
+    const check = validateOAuthPayload(body.oauth);
+    if (!check.ok) {
+      return jsonResponse({ error: check.error, error_description: check.detail }, 400, headers);
+    }
+    redirectUrl = await issueAuthCode(env, {
+      accountId,
+      credentialId: '',
+      oauth: check.oauth,
+    });
+  }
+
+  return jsonResponse(
+    {
+      ok: true,
+      account_id: accountId,
+      email,
+      redirect_url: redirectUrl,
+    },
+    200,
+    headers,
+  );
+}
+
 async function handleRegisterOptions(request, env) {
   const body = (await readJsonBody(request)) || {};
   const addToCurrent = Boolean(body.add_to_current_account);
@@ -234,7 +500,7 @@ async function handleRegisterOptions(request, env) {
     if (!session) {
       return jsonResponse({ error: 'unauthorized' }, 401);
     }
-    const account = await env.DB.prepare('SELECT id, display_name FROM accounts WHERE id = ?')
+    const account = await env.DB.prepare('SELECT id, display_name, email FROM accounts WHERE id = ?')
       .bind(session.account_id)
       .first();
     if (!account) {
@@ -244,7 +510,7 @@ async function handleRegisterOptions(request, env) {
       .bind(account.id)
       .all();
     accountId = account.id;
-    displayName = account.display_name || 'Tribe Member';
+    displayName = account.display_name || account.email || 'Tribe Member';
     kind = 'add_passkey';
     excludeCredentials = (existing.results || []).map((r) => ({ type: 'public-key', id: r.credential_id }));
   } else {
@@ -576,18 +842,21 @@ async function handleToken(request, env) {
     return jsonResponse({ error: 'invalid_grant', error_description: 'PKCE verification failed' }, 400);
   }
 
-  const account = await env.DB.prepare('SELECT id, display_name FROM accounts WHERE id = ?')
+  const account = await env.DB.prepare('SELECT id, display_name, email, email_verified_at FROM accounts WHERE id = ?')
     .bind(row.account_id)
     .first();
   if (!account) {
     return jsonResponse({ error: 'invalid_grant' }, 400);
   }
 
-  let passkey = await env.DB.prepare(
-    'SELECT credential_id, p256_x, p256_y, pubkey_p256 FROM passkeys WHERE credential_id = ? AND account_id = ?',
-  )
-    .bind(row.credential_id, row.account_id)
-    .first();
+  let passkey = null;
+  if (row.credential_id) {
+    passkey = await env.DB.prepare(
+      'SELECT credential_id, p256_x, p256_y, pubkey_p256 FROM passkeys WHERE credential_id = ? AND account_id = ?',
+    )
+      .bind(row.credential_id, row.account_id)
+      .first();
+  }
   if (!passkey) {
     passkey = await env.DB.prepare(
       'SELECT credential_id, p256_x, p256_y, pubkey_p256 FROM passkeys WHERE account_id = ? ORDER BY created_at DESC LIMIT 1',
@@ -595,7 +864,7 @@ async function handleToken(request, env) {
       .bind(row.account_id)
       .first();
   }
-  if (!passkey) {
+  if (!passkey && !account.email) {
     return jsonResponse({ error: 'invalid_grant' }, 400);
   }
 
@@ -604,13 +873,19 @@ async function handleToken(request, env) {
     iss: getIssuer(env),
     sub: account.id,
     aud: row.client_id,
-    credential_id: passkey.credential_id,
-    pubkey_p256: passkey.pubkey_p256,
-    p256_x: passkey.p256_x,
-    p256_y: passkey.p256_y,
     iat,
     exp: iat + ID_TOKEN_TTL_SEC,
   };
+  if (passkey) {
+    claims.credential_id = passkey.credential_id;
+    claims.pubkey_p256 = passkey.pubkey_p256;
+    claims.p256_x = passkey.p256_x;
+    claims.p256_y = passkey.p256_y;
+  }
+  if (account.email) {
+    claims.email = account.email;
+    claims.email_verified = Boolean(account.email_verified_at);
+  }
   if (account.display_name) {
     claims.display_name = account.display_name;
   }
@@ -631,7 +906,9 @@ async function handleMe(request, env) {
     return htmlResponse(renderAuthPage({ oauth: null, clientName: null }), 200);
   }
 
-  const account = await env.DB.prepare('SELECT id, display_name, created_at FROM accounts WHERE id = ?')
+  const account = await env.DB.prepare(
+    'SELECT id, display_name, email, email_verified_at, created_at FROM accounts WHERE id = ?',
+  )
     .bind(session.account_id)
     .first();
   if (!account) {
@@ -669,10 +946,16 @@ async function handleDeletePasskey(request, env, credentialId) {
     return jsonResponse({ error: 'not_found' }, 404);
   }
 
-  const countRow = await env.DB.prepare('SELECT COUNT(*) AS cnt FROM passkeys WHERE account_id = ?')
-    .bind(session.account_id)
-    .first();
-  if (!countRow || Number(countRow.cnt) <= 1) {
+  const [countRow, account] = await Promise.all([
+    env.DB.prepare('SELECT COUNT(*) AS cnt FROM passkeys WHERE account_id = ?')
+      .bind(session.account_id)
+      .first(),
+    env.DB.prepare('SELECT email, email_verified_at FROM accounts WHERE id = ?')
+      .bind(session.account_id)
+      .first(),
+  ]);
+  const hasVerifiedEmail = Boolean(account && account.email && account.email_verified_at);
+  if ((!countRow || Number(countRow.cnt) <= 1) && !hasVerifiedEmail) {
     return jsonResponse({ error: 'cannot_delete_last_passkey' }, 400);
   }
 
@@ -730,6 +1013,12 @@ export default {
     }
     if (method === 'POST' && (pathname === '/token' || pathname === '/oauth/token')) {
       return handleToken(request, env);
+    }
+    if (method === 'POST' && pathname === '/email/otp/send') {
+      return handleEmailOtpSend(request, env);
+    }
+    if (method === 'POST' && pathname === '/email/otp/verify') {
+      return handleEmailOtpVerify(request, env);
     }
     if (method === 'POST' && pathname === '/webauthn/register/options') {
       return handleRegisterOptions(request, env);
