@@ -145,7 +145,6 @@ test('the torus sits below the page header and above the platform sections, with
   assert.match(page, /v1\.5 -> v1\.6/);
   assert.match(page, /2026-12-17:/);
   assert.match(page, /TribeCore/);
-  assert.match(js, /TribeCore/);
   assert.match(js, /tribecore: true/);
   for (const name of ['relic-atlas.webp', 'relic-atlas-v6.4.webp', 'covenant-counsellor-relic-384.webp']) {
     const file = fs.readFileSync(path.join(root, 'static/images/companions', name));
@@ -389,4 +388,75 @@ test('Field, Filaments, Core, Triad, and Wave 1 sit in the torus control bar, an
   assert.equal(demo.filterCompanions({ tier: 'wave1' }).length, 12);
   // Non-matching seats dim on the torus through the same roster filter.
   assert.match(js, /btn\.style\.opacity = visibleSet\[c\.id\] \? '1' : '0\.32'/);
+});
+
+test('torus control bar renders without the TribeCore toggle and keeps the other controls working', () => {
+  const vm = require('node:vm');
+  const js = read('static/js/companions-demo.js');
+  const html = read('themes/Compendium/layouts/partials/published-bots.html');
+  const start = js.indexOf('    function makeToggle(key, labelFn) {');
+  const end = js.indexOf('    function renderLayers() {', start);
+  assert.ok(start !== -1 && end !== -1, 'torus control bar source');
+
+  function element() {
+    return {
+      children: [], attrs: {}, listeners: {}, textContent: '', disabled: false,
+      appendChild(child) { this.children.push(child); return child; },
+      setAttribute(k, v) { this.attrs[k] = String(v); },
+      getAttribute(k) { return this.attrs[k]; },
+      addEventListener(k, fn) { this.listeners[k] = fn; }
+    };
+  }
+  const rowB = element();
+  const toggles = { field: true, arcs: true, delta: true, labels: true, play: true };
+  const state = { tier: 'all', pillar: 'all', q: '', sel: 'overseer', tribecore: true };
+  const labelChanges = [];
+  const context = {
+    document: { createElement: element },
+    rowB, toggles, state, dirty: false,
+    stage: { classList: { toggle: (name, on) => labelChanges.push([name, on]) } },
+    TIER_FILTERS: demo.TIER_FILTERS,
+    nextTierFilter: demo.nextTierFilter,
+    playControlDisabled: demo.playControlDisabled,
+    afterPlayClick: demo.afterPlayClick,
+    syncTiers() {},
+    renderRoster() {},
+    renderDetail() {}
+  };
+  vm.runInNewContext(js.slice(start, end), context);
+  const labels = () => rowB.children.map((b) => b.textContent);
+  const button = (name) => {
+    const b = rowB.children.find((item) => item.textContent === name);
+    assert.ok(b, 'control ' + name);
+    return b;
+  };
+  const click = (name) => button(name).listeners.click();
+
+  assert.equal(rowB.getAttribute('aria-label'), 'Torus controls');
+  assert.equal(labels().some((label) => /tribecore/i.test(label)), false);
+  assert.deepEqual(labels(), ['Field', 'Filaments', 'Core', 'Triad', 'Wave 1', 'Labels', 'Pause', 'Triad Delta']);
+  assert.equal(/makeToggle\(\s*['"]tribecore['"]|return\s*['"]TribeCore['"]|key === ['"]tribecore['"]/.test(js), false);
+  assert.equal(/tribecore/i.test(html), false);
+
+  for (const [name, key] of [['Field', 'field'], ['Filaments', 'arcs'], ['Triad Delta', 'delta'], ['Labels', 'labels']]) {
+    click(name);
+    assert.equal(toggles[key], false);
+    assert.equal(button(name).getAttribute('aria-pressed'), 'false');
+    click(name);
+    assert.equal(toggles[key], true);
+    assert.equal(button(name).getAttribute('aria-pressed'), 'true');
+  }
+  assert.deepEqual(labelChanges, [['is-labels-off', true], ['is-labels-off', false]]);
+  click('Pause');
+  assert.equal(toggles.play, false);
+  click('Play');
+  assert.equal(toggles.play, true);
+  for (const [name, tier] of [['Core', 'core'], ['Triad', 'triad'], ['Wave 1', 'wave1']]) {
+    click(name);
+    assert.equal(state.tier, tier);
+    click(name);
+    assert.equal(state.tier, 'all');
+  }
+  assert.match(js, /var state = \{[^\n]*tribecore: true/);
+  assert.equal(demo.filterCompanions(state).length, 26);
 });

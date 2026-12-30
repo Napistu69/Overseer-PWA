@@ -767,7 +767,6 @@
       arcs: true,
       delta: true,
       labels: true,
-      tribecore: true,
       play: initialOrbitPlaying(motionQuery.matches)
     };
     var layersOpen = false;
@@ -921,13 +920,6 @@
         if (key === 'labels') {
           stage.classList.toggle('is-labels-off', !toggles.labels);
         }
-        if (key === 'tribecore') {
-          state.tribecore = toggles.tribecore;
-          populatePillars();
-          var nextId = selectionAfterTribeCore(state.sel, state);
-          if (nextId) select(nextId, 'tribecore');
-          else { renderRoster(); renderDetail(); }
-        }
         dirty = true;
       });
       return b;
@@ -958,7 +950,6 @@
     rowB.appendChild(makeToggle('labels', function () { return 'Labels'; }));
     rowB.appendChild(playBtn);
     rowB.appendChild(makeToggle('delta', function () { return 'Triad Delta'; }));
-    rowB.appendChild(makeToggle('tribecore', function () { return 'TribeCore'; }));
 
     function renderLayers() {
       if (!layersWrap) return;
