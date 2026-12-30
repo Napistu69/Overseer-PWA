@@ -24,13 +24,7 @@
     </div>
     <div class="companions-demo-roster">
       <h2 id="companions-roster-heading">The Tek Torus</h2>
-      <p class="companions-demo-lead">All {{ len $circleMembers }} members of the Tek Torus plus Covenant Counsellor in its own position at the Triad Delta center. Tier, pillar, and search stay in step with the torus.</p>
-      <div class="cd-tiers" role="group" aria-label="Tier">
-        <button type="button" class="cd-pill" data-tier="all" aria-pressed="true">All</button>
-        {{- range $circle.tiers }}
-        <button type="button" class="cd-pill" data-tier="{{ .js_tier }}">{{ .label }}</button>
-        {{- end }}
-      </div>
+      <p class="companions-demo-lead">All {{ len $circleMembers }} members of the Tek Torus plus Covenant Counsellor in its own position at the Triad Delta center. Pillar and search stay in step with the torus; the Field, Filaments, Core, Triad, and Wave 1 controls sit in the torus control bar.</p>
       <div class="cd-filter-row">
         <label class="cd-field">Pillar
           <select data-cd="pillar" aria-label="Pillar">
@@ -53,6 +47,31 @@
     <p class="cd-live" data-cd="live" aria-live="polite"></p>
     <noscript><p class="companions-demo-lead">The companion torus and roster need JavaScript.</p></noscript>
   </section>
+  {{- /* Bot platform links for the torus cards, straight from data/homepage.toml ([[bot_platforms]]
+         order: Grok Bot, Hermes Desktop, DeepSeek Harness). Only data/circle.toml members with
+         public = true are listed, matched to [[public_bots]] by the name before " · " in the title. */ -}}
+  {{- $plats := slice -}}
+  {{- range site.Data.homepage.bot_platforms -}}
+    {{- $plats = $plats | append (dict "id" .id "label" .heading) -}}
+  {{- end -}}
+  {{- $linked := dict -}}
+  {{- range $member := $circle.members -}}
+    {{- if $member.public -}}
+      {{- range site.Data.homepage.public_bots -}}
+        {{- $bot := . -}}
+        {{- if eq (index (split $bot.title " · ") 0) $member.name -}}
+          {{- $urls := dict -}}
+          {{- range $platform := site.Data.homepage.bot_platforms -}}
+            {{- with index $bot $platform.id -}}
+              {{- $urls = merge $urls (dict $platform.id .) -}}
+            {{- end -}}
+          {{- end -}}
+          {{- $linked = merge $linked (dict $member.id $urls) -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  <script type="application/json" id="companions-platform-links">{{ dict "platforms" $plats "members" $linked | jsonify | safeJS }}</script>
   <div class="companion-fold-controls" role="group" aria-label="Companion sections">
     <button type="button" id="companion-expand-all" aria-controls="companion-sections">Expand all</button>
     <button type="button" id="companion-collapse-all" aria-controls="companion-sections">Collapse all</button>
