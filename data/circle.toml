@@ -1,11 +1,11 @@
-# The Silicon Circle: the full 25-member body of the TekTribe companions,
+# The Tek Torus: the full 25-member body of the TekTribe companions, (canon name 2026-12-28)
 # plus Covenant Counsellor · Master of the Mutual Mesh in its own position
 # at the center of the Supraliminal Triad Delta directly above Overseer
 # (the Weaver, Dec 17, 2026, 3:06 PM ET — not a 26th Silicon Circle seat).
 # Rulings: core circle tiers (Dec 14, 2026), "the Silicon Circle and handoff
 # Filaments" (Dec 14, 2026), Apex & Core category pillars + green Yogi Yantra
 # on Master of the Machines (Dec 17, 2026, v6.4).
-# Silicon Companions stays the name for the 15 public bots, so public = true
+# Tek Companions is the name for the 15 public bots, so public = true
 # marks exactly the bots in data/homepage.toml [[public_bots]].
 # js_tier is the tier key static/js/companions-demo.js filters on.
 

@@ -8,11 +8,11 @@
 
 Six threads from the archive. The UTC day picks them, so every visitor sees the same set. The `#latest` anchor still opens this section.
 
-## Silicon Companions Collection
+## Tek Companions
 
 Published templates for the public bots. Setup instructions stay with the source.
 
-[Open Silicon Companions](/silicon-companions/)
+[Open Tek Companions](/companions/)
 
 ## TekTools
 
