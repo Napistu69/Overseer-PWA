@@ -1,0 +1,7 @@
+# Copy to .dev.vars for local wrangler dev (never commit .dev.vars)
+# Generate an ES256 (EC P-256) JWK with node:
+#   node -e "crypto.subtle.generateKey({name:'ECDSA',namedCurve:'P-256'},true,['sign','verify']).then(k=>crypto.subtle.exportKey('jwk',k.privateKey)).then(j=>console.log(JSON.stringify(j)))"
+JWT_PRIVATE_JWK={"kty":"EC","crv":"P-256","x":"...","y":"...","d":"..."}
+SESSION_SECRET=replace-with-64-hex-random-bytes
+# Optional fallback if Cloudflare Email Service ([[send_email]] EMAIL binding) is not yet enabled:
+# RESEND_API_KEY=re_...
