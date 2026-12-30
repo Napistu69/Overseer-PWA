@@ -32,13 +32,13 @@
   <link rel="stylesheet" href="{{ "css/tier-banner.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/page-header-tile.css" | relURL }}">
   <link rel="stylesheet" href="{{ "css/village-sections.css" | relURL }}">
-  {{- if eq .Section "silicon-companions" }}
+  {{- if eq .Section "companions" }}
   <link rel="stylesheet" href="{{ "css/companions-demo.css" | relURL }}">
   {{- end }}
 </head>
 <body>
   {{ partial "nav.html" . }}
-  {{- if eq .Section "silicon-companions" }}
+  {{- if eq .Section "companions" }}
   {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "silicon-companions") "id" "templates-heading") }}
   {{- else if eq .Section "tektools" }}
   {{ partial "tier-banner.html" (dict "text" (partial "village-bar-line.html" "tektools") "id" "tribe-tools-heading") }}
@@ -47,7 +47,7 @@
   {{- end }}
   <div class="container">
     <main>
-      {{- if eq .Section "silicon-companions" }}
+      {{- if eq .Section "companions" }}
       {{ partial "published-bots.html" . }}
       {{- else if eq .Section "tektools" }}
       {{ partial "tribe-tools.html" . }}
@@ -63,10 +63,10 @@
   {{- if eq .Section "sharing-is-caring" }}
   <script src="/js/shared-value.js"></script>
   {{- end }}
-  {{- if or (eq .Section "silicon-companions") (eq .Section "tektools") }}
+  {{- if or (eq .Section "companions") (eq .Section "tektools") }}
   <script src="/js/companion-sections.js"></script>
   {{- end }}
-  {{- if eq .Section "silicon-companions" }}
+  {{- if eq .Section "companions" }}
   <script src="/js/companions-demo.js"></script>
   {{- end }}
   <script src="/js/registerSW.js"></script>

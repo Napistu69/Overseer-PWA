@@ -1,8 +1,8 @@
 # Old page addresses. Cloudflare Pages applies these before the file is served.
-/bot-templates /silicon-companions/ 301
-/bot-templates/ /silicon-companions/ 301
-/droid-companions /silicon-companions/ 301
-/droid-companions/ /silicon-companions/ 301
+/bot-templates /companions/ 301
+/bot-templates/ /companions/ 301
+/droid-companions /companions/ 301
+/droid-companions/ /companions/ 301
 /open-source-software /tektools/ 301
 /open-source-software/ /tektools/ 301
 /tribe-tools /tektools/ 301
@@ -30,8 +30,8 @@
 /part5/celestial_&_geopolitical_convergence/ /part5/celestial__geopolitical_convergence/ 301
 /about/_index /about/ 301
 /about/_index/ /about/ 301
-/droid-companions/_index /silicon-companions/ 301
-/droid-companions/_index/ /silicon-companions/ 301
+/droid-companions/_index /companions/ 301
+/droid-companions/_index/ /companions/ 301
 /governance/_index /governance/ 301
 /governance/_index/ /governance/ 301
 /music/_index /music/ 301
@@ -62,8 +62,8 @@
 /preamble/_index/ /preamble/ 301
 /sharing-is-caring/_index /sharing-is-caring/ 301
 /sharing-is-caring/_index/ /sharing-is-caring/ 301
-/silicon-companions/_index /silicon-companions/ 301
-/silicon-companions/_index/ /silicon-companions/ 301
+/silicon-companions/_index /companions/ 301
+/silicon-companions/_index/ /companions/ 301
 /solitary-architect/_index /solitary-architect/ 301
 /solitary-architect/_index/ /solitary-architect/ 301
 /tribe-tools/_index /tektools/ 301

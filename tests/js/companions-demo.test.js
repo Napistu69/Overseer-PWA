@@ -106,17 +106,18 @@ test('icon size is strictly uniform across all 26 entries in every view', () => 
   assert.match(css, /prefers-reduced-motion:\s*reduce/);
 });
 
-test('the torus sits below the v6.4 Silicon Circle mesh and above the platform sections', () => {
+test('the torus sits below the page header and above the platform sections, with the v6.4 static mesh pulled', () => {
   const html = read('themes/Compendium/layouts/partials/published-bots.html');
   const feature = read('themes/Compendium/layouts/partials/feature-document.html');
-  const page = read('content/silicon-companions/_index.md');
+  const page = read('content/companions/_index.md');
   const js = read('static/js/companions-demo.js');
-  const mesh = html.indexOf('<figure class="handoff-mesh"');
-  const figureEnd = html.indexOf('</figure>');
+  const headerAt = html.indexOf('partial "page-header-tile.html"');
   const demoAt = html.indexOf('id="companions-demo"');
   const controls = html.indexOf('class="companion-fold-controls"');
   const sections = html.indexOf('id="companion-sections"');
-  assert.ok(mesh !== -1 && figureEnd > mesh && demoAt > figureEnd);
+  assert.ok(headerAt !== -1 && demoAt > headerAt);
+  assert.equal(html.includes('handoff-mesh'), false);
+  assert.equal(html.includes('silicon-circle-handoff-mesh-v6.4'), false);
   assert.ok(demoAt < controls && controls < sections);
   assert.match(html, /Companion Torus &amp; Triad Handoff-Mesh \(v6\.4\)/);
   assert.match(html, /data-tier="all"/);
@@ -124,8 +125,6 @@ test('the torus sits below the v6.4 Silicon Circle mesh and above the platform s
   assert.match(html, /data-tier="\{\{ \.js_tier \}\}">\{\{ \.label \}\}/);
   assert.match(html, /site\.Data\.circle/);
   assert.match(html, /144 Filaments across 13 layers/);
-  assert.match(html, /data-mesh-mode="dark"/);
-  assert.match(html, /data-mesh-mode="light"/);
   assert.equal(/Core 7|Core Eight|TekTribe Circle/i.test(html + js), false);
   assert.match(html, /data-cd="pillar"/);
   assert.match(html, /data-cd="search"/);
@@ -137,12 +136,12 @@ test('the torus sits below the v6.4 Silicon Circle mesh and above the platform s
   assert.equal(html.includes('hugo.Data'), false);
   assert.equal(js.includes('hugo.Data'), false);
   assert.equal(feature.includes('hugo.Data'), false);
-  assert.match(feature, /eq \.Section "silicon-companions"[\s\S]{0,160}companions-demo\.css/);
-  assert.match(feature, /eq \.Section "silicon-companions"[\s\S]{0,240}companions-demo\.js/);
+  assert.match(feature, /eq \.Section "companions"[\s\S]{0,160}companions-demo\.css/);
+  assert.match(feature, /eq \.Section "companions"[\s\S]{0,240}companions-demo\.js/);
   assert.match(js, /prefers-reduced-motion/);
   assert.match(js, /Reset view/);
   assert.match(js, /pointerdown/);
-  assert.match(page, /version: "1\.6"/);
+  assert.match(page, /version: "1\.7"/);
   assert.match(page, /v1\.5 -> v1\.6/);
   assert.match(page, /2026-12-17:/);
   assert.match(page, /TribeCore/);

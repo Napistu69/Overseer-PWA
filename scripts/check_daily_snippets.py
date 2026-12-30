@@ -42,7 +42,7 @@ BANNED_PATHS = [
     ROOT / "themes" / "Compendium" / "layouts" / "partials" / "tribe-tools.html",
     ROOT / "themes" / "Compendium" / "layouts" / "partials" / "shared-value.html",
     ROOT / "themes" / "Compendium" / "layouts" / "partials" / "feature-document.html",
-    ROOT / "content" / "silicon-companions",
+    ROOT / "content" / "companions",
     ROOT / "content" / "tektools",
     ROOT / "content" / "sharing-is-caring",
     ROOT / "static" / "css" / "village-sections.css",

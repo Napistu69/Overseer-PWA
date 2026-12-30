@@ -53,7 +53,7 @@ test('core tabs come first, then the compendium, and nothing follows it', () => 
     ['Vision', '/about/'],
     ['Roadmap', '/roadmap/'],
     ['Voices', '/voices/'],
-    ['Companions', '/silicon-companions/'],
+    ['Companions', '/companions/'],
     ['TekTools', '/tektools/'],
     ['TekTribe Music', '/music/'],
     ['Resource Pools', '/sharing-is-caring/'],

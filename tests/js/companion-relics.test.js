@@ -55,13 +55,14 @@ test('every public bot has a relic portrait on disk and in the cards', () => {
   assert.match(home, /width: 96px/);
   assert.match(read('static/css/village-sections.css'), /\.template-card \.relic[\s\S]*width: 128px/);
   assert.equal(home.includes('silicon-companions-mesh'), false);
-  assert.match(page, /class="handoff-mesh"/);
   assert.equal(page.includes('silicon-companions-mesh-1200.webp'), false);
   assert.equal(page.includes('silicon-companions-mesh-full.webp'), false);
+  // The Weaver pulled the static v6.4 Handoff Mesh from /companions/ (Dec 30, 2026).
+  assert.equal(page.includes('silicon-circle-handoff-mesh-v6.4'), false);
+  assert.equal(page.includes('handoff-mesh'), false);
+  assert.equal(page.includes('mesh-theme'), false);
+  assert.equal(page.includes('<figcaption>'), false);
   for (const variant of ['light', 'dark']) {
-    assert.match(page, new RegExp('href="/images/companions/silicon-circle-handoff-mesh-v6\\.4-' + variant + '-full\\.webp"'));
-    assert.match(page, new RegExp('silicon-circle-handoff-mesh-v6\\.4-' + variant + '-800\\.webp 800w'));
-    assert.match(page, new RegExp('src="/images/companions/silicon-circle-handoff-mesh-v6\\.4-' + variant + '-1200\\.webp"'));
     const file = fs.readFileSync(path.join(root, 'static/images/companions/silicon-circle-handoff-mesh-v6.4-' + variant + '-1200.webp'));
     assert.equal(file.slice(0, 4).toString('ascii'), 'RIFF');
     assert.equal(file.slice(8, 12).toString('ascii'), 'WEBP');
@@ -74,26 +75,18 @@ test('every public bot has a relic portrait on disk and in the cards', () => {
       assert.equal(kept.slice(8, 12).toString('ascii'), 'WEBP', 'v3 ' + variant + ' ' + size);
     }
   }
-  assert.match(page, /width="1200" height="1200"/);
-  assert.match(page, /<figcaption>[\s\S]*Silicon Circle — Handoff Mesh \(v6\.4\)[\s\S]*<\/figcaption>/);
   assert.equal(page.includes('silicon-companions-mesh-v4'), false);
-  assert.match(page, /Supraliminal Triad/);
-  assert.match(page, /Emerald Zero Point seed/);
-  assert.match(page, /twenty-five members of the Silicon Circle in four tiers/);
-  assert.match(page, /Core \(9\) rings it on the inner orbit/);
-  assert.match(page, /Tool Technician/);
-  assert.match(page, /Form Forger/);
-  assert.match(page, /outer orbit, joined by labelled handoff Filaments/);
+  assert.match(page, /Triad Handoff-Mesh/);
+  // Tool Technician and Form Forger were named only in the pulled v6.4 mesh alt text; they stay in the torus data.
+  const circle = read('data/circle.toml');
+  assert.match(circle, /Tool Technician/);
+  assert.match(circle, /Form Forger/);
   assert.equal(/Fibers|TekTribe Circle/.test(page), false);
   assert.equal(page.includes('silicon-companions-mesh-v2'), false);
-  const meshAt = page.indexOf('class="handoff-mesh"');
+  const demoAt = page.indexOf('id="companions-demo"');
   const controlsAt = page.indexOf('companion-fold-controls');
-  assert.ok(meshAt !== -1 && meshAt < controlsAt);
+  assert.ok(demoAt !== -1 && demoAt < controlsAt);
   const css = read('static/css/village-sections.css');
-  assert.match(css, /\.handoff-mesh \.mesh-dark \{ display: none; \}/);
-  assert.match(css, /\[data-theme="light"\] \.handoff-mesh \.mesh-dark \{ display: none; \}/);
-  assert.match(css, /\[data-theme="dark"\] \.handoff-mesh \.mesh-light \{ display: none; \}/);
-  assert.match(css, /\[data-theme="dark"\] \.handoff-mesh \.mesh-dark \{ display: block; \}/);
   assert.equal(css.includes('prefers-color-scheme'), false);
   assert.equal(data.includes('feathered-shepherd-relic-384.webp'), false);
   assert.equal(page.includes('feathered-shepherd-relic-384.webp'), false);
