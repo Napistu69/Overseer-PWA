@@ -120,9 +120,8 @@ test('the torus sits below the page header and above the platform sections, with
   assert.equal(html.includes('silicon-circle-handoff-mesh-v6.4'), false);
   assert.ok(demoAt < controls && controls < sections);
   assert.match(html, /Companion Torus &amp; Triad Handoff-Mesh \(v6\.4\)/);
-  assert.match(html, /data-tier="all"/);
-  assert.match(html, /range \$circle\.tiers \}\}/);
-  assert.match(html, /data-tier="\{\{ \.js_tier \}\}">\{\{ \.label \}\}/);
+  assert.equal(html.includes('class="cd-tiers"'), false);
+  assert.equal(html.includes('data-tier='), false);
   assert.match(html, /site\.Data\.circle/);
   assert.match(html, /144 Filaments across 13 layers/);
   assert.equal(/Core 7|Core Eight|TekTribe Circle/i.test(html + js), false);
@@ -141,7 +140,8 @@ test('the torus sits below the page header and above the platform sections, with
   assert.match(js, /prefers-reduced-motion/);
   assert.match(js, /Reset view/);
   assert.match(js, /pointerdown/);
-  assert.match(page, /version: "1\.7"/);
+  assert.match(page, /version: "1\.8"/);
+  assert.match(page, /v1\.7 -> v1\.8/);
   assert.match(page, /v1\.5 -> v1\.6/);
   assert.match(page, /2026-12-17:/);
   assert.match(page, /TribeCore/);
@@ -235,4 +235,158 @@ test('an explicit Play click starts the orbit even when reduced motion is on', (
   assert.match(js, /orbitStep\(true, dt\)/);
   assert.match(js, /afterPlayClick\(toggles\.play\)/);
   assert.match(js, /playBtn\.disabled = playControlDisabled\(\)/);
+});
+
+// Dec 30, 2026 Tek Torus card layout (companions v1.8).
+const PUBLIC_IDS = ['sensei', 'librarian', 'scholar', 'yogi-yantra', 'stone-studier', 'elemental-alchemist', 'celestial-cartographer', 'tablet-tutor', 'the-descryptor', 'akashic-advisor', 'mantra-master', 'purge-protocol', 'harmonizing-healer', 'furry-shepherd', 'feathered-shepherd'];
+
+function tomlTables(text, header) {
+  const out = [];
+  let cur = null;
+  for (const line of text.split(/\r?\n/)) {
+    const t = line.trim();
+    if (t.startsWith('[[')) {
+      cur = t === '[[' + header + ']]' ? {} : null;
+      if (cur) out.push(cur);
+      continue;
+    }
+    if (t.startsWith('[')) { cur = null; continue; }
+    if (!cur) continue;
+    const m = t.match(/^([A-Za-z_]+)\s*=\s*(.+)$/);
+    if (!m) continue;
+    let v = m[2].trim();
+    if (v === 'true') v = true;
+    else if (v === 'false') v = false;
+    else if (v.startsWith('"')) v = v.slice(1, v.lastIndexOf('"'));
+    cur[m[1]] = v;
+  }
+  return out;
+}
+
+function catalogFromData() {
+  const home = read('data/homepage.toml');
+  const circle = read('data/circle.toml');
+  const platforms = tomlTables(home, 'bot_platforms').map((p) => ({ id: p.id, label: p.heading }));
+  const bots = tomlTables(home, 'public_bots');
+  const members = {};
+  for (const m of tomlTables(circle, 'members')) {
+    if (m.public !== true) continue;
+    const bot = bots.find((b) => b.title.split(' · ')[0] === m.name);
+    assert.ok(bot, 'public bot for ' + m.name);
+    members[m.id] = {};
+    for (const p of platforms) if (bot[p.id]) members[m.id][p.id] = bot[p.id];
+  }
+  return { platforms, members };
+}
+
+function countLinks(html) {
+  return (html.match(/class="cd-platform-link"/g) || []).length;
+}
+
+test('platform links: 45 on the 15 public roster cards and 0 on the 11 internal members, URLs from homepage.toml', () => {
+  const catalog = catalogFromData();
+  assert.deepEqual(catalog.platforms.map((p) => p.label), ['Grok Bot', 'Hermes Desktop', 'DeepSeek Harness']);
+  assert.deepEqual(Object.keys(catalog.members).sort(), [...PUBLIC_IDS].sort());
+  demo.setPlatformCatalog(catalog);
+
+  const circle = tomlTables(read('data/circle.toml'), 'members');
+  const internal = circle.filter((m) => m.public === false).map((m) => m.id);
+  assert.equal(internal.length, 11);
+
+  let rosterLinks = 0;
+  let detailLinks = 0;
+  for (const id of PUBLIC_IDS) {
+    const c = demo.COMPANIONS.find((x) => x.id === id);
+    const roster = demo.rosterCardHtml(c, false);
+    const detail = demo.detailCardHtml(c, demo.COMPANIONS);
+    assert.equal(countLinks(roster), 3, id + ' roster');
+    assert.equal(countLinks(detail), 3, id + ' detail');
+    for (const p of catalog.platforms) {
+      const url = catalog.members[id][p.id];
+      assert.ok(roster.includes('href="' + url + '"'), id + ' ' + p.id);
+      assert.ok(detail.includes('>' + p.label + ' ↗</a>'), id + ' ' + p.label);
+    }
+    assert.equal((roster.match(/target="_blank" rel="noopener noreferrer"/g) || []).length, 3);
+    // Links sit outside the select button, so opening one does not change the selection.
+    const button = roster.slice(roster.indexOf('<button'), roster.indexOf('</button>'));
+    assert.equal(button.includes('<a '), false, id + ' link outside select button');
+    rosterLinks += countLinks(roster);
+    detailLinks += countLinks(detail);
+  }
+  assert.equal(rosterLinks, 45);
+  assert.equal(detailLinks, 45);
+  for (const id of internal) {
+    const c = demo.COMPANIONS.find((x) => x.id === id);
+    assert.equal(countLinks(demo.rosterCardHtml(c, false)), 0, id);
+    assert.equal(countLinks(demo.detailCardHtml(c, demo.COMPANIONS)), 0, id);
+  }
+});
+
+test('the built /companions/ page carries the platform catalog from homepage.toml for exactly the public members', () => {
+  const built = path.join(root, 'public/companions/index.html');
+  if (!fs.existsSync(built)) return;
+  const html = fs.readFileSync(built, 'utf8');
+  const m = html.match(/id="?companions-platform-links"?>([\s\S]*?)<\/script>/);
+  assert.ok(m, 'platform catalog island');
+  const parsed = JSON.parse(m[1]);
+  const catalog = catalogFromData();
+  assert.deepEqual(parsed.platforms, catalog.platforms);
+  assert.deepEqual(parsed.members, catalog.members);
+  assert.equal(Object.values(parsed.members).reduce((n, v) => n + Object.keys(v).length, 0), 45);
+  assert.equal(/class="cd-tiers"/.test(html), false);
+  assert.equal(/data-tier=/.test(html), false);
+});
+
+test('cards carry no handoff Filament list or count, and profile cards drop the 3D relic pipeline', () => {
+  demo.setPlatformCatalog(catalogFromData());
+  for (const c of demo.COMPANIONS) {
+    const roster = demo.rosterCardHtml(c, false);
+    const detail = demo.detailCardHtml(c, demo.COMPANIONS);
+    assert.equal(/Filaments<\/span>/.test(roster), false, c.id);
+    assert.equal(roster.includes('cd-links'), false, c.id);
+    assert.equal(detail.includes('Active handoff Filaments'), false, c.id);
+    assert.equal(detail.includes('cd-chip'), false, c.id);
+    assert.equal(detail.includes('cd-pipeline'), false, c.id);
+    if (c.pipeline) assert.equal(detail.includes(c.pipeline), false, c.id + ' pipeline');
+  }
+  const js = read('static/js/companions-demo.js');
+  assert.equal(js.includes('Active handoff Filaments'), false);
+  assert.equal(js.includes('cd-pipeline'), false);
+  // Filaments stay on the interactive torus itself.
+  assert.match(js, /if \(toggles\.arcs\)/);
+  assert.match(js, /return 'Filaments';/);
+});
+
+test('profile cards show the gold Torus position tag for each tier', () => {
+  const expect = { apex: 'Apex · Void Center', core: 'Inner Orbit', triad: 'Triad Delta', wave1: 'Outer Orbit', covenant: 'Counsel Layer' };
+  for (const c of demo.COMPANIONS) {
+    assert.equal(demo.torusPosition(c), expect[c.tier], c.id);
+    const detail = demo.detailCardHtml(c, demo.COMPANIONS);
+    assert.ok(detail.includes('<span class="cd-tag cd-tag-position">Torus position · ' + expect[c.tier] + '</span>'), c.id);
+  }
+  assert.match(read('static/css/companions-demo.css'), /\.cd-tag-position\s*\{[^}]*color:\s*var\(--cd-gold\)/);
+});
+
+test('Field, Filaments, Core, Triad, and Wave 1 sit in the torus control bar, and an active tier toggles off', () => {
+  const js = read('static/js/companions-demo.js');
+  const html = read('themes/Compendium/layouts/partials/published-bots.html');
+  const bar = js.slice(js.indexOf("rowB.appendChild(makeToggle('field'"), js.indexOf("rowB.appendChild(makeToggle('labels'"));
+  const order = ["'field'", "'arcs'", 'TIER_FILTERS.forEach'].map((k) => bar.indexOf(k));
+  assert.ok(order.every((i) => i !== -1), 'five filters in rowB');
+  assert.ok(order[0] < order[1] && order[1] < order[2]);
+  assert.deepEqual(demo.TIER_FILTERS, [{ tier: 'core', label: 'Core' }, { tier: 'triad', label: 'Triad' }, { tier: 'wave1', label: 'Wave 1' }]);
+  assert.match(js, /b\.setAttribute\('data-tier-filter', t\.tier\)/);
+  assert.equal(html.includes('data-cd="torus-tools"'), true);
+  assert.equal(html.includes('class="cd-tiers"'), false);
+  assert.match(html, /data-cd="pillar"/);
+  assert.match(html, /data-cd="search"/);
+  assert.equal(demo.nextTierFilter('all', 'core'), 'core');
+  assert.equal(demo.nextTierFilter('core', 'core'), 'all');
+  assert.equal(demo.nextTierFilter('core', 'triad'), 'triad');
+  assert.equal(demo.nextTierFilter('wave1', 'wave1'), 'all');
+  assert.equal(demo.filterCompanions({ tier: 'core' }).length, 9);
+  assert.equal(demo.filterCompanions({ tier: 'triad' }).length, 3);
+  assert.equal(demo.filterCompanions({ tier: 'wave1' }).length, 12);
+  // Non-matching seats dim on the torus through the same roster filter.
+  assert.match(js, /btn\.style\.opacity = visibleSet\[c\.id\] \? '1' : '0\.32'/);
 });

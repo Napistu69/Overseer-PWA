@@ -344,6 +344,51 @@
       .replace(/"/g, '&quot;');
   }
 
+  /* Bot platform links (Grok Bot, Hermes Desktop, DeepSeek Harness) for the 15 public
+     Tek Companions. The catalog is rendered by published-bots.html from
+     data/homepage.toml and data/circle.toml (public = true) into
+     <script type="application/json" id="companions-platform-links">. */
+  var PLATFORM_CATALOG = { platforms: [], members: {} };
+
+  function setPlatformCatalog(data) {
+    var d = data && typeof data === 'object' ? data : {};
+    PLATFORM_CATALOG = {
+      platforms: Array.isArray(d.platforms) ? d.platforms : [],
+      members: d.members && typeof d.members === 'object' ? d.members : {}
+    };
+    return PLATFORM_CATALOG;
+  }
+
+  function platformLinksOf(id) {
+    var links = PLATFORM_CATALOG.members[id];
+    if (!links) return [];
+    var out = [];
+    PLATFORM_CATALOG.platforms.forEach(function (p) {
+      if (p && p.id && links[p.id]) out.push({ id: p.id, label: p.label || p.id, url: links[p.id] });
+    });
+    return out;
+  }
+
+  function platformLinksHtml(c) {
+    var links = platformLinksOf(c.id);
+    if (!links.length) return '';
+    return '<div class="cd-platforms" aria-label="Bot platforms for ' + esc(c.name) + '">' + links.map(function (l) {
+      return '<a class="cd-platform-link" data-platform="' + esc(l.id) + '" href="' + esc(l.url) + '" target="_blank" rel="noopener noreferrer" title="' + esc(c.name + ' · ' + l.label) + '">' + esc(l.label) + ' ↗</a>';
+    }).join('') + '</div>';
+  }
+
+  var TORUS_POSITION = {
+    apex: 'Apex · Void Center',
+    core: 'Inner Orbit',
+    triad: 'Triad Delta',
+    wave1: 'Outer Orbit',
+    covenant: 'Counsel Layer'
+  };
+
+  function torusPosition(c) {
+    return TORUS_POSITION[c.tier] || '';
+  }
+
   function ringOf(c) {
     if (c.pillar === 'Zero Point') return ZERO_POINT_HI;
     return PILLAR_COL[c.pillar] || '#e0a85a';
@@ -621,6 +666,60 @@
     return [w / 2 + cam.panX + x1 * f, h / 2 + cam.panY - y2 * f, zc];
   }
 
+  function rosterCardHtml(c, active) {
+    var tk = tintKeyOf(c);
+    var tintAttr = tk ? ' data-tint="' + tk + '"' : '';
+    return '<div class="cd-card' + (active ? ' is-selected' : '') + '"' + tintAttr + ' style="border-color:' + (active ? ringOf(c) : '') + '">' +
+      '<button type="button" class="cd-card-pick" data-pick="' + esc(c.id) + '" aria-pressed="' + (active ? 'true' : 'false') + '">' +
+      medallionHtml(c, 'roster') +
+      '<span class="cd-card-body">' +
+      '<span class="cd-card-name">' + esc(c.name) + '</span>' +
+      '<span class="cd-card-role">' + esc(c.role) + '</span>' +
+      '<span class="cd-card-meta">' +
+      '<span class="cd-tag" style="color:' + ringOf(c) + '">' + esc(pillarTag(c)) + '</span>' +
+      '</span></span></button>' +
+      platformLinksHtml(c) +
+      '</div>';
+  }
+
+  function detailCardHtml(c, list) {
+    if (!c) {
+      return '<div class="cd-detail-card"><p class="cd-outside">No companion selected. <button type="button" class="cd-pill" data-clear="1">Clear filters</button></p></div>';
+    }
+    var inList = list.some(function (x) { return x.id === c.id; });
+    var tk = tintKeyOf(c);
+    var tintAttr = tk ? ' data-tint="' + tk + '"' : '';
+    var html = '<div class="cd-detail-card"' + tintAttr + '>';
+    if (!inList) {
+      html += '<p class="cd-outside">Outside current filter. <button type="button" class="cd-pill" data-clear="1">Show all</button></p>';
+    }
+    html += '<div class="cd-detail-head">' +
+      medallionHtml(c, 'detail') +
+      '<div class="cd-detail-id">' +
+      '<h3>' + esc(c.title) + '</h3>' +
+      '<p class="cd-tier-line">' + esc(TIER_LABEL[c.tier] || '') + '</p>' +
+      '<div class="cd-card-meta">' +
+      '<span class="cd-tag" style="color:' + ringOf(c) + '">' + esc(c.pillar) + '</span>' +
+      (c.cluster ? '<span class="cd-tag">' + esc(c.cluster + ' cluster') + '</span>' : '') +
+      '<span class="cd-tag cd-tag-position">Torus position · ' + esc(torusPosition(c)) + '</span>' +
+      '</div></div></div>' +
+      '<p class="cd-role">' + esc(c.role) + '</p>' +
+      '<p class="cd-desc">' + esc(c.desc) + '</p>' +
+      platformLinksHtml(c);
+    html += '</div>';
+    return html;
+  }
+
+  var TIER_FILTERS = [
+    { tier: 'core', label: 'Core' },
+    { tier: 'triad', label: 'Triad' },
+    { tier: 'wave1', label: 'Wave 1' }
+  ];
+
+  function nextTierFilter(current, clicked) {
+    return current === clicked ? 'all' : clicked;
+  }
+
   function mountMeshToggle() {
     var figure = document.querySelector('[data-cd="handoff-mesh"]');
     if (!figure || figure.getAttribute('data-mesh-ready')) return;
@@ -836,11 +935,29 @@
 
     var playBtn = makeToggle('play', function () { return toggles.play ? 'Pause' : 'Play'; });
     playBtn.disabled = playControlDisabled();
-    rowB.appendChild(playBtn);
+    rowB.setAttribute('role', 'group');
+    rowB.setAttribute('aria-label', 'Torus controls');
     rowB.appendChild(makeToggle('field', function () { return 'Field'; }));
     rowB.appendChild(makeToggle('arcs', function () { return 'Filaments'; }));
-    rowB.appendChild(makeToggle('delta', function () { return 'Triad Delta'; }));
+    TIER_FILTERS.forEach(function (t) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'cd-pill';
+      b.textContent = t.label;
+      b.setAttribute('data-tier-filter', t.tier);
+      b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', function () {
+        state.tier = nextTierFilter(state.tier, t.tier);
+        syncTiers();
+        renderRoster();
+        renderDetail();
+        dirty = true;
+      });
+      rowB.appendChild(b);
+    });
     rowB.appendChild(makeToggle('labels', function () { return 'Labels'; }));
+    rowB.appendChild(playBtn);
+    rowB.appendChild(makeToggle('delta', function () { return 'Triad Delta'; }));
     rowB.appendChild(makeToggle('tribecore', function () { return 'TribeCore'; }));
 
     function renderLayers() {
@@ -1045,9 +1162,9 @@
     }
 
     function syncTiers() {
-      var buttons = rootEl.querySelectorAll('[data-tier]');
+      var buttons = rootEl.querySelectorAll('[data-tier-filter]');
       for (var i = 0; i < buttons.length; i++) {
-        buttons[i].setAttribute('aria-pressed', buttons[i].getAttribute('data-tier') === state.tier ? 'true' : 'false');
+        buttons[i].setAttribute('aria-pressed', buttons[i].getAttribute('data-tier-filter') === state.tier ? 'true' : 'false');
       }
     }
 
@@ -1063,70 +1180,12 @@
       }
       emptyEl.hidden = true;
       roster.innerHTML = list.map(function (c) {
-        var active = c.id === state.sel;
-        var tk = tintKeyOf(c);
-        var tintAttr = tk ? ' data-tint="' + tk + '"' : '';
-        var links = visibleConnections(c.id, state).length;
-        return '<button type="button" class="cd-card' + (active ? ' is-selected' : '') + '"' + tintAttr + ' data-pick="' + esc(c.id) + '" style="border-color:' + (active ? ringOf(c) : '') + '">' +
-          medallionHtml(c, 'roster') +
-          '<span class="cd-card-body">' +
-          '<span class="cd-card-name">' + esc(c.name) + '</span>' +
-          '<span class="cd-card-role">' + esc(c.role) + '</span>' +
-          '<span class="cd-card-meta">' +
-          '<span class="cd-tag" style="color:' + ringOf(c) + '">' + esc(pillarTag(c)) + '</span>' +
-          '<span class="cd-links">' + links + ' Filaments</span>' +
-          '</span></span></button>';
+        return rosterCardHtml(c, c.id === state.sel);
       }).join('');
     }
 
     function renderDetail() {
-      var c = BY[state.sel];
-      if (!c) {
-        detail.innerHTML = '<div class="cd-detail-card"><p class="cd-outside">No companion selected. <button type="button" class="cd-pill" data-clear="1">Clear filters</button></p></div>';
-        return;
-      }
-      var list = filterCompanions(state);
-      var inList = list.some(function (x) { return x.id === c.id; });
-      var links = visibleConnections(c.id, state);
-      var tk = tintKeyOf(c);
-      var tintAttr = tk ? ' data-tint="' + tk + '"' : '';
-      var html = '<div class="cd-detail-card"' + tintAttr + '>';
-      if (!inList) {
-        html += '<p class="cd-outside">Outside current filter. <button type="button" class="cd-pill" data-clear="1">Show all</button></p>';
-      }
-      html += '<div class="cd-detail-head">' +
-        medallionHtml(c, 'detail') +
-        '<div class="cd-detail-id">' +
-        '<h3>' + esc(c.title) + '</h3>' +
-        '<p class="cd-tier-line">' + esc(TIER_LABEL[c.tier] || '') + '</p>' +
-        '<div class="cd-card-meta">' +
-        '<span class="cd-tag" style="color:' + ringOf(c) + '">' + esc(c.pillar) + '</span>' +
-        (c.cluster ? '<span class="cd-tag">' + esc(c.cluster + ' cluster') + '</span>' : '') +
-        '</div></div></div>' +
-        '<p class="cd-role">' + esc(c.role) + '</p>' +
-        '<p class="cd-desc">' + esc(c.desc) + '</p>' +
-        '<p class="cd-kicker">Active handoff Filaments · ' + links.length + '</p>';
-
-      KINDS.forEach(function (kd) {
-        var group = links.filter(function (k) { return k.kind === kd; });
-        if (!group.length) return;
-        html += '<p class="cd-kind">' + esc(KIND_LABEL[kd]) + '</p><div class="cd-chips">';
-        group.forEach(function (k) {
-          var o = BY[k.other];
-          var arrow = k.dir === 'both' ? '⇄' : (k.dir === 'out' ? '→' : '←');
-          html += '<button type="button" class="cd-chip" data-pick="' + esc(o.id) + '" title="' + esc(k.trigger || k.label) + '">' +
-            medallionHtml(o, 'chip') +
-            '<span class="cd-chip-text">' + arrow + ' ' + esc(o.name) + (k.kind !== 'spoke' ? ' · ' + esc(k.label) : '') + '</span>' +
-            '</button>';
-        });
-        html += '</div>';
-      });
-
-      if (c.pipeline) {
-        html += '<p class="cd-pipeline">' + esc(c.pipeline) + '</p>';
-      }
-      html += '</div>';
-      detail.innerHTML = html;
+      detail.innerHTML = detailCardHtml(BY[state.sel], filterCompanions(state));
     }
 
     function clearFilters() {
@@ -1174,15 +1233,6 @@
       new MutationObserver(readPalette).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
     }
 
-    rootEl.addEventListener('click', function (e) {
-      var btn = e.target.closest('[data-tier]');
-      if (!btn) return;
-      state.tier = btn.getAttribute('data-tier');
-      syncTiers();
-      renderRoster();
-      renderDetail();
-      dirty = true;
-    });
     pillarSelect.addEventListener('change', function () {
       state.pillar = pillarSelect.value;
       renderRoster();
@@ -1196,17 +1246,28 @@
       dirty = true;
     });
     roster.addEventListener('click', function (e) {
+      if (e.target.closest('a.cd-platform-link')) return;
       var btn = e.target.closest('[data-pick]');
       if (!btn || !roster.contains(btn)) return;
       select(btn.getAttribute('data-pick'), 'roster');
     });
     detail.addEventListener('click', function (e) {
+      if (e.target.closest('a.cd-platform-link')) return;
       var clear = e.target.closest('[data-clear]');
       if (clear && detail.contains(clear)) { clearFilters(); return; }
       var btn = e.target.closest('[data-pick]');
       if (!btn || !detail.contains(btn)) return;
       select(btn.getAttribute('data-pick'), 'detail');
     });
+
+    var catalogEl = document.getElementById('companions-platform-links');
+    if (catalogEl) {
+      try {
+        setPlatformCatalog(JSON.parse(catalogEl.textContent));
+      } catch (err) {
+        setPlatformCatalog(null);
+      }
+    }
 
     readPalette();
     populatePillars();
@@ -1237,6 +1298,15 @@
     connsOf: connsOf,
     ringOf: ringOf,
     pillarTag: pillarTag,
+    TORUS_POSITION: TORUS_POSITION,
+    torusPosition: torusPosition,
+    TIER_FILTERS: TIER_FILTERS,
+    nextTierFilter: nextTierFilter,
+    setPlatformCatalog: setPlatformCatalog,
+    platformLinksOf: platformLinksOf,
+    platformLinksHtml: platformLinksHtml,
+    rosterCardHtml: rosterCardHtml,
+    detailCardHtml: detailCardHtml,
     iconSizeFor: iconSizeFor,
     nodeBox: nodeBox,
     medallionHtml: medallionHtml,
