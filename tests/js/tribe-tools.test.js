@@ -235,7 +235,7 @@ test('the tools page and its markdown mirror render every card field', () => {
   assert.match(feature, /eq \.Section "tektools"/);
   assert.match(feature, /\/js\/companion-sections\.js/);
   const page = read('content/tektools/_index.md');
-  assert.match(page, /version: "1\.5\.7"/);
+  assert.match(page, /version: "1\.5\.8"/);
   assert.match(page, /renamed TekCut \(formerly TekStudio\) 0\.1\.0/);
   assert.match(page, /2026-12-14: added TekStream 0\.1\.0, TekMusic 0\.1\.0, TekVideo 0\.1\.0, and TekCast 0\.1\.0/);
   assert.match(page, /collapsible category sections: Productivity, Music, Video & Photo, and Books & Data/);
@@ -273,7 +273,7 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
   assert.ok(html.includes('/images/tools/tekpix.webp'));
   assert.ok(html.includes('/images/tools/tekcut.webp'));
   assert.ok(html.includes('/images/tools/tekwave.webp'));
-  assert.ok(html.includes('Version 1.5.7'));
+  assert.ok(html.includes('Version 1.5.8'));
   for (const img of ['tekstream', 'tekmusic', 'tekvideo', 'tekcast']) assert.ok(html.includes('/images/tools/' + img + '.webp'), img);
   assert.equal((html.match(/class="?tool-icon"?/g) || []).length, 2);
   assert.equal((html.match(/<details class="companion-section tool-section"/g) || []).length, 3);
@@ -309,7 +309,7 @@ test('the built TekTools page lists TekLedger and TekPad when public/ exists', (
     assert.equal(productivity.includes('>' + name + '<'), false, name);
     assert.equal(media.includes('>' + name + '<'), false, name);
   }
-  assert.ok(md.includes('Version 1.5.7'));
+  assert.ok(md.includes('Version 1.5.8'));
   assert.ok(md.includes('added TekDoc 0.1.0, TekPDF 0.1.0, TekPix 0.1.0, TekStudio 0.1.0, and TekWave 0.1.0'));
   assert.ok(md.includes('collapsible category sections: Productivity, Music, Video & Photo, and Books & Data'));
   const mdProductivity = md.slice(md.indexOf('\n## Productivity'), md.indexOf('\n## Music, Video & Photo'));
@@ -409,9 +409,10 @@ test('card titles are split-colour, every card has its app icon in the header ro
     assert.equal(split.join(''), name, id);
     const light = JSON.parse(block.match(/^title_colors_light = (.*)$/m)[1]);
     const dark = JSON.parse(block.match(/^title_colors_dark = (.*)$/m)[1]);
-    const want = id === 'tekgrab' ? ['#E08A2E', '#D9A441'] : ['#D9A441', '#E5573B'];
-    assert.deepEqual(light, want, id);
-    assert.deepEqual(dark, want, id);
+    const wantLight = id === 'tekgrab' ? ['#AA6419', '#986D1E'] : ['#986D1E', '#D73B1D'];
+    const wantDark = id === 'tekgrab' ? ['#E08A2E', '#D9A441'] : ['#D9A441', '#E5573B'];
+    assert.deepEqual(light, wantLight, id);
+    assert.deepEqual(dark, wantDark, id);
     for (const [field, size] of [['icon', 128], ['icon_2x', 256]]) {
       const rel = block.match(new RegExp('^' + field + ' = "(.*)"$', 'm'))[1];
       assert.equal(rel.startsWith('/images/tools/icons/' + id), true, rel);

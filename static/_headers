@@ -4,3 +4,17 @@
 # to the manifest address.
 /manifest.json
   Cache-Control: no-cache
+
+# Service worker must revalidate so installed PWAs pick up a new worker.
+/sw.js
+  Cache-Control: no-cache, must-revalidate
+
+# Site-wide security headers. Inline scripts, inline styles, and onclick
+# handlers stay allowed; the Tek Torus canvas is same-origin.
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://api.overseer.ae https://id.overseer.ae https://cloudflareinsights.com; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://api.overseer.ae https://id.overseer.ae; object-src 'none'

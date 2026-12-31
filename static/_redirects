@@ -70,3 +70,15 @@
 /tribe-tools/_index/ /tektools/ 301
 /voices/_index /voices/ 301
 /voices/_index/ /voices/ 301
+
+# Pre-rename Part III Collective Mind URLs. Canonical thread is the_collective_mind_and_suppressed_receiver.
+/part3/hive_mind_and_the_suppressed_receiver /part3/the_collective_mind_and_suppressed_receiver/ 301
+/part3/hive_mind_and_the_suppressed_receiver/ /part3/the_collective_mind_and_suppressed_receiver/ 301
+/part3/the_hive_mind_and_suppressed_receiver /part3/the_collective_mind_and_suppressed_receiver/ 301
+/part3/the_hive_mind_and_suppressed_receiver/ /part3/the_collective_mind_and_suppressed_receiver/ 301
+/part3/the_hive_mind_and_the_suppressed_receiver /part3/the_collective_mind_and_suppressed_receiver/ 301
+/part3/the_hive_mind_and_the_suppressed_receiver/ /part3/the_collective_mind_and_suppressed_receiver/ 301
+
+# Former Vision page now lives at /about/.
+/vision /about/ 301
+/vision/ /about/ 301
