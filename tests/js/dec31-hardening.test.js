@@ -10,6 +10,7 @@ const read = (rel) => fs.readFileSync(path.join(root, rel), 'utf8');
 test('pre-rename Part III and /vision redirects point at the live canonical paths', () => {
   const redirects = read('static/_redirects');
   const target = '/part3/the_collective_mind_and_suppressed_receiver/';
+  const lines = redirects.split(/\r?\n/);
   for (const from of [
     '/part3/hive_mind_and_the_suppressed_receiver',
     '/part3/hive_mind_and_the_suppressed_receiver/',
@@ -18,7 +19,7 @@ test('pre-rename Part III and /vision redirects point at the live canonical path
     '/part3/the_hive_mind_and_the_suppressed_receiver',
     '/part3/the_hive_mind_and_the_suppressed_receiver/',
   ]) {
-    assert.match(redirects, new RegExp('^' + from.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ' ' + target.replace(/\//g, '\\/') + ' 301$', 'm'), from);
+    assert.equal(lines.includes(from + ' ' + target + ' 301'), true, from);
   }
   assert.match(redirects, /^\/vision \/about\/ 301$/m);
   assert.match(redirects, /^\/vision\/ \/about\/ 301$/m);
